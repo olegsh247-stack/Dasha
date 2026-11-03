@@ -96,3 +96,8 @@
 - Imported the exact dialogue fragments that were available in the active continuity context into `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md`.
 - Added a transcript retrieval ledger. A prior-conversation index points to full MI Lesson 8 (Ilya) and Lesson 9 (Pavel) dialogues in the source conversation around 2026-11-03 17:04 UTC, but their full message bodies were not retrievable in this session. They remain pending import and are not falsely labelled as verbatim in the archive.
 - The remaining situational-thinking and MI lesson entries remain summaries until their source dialogue text is accessible.
+
+
+### Ongoing dialogue preservation rule — 2026-11-03
+
+The user confirmed that dialogue preservation is an ongoing requirement. Capture each future psychology lesson promptly: exact available turns, speaker labels, case facts and mandate, post-dialogue analysis, competing hypotheses, Dasha's self-review, user corrections/evaluation, and resulting standards changes. Label provenance accurately; do not fabricate missing wording. Backfill older lessons from source chats whenever their full text is accessible; otherwise retain summaries and mark transcript recovery pending. This decision is recorded in `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md`.
