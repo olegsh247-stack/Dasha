@@ -10,7 +10,7 @@
 ## Учебный маршрут
 
 1. Ситуационное мышление — завершено, 13 занятий.
-2. Мотивационное интервьюирование — занятие 9 завершено; следующее — занятие 10.
+2. Мотивационное интервьюирование — занятие 11 завершено; следующее — занятие 12.
 3. Сложные эмоции, конфликты и медиация.
 4. Параллельное углубление психодинамики и когнитивной психологии.
 5. Углублённое изучение манипуляций и психологического давления.
@@ -27,7 +27,7 @@
 
 ## Модуль III — мотивационное интервьюирование
 
-Занятия 1–10 завершены:
+Занятия 1–11 завершены:
 
 1. Амбивалентность и мотивация к изменениям — 10/10.
 2. Фокусировка и совместное определение повестки — числовая оценка не присвоена; узкая компетенция E2.
@@ -39,7 +39,7 @@
 8. «Мне всё равно»: безразличие, истощение, обида и защитное отстранение — 10/10.
 9. Формальное согласие и скрытое сопротивление изменениям — 10/10.
 
-**Занятие №10 завершено:** когда сотрудник действительно не хочет меняться. Кейс Дениса, специалиста операционного отдела: отказ от новой системы оказался связан с реальными опасениями по поводу сбоев, ответственности без контроля и отсутствия участия в решении. Даша помогла ему сформулировать позицию и отрепетировать разговор с руководителем. Полная учебная симуляция и разбор сохранены в `docs/psychology/dialogues/MI-10-when-employee-does-not-want-change.md`. Числовая оценка пользователем не выставлена. Следующая точка — MI занятие №11; тема будет определена при продолжении, без выдумывания заранее.
+**Занятие №10 завершено:** когда сотрудник действительно не хочет меняться. Кейс Дениса, специалиста операционного отдела: отказ от новой системы оказался связан с реальными опасениями по поводу сбоев, ответственности без контроля и отсутствия участия в решении. Даша помогла ему сформулировать позицию и отрепетировать разговор с руководителем. Полная учебная симуляция и разбор сохранены в `docs/psychology/dialogues/MI-10-when-employee-does-not-want-change.md`. Числовая оценка пользователем не выставлена. Следующая точка после занятия №10 — MI занятие №11; оно проведено 2026-11-03, см. запись ниже.
 
 ## Методологические решения по MI
 
@@ -111,3 +111,8 @@ Full reconstructed teaching dialogue, professional analysis, competing hypothese
 ### MI Lesson 10 user evaluation — 2026-11-03
 
 The user rated MI Lesson 10 **100/100**. Record as user feedback on the lesson; do not automatically raise competency levels or present it as independent clinical supervision.
+
+
+### MI Lesson 11 capture and user evaluation — 2026-11-03
+
+Lesson 11, **Career growth without becoming a manager**, was conducted as a fictional reconstructed teaching dialogue with Irina, a senior investment-operations specialist considering a team-lead offer. The consultation explored recognition, influence, expert identity, role ambiguity, and alternatives to people management; it included concrete preparation for a conversation with the employer. Full dialogue, analysis, competing hypotheses, evidence limitations, and self-review are archived in `docs/psychology/dialogues/MI-11-career-growth-without-management.md`. The user rated the lesson **10/10**. This is user feedback on the session, not independent supervision or a competency assessment. Next: MI Lesson 12; select a new case and audience without repeating the previous scenarios.
