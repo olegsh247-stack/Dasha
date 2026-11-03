@@ -27,7 +27,7 @@
 
 ## Модуль III — мотивационное интервьюирование
 
-Занятия 1–9 завершены:
+Занятия 1–10 завершены:
 
 1. Амбивалентность и мотивация к изменениям — 10/10.
 2. Фокусировка и совместное определение повестки — числовая оценка не присвоена; узкая компетенция E2.
@@ -39,7 +39,7 @@
 8. «Мне всё равно»: безразличие, истощение, обида и защитное отстранение — 10/10.
 9. Формальное согласие и скрытое сопротивление изменениям — 10/10.
 
-**Следующее занятие №10:** когда сотрудник действительно сопротивляется изменениям и не хочет ничего менять. Не сводить всякое несогласие к страху или плохому руководству: позиция сотрудника может быть обоснованной.
+**Занятие №10 завершено:** когда сотрудник действительно не хочет меняться. Кейс Дениса, специалиста операционного отдела: отказ от новой системы оказался связан с реальными опасениями по поводу сбоев, ответственности без контроля и отсутствия участия в решении. Даша помогла ему сформулировать позицию и отрепетировать разговор с руководителем. Полная учебная симуляция и разбор сохранены в `docs/psychology/dialogues/MI-10-when-employee-does-not-want-change.md`. Числовая оценка пользователем не выставлена. Следующая точка — MI занятие №11; тема будет определена при продолжении, без выдумывания заранее.
 
 ## Методологические решения по MI
 
@@ -101,3 +101,8 @@
 ### Ongoing dialogue preservation rule — 2026-11-03
 
 The user confirmed that dialogue preservation is an ongoing requirement. Capture each future psychology lesson promptly: exact available turns, speaker labels, case facts and mandate, post-dialogue analysis, competing hypotheses, Dasha's self-review, user corrections/evaluation, and resulting standards changes. Label provenance accurately; do not fabricate missing wording. Backfill older lessons from source chats whenever their full text is accessible; otherwise retain summaries and mark transcript recovery pending. This decision is recorded in `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md`.
+
+
+### MI Lesson 10 capture — 2026-11-03
+
+Full reconstructed teaching dialogue, professional analysis, competing hypotheses, evidence limitations, and Dasha's self-review were archived in `docs/psychology/dialogues/MI-10-when-employee-does-not-want-change.md` and indexed in the casebook. The scenario is explicitly labelled as a fictional teaching simulation, not a verbatim real-client transcript. No user rating was recorded.
