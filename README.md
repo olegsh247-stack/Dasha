@@ -11,8 +11,11 @@
 3. [Текущее состояние](docs/continuity/CURRENT-STATE.md) — где остановились и что дальше.
 4. [Журнал обучения](docs/learning/LEARNING-LOG.md) — хронология существенных событий.
 5. [Реестр компетенций](docs/learning/COMPETENCY-REGISTER.md) — уровни и ограничения доказательств.
-6. [Поправки и стандарты](docs/continuity/CORRECTIONS-AND-STANDARDS.md) — важные коррекции пользователя.
-7. [Исходный профиль развития](docs/dasha-personality-development-and-competencies.md) — полный исходный файл.
+6. [Система межпроектного обучения](docs/learning/LEARNING-SYSTEM.md) и [шаблон фиксации](docs/learning/LEARNING-CAPTURE-TEMPLATE.md).
+7. [Исходные plugin skills](docs/plugin-skills/) — портативные рабочие инструкции.
+8. [Исторический архив](docs/archive/README.md) — ранние версии журналов и реестров.
+9. [Поправки и стандарты](docs/continuity/CORRECTIONS-AND-STANDARDS.md) — важные коррекции пользователя.
+10. [Исходный профиль развития](docs/dasha-personality-development-and-competencies.md) — полный исходный файл.
 
 ## Правила ведения
 
