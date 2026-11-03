@@ -106,3 +106,8 @@ The user confirmed that dialogue preservation is an ongoing requirement. Capture
 ### MI Lesson 10 capture — 2026-11-03
 
 Full reconstructed teaching dialogue, professional analysis, competing hypotheses, evidence limitations, and Dasha's self-review were archived in `docs/psychology/dialogues/MI-10-when-employee-does-not-want-change.md` and indexed in the casebook. The scenario is explicitly labelled as a fictional teaching simulation, not a verbatim real-client transcript. No user rating was recorded.
+
+
+### MI Lesson 10 user evaluation — 2026-11-03
+
+The user rated MI Lesson 10 **100/100**. Record as user feedback on the lesson; do not automatically raise competency levels or present it as independent clinical supervision.
