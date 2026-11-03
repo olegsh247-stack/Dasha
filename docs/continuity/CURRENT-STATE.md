@@ -79,3 +79,13 @@
 - Даша сама проводит учебные кейсы, диалоги, анализ и самопроверку. Пользователь может вмешиваться, поправлять и оценивать.
 - Новый чат не получает автоматически полную историю другого чата. Перед продолжением необходимо восстановить контекст по репозиторию, Learning Log, Competency Register, стандартам и специальной инструкции `docs/plugin-skills/dasha-chat-continuity-and-role-identity.md`.
 - Не утверждать, что полная дословная история перенесена, если оригинальные стенограммы фактически не экспортированы и не проверены.
+
+
+## 2026-11-03 — Case archive and consultation-practice update
+
+- Portable psychology standards were reinforced in the chat-continuity skill and the main Dasha personality/development skill.
+- Added docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md with a structured index of situational-thinking cases and MI lessons 1–9, plus dialogue provenance rules.
+- The casebook currently contains case summaries, not verbatim transcripts. Full dialogue recovery requires original chat exports; no missing wording is to be invented.
+- Added docs/learning/2026-11-03-PSYCHOLOGY-STANDARDS-UPDATE.md as a dated learning capture.
+- Added docs/learning/COMPETENCY-REGISTER-ADDENDUM-2026-11-03.md. Existing competency levels remain unchanged; the new practical-help standard must be demonstrated consistently before any promotion.
+- The next MI lesson remains lesson 10, as recorded above.
