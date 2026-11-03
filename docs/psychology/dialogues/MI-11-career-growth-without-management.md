@@ -3,7 +3,7 @@
 **Date:** 2026-11-03  
 **Module:** III — Motivational Interviewing  
 **Provenance:** Reconstructed teaching dialogue written in the current session. Fictional case; not a verbatim real-client transcript.  
-**User evaluation:** Not yet provided; no score assigned.
+**User evaluation:** 10/10, supplied by the user on 2026-11-03. This is feedback on the lesson, not independent supervision or a competency assessment.
 
 ## Case and mandate
 
