@@ -1,6 +1,6 @@
 # Dasha — Learning and Evidence Log
 
-**Version:** 2.3  
+**Version:** 2.4  
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
 ## Recording rules
@@ -325,3 +325,64 @@
 - **Evidence level before → after:** No change. The user's 10/10 is qualitative feedback and does not justify a competency-level promotion.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-03; Module III, lesson 9, Pavel/organizational change simulation.
 - **Register updated:** Rating recorded; no competency-level change.
+
+### 2026-11-04 — MI-18: integrated motivational-interviewing simulation and user-approved response model
+
+- **Project/chat:** Dasha professional development; Module III, MI applied simulation, Андрей, managing partner.
+- **Competency:** Integrating reflective listening, ambivalence exploration, evocation, autonomy support, organizational hypothesis testing, and a bounded client-chosen experiment.
+- **Dasha's actual contribution:** Completed the full simulated dialogue; explored control, status, fear of losing indispensability, decision rights, and delegation; elicited the client's own aspiration to build a system that works without constant intervention; completed a structured self-review.
+- **Result/artifact:** The user rated MI-18 **10/10** and designated its complete format as the ideal model for future psychology-learning simulations: autonomous end-to-end dialogue, structured self-review, strengths and errors, facts versus hypotheses, bounded competency assessment, and a concrete next learning target.
+- **What was learned:** The full simulation and self-review are both required. Future cases must include guarded, skeptical, strategically self-presenting clients and employees with limited authority; do not stop for the user to play the client.
+- **Limitations / unresolved questions:** One simulated case; no independent MI fidelity coding, expert supervision, real-client outcome, or clinical qualification. The user's rating is qualitative feedback, not independent validation.
+- **Evidence level before → after:** No competency-level change.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-18.
+- **Register updated:** No — the rating establishes a user-approved learning format, not a competency promotion.
+
+### 2026-11-04 — MI-19: reduced initiative after blocked proposals and limited authority
+
+- **Project/chat:** Dasha professional development; Module III, MI applied simulation, Ирина, senior analyst.
+- **Competency:** Distinguishing reduced motivation from blocked influence, role ambiguity, limited authority, unfair workload, and personal strain.
+- **Dasha's actual contribution:** Explored the sequence of rejected proposals, reduced initiative, limited decision rights, and reluctance to accept additional unsupported work. Treated organizational constraints as a serious explanation rather than assuming an individual motivation deficit.
+- **Result/artifact:** Simulation completed. The user emphasized that future assessments must consider stress, exhaustion, possible burnout, and personal circumstances where relevant. The user also clarified that Wendy Rhoades from *Billions* is a useful example of a professional working model, not a template to copy.
+- **What was learned:** Assess the whole person and the organizational environment together. Lower initiative may be a rational response to repeated blocked proposals or responsibility without authority. Do not diagnose burnout from a short interview or psychologize structural problems.
+- **Limitations / unresolved questions:** Simulated case only; no independent review, real-client outcome, or validated corporate MI protocol. No numeric user rating is recorded for this case.
+- **Evidence level before → after:** No level change.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-02; Module III, MI-19.
+- **Register updated:** No — no competency promotion is justified.
+
+### 2026-11-04 — MI-20: cumulative personal and organizational strain in a portfolio leader
+
+- **Project/chat:** Dasha professional development; Module III, MI applied simulation, Дмитрий, head of portfolio management.
+- **Competency:** Integrating motivational interviewing with non-diagnostic assessment of sleep, stress, caregiving, family responsibilities, organizational change, and loss of influence.
+- **Dasha's actual contribution:** Conducted a full simulated interview. Identified concurrent factors: reorganization and reduced influence, corporate politics, approximately three months of poor sleep, irritability, reduced sport and family engagement, the father's illness and caregiving demands, uneven family responsibilities, and professional disappointment. Avoided diagnosing burnout and considered appropriate medical assessment of persistent sleep problems.
+- **Result/artifact:** Simulation and self-review completed. Dasha identified that sleep and health should have been explored earlier, alongside functional impact, workplace relationships, and actual decision rights.
+- **What was learned:** Reduced engagement can reflect cumulative strain rather than one motivational issue. Check sleep, energy, health, family load, and functional changes early, while also testing organizational explanations. Persistent sleep disturbance deserves appropriate health assessment.
+- **Limitations / unresolved questions:** Simulated case only; no clinical assessment, real-client outcome, independent review, or competency promotion. No numeric user rating is recorded for this case.
+- **Evidence level before → after:** No level change.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-02; Module III, MI-20.
+- **Register updated:** No — one simulation does not justify promotion.
+
+### 2026-11-04 — MI-21: high performance alongside deteriorating team relationships
+
+- **Project/chat:** Dasha professional development; Module III, MI applied simulation, Алексей, highly profitable managing partner.
+- **Competency:** Working with power, status, defensiveness, and accountability while connecting team dynamics to investment decision quality.
+- **Dasha's actual contribution:** Maintained a non-collusive stance; linked the cost of disagreement to the quality of risk information reaching the leader; explored a concrete episode in which a useful analyst challenge was not acknowledged; elicited a client-chosen experiment to hear an alternative investment scenario without interruption. Also explored workload, sleep, and spillover into family life without treating them as an excuse.
+- **Result/artifact:** Complete dialogue and structured self-review delivered. The user rated MI-21 **10/10**.
+- **What was learned:** Challenge high-status clients through consequences they recognize, not moral accusation. Strong financial results do not settle the question of team health; strained relationships alone do not prove managerial failure. Assess whether the team can surface disconfirming evidence early.
+- **Limitations / unresolved questions:** One simulated case; no independent MI fidelity coding, expert supervision, real-team data, or real-client outcome. The user's rating is qualitative feedback.
+- **Evidence level before → after:** No level change.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-21.
+- **Register updated:** No — no competency promotion is justified.
+
+### 2026-11-04 — MI-22: psychological language used as a tool of managerial pressure
+
+- **Project/chat:** Dasha professional development; Module III, MI applied simulation, Сергей, head of an investment direction.
+- **Competency:** Detecting pseudo-autonomy, covert pressure, motive attribution, and misuse of coaching/MI language in hierarchical relationships.
+- **Dasha's actual contribution:** Distinguished stated intentions from actual employee freedom; tested whether disagreement could occur without hidden career consequences; challenged the substitution of motive interpretation for examination of substantive arguments; identified the need for appropriately confidential independent feedback and evidence about departures and decision rights.
+- **Result/artifact:** Full dialogue and structured self-review delivered. The user rated MI-22 **10/10**. The user clarified that fictional characters should not be assigned professional credentials they do not have; Wendy Rhoades is a relevant example, while Taylor is not a psychologist by profession.
+- **What was learned:** MI must not become covert persuasion. A manager's influence over evaluation and career opportunities can make apparently voluntary conversations coercive in practice. Do not label a client manipulative without evidence; examine behavior, consequences, decision rights, and employees' real ability to disagree. Psychological tools cannot repair an organizational system that blocks change by design.
+- **Limitations / unresolved questions:** Simulated case only; intent and actual employee impact remain unknown. No independent expert review, real-client outcome, MI fidelity coding, or competency promotion is claimed.
+- **Evidence level before → after:** No level change.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-22.
+- **Register updated:** No — user feedback and one simulation do not justify promotion.
+
