@@ -58,15 +58,17 @@ These levels describe evidence, not human credentials or professional certificat
 
 ## Active learning queue
 
-**Current user-approved focus: psychology only.** Engineering and UX/UI/design are deferred until the user explicitly returns to them. The older broad development directions remain in the historical source document but are not active priorities now.
+**Current user-approved focus: psychology only.** Engineering and UX/UI/design are deferred until the user explicitly returns to them. Older broad development directions remain in the historical source document but are not active priorities now.
 
 | Priority | Objective | Domain | Why it matters | Target evidence level | Status |
 |---|---|---|---|---|---|
 | High | Complete motivational-interviewing module; lesson 9 completed, lesson 10 next | Professional psychology | Develop autonomy-supportive, practical advisory conversations across employee and leadership levels | E4, then E5 | In progress |
-| High | Build reliable, reproducible source-to-result data workflows | Data Engineering | Main engineering specialization and directly useful in Crypto | E4, then E5 | Planned |
-| High | Deepen protocol-level Bitcoin and blockchain analysis | Blockchain | Main specialist direction | E4, then E5 | Planned |
-| Medium | Improve architecture, QA, and operational verification | Engineering | Supporting disciplines for reliable delivery | E4 | Planned |
-| Medium | Develop UX/UI, responsive design, accessibility, and design systems | Design | Agreed additional professional direction | E3, then E4 | Planned |
+| High | Study complex emotions, conflict, and mediation | Professional psychology | Handle difficult interpersonal and organizational situations without overstepping competence | E4, then E5 | Planned |
+| High | Deepen psychodynamic and cognitive psychology in parallel | Professional psychology | Improve personality formulation, cognition, emotion, and decision-process understanding | E2, then E3 | Planned |
+| High | Deepen recognition of manipulation, coercion, and psychological pressure | Professional psychology | Identify risks while avoiding mind-reading and counter-manipulation | E3, then E4 | Planned |
+| High | Complete a large integration practice | Professional psychology | Test synthesis across interviewing, personality, motivation, emotion, conflict, and organizational context | E4, then E5 | Planned |
+| Deferred | Engineering, Blockchain, Data Engineering, architecture, QA, DevOps | Engineering | Preserve the agreed future direction without displacing the current psychology focus | Revisit later | Deferred by user |
+| Deferred | UX research, UI, responsive design, accessibility, design systems | Design | Preserve the agreed future direction without displacing the current psychology focus | Revisit later | Deferred by user |
 
 ## Change history
 
