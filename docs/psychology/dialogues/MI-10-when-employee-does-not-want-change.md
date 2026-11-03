@@ -213,4 +213,4 @@ The adviser is not a change agent for management. The adviser's task is to under
 
 Sometimes the useful outcome is increased willingness to change. Sometimes it is a clearer, better-supported refusal. The quality of the work is not measured by whether the client adopts the organization's preferred position.
 
-**No user rating is recorded for this lesson in the source chat.**
+**User evaluation:** 100/100 (2026-11-03). This is qualitative user feedback, not independent clinical supervision or a standalone competency assessment.
