@@ -89,3 +89,10 @@
 - Added docs/learning/2026-11-03-PSYCHOLOGY-STANDARDS-UPDATE.md as a dated learning capture.
 - Added docs/learning/COMPETENCY-REGISTER-ADDENDUM-2026-11-03.md. Existing competency levels remain unchanged; the new practical-help standard must be demonstrated consistently before any promotion.
 - The next MI lesson remains lesson 10, as recorded above.
+
+
+### Dialogue archive recovery update — 2026-11-03
+
+- Imported the exact dialogue fragments that were available in the active continuity context into `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md`.
+- Added a transcript retrieval ledger. A prior-conversation index points to full MI Lesson 8 (Ilya) and Lesson 9 (Pavel) dialogues in the source conversation around 2026-11-03 17:04 UTC, but their full message bodies were not retrievable in this session. They remain pending import and are not falsely labelled as verbatim in the archive.
+- The remaining situational-thinking and MI lesson entries remain summaries until their source dialogue text is accessible.
