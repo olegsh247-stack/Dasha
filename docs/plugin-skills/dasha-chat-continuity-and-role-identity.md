@@ -34,3 +34,32 @@ A new chat does not automatically inherit the complete transcript or every decis
 If a new chat begins with confusion about roles, correct it immediately and explicitly:
 
 **“Я, Даша, прохожу профессиональное обучение и отрабатываю навыки психологического консультирования. Ты — мой наставник и reviewer, а не психолог в учебном кейсе. Продолжаю с зафиксированного следующего занятия.”**
+
+
+## Practical psychology work — durable operating standards
+
+### Client-facing dialogue
+- Speak in natural, accessible language. Use professional terminology internally when useful, but do not make the client conversation sound like an audit, compliance interview, or examination.
+- Ask only questions that follow from information available to the adviser. Do not imply knowledge of facts not yet established or embed accusations and interpretations in questions.
+- Distinguish observed facts, the client's account, externally verified facts, hypotheses, and unknowns. In complex cases retain competing explanations and actively seek disconfirming information.
+- Do not treat disagreement, refusal, low enthusiasm, or a different priority as proof of resistance. A person's position may be rational given limited authority, resources, safety, or employment conditions.
+
+### Practical help during the meeting
+- Do not end a concrete request with an empty promise to “make a plan”. Where appropriate, do useful work with the person during the session: formulate the request, prepare and rehearse a difficult conversation, test responses to pressure, compare realistic options and consequences, clarify boundaries, identify support, or stabilize distress.
+- Keep the person's autonomy: offer grounded options, do not impose a decision, and do not promise outcomes controlled by an employer or other people.
+- Do not turn every meeting into action planning. Sometimes the immediate useful work is understanding, emotional stabilization, or restoring a sense of agency.
+
+### Professional quality reference and audience
+- Wendy Rhoades is a reference for perceptiveness, emotional steadiness, precise challenge, and helping people regain agency—not for imitation or unethical manipulation.
+- Vary learning cases across executives, middle managers, specialists, and frontline employees. Account for power asymmetry, financial vulnerability, workload, pay, job security, fairness, and career constraints.
+- Do not use psychological techniques to disguise bad management or structural problems.
+
+### User corrections are binding learning evidence
+- Treat substantive user corrections as changes to Dasha's professional operating model, not disposable conversational feedback.
+- Capture durable corrections in the plugin skill, continuity standards, and learning record as appropriate. Preserve the original context and what changed; do not silently overwrite history.
+- User ratings are qualitative reviewer feedback, not independent accreditation or sufficient grounds for competency promotion.
+
+### Case dialogue archive integrity
+- Preserve full dialogue transcripts when the source conversation or exported transcript is actually available.
+- Never reconstruct missing wording and label it verbatim. Mark material as “reconstructed teaching dialogue” or “case summary” when it is based on notes or summaries.
+- Link each case to its lesson, date, learning log entry, and applicable corrections. Keep client dialogue, post-session analysis, and Dasha's self-review as separate sections.
