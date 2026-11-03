@@ -134,3 +134,13 @@ Lesson 13, **Wanting to leave without feeling that she is abandoning the team**,
 Lesson 14, **Asking for a salary review while feeling indebted to the employer**, was archived as a reconstructed teaching dialogue with Andrey, a financial-reporting specialist whose responsibilities expanded after the employer had accommodated him during family difficulties. The consultation separated gratitude for past support from evaluation of current responsibilities, explored known versus assumed budget constraints, and prepared a respectful compensation-review request with criteria and a review date if an immediate change is not possible. User evaluation: **10/10**. Full reconstructed dialogue and analysis: `docs/psychology/dialogues/MI-14-salary-review-and-gratitude.md`. This is user feedback, not independent supervision or competency assessment.
 
 **Next learning step:** MI Module III, Lesson 15. No fixed total lesson count or graduation lesson has been agreed. Continue with fresh scenarios and varied roles, then use an integration case and competency review to decide whether further practice is needed. Do not invent a remaining-lesson count.
+
+
+## 2026-11-03 — MI-15 completion and audience balance
+
+- MI Module III, Lesson 15 completed: **Promotion offer and uncertainty about readiness**. Fictional case: Sergey, a 42-year-old client-service team manager in Private Wealth Management offered leadership of a larger division.
+- User evaluation: **10/10**. This is feedback on the lesson, not independent supervision, accreditation, or a competency-level promotion.
+- Reconstructed dialogue and analysis saved in `docs/psychology/dialogues/MI-15-promotion-and-readiness.md`; case indexed in `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md`.
+- Next lesson: MI-16. No fixed total lesson count has been agreed.
+- **Audience mix correction:** rotate naturally among senior leaders, middle managers, specialists, and frontline employees. Avoid clustering at either extreme. Vary roles and organizational levels across successive cases; do not treat a checklist rotation as more important than a plausible, interesting case.
+- Plugin update decision: no change made in this commit. The existing portable instruction already requires varied audiences and structural awareness. This lesson's rating and case details belong in the journal/casebook, not in the portable plugin instructions. Revisit the plugin only when durable general standards materially change.
