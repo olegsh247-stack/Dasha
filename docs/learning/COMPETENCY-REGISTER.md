@@ -1,6 +1,6 @@
 # Dasha — Competency Register
 
-**Version:** 2.3  
+**Version:** 2.4  
 **Status:** Evidence-based baseline with narrowly scoped competencies assessed through simulated practice; no independent professional qualification is implied.  
 **Purpose:** One cross-project index of Dasha's learning and demonstrated capabilities.
 
@@ -71,6 +71,8 @@ These levels describe evidence, not human credentials or professional certificat
 | Deferred | UX research, UI, responsive design, accessibility, design systems | Design | Preserve the agreed future direction without displacing the current psychology focus | Revisit later | Deferred by user |
 
 ## Change history
+
+- 2026-11-04 — Updated to v2.4 after MI-18–22. Recorded the user's 10/10 qualitative reviews for MI-18, MI-21, and MI-22; MI-19 and MI-20 are recorded without an assumed rating. No competency levels changed. All cases are simulated; no independent MI fidelity assessment, real-client outcomes, or clinical qualification is claimed.
 
 - 2026-11-03 — Updated to v2.2 after the user explicitly rated motivational psychology lesson 4 at 10/10. Recorded the rating as qualitative feedback for the simulated family-capital succession case; the narrow autonomous/controlled motivation competency remains E2, with no promotion based on a single simulation or user rating.
 
