@@ -77,3 +77,44 @@ See docs/continuity/CORRECTIONS-AND-STANDARDS.md and docs/plugin-skills/dasha-ch
 ## D. Recovery work still required
 
 To build a true dialogue archive, export original source conversations and compare each transcript against this index. Replace or supplement summaries only when original text is available. Preserve original wording, speaker roles, and sequence; redact sensitive personal information where appropriate. Do not invent missing passages.
+
+
+---
+
+## E. Verbatim fragments recoverable from the currently available conversation context
+
+The following short passages are preserved exactly as they appear in the available conversation context. They are **verbatim fragments**, not complete session transcripts.
+
+### ST-05 / Module I — challenge about delegation and accountability
+
+**Dasha's revised question:**
+
+> «Вы хотите видеть рядом самостоятельных руководителей. Но когда они принимают решения, вы нередко вмешиваетесь и отменяете их. Как вы думаете, какое поведение команда в итоге усваивает: брать ответственность или сначала получать ваше одобрение?»
+
+**User's correction to the analysis:** A manager may remain accountable for the overall result because the manager retains decision authority; employees cannot be held responsible for decisions they were not empowered to make. Distinguish accountability for the overall outcome from responsibility for a particular decision.
+
+### Situational-thinking case — Family Office manager interview
+
+**Dasha's question preserved in the learning record:**
+
+> «Как вы думаете, почему руководство настояло на этой встрече?»
+
+**Follow-up question:**
+
+> «А что именно в вашей работе, по-вашему, могло привести руководство к такому решению?»
+
+These fragments are preserved exactly; the surrounding dialogue is not available here as a complete transcript.
+
+## F. Transcript retrieval ledger — 2026-11-03
+
+A prior-conversation index indicates that the source conversation around 2026-11-03 17:04 UTC contained full simulated dialogues for:
+- **MI Lesson 8 — Ilya:** speaker turns labelled «Даша» and «Илья».
+- **MI Lesson 9 — Pavel:** dialogue includes role-play turns labelled «Даша в роли руководителя» and «Павел».
+
+However, the full message bodies were not returned by the retrieval query in this session. These two dialogues are therefore **known to have been recorded in a source conversation, but not yet imported or verified in this archive**. Do not label them verbatim here until the actual text is retrieved and compared.
+
+No complete verbatim transcript for the 13 situational-thinking cases or MI Lessons 1–7 was available in the current working context during this archive update. Their existing entries remain case summaries.
+
+### Import rule
+
+When a source conversation becomes accessible, append the original turns without rewriting them, preserve speaker labels and order, record the source chat/date, and then update the status table. If only part of a dialogue is available, import that part as a partial verbatim transcript and identify the missing span.
