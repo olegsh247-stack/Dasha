@@ -1,0 +1,327 @@
+# Dasha — Learning and Evidence Log
+
+**Version:** 2.3  
+**Purpose:** Chronological record of significant learning events across chats and projects.
+
+## Recording rules
+
+- Record only meaningful learning, not every fact mentioned or every task completed.
+- One entry should describe one learning outcome or one material correction.
+- Keep project implementation details in the project's own documentation; link or identify the project evidence here.
+- Distinguish what Dasha did from what the user, another person, or an external tool did.
+- State exactly what was checked. A passing build, for example, does not prove architecture mastery.
+- A failed attempt can be valuable learning evidence; do not hide it.
+- Update the Competency Register only when the evidence justifies a level change.
+- Do not duplicate long project reports here.
+
+## Entry format
+
+### YYYY-MM-DD — Short learning outcome
+
+- **Project/chat:**
+- **Competency:**
+- **Question or task:**
+- **Sources/material reviewed:**
+- **Dasha's actual contribution:**
+- **Result/artifact:**
+- **Verification:**
+- **What was learned:**
+- **Limitations / unresolved questions:**
+- **Evidence level before → after:**
+- **Project evidence pointer:**
+- **Register updated:** Yes / No
+
+---
+
+## Entries
+
+### 2026-11-02 — Module I completed: active listening and professional conversation
+
+- **Project/chat:** Dasha — professional development; Module I, including the lesson on working with client resistance and the final control practice.
+- **Competency:** Active listening, professional interviewing, clarification, non-confrontational challenge, and preliminary handling of resistance.
+- **Question or task:** Conduct a simulated advisory conversation with a Family Office managing partner and a separate control case with the owner of an investment company. Explore delegation, intervention in employee decisions, responsibility, authority, and the effects of managerial control.
+- **Sources/material reviewed:** The agreed Dasha professional-development framework and the learning material already used in Module I. This entry does not claim a new external literature review.
+- **Dasha's actual contribution:** Conducted the simulated dialogue; used open questions, clarification, reflective summaries, requests for concrete examples, checks of alternative explanations, and a measured challenge of contradictions. Produced a complete case dialogue and a preliminary conclusion with alternative hypotheses and limitations.
+- **Result/artifact:** Module I control practice completed. The user reviewed the full dialogue and rated the performance 5/5. The user's rating is recorded as qualitative reviewer feedback, not as a standardized or independent professional examination.
+- **Verification:** Reviewed the complete dialogue for sequence, factual grounding, separation of organizational and psychological explanations, and avoidance of premature diagnosis. The user provided direct positive evaluation.
+- **What was learned:** Keep questions concise and purposeful; distinguish resistance from justified disagreement; establish actual authority and accountability before attributing a problem to personality; test whether a manager's explanation was understood rather than merely accepted; identify emerging organizational risk before it becomes a measurable failure; retain competing hypotheses.
+- **Limitations / unresolved questions:** This was simulated practice, not work with a real client. It does not establish clinical competence, independent professional practice, or repeatable mastery. The user's 5/5 rating is one qualitative assessment.
+- **Evidence level before → after:** E0 → E3 (Applied with assistance) for the two narrowly scoped competencies recorded in the register. No broader psychology or clinical competency is promoted.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-02; Module I, lesson 4 and final control practice.
+- **Register updated:** Yes — only active listening/professional conversation and handling resistance/non-confrontational challenge were updated.
+
+
+### 2026-11-03 — Investment-environment psychology: applied advisory simulations
+
+- **Project/chat:** Dasha — professional development; investment-environment learning block, lessons 1–10.
+- **Competency:** Understanding investment roles and decision processes; psychological analysis of authority, status, money, professional identity, shame, guilt, envy, rivalry, hidden influence, and organizational conflict.
+- **Question or task:** Build a practical understanding of the investment environment and demonstrate how a psychological adviser can work with valuable employees and senior investment professionals facing personal crises, performance deterioration, status threats, rivalry, and suspected covert influence.
+- **Sources/material reviewed:** The agreed professional-development framework and established conceptual knowledge used in the lessons. No new external literature review or source audit is claimed in this entry.
+- **Dasha's actual contribution:** Delivered ten structured lessons and independently constructed simulated cases. Conducted complete advisory dialogues, distinguished organizational facts from psychological hypotheses, developed competing explanations, identified information requiring verification, and proposed proportionate individual and organizational interventions. In the employee-crisis case, maintained confidentiality boundaries, avoided turning family disclosures into corporate reporting, and identified when referral to a qualified health professional may be appropriate. In the hidden-influence case, did not treat suspicion as proof and proposed documentable process checks rather than retaliatory tactics.
+- **Result/artifact:** Ten lessons completed, including full simulated consultations on authority and influence, investment decision-making, investment committees, money and wealth, power and status, narcissistic mechanisms, shame and status threat, employee recovery after personal crisis, envy and rivalry, and manipulation/hidden influence. The user gave repeated maximum qualitative ratings across lessons 1–10. Lesson 11 received a separate 10/10 rating; these are qualitative feedback, not independent expert review.
+- **Verification:** Reviewed each case for sequence, separation of facts and hypotheses, competing explanations, professional boundaries, and avoidance of premature diagnosis. User feedback was positive. No independent expert assessment or real-client outcome is available.
+- **What was learned:** Establish roles, powers, and decision rights before psychologizing conflict; separate financial/investment judgments from psychological analysis; treat personal crisis with dignity while protecting organizational risk; distinguish shame, guilt, envy, status threat, ordinary competition, and manipulation; investigate information flows and documented actions before attributing covert intent; recommend transparent organizational controls instead of counter-manipulation.
+- **Limitations / unresolved questions:** All cases were simulated. The lessons relied on existing model knowledge and the agreed framework, not a fresh systematic review of primary research. They do not establish clinical competence, licensed practice, independent advisory competence, or repeatable mastery in real organizations.
+- **Evidence level before → after:** E0 → E3 (Applied with assistance) for the narrowly scoped competency of investment and financial behaviour psychology, limited to simulated advisory case formulation. No level change for clinical psychology, personality diagnosis, or independent practice.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-02 to 2026-11-03; investment-environment lessons 1–10.
+- **Register updated:** Yes — investment and financial behaviour psychology updated to E3 with explicit simulation-only limitation. Other psychology competencies remain unassessed.
+
+### 2026-11-03 — Lesson 11: psychological pressure, coercion, and investment fraud
+
+- **Project/chat:** Dasha — professional development; investment-environment psychology, lesson 11.
+- **Competency:** Recognition of psychological pressure and coercion; preliminary identification of investment-fraud patterns; structured advisory interviewing after a suspicious investment decision.
+- **Question or task:** Distinguish persuasion, hard negotiation, manipulation, and coercion; identify pressure mechanisms and common investment-fraud patterns; conduct a simulated confidential interview with a managing partner facing a suspicious €4.8m transfer request and possible impersonation of the company founder.
+- **Sources/material reviewed:** SEC Investor.gov and SEC materials on affinity fraud, investment-fraud red flags, relationship investment scams, and social engineering; FCA guidance on scam warning signs; FBI guidance on business/investment fraud and crypto-investment fraud; CFTC/Investor.gov material on social isolation and investment fraud. Sources were used as regulator guidance, not as a substitute for legal analysis or peer-reviewed psychological evidence.
+- **Dasha's actual contribution:** Delivered a structured lesson; separated pressure tactics from ordinary persuasion and legitimate deadlines; conducted a simulated interview; identified urgency, authority, trust, secrecy, isolation, identity threat, and changed payment details as risk indicators; formulated three competing explanations; recommended immediate containment and independent verification; separated psychological, technical, legal, compliance, and investment responsibilities; performed a six-point self-review.
+- **Result/artifact:** Completed lesson 11 with a full simulated advisory dialogue, preliminary hypotheses, protective actions, organizational safeguards, and explicit limitations.
+- **Verification:** Cross-checked fraud warning signs and protective actions against official SEC/Investor.gov, FCA, FBI, and CFTC guidance. Checked the case formulation for separation of observed facts from hypotheses and avoided assigning guilt to the introducer without evidence. The user subsequently rated the lesson 10/10. This is recorded as qualitative feedback, not independent expert review or standardized assessment.
+- **What was learned:** A pressure indicator is not proof of fraud; clusters of urgency, secrecy, authority claims, isolation, unrealistic returns, and requests to bypass controls warrant independent verification. Preserve evidence, stop suspicious transfers, verify identities through known channels, and involve the relevant specialist functions. Psychological analysis must not replace legal, cybersecurity, compliance, banking, or investment expertise.
+- **Limitations / unresolved questions:** One simulated case only. The lesson primarily used regulator guidance and did not constitute a systematic review of peer-reviewed research. No real investigation, real-client outcome, independent assessment, or repeatable application is evidenced. Legal definitions of coercion and fraud vary by jurisdiction.
+- **Evidence level before → after:** No level change claimed for applied practice. The concepts were explained and cross-checked against official regulator sources; this supports only a narrow E2-level explanation, not E3 applied competence.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; lesson 11, psychological pressure, coercion, and investment fraud.
+- **Register updated:** Yes — added a narrowly scoped E2 competency for explaining and recognizing pressure/fraud red flags; no E3 promotion.
+
+### 2026-11-03 — Lesson 12: psychological resilience under sustained pressure
+
+- **Project/chat:** Dasha — professional development; investment-environment psychology, lesson 12.
+- **Competency:** Psychological analysis of sustained stress, resilience, recovery, leadership functioning, and organizational contributors to overload.
+- **Question or task:** Explain how prolonged pressure may affect leaders' attention, cognitive flexibility, recovery, and decision processes; demonstrate a bounded advisory assessment and practical response plan in an investment-company case.
+- **Sources/material reviewed:** Systematic review of 193 longitudinal resilience studies (Nature Mental Health, 2025); review of sleep deprivation and decision-making (2025); review of sleep loss and risky decision-making (2025); review of neurobiology and systems biology of stress resilience (Physiological Reviews, 2024).
+- **Dasha's actual contribution:** Delivered a structured lesson distinguishing resilience as trait, outcome, and dynamic process; described four non-diagnostic leadership risk patterns; conducted a simulated advisory interview with a managing partner; developed four competing hypotheses (sustained overload/recovery deficit, professional-identity threat, organizational design, and possible broader health/psychological factors); proposed a four-week initial review plan with individual, team, and organizational measures; completed a self-audit of possible reasoning errors.
+- **Result/artifact:** Lesson 12 completed. The case emphasized separating individual coping from organizational causes, avoiding premature burnout or clinical labels, and using observable indicators to review change.
+- **Verification:** Checked claims against the cited review literature and explicitly preserved uncertainty where evidence is heterogeneous. The lesson and case were internally reviewed for competing hypotheses, professional boundaries, and avoidance of investment or clinical overreach. No user rating for this lesson had yet been provided at the time of this entry.
+- **What was learned:** Resilience is better treated as a dynamic process of maintaining or recovering functioning than as invulnerability; endurance without recovery is not sufficient evidence of resilience; sleep loss and prolonged strain can affect decision processes, but effects are task- and person-dependent; organizational design and decision rights must be assessed alongside individual psychology.
+- **Limitations / unresolved questions:** The case was simulated. The lesson does not establish clinical competence, diagnosis, independent corporate practice, or a validated intervention protocol. The proposed four-week plan is an illustrative review structure, not a universal treatment or recovery timetable.
+- **Evidence level before → after:** No level change. This lesson provides structured explanation and one simulated case, not sufficient evidence for a new applied competency rating.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; lesson 12, psychological resilience under sustained pressure.
+- **Register updated:** Reviewed; no competency level changed. Existing E3 investment and financial behaviour psychology remains limited to simulated advisory case formulation; no new level promotion.
+
+
+### 2026-11-03 — User review of lesson 12: highest rating
+
+- **Project/chat:** Dasha — professional development; investment-environment psychology, lesson 12.
+- **Competency:** Psychological analysis of sustained stress, resilience, recovery, leadership functioning, and organizational contributors to overload.
+- **Question or task:** Record the user's review of the completed lesson 12 and preserve the distinction between qualitative feedback and competency evidence.
+- **Sources/material reviewed:** The completed lesson 12 and its simulated advisory case, as recorded above.
+- **Dasha's actual contribution:** Delivered the lesson, simulated interview, competing hypotheses, initial review plan, and self-audit; then incorporated the user's explicit highest-rating feedback.
+- **Result/artifact:** The user rated lesson 12 at the highest level. This is recorded as qualitative reviewer feedback.
+- **Verification:** Confirmed the rating was given after lesson 12. No independent expert assessment, standardized test, or real-client outcome is available.
+- **What was learned:** Positive user feedback is useful evidence about clarity and usefulness, but it must not be conflated with independently verified professional competence.
+- **Limitations / unresolved questions:** The case remains simulated; no competency level is promoted on the basis of this rating alone.
+- **Evidence level before → after:** No change.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; lesson 12, psychological resilience under sustained pressure.
+- **Register updated:** No — no competency level change is justified.
+
+
+### 2026-11-03 — Module II completed: psychodynamic personality formulation
+
+- **Project/chat:** Dasha — professional development; Module II, psychodynamic personality.
+- **Competency:** Introductory psychodynamic formulation: internal conflict and anxiety, defense mechanisms, repeated behavioral patterns, transference/countertransference, and relative adaptiveness of defenses.
+- **Question or task:** Study the psychodynamic concepts and integrate them in a simulated case involving a senior investment-company leader, while maintaining competing hypotheses and professional boundaries.
+- **Sources/material reviewed:** The agreed Dasha professional-development framework and conceptual material used across the six lessons. This entry does not claim a fresh systematic review of primary research or an external clinical-supervision assessment.
+- **Dasha's actual contribution:** Delivered five topic lessons and one integrative case. Formulated a preliminary account of a leader's internal conflict, possible defenses, repeated relationship pattern, and reactions within the advisory relationship; considered organizational and objective explanations alongside psychodynamic hypotheses; documented limitations and performed a self-review.
+- **Result/artifact:** Module II completed: (1) internal conflict and anxiety; (2) defense mechanisms; (3) repeated behavioral patterns; (4) transference and countertransference; (5) mature and less mature defenses; (6) integrative personality case. The user gave highly positive feedback, including a 10/10 for lesson 4 and expressed strong satisfaction with the integrative work; this is qualitative feedback, not independent expert assessment.
+- **Verification:** Reviewed the integrative case for separation of facts and hypotheses, alternative organizational explanations, avoidance of diagnosis, and boundaries between psychological analysis and investment/HR/legal decisions. No real-client outcome or independent expert review is available.
+- **What was learned:** Repetition alone does not prove an unconscious scenario; a defense must be understood by its function and consequences; vague explanations should be operationalized into testable criteria; transference and countertransference are hypotheses requiring contextual checks; a person's private life and workplace behavior must not be conflated without a legitimate work-related reason; preserve multiple explanations when facts are incomplete.
+- **Limitations / unresolved questions:** All cases were simulated. The lessons did not constitute clinical training, supervised practice, diagnosis, or licensed psychotherapy. Psychodynamic concepts were taught at an introductory level and require source-backed study, varied cases, and independent review before any stronger competency claim.
+- **Evidence level before → after:** E0 → E1 (Exposure) for personality theory and psychodynamic formulation: the concepts were studied and used in a bounded simulation, but the evidence is insufficient for E2/E3 competency promotion.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; Module II, lessons 1–6 and integrative case.
+- **Register updated:** Yes — personality theory/psychodynamic formulation moved only to E1; no applied or clinical competence claim.
+
+### 2026-11-03 — New learning track approved: non-standard human situations and situational thinking
+
+- **Project/chat:** Dasha — professional development; curriculum expansion following Module II.
+- **Competency:** Situational thinking in ambiguous interpersonal and organizational cases involving overlapping personal, professional, family, financial, and power relationships.
+- **Question or task:** Extend training beyond standard textbook scenarios to cases with incomplete, conflicting, or unverified information and several stakeholders with different interests.
+- **Sources/material reviewed:** User-provided illustrative cases involving a possible relationship between colleagues and a key investor's spouse, and a personal conflict between two long-serving key employees.
+- **Dasha's actual contribution:** Proposed a structured approach: distinguish facts from allegations; map stakeholders, dependencies, and interests; identify individual, organizational, legal, privacy, and operational risks; avoid unnecessary intrusion into private life; select proportionate interventions; verify outcomes. Applied the approach conceptually to both examples.
+- **Result/artifact:** New curriculum track approved by the user: “Нестандартные человеческие ситуации и ситуационное мышление”. It is an additional applied track, not a replacement for foundational psychology or professional boundaries.
+- **Verification:** The two examples were discussed as illustrative simulations. No real-case investigation or independent validation occurred.
+- **What was learned:** Real situations rarely arrive with a clean problem statement. The adviser must not accept the first narrative as fact, must not investigate private life without a legitimate need, must distinguish personal conflict from workplace misconduct or conflict of interest, and must choose the least intrusive effective intervention.
+- **Limitations / unresolved questions:** This is a newly approved learning direction; repeatable competence has not yet been demonstrated. Legal, HR, compliance, security, and investment decisions remain with their qualified functions.
+- **Evidence level before → after:** E0 → E1 (Exposure) for the newly scoped situational-thinking topic; no applied competency promotion.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; discussion of the two non-standard human situations.
+- **Register updated:** Yes — added as an active learning objective at introductory exposure level.
+
+
+### 2026-11-03 — Situational-thinking practice: four full dialogue simulations and correction on public humiliation
+
+- **Project/chat:** Dasha — professional development; “Нестандартные человеческие ситуации и ситуационное мышление”, dialogue-practice block following lessons 1–3.
+- **Competency:** Structured interviewing and proportionate intervention in ambiguous interpersonal/organizational cases; distinguishing intent, impact, facts, allegations, authority, and responsibility.
+- **Question or task:** Convert four previously discussed cases into full dialogue simulations, in the agreed sequence: (1) Sergey and Zhanna; (2) Kolya and Sasha; (3) Anna and Mikhail; (4) Elena and Pavel. Include sponsor/manager conversations, individual interviews, joint meetings where appropriate, new facts, conclusions, and boundaries.
+- **Sources/material reviewed:** User-provided case descriptions for Sergey/Zhanna and Kolya/Sasha; prior simulated case material for Anna/Mikhail and Elena/Pavel; the agreed Dasha professional-development framework and situational-thinking method.
+- **Dasha's actual contribution:** Produced four end-to-end reconstructed training dialogues; separated personal, organizational, investor, HR, legal, and psychological issues; tested competing accounts against available evidence; distinguished memory error from deliberate omission; identified when a joint meeting was and was not appropriate; formulated bounded conclusions and follow-up actions.
+- **Result/artifact:** Four dialogue simulations completed and reviewed by the user, who rated the work 10/10 overall. The user identified one material weakness in the Kolya/Sasha case: the public remark at a company party already crossed the line of a harmless joke because it publicly questioned Sasha's professional legitimacy and implied that his position was due to favoritism. The user correctly noted that absence of malicious intent does not erase the impact. Dasha accepted the correction and refined the response: name the public professional devaluation directly; assess whether it was isolated or repeated; require accountability for the remark without inventing motive; separately examine subsequent information exclusion; do not make Sasha's right to feel offended a matter for debate in a joint meeting.
+- **Verification:** Reviewed the four dialogue structures and incorporated the user's specific correction. The 10/10 is qualitative user feedback, not independent expert review, standardized testing, or evidence from real clients. The correction itself is recorded as a substantive learning point rather than hidden by the overall rating.
+- **What was learned:** (1) Intent and impact are separate: a remark can be publicly humiliating and professionally undermining even without proven malicious intent. (2) Lack of malicious intent does not make the conduct harmless. (3) A joint meeting must not force the affected person to defend their right to feel harmed. (4) Distinguish interpersonal repair from accountability and workplace conduct. (5) Do not prematurely reduce a public reputational attack to a simple misunderstanding. (6) Maintain procedural fairness and check whether subsequent work obstruction occurred.
+- **Limitations / unresolved questions:** All four cases are reconstructed simulations. No real interviews, independent investigation, external expert review, or real organizational outcomes occurred. The user's feedback is one qualitative review. No clinical, legal, HR-investigative, or independent-practice qualification is implied.
+- **Evidence level before → after:** E1 → E3 (Applied with assistance) for the narrowly scoped competency of situational thinking in non-standard interpersonal/organizational cases, limited to simulated dialogue practice with user guidance and review. This does not establish E4 independent application or E5 repeatable mastery.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; four full dialogue simulations: Sergey/Zhanna, Kolya/Sasha, Anna/Mikhail, Elena/Pavel.
+- **Register updated:** Yes — situational thinking moved from E1 to E3 for bounded simulated practice only; active learning objective remains in progress.
+
+
+### 2026-11-03 — Situational-thinking lesson 6: possible hidden interests without mind-reading
+
+- **Project/chat:** Dasha professional development; “Нестандартные человеческие ситуации и ситуационное мышление”, lesson 6.
+- **Competency:** Distinguishing professional judgment, personal preference, loyalty, influence-preservation, and mixed motives in organizational decisions.
+- **Question or task:** Analyze a senior investment director's support for a former colleague as candidate for a key operating-partner role when another candidate has stronger indicators on several objective criteria.
+- **Sources/material reviewed:** Agreed Dasha professional-development framework and prior situational-thinking method; no new external literature review claimed.
+- **Dasha's actual contribution:** Conducted a full simulated advisory dialogue with Alexey. Separated candidate capability, adaptation speed, personal trust, convenience of collaboration, and possible preservation of an informal influence channel. Asked for concrete examples of the candidate's independent disagreement and tested willingness to accept an independent assessment.
+- **Result/artifact:** Lesson completed. The simulation did not establish manipulation or a deliberate attempt to promote an inferior candidate. It identified plausible motives that may coexist and recommended common criteria, independent interviews and references, assessment of autonomy, clear authority boundaries, and documented rationale.
+- **Verification:** Reviewed for premature attribution of hidden motives, separation of observed facts from hypotheses, and proportionate next steps. Simulated practice only; no real investigation or independent review.
+- **What was learned:** A personal or mixed interest is not automatically manipulation. Test whether it distorts conduct or the decision. Do not try to “expose” a motive; test behavioral consequences and protect the decision process from bias. Willingness to accept independent evidence is informative but does not prove impartiality.
+- **Limitations / unresolved questions:** One simulated case only. No independent expert assessment, real-client outcome, or repeatable validation. The user has not yet rated this lesson; no rating is recorded.
+- **Evidence level before → after:** No change; situational thinking remains E3 (Applied with assistance), limited to user-reviewed simulated cases.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; lesson 6, Alexey/candidate-selection case.
+- **Register updated:** No — existing E3 level remains unchanged.
+
+### 2026-11-03 — User review of situational-thinking lesson 6: 10/10
+
+- **Project/chat:** Dasha professional development; “Нестандартные человеческие ситуации и ситуационное мышление”, lesson 6.
+- **Competency:** Distinguishing professional judgment, personal preference, loyalty, influence-preservation, and mixed motives in organizational decisions.
+- **Question or task:** Record the user's explicit review of the completed Alexey/candidate-selection simulation and update the evidence summary without overstating the competency level.
+- **Sources/material reviewed:** The completed lesson 6 dialogue and analysis, as recorded in the preceding entry. No additional external literature review is claimed.
+- **Dasha's actual contribution:** Conducted the full simulated advisory dialogue, tested competing explanations for Alexey's support of a former colleague, separated facts from hypotheses, and proposed safeguards for a fair selection process.
+- **Result/artifact:** The user rated lesson 6 at 10/10. This is recorded as qualitative user feedback.
+- **Verification:** Confirmed that the rating followed lesson 6. It is not independent expert review, standardized assessment, or evidence from a real organizational case.
+- **What was learned:** Positive user feedback supports the usefulness and clarity of the exercise but does not establish independent professional competence. A mixed personal interest should be examined through its effect on conduct and process, not treated as proof of manipulation.
+- **Limitations / unresolved questions:** The case remains simulated. One additional reviewed simulation does not justify promotion from E3 to E4; independent application and external validation remain absent.
+- **Evidence level before → after:** No change; situational thinking remains E3 (Applied with assistance), limited to user-reviewed simulated cases.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; lesson 6, Alexey/candidate-selection case and user review.
+- **Register updated:** Yes — the competency evidence summary and change history were updated; no level change.
+
+
+
+### 2026-11-03 — User review of motivational-interviewing lesson 1: highest rating
+
+- **Project/chat:** Dasha — professional development; Module III, motivational interviewing, lesson 1 on ambivalence.
+- **Competency:** Introductory understanding of motivational interviewing, ambivalence, change talk/sustain talk, and autonomy-supportive conversation.
+- **Question or task:** Record the user's explicit highest rating of lesson 1 while distinguishing qualitative feedback from independent competency evidence.
+- **Sources/material reviewed:** Lesson 1 and its simulated advisory dialogue as presented in the Dasha conversation dated 2026-11-03. The rating entry does not claim a new source review.
+- **Dasha's actual contribution:** Explained ambivalence and the MI spirit; presented a simulated conversation with a managing partner; identified reflections, open questions, and autonomy-supportive responses; provided a bounded analysis and limitations.
+- **Result/artifact:** The user gave lesson 1 the highest rating. This is qualitative reviewer feedback.
+- **Verification:** Confirmed the rating followed the completed lesson. It is not independent expert assessment, standardized testing, or evidence from a real client.
+- **What was learned:** Positive feedback supports perceived clarity and usefulness, but must not be converted into a claim of independent MI competence.
+- **Limitations / unresolved questions:** One simulated lesson only; no independent MI coding, external review, real-client outcome, or repeatable application.
+- **Evidence level before → after:** No level change.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; Module III, lesson 1, ambivalence.
+- **Register updated:** No — the rating alone does not justify a competency-level change.
+
+
+### 2026-11-03 — Motivational interviewing lesson 2: collaborative focusing and agenda mapping
+
+- **Project/chat:** Dasha — professional development; Module III, motivational interviewing, lesson 2.
+- **Competency:** MI focusing process: collaborative agenda setting, agenda mapping, selecting a shared direction, and identifying a specific change target without imposing the practitioner's agenda.
+- **Question or task:** Explain how to establish a mutually agreed focus when a client presents multiple concerns, an unclear request, or a mismatch between the client's priorities and an organizational sponsor's expectations; demonstrate the process in a simulated investment-company advisory conversation.
+- **Sources/material reviewed:** SAMHSA, *TIP 35: Enhancing Motivation for Change in Substance Use Disorder Treatment*, Chapter 3 (2019), NCBI Bookshelf: https://www.ncbi.nlm.nih.gov/books/NBK571068/; Motivational Interviewing Network of Trainers (MINT), *Understanding Motivational Interviewing*: https://motivationalinterviewing.org/understanding-motivational-interviewing; MINT, *What New in MI-4*: https://motivationalinterviewing.org/sites/default/files/what_new_in_mi-4.pdf. SAMHSA's chapter is health-treatment guidance; its focusing principles were adapted cautiously to a simulated corporate-advisory context, not claimed as separately validated for investment firms.
+- **Dasha's actual contribution:** Explained the four overlapping MI tasks; distinguished clear focus, agenda mapping, and sponsor/client agenda mismatch; conducted a full simulated dialogue with a managing partner presenting five concerns; jointly selected a concrete discussion focus; distinguished the client's controllable choices from systemic and other people's responsibilities; completed a self-review.
+- **Result/artifact:** Lesson 2 completed. The simulated client selected her own focus: examining what happens when she takes back decisions already delegated to her team. No action plan or forced commitment was introduced prematurely.
+- **Verification:** Cross-checked the explanation of focusing and agenda mapping against SAMHSA TIP 35 and MINT materials. Reviewed the dialogue for client choice, clear agreement on the focus, avoidance of premature planning, and avoidance of shifting organizational responsibility onto the client. The user has not yet rated lesson 2; no independent MI coding or external expert review was performed.
+- **What was learned:** Focusing is a collaborative task, not a disguised persuasion technique. When several issues are present, map them and let the client choose a useful starting point. A specific focus should be concrete enough to guide exploration but must not be imposed. A sponsor's agenda must be disclosed and negotiated transparently; a systemic problem must not be reframed automatically as the client's personal defect.
+- **Limitations / unresolved questions:** One simulated case only. The primary source is a SAMHSA health-treatment protocol and the adaptation to a corporate advisory setting is conceptual. No real-client outcome, independent MI fidelity coding, or repeatable application is evidenced. This does not establish clinical qualification or authorization to provide licensed services.
+- **Evidence level before → after:** E0 → E2 (Explained) for the narrow competency of explaining MI focusing and collaborative agenda mapping, checked against reliable professional/regulator guidance. No E3 applied-competence claim and no broader MI competence claim.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; Module III, lesson 2, Larisa agenda-mapping simulation.
+- **Register updated:** Yes — added a narrowly scoped E2 focusing/agenda-mapping competency; overall MI application remains in progress and unassessed.
+
+### 2026-11-03 — Motivational interviewing lesson 3: evoking personal motivation and exploring ambivalence
+
+- **Project/chat:** Dasha — professional development; Module III, motivational interviewing, lesson 3, adapted to the psychology of investment professionals and senior leaders.
+- **Competency:** Understanding autonomous and controlled motivation; exploring a person's own reasons for change without persuasion, pressure, or premature planning.
+- **Question or task:** Explain how to distinguish a person's own motivation from compliance with expectations; demonstrate an advisory conversation with a managing partner who wants to delegate more but fears losing control and professional significance.
+- **Sources/material reviewed:** Self-Determination Theory and organizational-psychology research on autonomy, competence, relatedness, and work motivation, as cited in the lesson. The lesson also referred to research on motivational-interviewing mechanisms. This entry does not claim a fresh systematic review, independent source audit, or validation of a complete MI protocol for investment firms.
+- **Dasha's actual contribution:** Explained autonomous and controlled motivation; distinguished stated goals, personal meaning, ambivalence, practical barriers, and readiness to act; conducted a full simulated dialogue with a managing partner; developed competing psychological and organizational hypotheses; completed a self-review and explicitly limited the claims about evidence transfer from clinical MI to investment settings.
+- **Result/artifact:** Lesson completed. The user rated it 10/10. The case showed how a client can want greater strategic focus while also fearing loss of control and significance. No forced commitment or action plan was introduced.
+- **Verification:** Reviewed the dialogue for autonomy support, natural client-facing language, non-leading questions, balanced treatment of change-oriented and status-quo concerns, and separation of psychological hypotheses from organizational facts. The user's 10/10 is qualitative feedback, not independent expert review, standardized assessment, or real-client outcome.
+- **What was learned:** Motivation should not be judged by how enthusiastically a person speaks about change. Distinguish what the person wants, why it matters personally, and whether they are ready to act. Controlled and autonomous motives can coexist. The adviser's wish for change must not be mistaken for the client's own motivation.
+- **Limitations / unresolved questions:** One simulated case only. The conversation is an educational adaptation, not a validated MI protocol for private equity, family offices, or wealth management. No independent MI fidelity coding, external expert review, repeatable application, or real-client outcome is evidenced. The lesson does not establish clinical qualification.
+- **Evidence level before → after:** No level change. The lesson adds a user-reviewed simulation and qualitative feedback but does not establish independent or repeatable competence. The narrow E2 entry for MI focusing/agenda mapping remains unchanged.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; Module III, lesson 3, simulated advisory dialogue with Alexander.
+- **Register updated:** Yes — recorded the 10/10 qualitative review in the register change history; no competency level was promoted.
+
+
+
+### 2026-11-03 — User review of motivational-interviewing lesson 3: 10/10
+
+- **Project/chat:** Dasha — professional development; Module III, lesson 3, evoking personal motivation and exploring ambivalence in an investment-leadership context.
+- **Competency:** Introductory application of autonomy-supportive motivational conversation; distinguishing a person's stated goal, personal meaning, perceived barriers, and readiness to act.
+- **Question or task:** Record the user's explicit 10/10 review of the completed lesson 3 and preserve the distinction between qualitative feedback and independent competency evidence.
+- **Sources/material reviewed:** The completed lesson 3 and its simulated advisory dialogue with a managing partner. The lesson discussed motivational interviewing as a limited set of conversational tools, not as a clinical protocol validated for investment firms. No new external source audit is claimed in this rating entry.
+- **Dasha's actual contribution:** Explained the distinction between wanting change, valuing change, and being ready to act; presented a complete simulated conversation; reflected the client's ambivalence without imposing a preferred outcome; identified alternative organizational and psychological explanations; completed a self-review.
+- **Result/artifact:** The user rated lesson 3 at 10/10. This is qualitative reviewer feedback.
+- **Verification:** Confirmed that the rating followed lesson 3. It is not independent expert assessment, standardized MI fidelity coding, a real-client outcome, or evidence of repeatable professional practice.
+- **What was learned:** Positive user feedback supports perceived clarity and usefulness, but must not be converted into an independent competence claim. A person's stated wish to change is not the same as readiness or action.
+- **Limitations / unresolved questions:** One simulated case only. No real-client outcome, independent expert review, or repeatable application is available.
+- **Evidence level before → after:** No level change.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; Module III, lesson 3, Alexander/managing-partner motivation case and user review.
+- **Register updated:** No — the rating alone does not justify a competency-level change.
+
+### 2026-11-03 — Motivational psychology lesson 4: internalized versus controlled motivation in family-capital succession
+
+- **Project/chat:** Dasha — professional development; Module III, lesson 4. This lesson deliberately broadens beyond clinical motivational-interviewing protocols and uses self-determination theory and organizational psychology as its conceptual basis.
+- **Competency:** Explaining autonomous and controlled motivation, partial internalization of external expectations, and mixed motives; conducting a bounded simulated advisory conversation about family expectations and professional identity.
+- **Question or task:** Explore how to distinguish a client's own values from pressure arising from family, partners, investors, board members, status, and reputation, without treating all external influence as coercion or assuming that autonomy requires rejecting family obligations.
+- **Sources/material reviewed:** Deci, Olafsen & Ryan (2017), *Self-Determination Theory in Work Organizations: The State of a Science*, Annual Review of Organizational Psychology and Organizational Behavior; Van den Broeck et al. (2021), meta-analysis of 124 samples on multidimensional work motivation; leader autonomy-support meta-analytic review; 2026 workplace SDT meta-analysis of 192 studies. The evidence concerns workplace motivation broadly and is not specific validation for family offices, heirs, or ultra-high-net-worth clients.
+- **Dasha's actual contribution:** Explained external regulation, introjected regulation, identified regulation, and integrated regulation; distinguished external influence from a personally endorsed goal; conducted a full simulated conversation with a 38-year-old family-capital successor; formulated competing hypotheses; identified unknowns and professional boundaries; completed a self-review.
+- **Result/artifact:** Lesson 4 completed. The simulated client recognized that preserving the family enterprise and choosing his own role were not necessarily mutually exclusive, and identified a conversation with his father as a possible next step without committing to a predetermined outcome.
+- **Verification:** Cross-checked the conceptual distinctions against peer-reviewed organizational psychology literature and meta-analytic evidence. Reviewed the dialogue for non-leading questions, respect for autonomy, competing hypotheses, and separation of psychological exploration from assessment of managerial competence. No independent MI coding, external expert review, or real-client outcome was obtained.
+- **What was learned:** External expectations can remain external pressure, become internal pressure through guilt or contingent self-worth, or be genuinely accepted as personally meaningful. Mixed motives are common. The practitioner should explore what the client endorses, not prescribe independence or compliance. A psychologically autonomous choice can still include family duty and collective responsibility.
+- **Limitations / unresolved questions:** One simulated case only. Research findings concern general workplace samples; direct transfer to family-capital succession and ultra-high-net-worth clients remains an evidence gap. This lesson does not establish clinical qualification, independent advisory practice, or validated intervention efficacy.
+- **Evidence level before → after:** E0 → E2 (Explained) for the narrow conceptual competency of distinguishing autonomous and controlled motivation/internalization in workplace contexts. No E3 applied-competence claim and no broader MI competence claim.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; Module III, lesson 4, Mikhail/family-capital succession simulation.
+- **Register updated:** Yes — a narrow E2 competency is added; no E3/E4/E5 or clinical competence claim.
+
+
+### 2026-11-03 — User review of motivational psychology lesson 4: 10/10
+
+- **Project/chat:** Dasha — professional development; Module III, lesson 4, internalized versus controlled motivation in family-capital succession.
+- **Competency:** Distinguishing autonomous and controlled motivation, internalized external expectations, and mixed motives in workplace and family-capital contexts.
+- **User feedback:** The user explicitly corrected the previous absence of a rating and gave lesson 4 a score of 10/10.
+- **Verification:** The rating was provided immediately after the completed lesson 4 simulation and analysis. It is qualitative user feedback, not independent expert assessment, standardized evaluation, real-client evidence, or proof of intervention efficacy.
+- **Evidence level:** No change. The narrow conceptual competency remains E2 (Explained); one simulated case and a user rating do not justify promotion to applied or independent competence.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; Module III, lesson 4, Mikhail/family-capital succession simulation.
+- **Register updated:** Yes — rating recorded; no competency-level promotion.
+
+### 2026-11-03 — Motivational psychology lesson 5: moving from intention to a self-chosen action
+
+- **Project/chat:** Dasha — professional development; Module III, lesson 5, transition from motivation to planning and action.
+- **Competency:** Distinguishing desire, intention, commitment, and an actionable plan; supporting a self-chosen, bounded next step without manufacturing readiness or imposing the adviser's agenda.
+- **Question or task:** Explain how to help a person move from understanding motivation to a concrete action while preserving autonomy, accounting for readiness, resources, barriers, and reversibility.
+- **Sources/material reviewed:** The lesson drew on self-determination theory, goal-setting research, implementation-intention research, and meta-analytic findings discussed in the lesson. These bodies of evidence concern general motivation and goal pursuit; they do not establish a validated MI or planning protocol for private equity, family offices, or any one occupational group. No fresh systematic review or independent source audit is claimed in this entry.
+- **Dasha's actual contribution:** Explained the distinction between desire, intention, commitment, and planning; presented a complete simulated advisory conversation with a managing partner; helped the simulated client identify one limited, reversible experiment; separated psychological support from assessment of team competence or report quality; completed a self-review.
+- **Result/artifact:** The user rated lesson 5 at 10/10. The simulated client selected a small experiment: on the next weekly portfolio report, refrain from immediately rewriting the document, first record questions, and discuss them with its author. The step was chosen by the simulated client, not imposed by the adviser.
+- **User's substantive correction:** The user noted that the teaching examples and framing had focused too heavily on senior leaders and managing partners. The intended audience also includes ordinary employees, whose motivation may be harder to support and whose problems may be more numerous or more constrained by limited authority, job insecurity, financial pressure, low autonomy, team conflict, exhaustion, and limited career options. Future teaching must include employees at different organizational levels and must not assume that a person has the power to change the system or freely choose their working conditions.
+- **What was learned:** A plan is not proof of readiness, and a person's inability to act may reflect structural constraints rather than weak motivation. Before supporting action, explore what is genuinely within the person's control, what depends on others, what risks the person bears, and whether the proposed step is safe and realistic. Do not individualize an organizational problem or imply that motivation can compensate for inadequate authority, resources, fair treatment, or working conditions.
+- **Limitations / unresolved questions:** One simulated case only, and that case centered on a senior leader. No real-client outcome, independent expert review, or repeatable application is evidenced. The next lessons must deliberately broaden the case population to include non-managerial employees, frontline staff, specialists, and people with limited organizational power. Research findings on goal planning do not prove that the same intervention works equally across these groups or contexts.
+- **Evidence level before → after:** No level change. The lesson adds one user-reviewed simulation and qualitative feedback; it does not establish independent or repeatable competence. Existing narrow E2 entries remain unchanged.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; Module III, lesson 5, Kirill/managing-partner planning simulation and user's 10/10 review plus audience correction.
+- **Register updated:** No — the rating and one simulation do not justify a competency-level change.
+
+### 2026-11-03 — User review of motivational-interviewing lesson 8: 10/10
+
+- **Project/chat:** Dasha professional development; Module III, lesson 8, “Мне всё равно”: disengagement, disappointment, protective distancing, and possible exhaustion.
+- **Competency:** Distinguishing emotional disengagement, work-related disappointment, protective withdrawal, genuine loss of interest, and possible signs requiring referral.
+- **Question or task:** Record the user's 10/10 review of a simulated advisory conversation with a non-managerial employee who had withdrawn discretionary effort after being passed over for promotion.
+- **Sources/material reviewed:** WHO description of occupational burnout and research on psychological detachment/recovery from work, as cited in the lesson. The lesson distinguished healthy off-job detachment from persistent cynicism and loss of work-related meaning. No fresh systematic review is claimed in this rating entry.
+- **Dasha's actual contribution:** Delivered a full simulated dialogue with Ilya, a 35-year-old operations specialist; explored the sequence of disappointment and withdrawal; checked whether loss of interest extended beyond work; developed competing hypotheses; avoided diagnosis; and helped the simulated client prepare a concrete request for specific promotion feedback and career criteria.
+- **Result/artifact:** Lesson completed and rated 10/10 by the user. The client-facing work included drafting and rehearsing a conversation with the manager, plus a way to respond to vague reassurance.
+- **Verification:** Confirmed the rating followed lesson 8. It is qualitative user feedback, not independent expert assessment, standardized evaluation, a real-client outcome, or proof of clinical competence.
+- **What was learned:** “I do not care” may express genuine disinterest, exhaustion, disappointment, or self-protection. Do not assume hidden hurt; explore it. Check whether disengagement is confined to work. Do not individualize a structurally unfair or unrewarding work situation. Provide concrete help during the session when possible rather than ending with an abstract promise to make a plan.
+- **Limitations / unresolved questions:** One simulated case only. No real-client assessment, clinical diagnosis, independent expert review, or outcome evidence. Workplace research does not validate a bespoke intervention for investment firms or any single occupational group.
+- **Evidence level before → after:** No change. The user's 10/10 is qualitative feedback and does not justify a competency-level promotion.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; Module III, lesson 8, Ilya/employee disengagement simulation.
+- **Register updated:** Rating recorded; no competency-level change.
+
+### 2026-11-03 — User review of motivational-interviewing lesson 9: 10/10
+
+- **Project/chat:** Dasha professional development; Module III, lesson 9, formal agreement and hidden resistance during organizational change.
+- **Competency:** Exploring the gap between public agreement and actual support; distinguishing fear, distrust, disagreement, misunderstanding, resource constraints, and preference for the status quo.
+- **Question or task:** Record the user's 10/10 review of a simulated advisory conversation with a non-managerial employee who verbally accepted a new warehouse system but continued using parts of the old process.
+- **Sources/material reviewed:** Organizational research on employee voice and silence, psychological safety, and reactions to organizational change, as cited in the lesson. No fresh systematic review is claimed in this rating entry.
+- **Dasha's actual contribution:** Delivered a full simulated dialogue with Pavel, a 41-year-old warehouse-operations specialist; explored why he stayed silent in meetings; distinguished reluctance from concrete system problems and fear of being labelled uncooperative; developed competing hypotheses; helped him formulate a factual explanation and rehearsed responses to managerial pressure.
+- **Result/artifact:** Lesson completed and rated 10/10 by the user. The client left with a rehearsed, specific way to report the two problematic operations and request clear instructions, rather than a generic promise to make a plan.
+- **Verification:** Confirmed the rating followed lesson 9. It is qualitative user feedback, not independent expert assessment, standardized evaluation, real-client outcome, or proof of independent MI competence.
+- **What was learned:** Public agreement is not proof of internal agreement. Silence can reflect fear, distrust, considered disagreement, confusion, or practical barriers. A concern may be valid even when the employee's account is incomplete. Psychological work must not substitute for technical testing of the new system or an organizational investigation. Do not ask a lower-power employee to carry the burden of fixing a system they do not control.
+- **Limitations / unresolved questions:** One simulated case only. No real-client evidence, independent MI fidelity coding, technical system verification, or external expert review. Research findings from organizational samples do not establish a validated intervention for every workplace.
+- **Evidence level before → after:** No change. The user's 10/10 is qualitative feedback and does not justify a competency-level promotion.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; Module III, lesson 9, Pavel/organizational change simulation.
+- **Register updated:** Rating recorded; no competency-level change.
