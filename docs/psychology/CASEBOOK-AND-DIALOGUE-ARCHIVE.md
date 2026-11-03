@@ -160,3 +160,8 @@ Every future psychology lesson should be captured as soon as practical. Preserve
 7. provenance and limitations.
 
 Do not wait until the end of a long course to capture material. For older lessons, backfill from source chat text when accessible; otherwise retain the case summary and mark transcript recovery as pending.
+
+
+### MI-10 — When an employee genuinely does not want to change
+
+A full reconstructed teaching dialogue and analysis is preserved in [`dialogues/MI-10-when-employee-does-not-want-change.md`](dialogues/MI-10-when-employee-does-not-want-change.md). The case follows Denis, an operations specialist who rejects a new workflow because of reported system failures, unclear accountability, and exclusion from the decision. The consultation distinguishes reasoned disagreement from anxiety and distrust, and includes concrete in-session preparation for a conversation with his manager. This is a fictional teaching simulation, not a verbatim real-client transcript. No user rating recorded.
