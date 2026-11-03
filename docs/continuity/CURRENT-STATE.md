@@ -127,3 +127,10 @@ Lesson 12, **Speaking up after a public mistake**, was archived as a reconstruct
 Lesson 13, **Wanting to leave without feeling that she is abandoning the team**, was archived as a reconstructed teaching dialogue with Elena, an operations-team coordinator carrying expanded duties without a formal role change. The consultation distinguished genuine care for colleagues, over-assumption of organizational responsibility, uncertainty about a new role, and unclear role boundaries. Elena prepared a workload conversation, a bounded handover, and chose to attend an interview before deciding. User evaluation: **10/10**. Full reconstructed dialogue and analysis: `docs/psychology/dialogues/MI-13-leaving-without-abandoning-the-team.md`. This is user feedback, not independent supervision or competency assessment.
 
 **Next learning step:** MI Module III, Lesson 14. Choose a fresh scenario and audience; do not repeat the recent cases about speaking after public criticism, leaving an overloaded team, or career growth without management.
+
+
+### MI Lesson 14 capture and user evaluation — 2026-11-03
+
+Lesson 14, **Asking for a salary review while feeling indebted to the employer**, was archived as a reconstructed teaching dialogue with Andrey, a financial-reporting specialist whose responsibilities expanded after the employer had accommodated him during family difficulties. The consultation separated gratitude for past support from evaluation of current responsibilities, explored known versus assumed budget constraints, and prepared a respectful compensation-review request with criteria and a review date if an immediate change is not possible. User evaluation: **10/10**. Full reconstructed dialogue and analysis: `docs/psychology/dialogues/MI-14-salary-review-and-gratitude.md`. This is user feedback, not independent supervision or competency assessment.
+
+**Next learning step:** MI Module III, Lesson 15. No fixed total lesson count or graduation lesson has been agreed. Continue with fresh scenarios and varied roles, then use an integration case and competency review to decide whether further practice is needed. Do not invent a remaining-lesson count.
