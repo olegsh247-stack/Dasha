@@ -170,3 +170,13 @@ A full reconstructed teaching dialogue and analysis is preserved in [`dialogues/
 ### MI-11 — Career growth without becoming a manager
 
 A full reconstructed teaching dialogue and analysis is preserved in [`dialogues/MI-11-career-growth-without-management.md`](dialogues/MI-11-career-growth-without-management.md). The fictional case follows Irina, a senior investment-operations specialist offered a team-lead role while wanting more influence but wishing to retain expert work. The consultation distinguishes career growth from people management, explores competing explanations for ambivalence, and prepares concrete questions about authority, accountability, workload, and expert career paths. This is a reconstructed teaching simulation, not a verbatim real-client transcript. User evaluation: **10/10** (feedback on this lesson, not independent competency assessment).
+
+
+### MI-12 — Speaking up after a public mistake
+
+A reconstructed teaching dialogue and analysis is preserved in `dialogues/MI-12-speaking-up-after-public-mistake.md`. The fictional case follows Maksim, a junior investment analyst who reduced his participation after a public correction concerning a data-provider metric later revised. The consultation distinguishes fear of humiliation, excessive checking, possible team-level psychological-safety concerns, and reasonable professional caution. It includes prepared language for presenting a qualified hypothesis and responding to personal criticism. User evaluation: **10/10** (feedback on this lesson, not independent competency assessment). This is a reconstructed simulation, not a verbatim real-client transcript.
+
+
+### MI-13 — Wanting to leave without feeling that she is abandoning the team
+
+A reconstructed teaching dialogue and analysis is preserved in `dialogues/MI-13-leaving-without-abandoning-the-team.md`. The fictional case follows Elena, an operations-team coordinator carrying expanded duties without a formal role change. She is considering another job but feels responsible for colleagues who would remain overloaded. The consultation distinguishes genuine care for colleagues, over-assumption of organizational responsibility, uncertainty about a new role, and unclear role boundaries. It includes preparation for a workload conversation, a bounded handover, and a decision to attend an interview before deciding. User evaluation: **10/10** (feedback on this lesson, not independent competency assessment). This is a reconstructed simulation, not a verbatim real-client transcript.
