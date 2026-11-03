@@ -197,3 +197,28 @@ A reconstructed teaching dialogue and analysis is preserved in `dialogues/MI-15-
 ### MI-16 — Should I have to tolerate this treatment from a client?
 
 A reconstructed teaching case record is preserved in `dialogues/MI-16-client-abuse-and-boundaries.md`. The fictional case follows Anna, a 29-year-old frontline client-service specialist in Private Wealth Management, who faces repeated demeaning treatment from a high-value client and is unsure whether management will support her in setting limits. The consultation distinguishes the client's reported conduct from Anna's unverified prediction that management will see boundary-setting as incompetence. Anna prepares a graduated response: state the boundary, end the call if insults continue (subject to confirmed authority and policy), notify the manager, and agree on escalation for repeated incidents. The record identifies policy, call-termination authority, incident documentation, and actual managerial response as facts still to verify. User evaluation: **maximum / 10/10** (feedback on this lesson, not independent supervision or competency assessment). This is a reconstructed fictional teaching record, not a verbatim transcript.
+
+## Recent Module III cases: MI-18–MI-22
+
+The following are reconstructed fictional teaching records based on the corresponding Dasha learning sessions. They are concise case records, not verbatim transcript exports or real-client records.
+
+### MI-18 — Control, status, and fear of losing indispensability
+
+Андрей, a managing partner, resists delegation because control is tied to status, professional identity, and fear of losing indispensability. The consultation explores decision rights and inconsistent delegation, then elicits his own aspiration to build a system that can function without constant intervention. The user rated the full learning response **10/10** and designated its end-to-end dialogue plus structured self-review as the standard format for future training. This rating is qualitative feedback, not independent supervision or proof of competence.
+
+### MI-19 — Reduced initiative after blocked proposals
+
+Ирина, a senior analyst, has reduced her initiative after repeated rejection of proposals and limited authority. She is also unwilling to accept additional unsupported work. The case tests whether apparent disengagement reflects motivation, organizational constraints, unfair workload, or a combination. The user's correction requires future cases to consider stress, exhaustion, possible burnout, and personal circumstances without diagnosing or reducing structural problems to individual psychology. No numeric rating is recorded.
+
+### MI-20 — Cumulative personal and organizational strain
+
+Дмитрий, head of portfolio management, formally agrees with organizational changes while participation declines. The case includes reorganization, loss of influence, corporate politics, prolonged poor sleep, irritability, reduced sport and family engagement, and caregiving demands related to his father's illness. The consultation avoids a burnout diagnosis and identifies earlier assessment of sleep, health, functional impact, workplace relationships, and decision rights as areas for improvement. No numeric rating is recorded.
+
+### MI-21 — High performance and deteriorating team relationships
+
+Алексей, a highly profitable managing partner, believes financial results justify his demanding style. Three strong employees have left and remaining staff increasingly avoid disagreement. The consultation links the cost of dissent to the quality of investment-risk information, explores a concrete missed opportunity to acknowledge a useful challenge, and elicits a limited experiment for the next investment committee. Workload, sleep, and family spillover are considered without excusing harmful behavior. User evaluation: **10/10** (qualitative feedback only).
+
+### MI-22 — Psychological language as managerial pressure
+
+Сергей, head of an investment direction, publicly endorses autonomy and psychological safety but may steer employees toward a predetermined answer through reflective questions and interpretations of their motives. The case examines pseudo-autonomy, hidden career consequences, motive attribution, and the difference between testing an argument and explaining it away psychologically. It preserves uncertainty about intent and employee impact, and calls for appropriately confidential independent feedback. User evaluation: **10/10** (qualitative feedback only).
+
