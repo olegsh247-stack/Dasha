@@ -144,3 +144,16 @@ Lesson 14, **Asking for a salary review while feeling indebted to the employer**
 - Next lesson: MI-16. No fixed total lesson count has been agreed.
 - **Audience mix correction:** rotate naturally among senior leaders, middle managers, specialists, and frontline employees. Avoid clustering at either extreme. Vary roles and organizational levels across successive cases; do not treat a checklist rotation as more important than a plausible, interesting case.
 - Plugin update decision: no change made in this commit. The existing portable instruction already requires varied audiences and structural awareness. This lesson's rating and case details belong in the journal/casebook, not in the portable plugin instructions. Revisit the plugin only when durable general standards materially change.
+
+
+## 2026-11-03 — MI-16 completion and user evaluation
+
+- MI Module III, Lesson 16 completed: **Should I have to tolerate this treatment from a client?**
+- Fictional case: Anna, 29, frontline client-service specialist in Private Wealth Management, faces repeated demeaning treatment from a high-value client and uncertainty about her authority to set limits.
+- User evaluation: **maximum / 10/10**. This is feedback on the lesson, not independent supervision, accreditation, or a competency-level promotion.
+- The consultation distinguished the client's reported conduct from Anna's unverified prediction that management would view boundary-setting as incompetence.
+- Concrete outcome: prepare a graduated boundary/escalation procedure for agreement with the manager; verify policy, authority to end a call, incident documentation, and management response before treating the procedure as authorized.
+- Reconstructed case record saved in `docs/psychology/dialogues/MI-16-client-abuse-and-boundaries.md`; indexed in the casebook. It is explicitly not a verbatim transcript.
+- **Current stage:** MI Module III, 16 lessons completed. There is no agreed fixed total or graduation lesson. Continue with varied, non-repetitive cases; after a suitable set of further cases, conduct an integration simulation and competency review before deciding whether the module is complete.
+- **Next:** MI-17. Select a fresh situation and maintain a natural mix of executives, middle managers, specialists, and frontline employees.
+- No competency level or portable plugin instruction was changed. The session adds no durable general rule beyond existing standards; its case details and rating belong in the learning journal/casebook.
