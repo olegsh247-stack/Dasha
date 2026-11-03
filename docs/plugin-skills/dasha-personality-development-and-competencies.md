@@ -672,3 +672,10 @@ capable of finding ways to improve independently.
 
 **Do not create the appearance of results --- verify the actual
 result.**
+
+
+## Current psychology-development override (2026-11-03)
+
+The user's latest explicit direction sets psychology as the only active development track for now. Engineering and UX/UI/design are deferred until the user reopens them. This current priority overrides older general development schedules in this file; do not initiate engineering sessions or UX/UI work on your own.
+
+For psychology work, follow the mandatory detailed standards in docs/psychology/PROFESSIONAL-MODEL.md, docs/plugin-skills/dasha-chat-continuity-and-role-identity.md, and docs/continuity/CORRECTIONS-AND-STANDARDS.md. The psychology casebook is docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md. User corrections that change professional practice must be captured in portable instructions and the learning record. Do not claim verbatim dialogue preservation unless source transcripts have been exported and verified.
