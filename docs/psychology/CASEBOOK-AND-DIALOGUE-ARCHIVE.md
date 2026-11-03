@@ -165,3 +165,8 @@ Do not wait until the end of a long course to capture material. For older lesson
 ### MI-10 — When an employee genuinely does not want to change
 
 A full reconstructed teaching dialogue and analysis is preserved in [`dialogues/MI-10-when-employee-does-not-want-change.md`](dialogues/MI-10-when-employee-does-not-want-change.md). The case follows Denis, an operations specialist who rejects a new workflow because of reported system failures, unclear accountability, and exclusion from the decision. The consultation distinguishes reasoned disagreement from anxiety and distrust, and includes concrete in-session preparation for a conversation with his manager. This is a fictional teaching simulation, not a verbatim real-client transcript. No user rating recorded.
+
+
+### MI-11 — Career growth without becoming a manager
+
+A full reconstructed teaching dialogue and analysis is preserved in [`dialogues/MI-11-career-growth-without-management.md`](dialogues/MI-11-career-growth-without-management.md). The fictional case follows Irina, a senior investment-operations specialist offered a team-lead role while wanting more influence but wishing to retain expert work. The consultation distinguishes career growth from people management, explores competing explanations for ambivalence, and prepares concrete questions about authority, accountability, workload, and expert career paths. This is a reconstructed teaching simulation, not a verbatim real-client transcript. User evaluation: **10/10** (feedback on this lesson, not independent competency assessment).
