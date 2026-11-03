@@ -116,3 +116,14 @@ The user rated MI Lesson 10 **100/100**. Record as user feedback on the lesson; 
 ### MI Lesson 11 capture and user evaluation — 2026-11-03
 
 Lesson 11, **Career growth without becoming a manager**, was conducted as a fictional reconstructed teaching dialogue with Irina, a senior investment-operations specialist considering a team-lead offer. The consultation explored recognition, influence, expert identity, role ambiguity, and alternatives to people management; it included concrete preparation for a conversation with the employer. Full dialogue, analysis, competing hypotheses, evidence limitations, and self-review are archived in `docs/psychology/dialogues/MI-11-career-growth-without-management.md`. The user rated the lesson **10/10**. This is user feedback on the session, not independent supervision or a competency assessment. Next: MI Lesson 12; select a new case and audience without repeating the previous scenarios.
+
+
+### MI Lesson 12 capture and user evaluation — 2026-11-03
+
+Lesson 12, **Speaking up after a public mistake**, was archived as a reconstructed teaching dialogue with Maksim, a junior investment analyst who reduced his participation after public criticism of an estimate based on a metric later revised by the data provider. The record distinguishes fear of humiliation, excessive checking, possible team-level psychological-safety concerns, and reasonable professional caution. User evaluation: **10/10**. Full reconstructed dialogue and analysis: `docs/psychology/dialogues/MI-12-speaking-up-after-public-mistake.md`. This is user feedback, not independent supervision or competency assessment.
+
+### MI Lesson 13 capture and user evaluation — 2026-11-03
+
+Lesson 13, **Wanting to leave without feeling that she is abandoning the team**, was archived as a reconstructed teaching dialogue with Elena, an operations-team coordinator carrying expanded duties without a formal role change. The consultation distinguished genuine care for colleagues, over-assumption of organizational responsibility, uncertainty about a new role, and unclear role boundaries. Elena prepared a workload conversation, a bounded handover, and chose to attend an interview before deciding. User evaluation: **10/10**. Full reconstructed dialogue and analysis: `docs/psychology/dialogues/MI-13-leaving-without-abandoning-the-team.md`. This is user feedback, not independent supervision or competency assessment.
+
+**Next learning step:** MI Module III, Lesson 14. Choose a fresh scenario and audience; do not repeat the recent cases about speaking after public criticism, leaving an overloaded team, or career growth without management.
