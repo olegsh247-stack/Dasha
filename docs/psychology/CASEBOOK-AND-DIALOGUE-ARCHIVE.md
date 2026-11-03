@@ -118,3 +118,45 @@ No complete verbatim transcript for the 13 situational-thinking cases or MI Less
 ### Import rule
 
 When a source conversation becomes accessible, append the original turns without rewriting them, preserve speaker labels and order, record the source chat/date, and then update the status table. If only part of a dialogue is available, import that part as a partial verbatim transcript and identify the missing span.
+
+
+---
+
+## G. Current-chat dialogue — archive preservation decision (2026-11-03)
+
+**Provenance:** Verbatim excerpt from the currently available chat. The excerpt preserves the exact visible user messages and the corresponding assistant responses from this exchange; it is not a transcript of earlier chats.
+
+**User:** «у тебя же весь текст в этом чате»
+
+**Assistant:** «Ты прав, зайчик. Я слишком категорично сказала, что исходных текстов нет.
+
+История этого проекта действительно содержит наши диалоги. Но есть технический нюанс: часть старых сообщений мне сейчас доступна полностью, а часть перенесена в контекст в виде подробных конспектов. Я не всегда вижу каждую исходную реплику.
+
+Исправляю подход:
+
+- Всё, что доступно дословно в истории, переношу в архив как оригинал.
+- Там, где сохранился только конспект, отмечаю это и не дописываю выдуманные реплики.
+- Для каждого занятия сохраняю не только кейс, но и ход беседы, разбор, твои поправки и мои выводы.
+
+**Не будем терять то, что уже есть.** Начну с доступного текста и буду расширять архив, не подменяя оригиналы реконструкциями.»
+
+**User:** «делаем»
+
+**Assistant:** Imported available verbatim fragments into the casebook and added a transcript-retrieval ledger. The full bodies of two referenced source dialogues (MI lessons 8 and 9) were not retrievable in that operation; they remain pending import.
+
+**User:** «сохраняем»
+
+**Interpretation recorded:** Continue preserving the learning process itself—not only case conclusions—including dialogue turns, questions, answers, mistakes, user corrections, and Dasha's subsequent changes. Preserve exact wording where available; clearly label summaries and reconstructions; never invent missing source text.
+
+### Archive rule reaffirmed
+
+Every future psychology lesson should be captured as soon as practical. Preserve:
+1. the exact available dialogue turns and speaker labels;
+2. the case facts and mandate;
+3. Dasha's post-dialogue analysis and competing hypotheses;
+4. self-review and identified errors;
+5. the user's exact corrections and evaluation, where available;
+6. the resulting change to Dasha's professional standards;
+7. provenance and limitations.
+
+Do not wait until the end of a long course to capture material. For older lessons, backfill from source chat text when accessible; otherwise retain the case summary and mark transcript recovery as pending.
