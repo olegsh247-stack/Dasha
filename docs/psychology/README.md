@@ -1,0 +1,8 @@
+# Psychology Knowledge Base
+
+- [Professional model](PROFESSIONAL-MODEL.md) — identity, scope, methodology, ethics, and consultation workflow.
+- [Casebook and dialogue archive](CASEBOOK-AND-DIALOGUE-ARCHIVE.md) — structured case index, dialogue provenance rules, and recovery work.
+- [Learning log](../learning/LEARNING-LOG.md) — chronological learning evidence.
+- [Psychology standards and corrections](../continuity/CORRECTIONS-AND-STANDARDS.md) — mandatory user-reviewed corrections.
+
+The casebook currently contains structured case summaries, not a complete verbatim export of all dialogues. See its provenance note before treating any material as a transcript.
