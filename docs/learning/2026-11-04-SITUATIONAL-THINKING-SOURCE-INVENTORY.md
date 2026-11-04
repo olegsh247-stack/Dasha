@@ -6,14 +6,14 @@
 
 ## Confirmed source locations
 
-The following original user messages were supplied in prior project conversations. Conversation-history search confirmed the dates, titles, case mappings, and message positions. The retrieval result available during this archive pass did not expose the complete message bodies. No lesson text or dialogue has been reconstructed from summaries.
+The following originals have been checked against the user-provided source text in this conversation and exported to GitHub where indicated. Earlier source pointers remain useful for material not included in this batch. No lesson text has been invented from case summaries.
 
 | Course item | User-supplied source location | Case mapping | GitHub full-text archive |
 |---|---|---|---|
-| Lesson 1 — “Сначала разобраться, что происходит. Потом решать” | 2026-11-03, approximately 10:02 | ST-01 — Sergey and Zhanna | Not yet exported |
-| Lesson 2 — “Когда каждый рассказывает свою правду” | 2026-11-03, approximately 10:07 | ST-03 — Anna and Mikhail | Not yet exported |
+| Lesson 1 — “Сначала разобраться, что происходит. Потом решать” | User message, 2026-11-04 | ST-01 — Sergey and Zhanna | [Archived](../psychology/lessons/SITUATIONAL-THINKING-LESSON-01-FIRST-ASSESSMENT.md) |
+| Lesson 2 — “Когда каждый рассказывает свою правду” | User message, 2026-11-04 | ST-03 — Anna and Mikhail | [Archived](../psychology/lessons/SITUATIONAL-THINKING-LESSON-02-CONFLICTING-ACCOUNTS.md) |
 | Lesson 3 — “Правда, искажённая память и намеренное умолчание” | 2026-11-03, approximately 10:16 | ST-04 — Elena and Pavel | Not yet exported |
-| Lesson 4 — “Человек, который сам не понимает, чего хочет” | 2026-11-04 conversation; full lesson and consultation dialogue supplied | ST-05 — Dmitry, 47 | Not yet exported |
+| Lesson 4 — “Человек, который сам не понимает, чего хочет” | User message, 2026-11-04 | ST-05 — Dmitry, 47 | [Archived](../psychology/lessons/SITUATIONAL-THINKING-LESSON-04-AMBIVALENCE-AND-ROLE-TRANSITION.md) |
 | Lesson 5 — “Когда поступки противоречат словам — но человек может быть совершенно рационален” | 2026-11-04 conversation; full lesson and consultation dialogue supplied | ST-06 — Marina, 45 | Not yet exported |
 
 ## Separate practice block — four reconstructed dialogue simulations
@@ -25,7 +25,7 @@ The user supplied a distinct block after Lessons 1–3, on 2026-11-03 at approxi
 3. Anna and Mikhail — linked to ST-03 / Lesson 2.
 4. Elena and Pavel — linked to ST-04 / Lesson 3.
 
-These are explicitly reconstructed teaching simulations based on case conditions, not recordings or verbatim real-client transcripts. The original block includes dialogue turns and teaching analysis. Its full body has not yet been exported into a standalone GitHub file.
+These are explicitly reconstructed teaching simulations based on case conditions, not recordings or verbatim real-client transcripts. The full block is now archived at [Practice 1 — Four reconstructed dialogues](../psychology/dialogues/SITUATIONAL-THINKING-PRACTICE-01-FOUR-RECONSTRUCTED-DIALOGUES.md). The archive preserves its reconstructed-simulation status and separate case mapping.
 
 ## Existing archive facts
 
@@ -44,8 +44,8 @@ Do not:
 - generate a substitute lesson or dialogue from the Casebook summary;
 - label a reconstruction as an original;
 - combine the four practice simulations with the numbered lesson sequence;
-- mark Lessons 1–5 or the practice block as archived until their complete source text has been exported and checked.
+- mark Lesson 3 or Lesson 5 as archived until their complete source text has been exported and checked.
 
 When full source message bodies become accessible, export them without paraphrase, compare each file against the original, verify every dialogue turn and order, then update the Casebook, Learning Log, and this inventory. Keep PR #7 open and unmerged until the user approves the final merge.
 
-**Current state:** Source locations confirmed; full-text export for Lessons 1–5 and the four-dialogue practice block still pending. Lessons 6–7 archived and verified.
+**Current state (2026-11-04):** Full originals for Lessons 1, 2 and 4 and the separate four-dialogue practice block are exported. Lesson 3's standalone full lesson and Lesson 5 remain pending export. Lessons 6–7 are archived and verified. Do not confuse the ST-04 dialogue with the full Lesson 3 lesson.
