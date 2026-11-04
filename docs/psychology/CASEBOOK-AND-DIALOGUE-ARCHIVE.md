@@ -222,10 +222,6 @@ The following are reconstructed fictional teaching records based on the correspo
 
 Сергей, head of an investment direction, publicly endorses autonomy and psychological safety but may steer employees toward a predetermined answer through reflective questions and interpretations of their motives. The case examines pseudo-autonomy, hidden career consequences, motive attribution, and the difference between testing an argument and explaining it away psychologically. It preserves uncertainty about intent and employee impact, and calls for appropriately confidential independent feedback. User evaluation: **10/10** (qualitative feedback only).
 
-### MI-26 — Family succession, loyalty, and professional boundaries
-
-Павел, a 51-year-old professional manager of a family investment office, has served the founder for 14 years. The founder's 38-year-old daughter formally assumes leadership, but the founder continues issuing informal instructions. Павел becomes an intermediary between conflicting authority channels and fears losing his professional role and personal bond with the founder. The reconstructed dialogue explores loyalty, professional identity, ambiguity of mandate, family ownership versus operational governance, and Павел's own caregiving responsibilities. The case concludes with a proposed joint governance discussion, written decision-rights matrix, and a boundary against contradictory informal instructions. The self-review identifies unresolved legal, governance, competence, family-dynamic, and financial-dependence questions. User evaluation: **10/10** (qualitative feedback, not independent supervision or competency assessment). This is a reconstructed fictional teaching simulation, not a verbatim transcript or real-client record.
-
 ## Recent Module III cases: MI-23–MI-26
 
 The following are reconstructed fictional case summaries based on the corresponding Dasha learning sessions. They are not verbatim transcript exports or real-client records.
