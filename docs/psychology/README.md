@@ -39,3 +39,10 @@ The source text of Lesson 2 contains embedded image/search-result captions and s
 - [Lesson 7 — Conflict of interest and rationalization](lessons/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md) — full user-supplied original lesson and embedded fictional consultation simulation; case ST-08 (Andrey, Mark, Irina, and Viktor).
 
 **Archive limitation:** Lessons 1–5 are not yet archived as verified full originals in this repository. Their case summaries do not establish that the full lesson texts and dialogue turns are present. The four reconstructed dialogue simulations following Lessons 1–3 are a distinct practice block and still require their complete supplied text to be archived.
+
+## Situational thinking — separate applied track
+
+- [Lesson 6 — Hidden interest: what a person is pursuing without saying it directly](lessons/SITUATIONAL-THINKING-LESSON-06-HIDDEN-INTEREST.md) — full user-supplied original lesson and embedded fictional consultation simulation; case ST-07 (Alexey, Viktor, and Irina).
+- [Lesson 7 — Conflict of interest and rationalization](lessons/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md) — full user-supplied original lesson and embedded fictional consultation simulation; case ST-08 (Andrey, Mark, Irina, and Viktor).
+
+**Archive limitation:** Lessons 1–5 are not yet archived as verified full originals in this repository. Their case summaries do not establish that the full lesson texts and dialogue turns are present. The four reconstructed dialogue simulations following Lessons 1–3 are a distinct practice block and still require their complete supplied text to be archived.
