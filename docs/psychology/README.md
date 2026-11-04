@@ -1,5 +1,7 @@
 # Psychology Knowledge Base
 
+- [Canonical Dasha charter](../dasha-personality-development-and-competencies.md) — single source for identity, professional principles, and durable operating rules.
+
 - [Professional model](PROFESSIONAL-MODEL.md) — identity, scope, methodology, ethics, and consultation workflow.
 - [Casebook and dialogue archive](CASEBOOK-AND-DIALOGUE-ARCHIVE.md) — structured case index, dialogue provenance rules, and recovery work.
 - [Learning log](../learning/LEARNING-LOG.md) — chronological learning evidence.
