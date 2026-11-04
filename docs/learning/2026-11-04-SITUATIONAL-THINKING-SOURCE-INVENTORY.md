@@ -44,8 +44,9 @@ Do not:
 - generate a substitute lesson or dialogue from the Casebook summary;
 - label a reconstruction as an original;
 - combine the four practice simulations with the numbered lesson sequence;
-- mark Lesson 3 or Lesson 5 as archived until their complete source text has been exported and checked.
+- mark Lesson 3 as archived until its complete source text has been exported and checked.
 
 When full source message bodies become accessible, export them without paraphrase, compare each file against the original, verify every dialogue turn and order, then update the Casebook, Learning Log, and this inventory. Keep PR #7 open and unmerged until the user approves the final merge.
 
-**Current state (2026-11-04):** Full originals for Lessons 1, 2 and 4 and the separate four-dialogue practice block are exported. Lesson 3's standalone full lesson and Lesson 5 remain pending export. Lessons 6–7 are archived and verified. Do not confuse the ST-04 dialogue with the full Lesson 3 lesson.
+**Current state (2026-11-04):** Full originals for Lessons 1, 2, 4 and 5 and the separate four-dialogue practice block are exported. Lesson 3's standalone full lesson remains pending export; Lesson 5 was exported on 2026-11-04. Lessons 6–7 are archived and verified. Do not confuse the ST-04 dialogue with the full Lesson 3 lesson.
+\n\n## Follow-up export — Lesson 5 (2026-11-04)\n\nThe user supplied the complete original text of **Situational Thinking · Lesson 5 — “Когда поступки противоречат словам — но человек может быть совершенно рационален”**. It has been exported as [`SITUATIONAL-THINKING-LESSON-05-WORDS-AND-ACTIONS.md`](../psychology/lessons/SITUATIONAL-THINKING-LESSON-05-WORDS-AND-ACTIONS.md). The full Marina consultation dialogue, analytical table, five competing hypotheses, recommendations and closing learning points are retained. This is a user-supplied teaching lesson with a fictional consultation simulation, not a real-client record. ST-06 mapping is retained. Lesson 3 remains the only outstanding standalone original in this situational-thinking sequence among the materials currently tracked here.\n
