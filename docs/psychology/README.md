@@ -17,3 +17,17 @@ The casebook currently contains structured case summaries, not a complete verbat
 ## Integration practices
 
 - [Integration Practice 1 — The Price of Silence](lessons/INTEGRATION-PRACTICE-01-PRICE-OF-SILENCE.md) — integrated simulated advisory case combining interviewing, authority and status analysis, sustained stress, competing hypotheses, organizational context, and professional boundaries; user rating 10/10.
+
+## Module II — Psychodynamics of Personality
+
+**Archive status: complete for all six supplied lesson originals.** Lessons 1–6 are archived in the intended sequence. The files preserve the complete source texts supplied by the user; Lesson 6 was supplied twice with identical content and is stored once.
+
+- [Lesson 1 — Internal conflict: when a person wants and fears at the same time](lessons/MODULE-II-LESSON-01-INTERNAL-CONFLICT.md) — identifying competing needs, possible threats, protective responses, and alternative explanations.
+- [Lesson 2 — Defense mechanisms](lessons/MODULE-II-LESSON-02-DEFENSE-MECHANISMS.md) — eight defenses, maturity groupings, a leadership simulation, and safeguards against premature interpretation.
+- [Lesson 3 — Repeating behavior scenarios](lessons/MODULE-II-LESSON-03-REPEATING-SCENARIOS.md) — recurring interpersonal patterns, reinforcement, competing hypotheses, and a leadership case.
+- [Lesson 4 — Transference and countertransference](lessons/MODULE-II-LESSON-04-TRANSFERENCE-COUNTERTRANSFERENCE.md) — relational expectations, specialist reactions, and professional self-monitoring.
+- [Lesson 5 — Mature and less mature defenses](lessons/MODULE-II-LESSON-05-MATURE-DEFENSES.md) — defensive maturity, context, adaptability, and a leadership case.
+- [Lesson 6 — Integrated case: the leader under pressure](lessons/MODULE-II-LESSON-06-INTEGRATION-CASE.md) — integrated psychodynamic formulation with organizational alternatives and explicit limits.
+
+
+The source text of Lesson 2 contains embedded image/search-result captions and source labels. They are retained as supplied for provenance; they have not been independently verified as scholarly references.
