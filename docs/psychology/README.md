@@ -7,7 +7,7 @@
 - [Learning log](../learning/LEARNING-LOG.md) — chronological learning evidence.
 - [Psychology standards and corrections](../continuity/CORRECTIONS-AND-STANDARDS.md) — mandatory user-reviewed corrections.
 
-The casebook currently contains structured case summaries, not a complete verbatim export of all dialogues. See its provenance note before treating any material as a transcript.
+The casebook contains structured case summaries, not a complete export of every historical dialogue. The situational-thinking originals for Lessons 6–7 are now separately archived with embedded fictional consultation simulations. Full originals for Lessons 1–5 and the four-dialogue practice block remain to be recovered and checked; summaries are not substitutes.
 - [Lesson 8 — Shame, guilt, and fear of status loss](lessons/LESSON-08-SHAME-GUILT-STATUS-LOSS.md) — investment-environment psychology, Streams A and B.
 - [Lesson 9 — Envy, rivalry, and competition between leaders](lessons/LESSON-09-ENVY-RIVALRY-LEADERSHIP-COMPETITION.md) — investment psychology, power dynamics, and professional relationships.
 - [Lesson 10 — Manipulation and hidden struggles for influence](lessons/LESSON-10-MANIPULATION-HIDDEN-POWER-STRUGGLES.md) — investment psychology, power, communication, and organizational behavior.
@@ -31,3 +31,11 @@ The casebook currently contains structured case summaries, not a complete verbat
 
 
 The source text of Lesson 2 contains embedded image/search-result captions and source labels. They are retained as supplied for provenance; they have not been independently verified as scholarly references.
+
+
+## Situational thinking — separate applied track
+
+- [Lesson 6 — Hidden interest: what a person is pursuing without saying it directly](lessons/SITUATIONAL-THINKING-LESSON-06-HIDDEN-INTEREST.md) — full user-supplied original lesson and embedded fictional consultation simulation; case ST-07 (Alexey, Viktor, and Irina).
+- [Lesson 7 — Conflict of interest and rationalization](lessons/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md) — full user-supplied original lesson and embedded fictional consultation simulation; case ST-08 (Andrey, Mark, Irina, and Viktor).
+
+**Archive limitation:** Lessons 1–5 are not yet archived as verified full originals in this repository. Their case summaries do not establish that the full lesson texts and dialogue turns are present. The four reconstructed dialogue simulations following Lessons 1–3 are a distinct practice block and still require their complete supplied text to be archived.
