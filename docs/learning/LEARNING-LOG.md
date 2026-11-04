@@ -506,3 +506,16 @@
 - **Limitations:** Fictional simulation only; legal authority, compensation, personal incentives, investment merits, family dependencies, and clinical factors remain unverified. No independent supervision, real-client outcome, standardized MI fidelity assessment, or competency promotion is claimed.
 - **Evidence level:** No level change. **Register updated:** No.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-31.
+
+
+### 2026-11-04 — MI-32: professional independence under family and investment-board pressure
+
+- **Case:** Михаил, 49, family investment-office executive facing pressure to support a related-party investment promoted by the family matriarch.
+- **Competency focus:** Motivational interviewing under competing loyalties; professional identity, role mandate, self-protection, governance, conflicts of interest, and personal strain.
+- **Work completed:** Full simulated consultation. Explored the distinction between recommending, approving, and executing investments; examined whether the client's caution could partly serve self-protection; identified concrete evidence of reduced access to meetings without treating motive as proven; developed an independent review and mandate-clarification approach.
+- **Client-chosen actions:** Prepare an evidence-based investment memo; seek an independent reviewer free of relevant ties and transaction-contingent compensation; clarify the executive's mandate and decision rights; discuss concerns with the family matriarch without framing the issue as a loyalty test; document professional dissent where appropriate; seek medical assessment for four months of sleep and concentration problems.
+- **User evaluation:** Maximum rating / 10/10. Qualitative feedback, not independent supervision or validated competency assessment.
+- **Self-review gaps:** Financial dependence and bonus structure; identities and authority behind exclusion from meetings; formal related-party and recusal rules; effects on employees and other beneficiaries; severity and broader context of sleep disturbance.
+- **Learning:** A professional adviser should not confuse loyalty with agreement, nor caution with objectivity. Independent review must be capable of disproving the client's view. Distinguish the client's psychological experience from verifiable governance and process facts.
+- **Limitations:** Fictional teaching simulation; investment merits, legal duties, actual family motives, and clinical status are unverified. No competency promotion.
+- **Evidence level:** No level change. **Register updated:** No.
