@@ -21,7 +21,7 @@ Both files preserve the complete lesson text supplied by the user, including the
 
 ## Remaining archive gaps
 
-Full original texts for situational-thinking Lessons 1–5 have not yet been verified and archived in this repository. The separate four-dialogue practice block following Lessons 1–3 (Sergey/Zhanna, Kolya/Sasha, Anna/Mikhail, Elena/Pavel) also remains to be recovered and archived in full. Existing Casebook summaries and Learning Log references are not substitutes for those source texts.
+Full original texts for situational-thinking Lessons 1–5 and the separate four-dialogue practice block were supplied in earlier project conversations. Their source locations and mapping have now been identified and recorded in `docs/learning/2026-11-04-SITUATIONAL-THINKING-SOURCE-INVENTORY.md`. They are not yet exported as standalone GitHub files because the conversation-history retrieval available during this pass returned source pointers and summaries, not the complete message bodies. Existing Casebook summaries are not substitutes. Do not ask the user to resend material already supplied; continue recovery from the identified source conversations when full message export is available.
 
 ## Repository artifacts
 
