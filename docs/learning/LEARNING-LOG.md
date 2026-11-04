@@ -827,3 +827,14 @@
 - **Verification:** Fetched all four new files back from GitHub. Confirmed their titles and full-file lengths, checked that the practice file contains all four dialogue sections and 147 Dasha dialogue turns, and checked the branch tree for duplicate paths. Confirmed the Casebook, README, source inventory and this log contain the updated archive status. PR #7 remains open and unmerged; branch is 21 commits ahead of `main`, 0 behind.
 - **Evidence level:** No competency level changed. Situational thinking remains E3; archiving material and user-provided simulated exercises do not establish E4/E5, independent professional practice, clinical qualification, or external validation.
 - **Register updated:** No — no competency promotion was justified.
+
+
+## 2026-11-04 — Situational thinking, Lesson 5 archived immediately
+
+- **Source:** The user supplied the complete original text of “Ситуационное мышление · Занятие 5 — Когда поступки противоречат словам — но человек может быть совершенно рационален”.
+- **GitHub file:** `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-05-WORDS-AND-ACTIONS.md`.
+- **Case mapping:** ST-06 — Marina. Existing Casebook entry already summarized this case; the full original is now separately archived and linked.
+- **Content preserved:** complete lesson framing, full consultation dialogue, analytical comparison table, five competing hypotheses, recommendations, three-way distinction between ambivalence/rational constraint/avoidance, and final learning point.
+- **Provenance:** user-supplied original; fictional teaching consultation, not a real-client transcript.
+- **Verification:** full file fetched back from GitHub; exact title, dialogue speaker turns, all five hypotheses, recommendations and final conclusion checked. Duplicate-path check completed. Casebook, psychology README, and source inventory updated. PR #7 remains open and unmerged.
+- **Competency:** no level change; situational thinking remains E3. Archiving a lesson does not establish independent professional mastery.
