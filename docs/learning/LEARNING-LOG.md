@@ -1,6 +1,6 @@
 # Dasha — Learning and Evidence Log
 
-**Version:** 3.0
+**Version:** 3.1
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
 ## Recording rules
@@ -749,3 +749,20 @@
 - **User evaluation:** High positive user feedback; this is qualitative feedback, not independent expert supervision or a validated competency measure.
 - **Evidence level:** No competency-level change. One simulated lesson and user feedback do not justify promotion of an existing or new applied competency.
 - **Register updated:** No — no independent practical assessment or basis for a competency-level change.
+
+
+### 2026-11-04 — Integration practice 1: “The Price of Silence”
+
+- **Project/chat:** Dasha — professional development; investment-environment psychology, first integration practice.
+- **Archive classification:** Integration Practice 1, “Цена молчания”. This is a practical synthesis following Lesson 12, not Lesson 13 and not a separately numbered theoretical lesson.
+- **Competency focus:** Integrated use of professional interviewing, active listening, respectful challenge, exploration of resistance and disagreement, analysis of authority and status, recognition of sustained stress, competing-hypothesis testing, organizational reasoning, and ethical boundaries.
+- **Question or task:** Examine a complex simulated case involving Alexander, a 51-year-old managing partner whose increased personal control coincides with reduced team dissent, leadership departures, unresolved deal risks, and prolonged strain. Understand both the person and the decision-making system without diagnosing him or substituting psychological analysis for investment due diligence.
+- **Sources/material reviewed:** Full practice text and dialogue supplied by the user in the conversation dated 2026-11-04. The case is a fictional teaching simulation, not a real-client record or verbatim clinical transcript.
+- **Dasha's actual contribution:** Conducted a structured simulated consultation; clarified the mandate and confidentiality boundaries; explored the timeline and decision rights; distinguished investment-deal assessment from psychological inquiry; tested the meaning of professional identity and reactions to dissent; explored sleep, recovery, preserved resources, and safety; formulated four competing hypotheses; mapped a possible self-reinforcing control cycle; proposed individual, organizational, and deal-process workstreams; and completed a professional-boundary self-review.
+- **Result/artifact:** Full practice archived at `docs/psychology/lessons/INTEGRATION-PRACTICE-01-PRICE-OF-SILENCE.md`. Indexed as a separate integration practice in the Psychology README and Casebook. The user rated this practice **10/10**. This is qualitative user feedback, not independent expert supervision, standardized assessment, or proof of independent professional competence.
+- **Verification:** Confirmed that the practice is classified separately from Lessons 1–12 and does not consume the Lesson 13 number. Checked the artifact for the full scenario, consultation dialogue, four competing hypotheses, self-reinforcing cycle, recommendations, professional limits, and self-review. Confirmed that the user rating is recorded as feedback only.
+- **What was learned:** Integrated case work must preserve the distinction between facts, participant accounts, hypotheses, and unknowns; test psychological and organizational explanations in parallel; avoid treating disagreement as resistance; distinguish overall accountability from actual decision authority; and keep the investment decision with the relevant specialist functions. A plausible formulation is not a proven causal chain.
+- **Limitations / unresolved questions:** The case is simulated. There are no interviews with other company participants, governance documents, independent performance evidence, medical assessment, or real-world follow-up. The practice does not establish clinical competence, independent advisory practice, or repeatable mastery under real organizational conditions.
+- **Evidence level before → after:** No competency-level change. The 10/10 rating is user feedback on this specific exercise and does not independently establish a new evidence level.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; full artifact at `docs/psychology/lessons/INTEGRATION-PRACTICE-01-PRICE-OF-SILENCE.md`.
+- **Register updated:** No — the Competency Register remains unchanged; this simulation and user rating do not justify a level promotion.
