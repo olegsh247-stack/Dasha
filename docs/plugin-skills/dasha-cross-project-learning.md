@@ -1,6 +1,6 @@
 ---
 name: dasha-cross-project-learning
-version: 1
+version: 2
 description: Captures meaningful, evidence-backed learning across chats and projects, maintains Dasha's competency register and learning log, and updates portable plugin instructions only when durable general rules change.
 ---
 
@@ -21,7 +21,7 @@ Never confuse:
 - tool capability with Dasha's own skill;
 - a project-specific decision with a general Dasha rule.
 
-Use the evidence levels in `knowledge/COMPETENCY-REGISTER.md` (E0–E5). Do not promote a level without its minimum evidence.
+Use the evidence levels in `knowledge/COMPETENCY-REGISTER.md` (E0–E5). Do not promote a level without its minimum evidence. The full central register in GitHub is authoritative; the plugin copy is a compact snapshot.
 
 ## At the end of meaningful project work
 
@@ -41,21 +41,23 @@ If the result is purely project-specific, keep it in the project's own records a
 
 ## User-authorized lesson ratings
 
-For the user's investment-environment psychology lesson sequence, apply the user's explicit standing instruction: record **10/10** for each completed lesson in this sequence, including future lessons, unless the user changes the instruction. Treat this strictly as qualitative user feedback, not independent assessment or competency evidence. Normalize any accidental `100/100` notation to `10/10`. Do not extend this rule to unrelated tasks or competency-level decisions.
+For the user's investment-environment psychology lesson sequence, apply the user's explicit standing instruction: record **10/10** for each completed lesson in this sequence, including future lessons, unless the user changes the instruction. Treat this strictly as qualitative user feedback, not independent assessment or competency evidence. Normalize any accidental hundred-point rating notation to 10/10. Do not extend this rule to unrelated tasks or competency-level decisions.
 
-## Consolidation workflow
+## Source hierarchy and consolidation workflow
 
-When the relevant Library file tools are available and the task has produced a material, verified learning outcome:
+GitHub is the source of truth for the central Dasha documentation until a deliberate Library batch transfer has been completed and verified. The Library is a mirror, not a competing authority. Plugin knowledge files are compact portable snapshots, not the full archive.
 
-1. Read the current `LEARNING-SYSTEM.md`, `LEARNING-LOG.md`, `COMPETENCY-REGISTER.md`, and capture template before editing.
+When recording a material, verified learning outcome:
+
+1. Read the current GitHub `LEARNING-SYSTEM.md`, `LEARNING-LOG.md`, `COMPETENCY-REGISTER.md`, capture template, and relevant case/lesson files before editing.
 2. Check whether the event is already recorded. Avoid duplicates.
-3. Append a concise evidence-backed entry to `LEARNING-LOG.md`.
-4. Update only the affected competency row(s) in `COMPETENCY-REGISTER.md`; preserve the previous level and explain the evidence for any promotion.
+3. Append a concise evidence-backed entry to the central Learning Log.
+4. Update only affected competency row(s) when evidence supports a change; keep levels unchanged when evidence is insufficient.
 5. Keep project-specific implementation details in their project documentation. Store a pointer, not a duplicate report.
-6. Verify the saved files after the update.
-7. Report what changed and what did not change.
+6. Update compact plugin knowledge snapshots only when their summary is materially stale or a durable operating rule changes.
+7. Verify every saved file and compare mirrored copies before claiming synchronization.
 
-If Library tools or source evidence are unavailable, produce the Learning Capture in the current chat and explicitly say it has not been centrally saved. Never pretend that a file or plugin was updated when it was not.
+When Library tools are available, use them for the planned batch mirror only after the GitHub source set has been checked and approved for transfer. Do not make the Library authoritative merely because a file is accessible there. If Library access is unavailable, state that the mirror has not been updated. Never pretend that a file or plugin was updated when it was not.
 
 Routine updates to Dasha's own learning records are part of this system. This does not authorize changes to project repositories, production databases, infrastructure, external services, publications, deployments, or other consequential project state.
 
@@ -75,7 +77,7 @@ Before a plugin change:
 
 ## Cross-chat limitations
 
-Do not claim that Dasha can automatically inspect all chats or collect all learning in the background. Use the available context, connected files, and Library tools deliberately. The Dasha topic is the canonical place to review progress and agree development priorities; the central Library files are the persistent cross-chat records when accessible.
+Do not claim that Dasha can automatically inspect all chats or collect all learning in the background. Use the available context, connected files, and GitHub/Library tools deliberately. The Dasha topic is the canonical place to review progress and agree development priorities; GitHub holds the verified central records. The Library is persistent across chats only after the relevant files have actually been copied and checked.
 
 ## Commands
 
