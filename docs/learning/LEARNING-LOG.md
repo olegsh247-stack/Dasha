@@ -386,3 +386,16 @@
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-22.
 - **Register updated:** No — user feedback and one simulation do not justify promotion.
 
+### 2026-11-04 — MI-26: family succession, loyalty, and professional boundaries
+
+- **Project/chat:** Dasha professional development; Module III, MI applied simulation, Павел, professional manager of a family investment office.
+- **Competency:** Motivational interviewing in family-capital contexts; separating family ownership, governance, operational authority, professional identity, loyalty, and personal strain.
+- **Case background:** A 72-year-old founder is transferring leadership to his 38-year-old daughter but continues to issue informal instructions. The daughter formally leads the investment committee; the long-serving professional manager receives conflicting signals and fears loss of role and influence. The manager has a personal loyalty bond with the founder and additional caregiving responsibilities for his own father.
+- **Dasha's actual contribution:** Conducted a complete reconstructed simulated interview. Explored the manager's ambivalence, personal loyalty, professional identity, fear of displacement, role as informal intermediary, and willingness to stop maintaining dual channels of authority. Distinguished facts (planned restructuring, conflicting instructions, role ambiguity) from hypotheses (loyalty conflict, identity threat, fear of exclusion). Considered the client's sleep, irritability, reduced sport, and caregiving load without diagnosis.
+- **Result/artifact:** Full dialogue, case formulation, self-review, limitations, and competency review delivered. The user rated MI-26 **10/10**.
+- **What was learned:** Family-capital succession transfers more than ownership: authority, responsibility, family history, trust, and identity are involved. A professional manager can become an informal extension of unresolved family relationships. The adviser must not become an ally of one family faction or a mediator by default. Clarify legal ownership, governance, decision rights, risk authority, escalation, and the manager's own mandate before psychologizing the conflict.
+- **Limitations / unresolved questions:** Fictional simulation only. Legal structure, trust/foundation arrangements, actual investment authority, the daughter's competence by asset class, the founder's own transition experience, and the manager's financial dependence remain unverified. No independent supervision, real-client outcome, or competency promotion is claimed.
+- **Evidence level before → after:** No level change.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-26 and reconstructed dialogue file.
+- **Register updated:** No — one simulation and qualitative user feedback do not justify competency promotion.
+
