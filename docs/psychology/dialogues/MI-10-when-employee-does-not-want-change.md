@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-03  
 **Provenance:** Reconstructed teaching case and dialogue authored in the current chat. It is an exact archive of the lesson as presented here, not a verbatim record of a real consultation.  
-**Status:** Completed lesson; no numeric user rating recorded in this chat.
+**Status:** Completed lesson; user rating recorded as 10/10.
 
 ## Learning objective
 
@@ -213,4 +213,4 @@ The adviser is not a change agent for management. The adviser's task is to under
 
 Sometimes the useful outcome is increased willingness to change. Sometimes it is a clearer, better-supported refusal. The quality of the work is not measured by whether the client adopts the organization's preferred position.
 
-**User evaluation:** 100/100 (2026-11-03). This is qualitative user feedback, not independent clinical supervision or a standalone competency assessment.
+**User evaluation:** 10/10 (2026-11-03). This is qualitative user feedback, not independent clinical supervision or a standalone competency assessment.
