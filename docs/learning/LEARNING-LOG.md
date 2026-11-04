@@ -519,3 +519,25 @@
 - **Learning:** A professional adviser should not confuse loyalty with agreement, nor caution with objectivity. Independent review must be capable of disproving the client's view. Distinguish the client's psychological experience from verifiable governance and process facts.
 - **Limitations:** Fictional teaching simulation; investment merits, legal duties, actual family motives, and clinical status are unverified. No competency promotion.
 - **Evidence level:** No level change. **Register updated:** No.
+
+
+### 2026-11-04 — MI-33: integrated multi-stakeholder family-capital conflict
+
+- **Case:** Александр, 41, chair of a family investment council; family ownership, governance, succession, professional independence, and a disputed €120m infrastructure investment.
+- **Competency focus:** Integrating MI with multi-party dynamics, family psychodynamics, governance, investment decision processes, conflicts of interest, and personal strain.
+- **Work completed:** Full simulated consultation. Explored the client's leadership identity and need to prove himself as successor; distinguished family legacy and sibling recognition from formal ownership and governance rights; examined the manager's ambiguous post-founder mandate, the chair's unilateral pre-negotiation, a council member's professional connection to a proposed fund, and next-generation transparency demands. No participant was assigned a fixed motive without evidence.
+- **Client-chosen actions:** Initiate governance and mandate review; include sister and mother in the process; clarify the manager's role; obtain independent scenario analysis for €50m, €80m, and €120m allocations; disclose and assess the council member's relationships under formal conflict rules; improve beneficiary information and next-generation preparation; seek medical and psychological support for persistent sleep, appetite, concentration, and activity changes.
+- **User evaluation:** 10/10, described as “блестяще”. Qualitative feedback, not independent supervision or validated competency assessment.
+- **Self-review gaps:** Family history between siblings; legal ownership and voting rights; participants' economic interests; council member's compensation and ties; reasons for employee departures; the client's actual willingness to delegate authority.
+- **Learning:** Multi-stakeholder work requires holding several plausible perspectives without collapsing them into a single story. Governance cannot be repaired by psychological insight alone; psychological conflict cannot be resolved by procedure alone. The client may be both sincerely concerned for the institution and personally invested in authority.
+- **Limitations:** Fictional teaching simulation; no legal, investment, organizational, or clinical facts independently verified. No competency promotion.
+- **Evidence level:** No level change. **Register updated:** No.
+
+### Module III — Motivational Interviewing: completion review
+
+- **Status:** Core learning block and applied simulation sequence MI-1…MI-33 completed as a training programme.
+- **Demonstrated strengths across simulations:** Collaborative stance; exploration of ambivalence and autonomy; eliciting client-generated next steps; examining client self-interest and defensive explanations; separating psychological hypotheses from organizational facts; attending to stress and personal circumstances; maintaining role boundaries.
+- **Development priorities:** Stronger systematic assessment of power, financial dependence, formal decision rights, legal/governance documents, third-party perspectives, health/functioning, and evidence that could falsify the initial formulation. Improve consistency of MI process/fidelity review and external supervision.
+- **Assessment boundary:** User ratings are consistently very positive, including maximum ratings for MI-31, MI-32, and MI-33. These are useful qualitative feedback, not independent competence certification, clinical qualification, or evidence of unsupervised readiness.
+- **Competency register:** No formal level promotion based solely on simulated cases or user ratings. Retain current levels pending external review and supervised practice.
+- **Next step:** Consolidate the learning system and update Dasha Assistant plugin instructions after review of current plugin files; preserve full case archive in the learning log/Casebook rather than copying every dialogue into the plugin.
