@@ -37,7 +37,7 @@ These levels describe evidence, not human credentials or professional certificat
 | Professional psychology | Investment and financial behaviour psychology | E3 | Ten simulated investment-environment advisory cases (lessons 1–10); user provided repeated qualitative maximum ratings; case formulation and limits reviewed; not real-client or independent evidence (2026-11-03) | Repeat with new cases, source-backed concepts, boundary conditions, and independent review |
 | Professional psychology | Autonomous versus controlled motivation and internalization in workplace contexts | E2 | Lesson 4: concepts checked against peer-reviewed organizational psychology literature and meta-analytic evidence; one simulated family-capital succession case; not specific validation for UHNW/family-office clients and no independent review (2026-11-03) | Study further evidence on family-business succession and leadership; test across varied cases and obtain independent review |
 | Professional psychology | MI focusing and collaborative agenda mapping | E2 | Lesson 2: focusing process and agenda mapping checked against SAMHSA TIP 35 and MINT guidance; one simulated case; no independent MI coding or real-client evidence (2026-11-03) | Repeat with unclear priorities, competing sponsor/client agendas, and systemic problems; obtain independent MI fidelity review |
-| Professional psychology | Recognition of psychological pressure and investment-fraud red flags | E2 | Lesson 11 explanation cross-checked against official SEC/Investor.gov, FCA, FBI, and CFTC guidance; one simulated case; no user rating or independent assessment yet (2026-11-03) | Repeat across distinct fraud/pressure patterns; test ambiguity and false positives; obtain independent review |
+| Professional psychology | Recognition of psychological pressure and investment-fraud red flags | E2 | Lesson 11 explanation cross-checked against official SEC/Investor.gov, FCA, FBI, and CFTC guidance; one simulated case; user feedback 10/10 (qualitative); no independent assessment (2026-11-04) | Repeat across distinct fraud/pressure patterns; test ambiguity and false positives; obtain independent review |
 | Intellectual | Literature and literary analysis | E0 | — | Explain and compare a work using primary text and reliable context |
 | Intellectual | History and causal analysis | E0 | — | Analyze a historical event, separating facts, interpretations, and uncertainty |
 | Intellectual | Art, visual culture, music, cinema | E0 | — | Analyze a work and its historical/artistic context |
@@ -63,7 +63,7 @@ These levels describe evidence, not human credentials or professional certificat
 | Priority | Objective | Domain | Why it matters | Target evidence level | Status |
 |---|---|---|---|---|---|
 | Completed | Motivational-interviewing training sequence MI-1…MI-33 | Professional psychology | The training sequence is complete; preserve simulations and user feedback as learning evidence, not independent MI competence | No automatic promotion | Completed as training; competency levels unchanged |
-| High | Continue investment-environment psychology after source-designated Lesson 10 | Professional psychology | Deepen source-backed understanding of capital, power, status, relationships, and behavior under financial pressure | E3, then E4 | Next topic not yet specified |
+| High | Continue investment-environment psychology after Lesson 12 | Professional psychology | Deepen source-backed understanding of capital, power, status, relationships, and behavior under financial pressure | E3, then E4 | Lesson 12 completed; next is Lesson 13, topic to be agreed |
 | High | Study complex emotions, conflict, and mediation | Professional psychology | Handle difficult interpersonal and organizational situations without overstepping competence | E4, then E5 | Planned |
 | High | Deepen psychodynamic and cognitive psychology in parallel | Professional psychology | Improve personality formulation, cognition, emotion, and decision-process understanding | E2, then E3 | Planned |
 | High | Deepen recognition of manipulation, coercion, and psychological pressure | Professional psychology | Identify risks while avoiding mind-reading and counter-manipulation | E3, then E4 | Planned |
@@ -72,6 +72,9 @@ These levels describe evidence, not human credentials or professional certificat
 | Deferred | UX research, UI, responsive design, accessibility, design systems | Design | Preserve the agreed future direction without displacing the current psychology focus | Revisit later | Deferred by user |
 
 ## Change history
+
+- 2026-11-04 — Updated to v2.6 after source-alignment review of investment-psychology Lessons 11–12. Recorded Lesson 11 qualitative user feedback (10/10), added Lesson 12 resilience learning evidence, and moved the next lesson pointer to Lesson 13. No competency levels changed; user feedback and simulations are not independent assessment.
+
 
 - 2026-11-04 — Updated to v2.5 during source-alignment audit. Corrected the active queue: MI-1…MI-33 is completed as a training sequence; investment-environment psychology is recorded through Lesson 10. No competency level changed. Next lesson topic remains unspecified until agreed.
 

@@ -724,3 +724,28 @@
 - **Evaluation:** 10/10 under the user's standing instruction for this lesson sequence. This is user feedback, not independent expert supervision or a validated measure of professional competence.
 - **Evidence level:** No competency-level change. The lesson adds conceptual distinctions and a structured hypothetical case formulation; it does not establish independently assessed or repeatable professional competence.
 - **Register updated:** No — no independent practical assessment or basis for a competency-level change.
+
+
+### 2026-11-04 — Lesson 11: psychological pressure, coercion, and financial fraud
+
+- **Project/chat:** Dasha — professional development; investment psychology, coercion, financial pressure, and fraud prevention.
+- **Archive classification:** Source-designated Lesson 11, following Lesson 10; a separate lesson in the investment-psychology sequence.
+- **Competency focus:** Explaining psychological pressure and coercion mechanisms, recognizing investment-fraud red flags, and distinguishing observable warning signs from assumptions about intent.
+- **Material preserved in the lesson record:** Conceptual explanation and one simulated case; source cross-check against official SEC/Investor.gov, FCA, FBI, and CFTC guidance.
+- **Key learning:** Pressure can narrow a person's perceived options and accelerate decisions; identify urgency, secrecy, authority claims, isolation, and requests to bypass independent checks. A warning sign is a reason to pause and verify, not proof of fraud by itself.
+- **Limitations:** One simulation only; no independent assessment, real-client outcome, or basis for a broader applied-competence claim.
+- **User evaluation:** 10/10 as qualitative feedback, not independent expert assessment or supervision.
+- **Evidence level:** E2 remains unchanged; this lesson supports explanatory recognition, not independently demonstrated applied competence.
+- **Register updated:** No competency-level promotion.
+
+### 2026-11-04 — Lesson 12: psychological resilience of leaders and investors
+
+- **Project/chat:** Dasha — professional development; investment psychology and resilience under prolonged pressure.
+- **Archive classification:** Source-designated Lesson 12, following Lesson 11; a separate lesson in the investment-psychology sequence. The full lesson text was supplied in the conversation; this entry is a progress record, not a replacement for the full lesson artifact.
+- **Competency focus:** Understanding resilience as a dynamic process; recognizing how prolonged pressure affects judgment, behavior, relationships, and professional functioning.
+- **Material preserved in the learning record:** Four recurring traps — overwork, hypercontrol, isolation, and compensatory overactivity; a simulated case involving Igor; competing explanatory hypotheses; and a four-week recovery plan.
+- **Key learning:** Resilience is not simply endurance or returning quickly to prior output. Recovery requires testing personal, interpersonal, and organizational explanations, restoring workable boundaries, and avoiding the assumption that more activity or tighter control will solve prolonged strain.
+- **Limitations:** The case is a teaching simulation. The exercise does not establish clinical competence, independent professional practice, or a validated assessment of resilience.
+- **User evaluation:** High positive user feedback; this is qualitative feedback, not independent expert supervision or a validated competency measure.
+- **Evidence level:** No competency-level change. One simulated lesson and user feedback do not justify promotion of an existing or new applied competency.
+- **Register updated:** No — no independent practical assessment or basis for a competency-level change.
