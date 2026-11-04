@@ -15,6 +15,8 @@ The following originals have been checked against the user-provided source text 
 | Lesson 3 — “Правда, искажённая память и намеренное умолчание” | User message, 2026-11-04 (full original supplied in this conversation) | ST-04 — Elena and Pavel | [Archived](../psychology/lessons/SITUATIONAL-THINKING-LESSON-03-DISTORTED-MEMORY-AND-OMISSION.md) |
 | Lesson 4 — “Человек, который сам не понимает, чего хочет” | User message, 2026-11-04 | ST-05 — Dmitry, 47 | [Archived](../psychology/lessons/SITUATIONAL-THINKING-LESSON-04-AMBIVALENCE-AND-ROLE-TRANSITION.md) |
 | Lesson 5 — “Когда поступки противоречат словам — но человек может быть совершенно рационален” | 2026-11-04 conversation; full lesson and consultation dialogue supplied | ST-06 — Marina, 45 | [Archived](../psychology/lessons/SITUATIONAL-THINKING-LESSON-05-WORDS-AND-ACTIONS.md) |
+| Lesson 6 — “Скрытый интерес: чего человек добивается, не говоря об этом прямо” | User-supplied original, 2026-11-04 | ST-07 — Alexey, Viktor and Irina | [Archived](../psychology/lessons/SITUATIONAL-THINKING-LESSON-06-HIDDEN-INTEREST.md) |
+| Lesson 7 — “Конфликт интересов и рационализация” | User-supplied original, 2026-11-04 | ST-08 — Andrey, Mark, Irina and Viktor | [Archived](../psychology/lessons/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md) |
 | Lesson 8 — “Несовместимые версии одного события” | User message, 2026-11-04 (full original supplied in this conversation) | ST-09 — Alexander, Marina and Denis | [Archived](../psychology/lessons/SITUATIONAL-THINKING-LESSON-08-INCOMPATIBLE-VERSIONS-OF-ONE-EVENT.md) |
 
 ## Separate practice block — four reconstructed dialogue simulations
@@ -30,7 +32,7 @@ These are explicitly reconstructed teaching simulations based on case conditions
 
 ## Existing archive facts
 
-- `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md` contains concise case summaries for ST-01 through ST-06, plus the user-reviewed ST-02 correction. Those entries do not constitute the full original lessons or four full simulations.
+- `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md` contains concise case summaries for ST-01 through ST-14, plus the user-reviewed ST-02 correction. Those entries do not constitute the full original lessons or four full simulations.
 - Situational-thinking Lessons 6 and 7 are fully archived separately:
   - `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-06-HIDDEN-INTEREST.md` — ST-07.
   - `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md` — ST-08.
@@ -50,4 +52,3 @@ Do not:
 When additional full source message bodies become accessible, export them without paraphrase, compare each file against the original, verify every dialogue turn and order, then update the Casebook, Learning Log, and this inventory. Keep PR #7 open and unmerged until the user approves the final merge.
 
 **Current state (2026-11-04):** Full originals for situational-thinking Lessons 1–8 and the separate four-dialogue practice block are exported. Lesson 8 / ST-09 was supplied in full and archived on 2026-11-04. Lesson 3 was supplied in full and archived on 2026-11-04. Lesson 5 was exported and verified earlier on 2026-11-04. Lessons 6–7 are archived and verified. The ST-04 practice dialogue remains a reconstructed simulation, separate from the full Lesson 3 original.
-\n\n## Follow-up export — Lesson 5 (2026-11-04)\n\nThe user supplied the complete original text of **Situational Thinking · Lesson 5 — “Когда поступки противоречат словам — но человек может быть совершенно рационален”**. It has been exported as [`SITUATIONAL-THINKING-LESSON-05-WORDS-AND-ACTIONS.md`](../psychology/lessons/SITUATIONAL-THINKING-LESSON-05-WORDS-AND-ACTIONS.md). The full Marina consultation dialogue, analytical table, five competing hypotheses, recommendations and closing learning points are retained. This is a user-supplied teaching lesson with a fictional consultation simulation, not a real-client record. ST-06 mapping is retained. Lesson 3 has since been exported as a full original; see the confirmed source table above.\n
