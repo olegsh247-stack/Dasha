@@ -34,8 +34,12 @@ The source text of Lesson 2 contains embedded image/search-result captions and s
 
 ## Situational thinking — separate applied track
 
-- [Lesson 6 — Hidden interest](lessons/SITUATIONAL-THINKING-LESSON-06-HIDDEN-INTEREST.md) — full user-supplied original and fictional consultation simulation; case ST-07.
-- [Lesson 7 — Conflict of interest and rationalization](lessons/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md) — full user-supplied original and fictional consultation simulation; case ST-08.
-- [Source inventory for Lessons 1–5 and the four-dialogue practice block](../learning/2026-11-04-SITUATIONAL-THINKING-SOURCE-INVENTORY.md) — exact prior-conversation locations, case mapping, and archive status.
+**Full originals archived immediately as received:**
+- [Lesson 1 — First assessment](lessons/SITUATIONAL-THINKING-LESSON-01-FIRST-ASSESSMENT.md) — ST-01, Sergey and Zhanna.
+- [Lesson 2 — Conflicting accounts](lessons/SITUATIONAL-THINKING-LESSON-02-CONFLICTING-ACCOUNTS.md) — ST-03, Anna and Mikhail.
+- [Lesson 4 — Ambivalence and role transition](lessons/SITUATIONAL-THINKING-LESSON-04-AMBIVALENCE-AND-ROLE-TRANSITION.md) — ST-05, Dmitry.
+- [Practice 1 — Four reconstructed dialogues](dialogues/SITUATIONAL-THINKING-PRACTICE-01-FOUR-RECONSTRUCTED-DIALOGUES.md) — separate practice block: Sergey/Zhanna, Kolya/Sasha, Anna/Mikhail, Elena/Pavel. Not four additional lessons.
+- [Lesson 6 — Hidden interest](lessons/SITUATIONAL-THINKING-LESSON-06-HIDDEN-INTEREST.md) — ST-07.
+- [Lesson 7 — Conflict of interest and rationalization](lessons/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md) — ST-08.
 
-**Archive status:** Lessons 1–5 and the four-dialogue practice block were supplied in earlier project conversations and are mapped in the inventory, but their full message bodies have not yet been exported into GitHub files. Case summaries are not treated as full lessons or transcripts.
+**Still pending:** standalone original Lesson 3 and Lesson 5. The Elena/Pavel simulation in the practice block does not replace the full Lesson 3 text. The Marina case (Lesson 5) remains separately listed in the [source inventory](../learning/2026-11-04-SITUATIONAL-THINKING-SOURCE-INVENTORY.md).
