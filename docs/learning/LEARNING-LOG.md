@@ -480,3 +480,16 @@
 - **Evidence level before → after:** No level change.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-29.
 - **Register updated:** No — user feedback is qualitative and one simulation does not justify promotion.
+
+
+### 2026-11-04 — MI-30: family-business sale, legacy, and competing stakeholder interests
+
+- **Project/chat:** Dasha professional development; Module III, MI-30; fictional case of Александр, 45, chair of a family-owned industrial group.
+- **Competency:** Motivational interviewing in a multi-stakeholder ownership decision; distinguishing family loyalty, identity, financial interests, governance, organizational consequences, and personal strain.
+- **Dasha's contribution:** Conducted the complete simulated consultation; compared sale and independent-development scenarios without steering the client; distinguished symbolic legacy from economic viability; explored family, employee, shareholder, buyer, governance, and adviser-conflict questions. Considered sleep disruption, irritability, reduced exercise, and family disengagement without diagnosing burnout.
+- **Result:** The simulated client chose an independent comparison of both scenarios, separate conversations with his sister and brother, verification of buyer commitments, clearer responsibility allocation, and medical advice. The user rated MI-30 **10/10** (qualitative feedback, not independent expert assessment).
+- **Self-review:** Identified unresolved questions about assets and land, licenses and buyer capability, legal rights and control, employee participation, shareholders' financial circumstances, expert conflicts, and the client's own financial incentives. Separated facts, psychological hypotheses, organizational explanations, and unknowns.
+- **Learning:** “Preserving the legacy” may mean preserving ownership, jobs, production capacity, values, or family identity; these are not interchangeable. Test the client's own financial and identity interests rather than assuming disinterest. Psychological consultation cannot replace valuation, legal due diligence, governance review, or medical assessment.
+- **Limitations:** Fictional simulation only; buyer capability, binding commitments, valuation, ownership rights, employee consequences, and family motives remain unverified. No independent supervision, real-client outcome, standardized MI fidelity assessment, or competency promotion is claimed.
+- **Evidence level:** No level change. **Register updated:** No.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-30.
