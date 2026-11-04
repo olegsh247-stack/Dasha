@@ -813,3 +813,17 @@
 - **Merge commit:** `c6351daa56621d0a0b46a23a5afb9912590f5bd8`.
 - **Post-merge verification:** Confirmed PR #6 is closed and merged; all six lesson files are present on `main`; the Psychology README indexes Lessons 1–6; CURRENT-STATE records the complete archive; the final verification entry is present in this log.
 - **Competency boundary:** Competency Register was not changed. Module II remains E1; archiving does not establish clinical qualification or independent professional competence.
+
+
+### 2026-11-04 — Situational thinking: immediate archive of Lessons 1, 2, 4 and four-dialogue practice
+
+- **Project/chat:** Dasha — psychology development; separate situational-thinking track.
+- **User instruction:** Archive each lesson as soon as it is supplied; do not accumulate a batch before uploading.
+- **Sources/material reviewed:** Complete user-supplied texts in the 2026-11-04 message: Lesson 1 (“Сначала разобраться, что происходит. Потом решать”), Lesson 2 (“Когда каждый рассказывает свою правду”), Lesson 4 (“Человек, который сам не понимает, чего хочет”), and a separate block of four reconstructed dialogue simulations (Sergey/Zhanna, Kolya/Sasha, Anna/Mikhail, Elena/Pavel).
+- **Dasha's actual contribution:** Checked the repository tree for existing situational-thinking lesson/dialogue files and checked the canonical Dasha charter. Created standalone files for Lessons 1, 2 and 4 and a separate practice-dialogue file. Updated Casebook, Psychology README and source inventory to link the new artifacts and distinguish lessons from the practice block.
+- **Artifacts:** `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-01-FIRST-ASSESSMENT.md`; `SITUATIONAL-THINKING-LESSON-02-CONFLICTING-ACCOUNTS.md`; `SITUATIONAL-THINKING-LESSON-04-AMBIVALENCE-AND-ROLE-TRANSITION.md`; `docs/psychology/dialogues/SITUATIONAL-THINKING-PRACTICE-01-FOUR-RECONSTRUCTED-DIALOGUES.md`.
+- **Important scope distinction:** This message did not contain the standalone Lesson 3 text or Lesson 5 (Marina) text. The Elena/Pavel practice simulation is not a substitute for the full Lesson 3. Those two originals remain outstanding in the archive inventory; do not ask the user to resend them.
+- **Provenance:** Lessons 1, 2 and 4 are user-supplied lesson originals. The four dialogues are explicitly reconstructed teaching simulations, not verbatim recordings or real-client records. Kolya/Sasha is an additional case ST-02, not a numbered lesson.
+- **Verification:** New files were created on the active PR #7 branch. Post-write content, dialogue-turn, duplicate, branch, and PR checks are being completed in this archive pass.
+- **Evidence level:** No competency level changed. Situational thinking remains E3; archiving material and user-provided simulated exercises do not establish E4/E5, independent professional practice, clinical qualification, or external validation.
+- **Register updated:** No — no competency promotion was justified.
