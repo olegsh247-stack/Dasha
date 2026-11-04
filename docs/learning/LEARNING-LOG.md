@@ -803,4 +803,13 @@
 - **Verification:** Fetched all six lesson files from the PR branch and checked their titles and expected source passages; verified the Psychology README index and CURRENT-STATE archive statement; confirmed the Competency Register remains unchanged and Module II remains E1.
 - **PR state:** PR #6 targets `main`; branch is 12 commits ahead and 0 behind at this audit point; GitHub reports it mergeable. No review submissions, review threads, commit status checks, or PR-triggered workflow runs were returned.
 - **Historical reconciliation:** The preceding archive-reconciliation entry records the earlier point at which Lessons 1–2 had not yet been recovered. The following recovery entry supersedes that interim status. The six-lesson archive is now complete; no lesson was duplicated or reconstructed.
-- **Boundary:** This entry records verification only. PR #6 has not been merged; `main` remains unchanged.
+- **Boundary at the time of this check:** This entry recorded pre-merge verification. PR #6 was still open and `main` was unchanged at that point; the subsequent merge is recorded below.
+
+
+### 2026-11-04 — Module II archive merged to main
+
+- **Action:** After the user's explicit approval, PR #6 was marked ready for review and squash-merged into `main`.
+- **Pull request:** [PR #6 — Archive Module II psychodynamics lessons 1–6](https://github.com/olegsh247-stack/Dasha/pull/6).
+- **Merge commit:** `c6351daa56621d0a0b46a23a5afb9912590f5bd8`.
+- **Post-merge verification:** Confirmed PR #6 is closed and merged; all six lesson files are present on `main`; the Psychology README indexes Lessons 1–6; CURRENT-STATE records the complete archive; the final verification entry is present in this log.
+- **Competency boundary:** Competency Register was not changed. Module II remains E1; archiving does not establish clinical qualification or independent professional competence.
