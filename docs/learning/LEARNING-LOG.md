@@ -493,3 +493,16 @@
 - **Limitations:** Fictional simulation only; buyer capability, binding commitments, valuation, ownership rights, employee consequences, and family motives remain unverified. No independent supervision, real-client outcome, standardized MI fidelity assessment, or competency promotion is claimed.
 - **Evidence level:** No level change. **Register updated:** No.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-30.
+
+
+### 2026-11-04 — MI-31: ownership responsibility, family loyalty, and manager independence
+
+- **Project/chat:** Dasha professional development; Module III, MI-31; fictional case of Артём, 36, a 30% beneficiary of a family investment group.
+- **Competency:** Motivational interviewing in a family-capital governance conflict; separating ownership responsibility, operational management, loyalty, professional accountability, conflicts of interest, and personal strain.
+- **Dasha's contribution:** Conducted the complete simulated consultation. Explored the client's wish to remain an informed owner without becoming an operator; distinguished respect for the deceased founder's trust from unquestioned acceptance of the manager's current recommendations; identified concentration of information and proposal-setting in the manager as a governance vulnerability without assuming misconduct. Explored potential conflicts requiring disclosure and independent review, family pressure, and the client's four months of sleep and concentration difficulties.
+- **Result:** The simulated client chose to discuss a non-accusatory review with his mother, request independent assessment of the investment strategy and manager relationships, seek alternative proposals, clarify committee powers, and consult a physician about persistent sleep problems. The user rated MI-31 **10/10** (qualitative feedback, not independent expert assessment).
+- **Self-review:** Identified missing checks of the governing documents, manager compensation and appointment/removal rights, committee membership and voting practice, the client's financial dependence, possible family retaliation, and fuller assessment of sleep and functional impairment.
+- **Learning:** A governance vulnerability is not proof of a conflict or misconduct. Professional independence requires transparent mandates, disclosure, alternative analysis, and accountability. A beneficiary can accept ownership responsibility without taking on daily management. Assess the safety and consequences of family conversations before recommending them.
+- **Limitations:** Fictional simulation only; legal authority, compensation, personal incentives, investment merits, family dependencies, and clinical factors remain unverified. No independent supervision, real-client outcome, standardized MI fidelity assessment, or competency promotion is claimed.
+- **Evidence level:** No level change. **Register updated:** No.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-31.
