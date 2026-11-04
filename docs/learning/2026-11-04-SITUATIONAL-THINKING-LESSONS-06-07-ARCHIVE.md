@@ -21,12 +21,12 @@ Both files preserve the complete lesson text supplied by the user, including the
 
 ## Remaining archive gaps
 
-Full original texts for situational-thinking Lessons 1–5 and the separate four-dialogue practice block were supplied in earlier project conversations. Their source locations and mapping have now been identified and recorded in `docs/learning/2026-11-04-SITUATIONAL-THINKING-SOURCE-INVENTORY.md`. They are not yet exported as standalone GitHub files because the conversation-history retrieval available during this pass returned source pointers and summaries, not the complete message bodies. Existing Casebook summaries are not substitutes. Do not ask the user to resend material already supplied; continue recovery from the identified source conversations when full message export is available.
+Following the user's instruction to archive each supplied lesson immediately, the full originals for Lessons 1, 2 and 4 and the separate four-dialogue practice block have now been exported on the same branch. Lesson 3's standalone original and Lesson 5 remain outstanding; their exact source locations and mapping are recorded in `docs/learning/2026-11-04-SITUATIONAL-THINKING-SOURCE-INVENTORY.md`. The Elena/Pavel simulation in the practice block is not a substitute for Lesson 3's full lesson. Existing Casebook summaries are not substitutes. Do not ask the user to resend material already supplied.
 
 ## Repository artifacts
 
 - `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-06-HIDDEN-INTEREST.md`
-- `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md`
+- `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md`\n- `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-01-FIRST-ASSESSMENT.md`\n- `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-02-CONFLICTING-ACCOUNTS.md`\n- `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-04-AMBIVALENCE-AND-ROLE-TRANSITION.md`\n- `docs/psychology/dialogues/SITUATIONAL-THINKING-PRACTICE-01-FOUR-RECONSTRUCTED-DIALOGUES.md`
 - `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md`
 - `docs/psychology/README.md`
 
