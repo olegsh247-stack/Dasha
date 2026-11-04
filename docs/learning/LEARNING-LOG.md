@@ -541,3 +541,23 @@
 - **Assessment boundary:** User ratings are consistently very positive, including maximum ratings for MI-31, MI-32, and MI-33. These are useful qualitative feedback, not independent competence certification, clinical qualification, or evidence of unsupervised readiness.
 - **Competency register:** No formal level promotion based solely on simulated cases or user ratings. Retain current levels pending external review and supervised practice.
 - **Next step:** Consolidate the learning system and update Dasha Assistant plugin instructions after review of current plugin files; preserve full case archive in the learning log/Casebook rather than copying every dialogue into the plugin.
+
+
+### 2026-11-04 — MI-33 and Module III completion
+
+- **Case:** Александр, 41, chair of a family investment council; family ownership, governance, succession, and a disputed €120m infrastructure investment.
+- **Work:** Full integrated simulation covering leadership identity, sibling recognition, family legacy, ambiguous manager mandate, unilateral pre-negotiation, a council member's professional connection to a proposed fund, and next-generation transparency. No absent participant was assigned a motive as fact.
+- **Client-chosen actions:** Governance and mandate review; include sister and mother; clarify manager role; independent analysis of €50m/€80m/€120m scenarios; disclose and assess relevant relationships; improve beneficiary information; seek medical and psychological support for persistent sleep, appetite, concentration, and activity changes.
+- **User evaluation:** 10/10 (“блестяще”). Qualitative feedback, not independent supervision or validated assessment.
+- **Self-review gaps:** Family history, legal ownership/voting rights, economic interests, council member compensation/ties, employee departure evidence, and willingness to delegate.
+- **Learning:** Hold several plausible perspectives without collapsing them into one story. Governance cannot be repaired by psychological insight alone, nor psychological conflict by procedure alone. A client may be institutionally motivated and personally invested in authority at the same time.
+- **Limitations:** Fictional teaching simulation; no legal, investment, organizational, or clinical facts independently verified. No competency promotion.
+
+### Module III — Motivational Interviewing: completion review
+
+- **Status:** Core learning block and applied simulation sequence MI-1…MI-33 completed as a training programme.
+- **Demonstrated strengths:** Collaborative stance; exploration of ambivalence and autonomy; client-generated next steps; examination of self-interest and defensive explanations; separation of psychological hypotheses from organizational facts; attention to stress and personal circumstances; role boundaries.
+- **Development priorities:** More systematic assessment of power, financial dependence, decision rights, governance documents, third-party perspectives, health/functioning, and disconfirming evidence. Improve MI fidelity review and external supervision.
+- **Assessment boundary:** User ratings are consistently very positive, including maximum ratings for MI-31…MI-33. They are qualitative feedback, not independent certification, clinical qualification, or evidence of unsupervised readiness.
+- **Competency register:** No formal level promotion based solely on simulations or user ratings. Retain current levels pending external review and supervised practice.
+- **Next step:** Review and update Dasha Assistant plugin instructions; retain full case archive in the learning log/Casebook rather than copying every dialogue into the plugin.
