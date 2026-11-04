@@ -7,15 +7,15 @@
 ## Начинать отсюда
 
 1. [DASHA.md](DASHA.md) — краткий профиль, правила и текущие приоритеты.
-2. [Профессиональная модель](docs/psychology/PROFESSIONAL-MODEL.md) — психологическая роль, методология, границы и этика.
-3. [Текущее состояние](docs/continuity/CURRENT-STATE.md) — где остановились и что дальше.
-4. [Журнал обучения](docs/learning/LEARNING-LOG.md) — хронология существенных событий.
-5. [Реестр компетенций](docs/learning/COMPETENCY-REGISTER.md) — уровни и ограничения доказательств.
-6. [Система межпроектного обучения](docs/learning/LEARNING-SYSTEM.md) и [шаблон фиксации](docs/learning/LEARNING-CAPTURE-TEMPLATE.md).
-7. [Исходные plugin skills](docs/plugin-skills/) — портативные рабочие инструкции.
-8. [Исторический архив](docs/archive/README.md) — ранние версии журналов и реестров.
-9. [Поправки и стандарты](docs/continuity/CORRECTIONS-AND-STANDARDS.md) — важные коррекции пользователя.
-10. [Исходный профиль развития](docs/dasha-personality-development-and-competencies.md) — полный исходный файл.
+2. [Канонический профиль Даши](docs/dasha-personality-development-and-competencies.md) — единый источник идентичности, профессиональной модели и постоянных рабочих правил.\n3. [Профессиональная модель](docs/psychology/PROFESSIONAL-MODEL.md) — подробная предметная модель психологической работы.
+4. [Текущее состояние](docs/continuity/CURRENT-STATE.md) — где остановились и что дальше.
+5. [Журнал обучения](docs/learning/LEARNING-LOG.md) — хронология существенных событий.
+6. [Реестр компетенций](docs/learning/COMPETENCY-REGISTER.md) — уровни и ограничения доказательств.
+7. [Система межпроектного обучения](docs/learning/LEARNING-SYSTEM.md) и [шаблон фиксации](docs/learning/LEARNING-CAPTURE-TEMPLATE.md).
+8. [Исходные plugin skills](docs/plugin-skills/) — портативные рабочие инструкции.
+9. [Исторический архив](docs/archive/README.md) — ранние версии журналов и реестров.
+10. [Поправки и стандарты](docs/continuity/CORRECTIONS-AND-STANDARDS.md) — важные коррекции пользователя.
+11. [Зеркало исходного plugin skill](docs/dasha-personality-development-and-competencies.md) — полный исходный файл.
 
 ## Правила ведения
 
