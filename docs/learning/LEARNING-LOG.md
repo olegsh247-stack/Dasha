@@ -838,3 +838,19 @@
 - **Provenance:** user-supplied original; fictional teaching consultation, not a real-client transcript.
 - **Verification:** full file fetched back from GitHub; exact title, dialogue speaker turns, all five hypotheses, recommendations and final conclusion checked. Duplicate-path check completed. Casebook, psychology README, and source inventory updated. PR #7 remains open and unmerged.
 - **Competency:** no level change; situational thinking remains E3. Archiving a lesson does not establish independent professional mastery.
+
+
+### 2026-11-04 — Situational thinking Lesson 3: distorted memory and intentional omission archived
+
+- **Project/chat:** Dasha — psychology learning archive; situational-thinking track.
+- **Competency:** Distinguishing sincere memory distortion from conscious omission; separating established chronology, personal recollection, motive hypotheses, and unknowns; maintaining professional boundaries between psychological analysis and internal investigation.
+- **Question or task:** Preserve the complete original Lesson 3, including the Elena/Pavel case, document chronology, psychological analysis, recommendations, preliminary conclusion, self-check, and learning outcome.
+- **Sources/material reviewed:** Full original text supplied by the user in this conversation on 2026-11-04.
+- **Dasha's actual contribution:** Exported the complete user-supplied lesson without substituting a reconstruction; recorded provenance; linked the lesson to ST-04; updated the psychology README, Casebook, and source inventory.
+- **Result/artifact:** `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-03-DISTORTED-MEMORY-AND-OMISSION.md`.
+- **Verification:** Fetched the created file back from GitHub; checked all eight numbered sections, preliminary conclusion, self-review, and key factual distinctions. Updated index and inventory files were each fetched back after their changes.
+- **What was learned:** A person may sincerely misremember without intending deception; a person may state only true fragments while consciously withholding material information. Do not infer motive or culpability beyond established facts; urgency culture can be a systemic risk.
+- **Limitations / unresolved questions:** The case is a teaching simulation, not a real investigation or real-client transcript. Psychological hypotheses do not establish legal, compliance, or disciplinary findings.
+- **Evidence level before → after:** No change; this is an archive-completion action, not new evidence of independent professional competence.
+- **Project evidence pointer:** `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-03-DISTORTED-MEMORY-AND-OMISSION.md`; ST-04 in `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md`.
+- **Register updated:** No.
