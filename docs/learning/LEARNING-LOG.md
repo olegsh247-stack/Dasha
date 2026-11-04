@@ -766,3 +766,18 @@
 - **Evidence level before → after:** No competency-level change. The 10/10 rating is user feedback on this specific exercise and does not independently establish a new evidence level.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; full artifact at `docs/psychology/lessons/INTEGRATION-PRACTICE-01-PRICE-OF-SILENCE.md`.
 - **Register updated:** No — the Competency Register remains unchanged; this simulation and user rating do not justify a level promotion.
+
+### 2026-11-04 — Module II: psychodynamics of personality, archive reconciliation
+
+- **Project/chat:** Dasha — professional development; Module II, Psychodynamics of Personality.
+- **Competency:** Psychodynamic formulation in an investment and organizational context; separation of facts, hypotheses, and systemic explanations.
+- **Question or task:** Audit the six-lesson module for sequence, overlap, methodological cautions, and archive completeness; preserve complete original lesson texts without abridgement or reconstruction.
+- **Sources/material reviewed:** User-provided full lesson texts 3–6 in the current conversation; prior conversation context confirming that Lessons 1–2 were previously supplied; repository README, CURRENT-STATE, Learning Log, Competency Register, and Casebook.
+- **Dasha's actual contribution:** Reviewed all six lesson topics for sequence and conceptual overlap. Confirmed that Lesson 5 is a distinct deepening of Lesson 2 rather than a duplicate; identified repeated leadership-control case patterns as a diversity limitation, not a reason to merge lessons; retained the methodological caveat that defense classifications vary by theoretical tradition. Archived the full supplied originals of Lessons 3–6 in separate files on branch \`docs/archive-module-ii-lesson-01-internal-conflict\`.
+- **Result/artifact:** Four full lesson files created: \`MODULE-II-LESSON-03-REPEATING-SCENARIOS.md\`, \`MODULE-II-LESSON-04-TRANSFERENCE-COUNTERTRANSFERENCE.md\`, \`MODULE-II-LESSON-05-MATURE-DEFENSES.md\`, and \`MODULE-II-LESSON-06-INTEGRATION-CASE.md\`. README index and CURRENT-STATE archive status updated on the same branch. Lesson 6 was supplied twice with identical content and archived once. Lessons 1–2 remain unarchived pending recovery of their complete verbatim source texts.
+- **Verification:** All four create-file operations returned commit SHAs. Follow-up file-by-file verification is still required. The archive index explicitly labels the module partial. No file was created from a summary or reconstruction.
+- **What was learned:** Module sequence is coherent: internal conflict → defenses → recurring scenarios → transference/countertransference → defensive maturity → integration. Lesson 2 and Lesson 5 have intentional overlap but distinct learning goals. Similar leadership-control examples across Lessons 2–6 reduce case diversity and should be balanced in future training.
+- **Limitations / unresolved questions:** Exact complete source texts for Lessons 1–2 were not available in this archive pass. The archive must not be described as complete until both originals are recovered and verified. No independent literature/source audit or clinical competency assessment is claimed.
+- **Evidence level before → after:** No change; Module II remains E1. Archiving and user-provided simulations do not establish clinical competence or independent practice.
+- **Project evidence pointer:** GitHub branch \`docs/archive-module-ii-lesson-01-internal-conflict\`; files under \`docs/psychology/lessons/MODULE-II-LESSON-03…06\`.
+- **Register updated:** No — no new competency level was justified.
