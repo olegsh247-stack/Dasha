@@ -729,3 +729,17 @@
 - **Evaluation:** 10/10 under the user's standing instruction for this lesson sequence. This is user feedback, not independent expert supervision or a validated measure of professional competence.
 - **Evidence level:** No competency-level change. The lesson adds conceptual understanding and a structured hypothetical case formulation; it does not establish independently assessed or repeatable professional competence.
 - **Register updated:** No — no independent practical assessment or basis for a competency-level change.
+
+### 2026-11-04 — Lesson 10: manipulation and hidden struggles for influence
+
+- **Project/chat:** Dasha — professional development; investment psychology, power, communication, and organizational behavior.
+- **Archive classification:** Source-designated Lesson 10, following Lesson 9. A separate lesson in the investment psychology sequence.
+- **Competency focus:** Distinguishing persuasion, negotiation, political influence, manipulation, and coercion; identifying information control, triangulation, coalition-building, reputation management, and responsibility shifting without assuming malicious intent.
+- **Case:** Pavel, 46, investment director, suspects managing partner Konstantin of undermining his authority and building a coalition. The dialogue tests information asymmetry, exclusion from discussions, reputation-related comments, and Pavel's own exclusionary behavior.
+- **Material preserved:** Definitions and distinctions; five influence mechanisms; reconstructed consultation dialogue; observable facts; five competing hypotheses and verification methods; ethical limits on evidence gathering; organizational recommendations; preliminary conclusion and self-review.
+- **Key learning:** Influence is not automatically manipulation. A pattern of concealed intent or strategically withheld material may undermine informed choice, but each apparent mechanism can have benign explanations. Separate observations from interpretations, test the client's own contribution, and seek independent corroboration before attributing intent. Do not recommend retaliatory manipulation or covert/illegal surveillance.
+- **Dasha's contribution:** Archived the supplied lesson as a standalone artifact. Preserved its case structure and central distinctions; made the provenance explicit: AI CERTs was named as a source in the supplied text, but no verified connection between that publication and the fictional case was established. The case is a teaching simulation, not a verified real-client record.
+- **Limitations:** No interviews with Pavel or Konstantin, corporate records, independent decision review, or longitudinal evidence. The available dialogue supports concerns about information transparency and trust, not a confident finding of intentional manipulation.
+- **Evaluation:** 10/10 under the user's standing instruction for this lesson sequence. This is user feedback, not independent expert supervision or a validated measure of professional competence.
+- **Evidence level:** No competency-level change. The lesson adds conceptual distinctions and a structured hypothetical case formulation; it does not establish independently assessed or repeatable professional competence.
+- **Register updated:** No — no independent practical assessment or basis for a competency-level change.
