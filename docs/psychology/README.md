@@ -17,3 +17,14 @@ The casebook currently contains structured case summaries, not a complete verbat
 ## Integration practices
 
 - [Integration Practice 1 — The Price of Silence](lessons/INTEGRATION-PRACTICE-01-PRICE-OF-SILENCE.md) — integrated simulated advisory case combining interviewing, authority and status analysis, sustained stress, competing hypotheses, organizational context, and professional boundaries; user rating 10/10.
+
+## Module II — Psychodynamics of Personality
+
+**Archive status: partial.** The original full texts of Lessons 3–6 are archived below. Lessons 1–2 are not yet archived because their complete verbatim source texts were not available in the current archive pass. Do not substitute summaries or reconstructions for those originals.
+
+- [Lesson 3 — Repeating behavior scenarios](lessons/MODULE-II-LESSON-03-REPEATING-SCENARIOS.md) — recurring interpersonal patterns, reinforcement, competing hypotheses, and a leadership case.
+- [Lesson 4 — Transference and countertransference](lessons/MODULE-II-LESSON-04-TRANSFERENCE-COUNTERTRANSFERENCE.md) — relational expectations, specialist reactions, and professional self-monitoring.
+- [Lesson 5 — Mature and less mature defenses](lessons/MODULE-II-LESSON-05-MATURE-DEFENSES.md) — defensive maturity, context, adaptability, and a leadership case.
+- [Lesson 6 — Integrated case: the leader under pressure](lessons/MODULE-II-LESSON-06-INTEGRATION-CASE.md) — integrated psychodynamic formulation with organizational alternatives and explicit limits.
+
+Lesson 6 was supplied twice in the archive conversation with identical content; it is stored once. Lesson 1 was previously supplied in an earlier conversation, but its exact complete source text must be recovered before archival. Lesson 2 was also supplied earlier, but its exact complete source text must be recovered before archival.
