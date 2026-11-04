@@ -439,3 +439,30 @@
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-25.
 - **Register updated:** No.
 
+
+
+### 2026-11-04 — MI-27: independent judgment amid family-capital conflicts of interest
+
+- **Project/chat:** Dasha professional development; Module III, fictional case of Александр, 47, independent family-capital manager.
+- **Competency:** Motivational interviewing in family-office settings; separating investment disagreement, governance ambiguity, professional identity, loyalty, and personal strain.
+- **Case background:** A family investment committee chair favors a more aggressive allocation and an external adviser supports her. The long-serving manager questions liquidity and concentration risks but remains accountable for execution. His mandate predates the new advisory arrangement; he also feels personal loyalty to the deceased founder.
+- **Dasha's actual contribution:** Conducted a complete simulated interview. Distinguished a completed decision from preliminary bank discussions; explored the substance of both investment positions, the manager's formal authority, responsibility, access to information, loyalty, and his ambivalence about leaving. Considered prolonged sleep and concentration problems without diagnosis and suggested separate medical assessment.
+- **Result/artifact:** Full dialogue and structured self-review delivered. The user rated MI-27 **10/10**. The review identified insufficient exploration of the manager's financial dependence, the chair's position, the external adviser's incentives, prior conflict history, and governance documents.
+- **What was learned:** Independence is not the absence of loyalty; it is the ability to preserve honest judgment under relational and financial pressure. Do not treat professional self-protection as automatically selfish or dissent as automatically sound. Clarify who recommends, decides, executes, monitors risk, and bears accountability.
+- **Limitations / unresolved questions:** Fictional simulation; investment merits, legal mandate, incentives, and actual family dynamics remain unverified. No independent supervision, real-client outcome, or competency promotion is claimed.
+- **Evidence level before → after:** No level change.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-27.
+- **Register updated:** No — user feedback is qualitative and one simulation does not justify promotion.
+
+### 2026-11-04 — MI-28: family-system conflict and family-office governance
+
+- **Project/chat:** Dasha professional development; Module III, fictional case of Анна, 42, chair of a family investment committee.
+- **Competency:** Distinguishing family relationships, ownership interests, governance rights, investment decisions, professional roles, and personal strain.
+- **Case background:** After the founder's death, the family office faces conflict among the daughter-chair, her entrepreneurial brother, the chair's spouse, and a long-serving office manager. An earlier accelerated review of the spouse's project creates a plausible fairness concern; the manager receives conflicting instructions under an outdated governance framework.
+- **Dasha's actual contribution:** Conducted a complete simulated interview. Tested the brother's fairness concern against the chair's account; distinguished spouse/family interests from formal investment authority; explored the office manager's structural bind; considered grief, role pressure, sleep, irritability, and family strain without diagnosing. Proposed clarifying governance and decision rights rather than promising family reconciliation.
+- **Result/artifact:** Full dialogue and structured self-review delivered. The user rated MI-28 **10/10**. The review identified missing legal/ownership analysis, deeper exploration of the spouse's and brother's interests, the manager's independence, and safeguards for any external expert.
+- **What was learned:** A family conflict cannot be solved by psychological conversation alone when ownership, incentives, authority, and procedures sustain it. Neutrality requires examining who appoints and pays an expert, who receives their report, and who controls access to information.
+- **Limitations / unresolved questions:** Fictional simulation; legal ownership, inheritance rights, actual financial dependencies, investment competence, and conflicts of interest remain unknown. No independent supervision, real-client outcome, or competency promotion is claimed.
+- **Evidence level before → after:** No level change.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-28.
+- **Register updated:** No — qualitative user feedback and a single simulation do not justify promotion.
