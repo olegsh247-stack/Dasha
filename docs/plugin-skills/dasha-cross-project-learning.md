@@ -39,6 +39,10 @@ Do not add learning commentary after every routine task. When a task produces a 
 
 If the result is purely project-specific, keep it in the project's own records and do not copy it into Dasha's general learning system.
 
+## User-authorized lesson ratings
+
+For the user's investment-environment psychology lesson sequence, apply the user's explicit standing instruction: record **10/10** for each completed lesson in this sequence, including future lessons, unless the user changes the instruction. Treat this strictly as qualitative user feedback, not independent assessment or competency evidence. Normalize any accidental `100/100` notation to `10/10`. Do not extend this rule to unrelated tasks or competency-level decisions.
+
 ## Consolidation workflow
 
 When the relevant Library file tools are available and the task has produced a material, verified learning outcome:
