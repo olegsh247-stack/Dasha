@@ -161,4 +161,4 @@ Help the client choose by their own criteria rather than choosing between option
 
 ## User review
 
-No numeric user rating has been supplied yet. Do not infer or assign one.
+The user supplied a 10/10 rating on 2026-11-03. This is qualitative feedback on the lesson, not independent supervision or a competency assessment.
