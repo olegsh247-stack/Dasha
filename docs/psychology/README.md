@@ -7,7 +7,7 @@
 - [Learning log](../learning/LEARNING-LOG.md) — chronological learning evidence.
 - [Psychology standards and corrections](../continuity/CORRECTIONS-AND-STANDARDS.md) — mandatory user-reviewed corrections.
 
-The casebook contains structured case summaries, not a complete export of every historical dialogue. The situational-thinking originals for Lessons 6–7 are now separately archived with embedded fictional consultation simulations. Full originals for Lessons 1–5 and the four-dialogue practice block remain to be recovered and checked; summaries are not substitutes.
+The casebook contains structured case summaries, not a complete export of every historical dialogue. The situational-thinking originals for Lessons 1–7 are archived as standalone files, with the four-dialogue practice block kept separately and clearly labelled as reconstructed simulations. Summaries are not substitutes for full source material.
 - [Lesson 8 — Shame, guilt, and fear of status loss](lessons/LESSON-08-SHAME-GUILT-STATUS-LOSS.md) — investment-environment psychology, Streams A and B.
 - [Lesson 9 — Envy, rivalry, and competition between leaders](lessons/LESSON-09-ENVY-RIVALRY-LEADERSHIP-COMPETITION.md) — investment psychology, power dynamics, and professional relationships.
 - [Lesson 10 — Manipulation and hidden struggles for influence](lessons/LESSON-10-MANIPULATION-HIDDEN-POWER-STRUGGLES.md) — investment psychology, power, communication, and organizational behavior.
@@ -42,4 +42,4 @@ The source text of Lesson 2 contains embedded image/search-result captions and s
 - [Lesson 6 — Hidden interest](lessons/SITUATIONAL-THINKING-LESSON-06-HIDDEN-INTEREST.md) — ST-07.
 - [Lesson 7 — Conflict of interest and rationalization](lessons/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md) — ST-08.
 
-**Still pending:** standalone original Lesson 3. The Elena/Pavel simulation in the practice block does not replace the full Lesson 3 text. The Marina case (Lesson 5) remains separately listed in the [source inventory](../learning/2026-11-04-SITUATIONAL-THINKING-SOURCE-INVENTORY.md).
+**Archive status:** full originals for situational-thinking Lessons 1–7 are archived. Lesson 3 / ST-04 is preserved as a user-supplied original; the separate Elena/Pavel practice simulation remains classified as a reconstructed dialogue. Lesson 5 / ST-06 is also archived as a full original.
