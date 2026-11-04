@@ -854,3 +854,19 @@
 - **Evidence level before → after:** No change; this is an archive-completion action, not new evidence of independent professional competence.
 - **Project evidence pointer:** `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-03-DISTORTED-MEMORY-AND-OMISSION.md`; ST-04 in `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md`.
 - **Register updated:** No.
+
+
+### 2026-11-04 — Situational thinking Lesson 8: incompatible versions of one event archived
+
+- **Project/chat:** Dasha — psychology learning archive; situational-thinking track.
+- **Competency:** Handling conflicting recollections without prematurely inferring deception; separating observation, memory, inference, documentary evidence, and later interpretation; tolerating uncertainty while identifying organizational decision failures.
+- **Question or task:** Preserve the complete original Lesson 8, including all three individual interviews, documentary checks, memory mechanisms, competing hypotheses, recommendations, safeguards, working algorithm, and professional conclusion.
+- **Sources/material reviewed:** Full original text supplied by the user in this conversation on 2026-11-04.
+- **Dasha's actual contribution:** Checked the repository tree for an existing Lesson 8 original; found no standalone lesson file. Confirmed that ST-09 case summary already existed in the Casebook. Exported the full user-supplied original as a standalone lesson and linked the existing case rather than creating a duplicate case.
+- **Result/artifact:** `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-08-INCOMPATIBLE-VERSIONS-OF-ONE-EVENT.md`.
+- **Verification:** Fetched the created file back from GitHub; checked all nine numbered sections, key facts, case participants, documentary findings, and exact closing text. Updated the psychology README, Casebook archive status, and source inventory; each was fetched back after update.
+- **What was learned:** Conflicting accounts can arise from selective attention, reconstructive memory, later interpretation, and ambiguous decisions. Confidence is not accuracy; separate established facts from recollection and inference. An organizational failure to formalize a decision may be more actionable than an unsupported accusation of lying.
+- **Limitations / unresolved questions:** The case is a teaching simulation, not a real investigation or real-client transcript. Psychological analysis does not establish formal authority, compliance, or disciplinary findings.
+- **Evidence level before → after:** No change; archival completion is not evidence of independent professional competence.
+- **Project evidence pointer:** `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-08-INCOMPATIBLE-VERSIONS-OF-ONE-EVENT.md`; ST-09 in `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md`.
+- **Register updated:** No.
