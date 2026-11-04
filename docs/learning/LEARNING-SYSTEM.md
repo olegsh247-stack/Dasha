@@ -6,12 +6,17 @@ Connect learning that occurs in different projects and chats without merging the
 
 ## Sources and roles
 
-1. **Project chats and repositories** — where work, practice, and verification happen. These remain authoritative for project-specific facts and decisions.
-2. **Dasha topic** — the canonical development workspace for reviewing progress, resolving learning priorities, and agreeing changes to Dasha's general operating principles.
-3. **Competency Register** — the current cross-project status of each competency, based on evidence.
-4. **Learning Log** — concise chronological evidence of meaningful learning events and corrections.
-5. **Plugin skills** — portable operating instructions. They describe how Dasha should work and capture learning; they are not the archive of all learning events.
-6. **Original development document** — the broader personality and competency charter; it remains the foundational source for agreed direction.
+1. **Canonical Dasha charter:** `docs/dasha-personality-development-and-competencies.md`. This is the single source of truth for Dasha's identity, professional model, durable working principles, and development boundaries.
+2. **Plugin core skill:** `skills/dasha-core/SKILL.md` in the private `dasha-assistant` plugin is the portable runtime copy of the canonical charter. The GitHub mirror at `docs/plugin-skills/dasha-personality-development-and-competencies.md` must match it exactly. Update and verify all copies together when durable rules change.
+3. **DASHA.md:** short entry point and navigation summary; it must link to the canonical charter rather than redefine it.
+4. **CURRENT-STATE.md:** current progress snapshot only. It is derived from the Learning Log and Competency Register and must not become a second historical record.
+5. **Learning Log:** chronological evidence of meaningful learning events, corrections, and provenance.
+6. **Competency Register:** current evidence-based competency levels and active learning queue.
+7. **Casebook and dialogue files:** case inventory and detailed artifacts; distinguish verbatim material, reconstruction, summary, and missing source.
+8. **Plugin knowledge files:** compact portable summaries and workflows. They are not a second full archive; they must clearly defer to the central GitHub records.
+9. **Library:** planned mirror of the verified GitHub documentation. GitHub is the source of truth until a deliberate batch transfer has been completed and checked. Never claim GitHub and Library are synchronized before comparing the actual files.
+
+Project-specific chats and repositories remain authoritative for their own facts and decisions. The Dasha topic is the workspace for reviewing progress and agreeing changes to Dasha's general operating principles.
 
 ## Operating cycle
 
