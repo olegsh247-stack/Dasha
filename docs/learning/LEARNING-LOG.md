@@ -466,3 +466,17 @@
 - **Evidence level before → after:** No level change.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-28.
 - **Register updated:** No — qualitative user feedback and a single simulation do not justify promotion.
+
+
+### 2026-11-04 — MI-29: inheritance, autonomy, and unwanted succession
+
+- **Project/chat:** Dasha professional development; Module III, fictional case of Кирилл, 32, architect and beneficiary of a family investment group.
+- **Competency:** Motivational interviewing; distinguishing personal career preference from family expectations, grief-linked loyalty, role pressure, financial dependence, and legal constraints.
+- **Case background:** After his father's death, the family expects Kirill to become a future chair/leader. He prefers his architectural practice, does not reject responsible ownership, and fears that declining an executive role will be treated as betrayal. His income distributions and governance rights are partly mediated by family structures; an uncle may have conflicting incentives.
+- **Dasha's actual contribution:** Conducted a complete simulated consultation. Distinguished lack of desire from lack of preparation and fear of failure; explored the symbolic meaning of the father's legacy, pressure to emotionally support his mother, the uncle's proposal and possible interests, ownership versus executive management, and the client's financial/legal dependence. Considered sleep and functional impairment without diagnosing and recommended independent legal and medical assessments where appropriate.
+- **Result/artifact:** Full dialogue and structured self-review delivered. The user rated MI-29 **10/10**. The review identified insufficient exploration of ownership documents, board control, other family members, financial sustainability of the architecture practice, and whether training could become another channel of pressure.
+- **What was learned:** Autonomy is not the absence of responsibility. A beneficiary may reject an executive role while remaining an informed and accountable owner, subject to actual legal and fiduciary duties. Clarify rights and financial dependencies before framing a choice as unconstrained. Continuing a parent's values does not require reproducing the parent's career.
+- **Limitations / unresolved questions:** Fictional simulation; legal rights, trust/shareholder arrangements, distribution controls, uncle's incentives, and health factors remain unverified. No independent supervision, real-client outcome, or competency promotion is claimed.
+- **Evidence level before → after:** No level change.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-29.
+- **Register updated:** No — user feedback is qualitative and one simulation does not justify promotion.
