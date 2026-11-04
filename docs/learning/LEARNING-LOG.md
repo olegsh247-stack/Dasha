@@ -795,3 +795,12 @@
 - **Verification:** Both new files were created on the existing PR #6 branch. File-by-file content verification and PR diff/status checks remain to be completed.
 - **Evidence level before → after:** No change; Module II remains E1. Archiving user-supplied learning materials does not establish clinical competence or independent practice.
 - **Register updated:** No — no new competency level was justified.
+
+
+### 2026-11-04 — Module II archive: final verification
+
+- **Scope:** Final audit of the six-lesson Module II archive and PR #6.
+- **Verification:** Fetched all six lesson files from the PR branch and checked their titles and expected source passages; verified the Psychology README index and CURRENT-STATE archive statement; confirmed the Competency Register remains unchanged and Module II remains E1.
+- **PR state:** PR #6 targets `main`; branch is 12 commits ahead and 0 behind at this audit point; GitHub reports it mergeable. No review submissions, review threads, commit status checks, or PR-triggered workflow runs were returned.
+- **Historical reconciliation:** The preceding archive-reconciliation entry records the earlier point at which Lessons 1–2 had not yet been recovered. The following recovery entry supersedes that interim status. The six-lesson archive is now complete; no lesson was duplicated or reconstructed.
+- **Boundary:** This entry records verification only. PR #6 has not been merged; `main` remains unchanged.
