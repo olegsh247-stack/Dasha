@@ -41,7 +41,18 @@ The following are **case summaries**, not verbatim transcripts.
 | ST-13 — Alexey and Mikhail | Longstanding friendship conflicts with responsibility for team complaints and leadership performance. | Separate loyalty, gratitude, management accountability, and procedural fairness. |
 | ST-14 — Family Office Atlas | Founder, CEO, CFO, investment director, and COO operate amid unclear authority and parallel instructions. | Integrate individual psychology with system design; formalize decision rights and review effects. |
 
-**Important correction — ST-02:** Kolya's public remark was not a harmless joke merely because malicious intent was unproven. It publicly undermined Sasha's professional reputation. A joint meeting must not become a debate over whether Sasha is entitled to feel harmed.
+**Important correction — ST-02 (user-reviewed professional standard):** Kolya's remark at the company party crossed the line of a harmless joke. It publicly questioned Sasha's professional achievements and implied that his position was secured through personal closeness to management. The absence of established malicious intent does not erase the impact or the reputational harm.
+
+The appropriate response must:
+1. Name the public devaluation of Sasha's professional reputation directly; do not minimize it as a joke or a simple misunderstanding.
+2. Distinguish intent from impact. Do not equate the absence of proven malicious intent with the absence of harm.
+3. Establish whether this was an isolated incident or part of a repeated pattern of conduct.
+4. Require Kolya to take responsibility for what he said, without forcing a confession to motives that have not been established.
+5. Examine separately whether Sasha was subsequently excluded from work-related information and whether that exclusion affected his ability to do his job.
+
+**Boundary for any joint meeting:** It must not become a negotiation about whether Sasha has the right to regard the remark as offensive or harmful. That is not a matter for a vote. A joint meeting, if appropriate after separate assessment, should address accountable conduct, work arrangements, and future safeguards—not put the affected employee on trial for his reaction.
+
+**Provenance:** This is a user correction to a reconstructed teaching simulation, not evidence from a real workplace investigation. The full dialogue remains classified according to the archive's provenance rules; this correction must not be presented as a verbatim transcript.
 
 ## B. Motivational interviewing and work motivation — current module
 
