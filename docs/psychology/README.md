@@ -20,11 +20,14 @@ The casebook currently contains structured case summaries, not a complete verbat
 
 ## Module II — Psychodynamics of Personality
 
-**Archive status: partial.** The original full texts of Lessons 3–6 are archived below. Lessons 1–2 are not yet archived because their complete verbatim source texts were not available in the current archive pass. Do not substitute summaries or reconstructions for those originals.
+**Archive status: complete for all six supplied lesson originals.** Lessons 1–6 are archived in the intended sequence. The files preserve the complete source texts supplied by the user; Lesson 6 was supplied twice with identical content and is stored once.
 
+- [Lesson 1 — Internal conflict: when a person wants and fears at the same time](lessons/MODULE-II-LESSON-01-INTERNAL-CONFLICT.md) — identifying competing needs, possible threats, protective responses, and alternative explanations.
+- [Lesson 2 — Defense mechanisms](lessons/MODULE-II-LESSON-02-DEFENSE-MECHANISMS.md) — eight defenses, maturity groupings, a leadership simulation, and safeguards against premature interpretation.
 - [Lesson 3 — Repeating behavior scenarios](lessons/MODULE-II-LESSON-03-REPEATING-SCENARIOS.md) — recurring interpersonal patterns, reinforcement, competing hypotheses, and a leadership case.
 - [Lesson 4 — Transference and countertransference](lessons/MODULE-II-LESSON-04-TRANSFERENCE-COUNTERTRANSFERENCE.md) — relational expectations, specialist reactions, and professional self-monitoring.
 - [Lesson 5 — Mature and less mature defenses](lessons/MODULE-II-LESSON-05-MATURE-DEFENSES.md) — defensive maturity, context, adaptability, and a leadership case.
 - [Lesson 6 — Integrated case: the leader under pressure](lessons/MODULE-II-LESSON-06-INTEGRATION-CASE.md) — integrated psychodynamic formulation with organizational alternatives and explicit limits.
 
-Lesson 6 was supplied twice in the archive conversation with identical content; it is stored once. Lesson 1 was previously supplied in an earlier conversation, but its exact complete source text must be recovered before archival. Lesson 2 was also supplied earlier, but its exact complete source text must be recovered before archival.
+
+The source text of Lesson 2 contains embedded image/search-result captions and source labels. They are retained as supplied for provenance; they have not been independently verified as scholarly references.
