@@ -1,6 +1,6 @@
 # Dasha — Learning and Evidence Log
 
-**Version:** 2.4  
+**Version:** 2.5  
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
 ## Recording rules
@@ -580,3 +580,18 @@
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; user-provided text “Этап 1. Как устроен инвестиционный мир”.
 - **Register updated:** No — no new applied demonstration or basis for a competency-level change.
 
+### 2026-11-04 — Lesson 2: formal authority and real influence in investment business
+
+- **Project/chat:** Dasha — professional development; investment-environment psychology. Original source title: “Занятие 2. Формальная власть и реальное влияние в инвестиционном бизнесе”.
+- **Archive classification:** Investment-environment learning track, source-designated Lesson 2. Keep this original title and number. It follows the investment-world orientation material “Этап 1. Как устроен инвестиционный мир” in the current submitted sequence, but “Этап 1” is not retrospectively renamed Lesson 1. Do not assign an MI-1…MI-33 identifier; that index belongs to the separate Module III motivational-interviewing archive.
+- **Competency focus:** Distinguishing formal authority, financial power, expert authority, and informal influence; mapping actual decision pathways; separating accountability from decision rights; identifying possible gaps between formal governance and real organizational influence; asking non-accusatory questions before forming psychological hypotheses.
+- **Question or task:** Understand who actually shapes, authorizes, changes, blocks, and carries responsibility for investment decisions, and why formal seniority may not correspond to the strongest source of influence. The practical case concerns managing partner Andrey, the founder, the CIO, and a pattern in which the founder may influence decisions while Andrey formally approves them and bears responsibility.
+- **Sources/material reviewed:** User-provided lesson text in the conversation dated 2026-11-04. It defines four sources of power — formal, financial, expert, and informal — and gives an investment-company example plus a practical case and four initial assessment questions. The text contains external image/article links, but no independent source review or fact-check was requested or performed.
+- **Dasha's actual contribution:** Archived and classified the source material. No simulated consultation, independent governance review, or case assessment was performed in this archival step.
+- **Result/artifact:** Lesson 2 is recorded as a conceptual lesson with a practical case prompt. Its four initial questions are preserved as the proposed start of an investigation: (1) how an investment idea moves to a final decision; (2) when and why recommendations change; (3) who can stop a decision already supported by the managing partner; and (4) how responsibility is allocated after an unsuccessful decision.
+- **Verification:** Confirmed the source's explicit Lesson 2 title and its thematic continuity with the investment-environment learning block. Preserved the distinction between the four forms of influence and did not infer that any particular participant has a formal veto or that the founder is improperly controlling decisions. The case presents competing explanations: legitimate experience and authority, or informal governance with an accountability imbalance.
+- **What was learned:** A role title alone does not establish the full decision structure. Formal authority, control over capital, expert credibility, and personal access or trust may sit with different people. Influence is not automatically a legal decision right, veto, or breach of governance. Before attributing motives or diagnosing a power conflict, establish the documented decision path, actual practice, points where recommendations change, available veto/approval rights, and the allocation of accountability. Ask about process before asking who is “really in charge”.
+- **Limitations / unresolved questions:** The lesson is a conceptual framework and simulated case prompt, not evidence that the described organization or pattern exists in a real company. The source does not provide governance documents, jurisdiction, fund structure, investment committee mandate, delegation matrix, or verified accounts from other participants. No user rating, independent expert review, real-client outcome, or new competency demonstration is recorded.
+- **Evidence level before → after:** No change. This is learning-material intake and classification, not a demonstrated applied competency. Existing E3 investment and financial behaviour psychology remains limited to simulated advisory case formulation.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; user-provided text “Занятие 2. Формальная власть и реальное влияние в инвестиционном бизнесе”.
+- **Register updated:** No — no new applied demonstration or basis for a competency-level change.
