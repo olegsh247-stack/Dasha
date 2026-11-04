@@ -43,5 +43,6 @@ The source text of Lesson 2 contains embedded image/search-result captions and s
 - [Practice 1 — Four reconstructed dialogues](dialogues/SITUATIONAL-THINKING-PRACTICE-01-FOUR-RECONSTRUCTED-DIALOGUES.md) — separate practice block: Sergey/Zhanna, Kolya/Sasha, Anna/Mikhail, Elena/Pavel. Not four additional lessons.
 - [Lesson 6 — Hidden interest](lessons/SITUATIONAL-THINKING-LESSON-06-HIDDEN-INTEREST.md) — ST-07.
 - [Lesson 7 — Conflict of interest and rationalization](lessons/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md) — ST-08.
+- [Lesson 8 — Incompatible versions of one event](lessons/SITUATIONAL-THINKING-LESSON-08-INCOMPATIBLE-VERSIONS-OF-ONE-EVENT.md) — ST-09, Alexander, Marina and Denis.
 
-**Archive status:** full originals for situational-thinking Lessons 1–7 are archived. Lesson 3 / ST-04 is preserved as a user-supplied original; the separate Elena/Pavel practice simulation remains classified as a reconstructed dialogue. Lesson 5 / ST-06 is also archived as a full original.
+**Archive status:** full originals for situational-thinking Lessons 1–8 are archived. Lesson 3 / ST-04 is preserved as a user-supplied original; the separate Elena/Pavel practice simulation remains classified as a reconstructed dialogue. Lesson 5 / ST-06 is also archived as a full original.
