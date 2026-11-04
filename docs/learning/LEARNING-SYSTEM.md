@@ -61,3 +61,7 @@ The central Library documents are the durable shared record that can be delibera
 ## Review cadence
 
 Review the register when a material learning event is captured and during a periodic development review. Do not create calendar events or claim an automatic reminder unless a supported automation has actually been configured.
+
+## User-authorized lesson ratings
+
+For the user's investment-environment psychology lesson sequence, the user has explicitly authorized a 10/10 user-feedback rating for every completed lesson, including future lessons in this same sequence, unless the user changes the instruction. Record this as subjective user feedback only; it is not independent expert assessment, real-client outcome evidence, or a reason to promote a competency level. Normalize accidental `100/100` notation to `10/10` in existing lesson/dialogue records. Do not extend this standing instruction to unrelated projects, exercises, or competency assessments.
