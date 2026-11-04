@@ -39,9 +39,9 @@
 
 ## Module II archive status
 
-- Module II consists of six lessons. Full original texts for Lessons 3–6 are archived and indexed in [Psychology README](../psychology/README.md).
-- Lessons 1–2 remain unarchived pending recovery and verification of their complete verbatim source texts. Do not reconstruct them from summaries.
+- Module II consists of six lessons. The complete source texts supplied by the user for Lessons 1–6 are archived and indexed in [Psychology README](../psychology/README.md).
 - Lesson 6 was provided twice with identical content; only one copy is archived.
+- Lesson 2 contains embedded image/search-result captions and source labels from the supplied original. They are preserved as provenance, not treated as verified academic references.
 - The module remains at E1. Archiving does not change competency evidence or establish clinical/professional qualification.
 
 ## Архив и происхождение материалов
