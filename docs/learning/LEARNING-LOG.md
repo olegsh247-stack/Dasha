@@ -399,3 +399,43 @@
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-26 and reconstructed dialogue file.
 - **Register updated:** No — one simulation and qualitative user feedback do not justify competency promotion.
 
+
+### 2026-11-04 — MI-23: organizational resistance and responsibility without authority
+
+- **Project/chat:** Dasha professional development; Module III, fictional case of Максим, 46, managing partner.
+- **Competency:** Motivational interviewing in organizational change; separating personal stress, formal mandate, informal power, and structural resistance.
+- **Case background:** Максим wants to change investment-decision culture, but two influential partners informally block changes through control of capital and appointments. He carries responsibility without corresponding authority. He reports several months of poor sleep, irritability, reduced running, and night-time email checking.
+- **Dasha's actual contribution:** Conducted a complete simulated dialogue and self-review; explored the gap between the autonomy Максим expects from his team and the limited mandate he himself has. Proposed mapping decision rights and documented reversals, discussing his actual mandate with the CEO, and separately addressing sleep and recovery.
+- **Result/artifact:** Completed case and structured self-review. The review identified missing exploration of partners' economic interests, allies, prior sanctions for dissent, family support, and formal governance documents.
+- **What was learned:** Do not ask a leader to create autonomy where the system withholds authority. Examine informal vetoes, incentives, and consequences alongside personal motivation. Persistent sleep problems warrant health assessment without premature diagnosis.
+- **Limitations / unresolved questions:** Fictional simulation; no independent review, real-client outcome, or competency promotion.
+- **Evidence level before → after:** No level change.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-23.
+- **Register updated:** No.
+
+### 2026-11-04 — MI-24: the leader as the team's decision bottleneck
+
+- **Project/chat:** Dasha professional development; Module III, fictional case of Елена, 39, investment-team leader.
+- **Competency:** Exploring control, professional identity, delegation, team capability, incentives, and personal strain without reducing the problem to a personality label.
+- **Case background:** Елена has strong investment results but has become the centre of nearly all decisions. Staff wait for her review; she believes the team is not sufficiently capable. She works evenings, sleeps poorly, has reduced exercise, and experiences family friction. The team's incentives reward individual results and do not reward developing colleagues.
+- **Dasha's actual contribution:** Conducted a complete simulated dialogue and self-review. Tested both the possibility of over-control and the possibility of genuine skill gaps; explored the leader's professional identity and the value she attaches to being the final quality safeguard. Elicited a limited experiment with decision limits, escalation criteria, and a conversation about authority and incentives.
+- **Result/artifact:** Completed case and structured self-review. The user rated MI-24 **10/10**.
+- **What was learned:** A high-performing expert can become an organizational bottleneck, but control is not the only possible explanation. Assess employee competence, decision rights, incentives, error costs, workload, health, and family context before recommending delegation.
+- **Limitations / unresolved questions:** Fictional simulation; team capability and actual decision data were not independently verified. User rating is qualitative feedback, not independent supervision or competency evidence.
+- **Evidence level before → after:** No level change.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-24.
+- **Register updated:** No.
+
+### 2026-11-04 — MI-25: autonomy, dissent, and hidden managerial consequences
+
+- **Project/chat:** Dasha professional development; Module III, fictional case of Виктор, 44, managing director of an investment division.
+- **Competency:** Detecting pseudo-autonomy, social desirability, power asymmetry, consequences of dissent, and misuse of managerial authority.
+- **Case background:** Виктор publicly promotes independent thinking but employees who challenge him have lost access to important meetings or faced criticism for decisions within their stated limits. He describes these as ordinary management actions. He is also facing uncertainty after a change in the partnership and reports several months of poorer sleep and irritability.
+- **Dasha's actual contribution:** Conducted a full simulated interview and self-review. Distinguished stated values from observed actions and employee impact; avoided asserting manipulative intent; explored the manager's own need for control and uncertainty about his position. Elicited a limited experiment involving transparent decision rights, a conversation with an excluded analyst, and explicit public acknowledgement when a dissenting argument changes a decision.
+- **Result/artifact:** Completed case and structured self-review. The user rated MI-25 **10/10**.
+- **What was learned:** Autonomy is meaningful only when employees can disagree without arbitrary damage to access, influence, or career prospects. Formal permission to speak does not establish psychological safety. Examine actual consequences, authority, criteria, and accountability rather than relying on stated intentions.
+- **Limitations / unresolved questions:** Fictional simulation; managerial intent and actual employee impact remain unverified. No independent supervision, real-client outcome, or competency promotion.
+- **Evidence level before → after:** No level change.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-25.
+- **Register updated:** No.
+
