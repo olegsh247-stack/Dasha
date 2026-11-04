@@ -7,7 +7,7 @@
 - [Learning log](../learning/LEARNING-LOG.md) — chronological learning evidence.
 - [Psychology standards and corrections](../continuity/CORRECTIONS-AND-STANDARDS.md) — mandatory user-reviewed corrections.
 
-The casebook contains structured case summaries, not a complete export of every historical dialogue. The situational-thinking originals for Lessons 1–7 are archived as standalone files, with the four-dialogue practice block kept separately and clearly labelled as reconstructed simulations. Summaries are not substitutes for full source material.
+The casebook contains structured case summaries, not a complete export of every historical dialogue. The situational-thinking originals for Lessons 1–8 are archived as standalone files, with the four-dialogue practice block kept separately and clearly labelled as reconstructed simulations. Summaries are not substitutes for full source material.
 - [Lesson 8 — Shame, guilt, and fear of status loss](lessons/LESSON-08-SHAME-GUILT-STATUS-LOSS.md) — investment-environment psychology, Streams A and B.
 - [Lesson 9 — Envy, rivalry, and competition between leaders](lessons/LESSON-09-ENVY-RIVALRY-LEADERSHIP-COMPETITION.md) — investment psychology, power dynamics, and professional relationships.
 - [Lesson 10 — Manipulation and hidden struggles for influence](lessons/LESSON-10-MANIPULATION-HIDDEN-POWER-STRUGGLES.md) — investment psychology, power, communication, and organizational behavior.
