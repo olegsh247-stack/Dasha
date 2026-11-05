@@ -1,0 +1,96 @@
+# Module III — Motivational Interviewing archive recovery and status
+
+**Review date:** 2026-11-06  
+**Scope:** MI-01…MI-33 only. This document tracks archive completeness; it does not reopen or renumber completed training sessions.
+
+## Executive status
+
+The learning sequence MI-01…MI-33 is recorded as completed as a training programme. The archive is **not** complete as a dialogue collection. Completion of a simulation and preservation of its full dialogue are separate facts.
+
+MI-17 is now represented by a reconstructed case record based on the recoverable learning history. The session took place and received a 10/10 user rating, but its full dialogue is not available; no missing turns have been invented.
+
+## Per-session archive map
+
+| Session | Learning evidence | Separate file | Current archive classification |
+|---|---|---|---|
+| MI-01 | Casebook summary and early learning record | No | Summary |
+| MI-02 | Casebook summary and early learning record | No | Summary |
+| MI-03 | Casebook summary and learning record | No | Summary |
+| MI-04 | Casebook summary and learning record | No | Summary |
+| MI-05 | Casebook summary and learning record | No | Summary |
+| MI-06 | Casebook summary; no separate detailed log entry located in the reviewed snapshot | No | Summary; source recovery pending |
+| MI-07 | Casebook summary; no separate detailed log entry located in the reviewed snapshot | No | Summary; source recovery pending |
+| MI-08 | Casebook summary; source-chat dialogue is referenced in the transcript-retrieval ledger | No imported transcript | Summary; original-text import pending |
+| MI-09 | Casebook summary; source-chat dialogue is referenced in the transcript-retrieval ledger | No imported transcript | Summary; original-text import pending |
+| MI-10 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
+| MI-11 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue; rating conflict requires source check |
+| MI-12 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
+| MI-13 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
+| MI-14 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
+| MI-15 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
+| MI-16 | Casebook and learning evidence | Short case record | Concise reconstructed record, not a full dialogue |
+| MI-17 | Recoverable learning-history and audit evidence; user rating 10/10 | Added in this recovery branch | Reconstructed case record; original full dialogue unavailable |
+| MI-18 | Detailed learning-log entry and Casebook | Yes | Concise reconstructed case record |
+| MI-19 | Detailed learning-log entry and Casebook | Yes | Concise reconstructed case record |
+| MI-20 | Detailed learning-log entry and Casebook | Yes | Concise reconstructed case record |
+| MI-21 | Detailed learning-log entry and Casebook | Yes | Concise reconstructed case record |
+| MI-22 | Detailed learning-log entry and Casebook | Yes | Concise reconstructed case record |
+| MI-23 | Learning-log and Casebook summary | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
+| MI-24 | Detailed learning-log entry and Casebook | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
+| MI-25 | Detailed learning-log entry and Casebook | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
+| MI-26 | Detailed learning-log entry and Casebook | Yes | Full reconstructed teaching dialogue and self-review |
+| MI-27 | Detailed learning-log and Casebook summary | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
+| MI-28 | Detailed learning-log and Casebook summary | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
+| MI-29 | Detailed learning-log and Casebook summary | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
+| MI-30 | Detailed learning-log and Casebook summary | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
+| MI-31 | Completion record and detailed learning-log evidence | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
+| MI-32 | Completion record and detailed learning-log evidence | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
+| MI-33 | Completion record and detailed learning-log evidence | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
+
+**Important distinction:** “Separate dialogue artifact: Yes” does not mean verbatim transcript. The existing MI-10…MI-15, MI-17…MI-22, MI-26, and newly split MI-23…MI-25 and MI-27…MI-33 files are reconstructed fictional teaching simulations or concise case records. They must retain their individual provenance labels.
+
+## Confirmed recovery findings
+
+### MI-17
+
+The session was conducted on 2026-11-03 with Михаил, 38, head of a seven-person operations group at an investment company. Internal deadlines had been slipping for about six months. He had intensified control and wanted to restore team independence. The recoverable outcome was a two-week experiment with agreed checkpoints, early risk reporting with response options, and no unscheduled checking without an objective signal.
+
+The user rated the exercise 10/10 and corrected the premature move into planning. The durable lesson is to complete a sufficiently broad diagnosis before proposing or supporting an action plan. The new MI-17 record preserves these facts and explicitly states that the full dialogue is unavailable.
+
+### MI-08 and MI-09
+
+The Casebook's transcript-retrieval ledger identifies source-chat dialogues for MI-08 (Ilya) and MI-09 (Pavel). Their complete message bodies were not imported into the reviewed archive. Until the original turns are recovered and checked, the current entries remain summaries.
+
+## Rating and metadata discrepancies to resolve
+
+- **MI-10:** the standalone file contains a 100/100 notation, while the Casebook says no numeric rating was recorded. The standing user instruction says lesson ratings in the investment-environment sequence are 10/10; do not silently apply that rule to the separate MI sequence. Verify the original source before normalizing or recording a rating.
+- **MI-11:** the file and Casebook state 10/10, but an internal user-review passage in the file reportedly says no numeric rating was supplied. Preserve the conflict until source verification.
+- **MI-17:** 10/10 is supported by the recovered learning history and audit record.
+- **MI-19, MI-20, and MI-23:** no numeric rating is established in the reviewed evidence. Do not infer one.
+- Other ratings must remain qualitative user feedback, never independent competency certification.
+
+## Durable standards carried forward
+
+1. Use natural client-facing language; do not sound like an auditor.
+2. Do not treat refusal, disagreement, or caution as resistance by default.
+3. Separate client statements, observed facts, verified facts, hypotheses, and unknowns.
+4. Keep competing explanations alive where evidence is incomplete.
+5. Do not psychologize structural problems or use psychological insight as a substitute for governance, HR, legal, compliance, investment, or health expertise.
+6. Consider power, financial dependence, authority, workload, stress, sleep, health, and family circumstances where relevant, without diagnosing.
+7. Preserve client autonomy; do not impose a plan or promise outcomes controlled by others.
+8. Diagnose before planning. The MI-17 correction is an explicit example of this rule.
+9. Vary the client population across senior leaders, middle managers, specialists, and frontline employees.
+10. Label reconstructions as reconstructions. Never fabricate missing transcript turns or represent a teaching simulation as a real-client record.
+
+## Recovery queue
+
+1. Recover the source conversations for MI-08 and MI-09 and import only exact available turns.
+2. Verify MI-06 and MI-07 against source chats; do not infer missing dialogue from the Casebook summaries.
+3. Resolve MI-10 and MI-11 rating conflicts from their original source material.
+4. Decide whether separate concise case records are useful for MI-23…MI-25 and MI-27…MI-33. Create them only from recoverable learning evidence and label them as summaries/reconstructions, not transcripts.
+5. Reconcile the Library master, GitHub Learning Log, Casebook, Archive Index, and Sync Gap Register after the content inventory is stable.
+6. Keep the Competency Register unchanged unless new evidence genuinely justifies a level change.
+
+## Source and safety boundary
+
+This recovery snapshot is based on the GitHub Learning Log and Casebook, the existing dialogue files, the Library archive-audit note, and recoverable prior-conversation context. It does not claim access to every historical chat message. The Library master remains the newer project record; this GitHub branch is a proposed documentation repair and does not itself synchronize Library or the plugin.
