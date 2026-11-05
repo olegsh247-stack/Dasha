@@ -207,6 +207,12 @@ A reconstructed teaching dialogue and analysis is preserved in `dialogues/MI-15-
 
 A reconstructed teaching case record is preserved in `dialogues/MI-16-client-abuse-and-boundaries.md`. The fictional case follows Anna, a 29-year-old frontline client-service specialist in Private Wealth Management, who faces repeated demeaning treatment from a high-value client and is unsure whether management will support her in setting limits. The consultation distinguishes the client's reported conduct from Anna's unverified prediction that management will see boundary-setting as incompetence. Anna prepares a graduated response: state the boundary, end the call if insults continue (subject to confirmed authority and policy), notify the manager, and agree on escalation for repeated incidents. The record identifies policy, call-termination authority, incident documentation, and actual managerial response as facts still to verify. User evaluation: **maximum / 10/10** (feedback on this lesson, not independent supervision or competency assessment). This is a reconstructed fictional teaching record, not a verbatim transcript.
 
+## Recovered Module III case: MI-17
+
+### MI-17 — Control, responsibility, and fear of letting go
+
+A reconstructed case record is preserved in [dialogues/MI-17-control-responsibility-fear-of-letting-go.md](dialogues/MI-17-control-responsibility-fear-of-letting-go.md). The 2026-11-03 session was a full simulated dialogue with Михаил, 38, head of a seven-person operations group at an investment company. Internal deadlines had been slipping for about six months; Михаил had increased control and wanted to restore team independence without becoming an overseer. The recoverable outcome was a two-week experiment with agreed checkpoints, early risk reporting with response options, and no unscheduled checking without an objective signal. The user rated the exercise 10/10 and corrected the premature move into planning: diagnosis must be broad enough before action planning. The original full dialogue is not available in the current archive, so this is not a verbatim transcript.
+
 ## Recent Module III cases: MI-18–MI-22
 
 The following are reconstructed fictional teaching records based on the corresponding Dasha learning sessions. They are concise case records, not verbatim transcript exports or real-client records.
@@ -237,13 +243,19 @@ The following are reconstructed fictional case summaries based on the correspond
 
 ### MI-23 — Organizational resistance and responsibility without authority
 
+Standalone reconstructed case summary: [dialogues/MI-23-organizational-resistance-and-responsibility-without-authority.md](dialogues/MI-23-organizational-resistance-and-responsibility-without-authority.md). This is a case summary, not a verbatim dialogue.
+
 Максим, a 46-year-old managing partner, wants to change investment-decision culture but faces informal vetoes from two influential partners who control capital and appointments. The consultation examines his limited mandate, the gap between autonomy he expects from the team and authority he actually has, and several months of poor sleep and strain. The proposed next steps are a documented map of decision rights and reversals, a mandate discussion with the CEO, and separate attention to health and recovery. The self-review identifies missing exploration of partners' economic interests, allies, sanctions for dissent, family support, and governance documents. Reconstructed teaching case; no independent competency evidence.
 
 ### MI-24 — The leader as the team's decision bottleneck
 
+Standalone reconstructed case summary: [dialogues/MI-24-leader-as-team-decision-bottleneck.md](dialogues/MI-24-leader-as-team-decision-bottleneck.md). This is a case summary, not a verbatim dialogue.
+
 Елена, a 39-year-old investment-team leader, has strong results but personally reviews nearly all decisions. The case tests both control and genuine capability gaps among staff, while examining professional identity, incentives that reward individual results, decision limits, and the cost of constant intervention. Елена chooses a bounded delegation experiment with escalation criteria and a discussion of authority and incentives. The dialogue also considers poor sleep, reduced exercise, and family friction without diagnosing burnout. User evaluation: **10/10** (qualitative feedback only).
 
 ### MI-25 — Autonomy, dissent, and hidden managerial consequences
+
+Standalone reconstructed case summary: [dialogues/MI-25-autonomy-dissent-hidden-managerial-consequences.md](dialogues/MI-25-autonomy-dissent-hidden-managerial-consequences.md). This is a case summary, not a verbatim dialogue.
 
 Виктор, a 44-year-old managing director, publicly promotes independent thinking while employees who challenge him lose access to important meetings or face criticism for decisions made within their stated limits. The case distinguishes stated values, observed behavior, employee impact, and unverified managerial intent. It explores his need for control amid uncertainty about his own position and elicits a limited experiment: clarify decision rights, speak with an excluded analyst, and publicly acknowledge when dissent changes a decision. User evaluation: **10/10** (qualitative feedback only).
 
@@ -254,34 +266,48 @@ The following are reconstructed fictional case summaries based on the correspond
 
 ### MI-27 — Independent judgment amid family-capital conflicts of interest
 
+Standalone reconstructed case summary: [dialogues/MI-27-independent-judgment-family-capital-conflicts.md](dialogues/MI-27-independent-judgment-family-capital-conflicts.md). This is a case summary, not a verbatim dialogue.
+
 Александр, a 47-year-old independent family-capital manager, faces pressure from the family investment committee chair and an external adviser to support a more aggressive allocation. His accountability for execution is not matched by clearly updated authority, and he feels loyalty to the deceased founder. The simulated consultation separates investment merits, governance, professional identity, loyalty, and health strain. It explores who recommends, decides, executes, monitors risk, and bears accountability. The self-review identifies missing exploration of financial dependence, adviser incentives, prior conflict history, and governance documents. User evaluation: **10/10** (qualitative feedback, not independent supervision or competency assessment). Fictional reconstructed teaching simulation, not a verbatim transcript or real-client record.
 
 ### MI-28 — Family-system conflict and family-office governance
+
+Standalone reconstructed case summary: [dialogues/MI-28-family-system-conflict-family-office-governance.md](dialogues/MI-28-family-system-conflict-family-office-governance.md). This is a case summary, not a verbatim dialogue.
 
 Анна, a 42-year-old family investment committee chair, is caught between her entrepreneurial brother, her spouse, and a long-serving family-office manager after the founder's death. An earlier accelerated review of her spouse's project creates a plausible fairness concern; the manager receives conflicting instructions under an outdated governance framework. The consultation distinguishes family relationships, ownership interests, governance rights, investment decisions, and professional roles. It also considers grief, personal strain, and the chair's expectation that she must hold the family together. The self-review identifies unresolved legal ownership, financial dependencies, investment competence, and safeguards for external experts. User evaluation: **10/10** (qualitative feedback, not independent supervision or competency assessment). Fictional reconstructed teaching simulation, not a verbatim transcript or real-client record.
 
 
 ### MI-29 — Inheritance, autonomy, and unwanted succession
 
+Standalone reconstructed case summary: [dialogues/MI-29-inheritance-autonomy-unwanted-succession.md](dialogues/MI-29-inheritance-autonomy-unwanted-succession.md). This is a case summary, not a verbatim dialogue.
+
 Кирилл, 32, an architect and beneficiary of a family investment group, is expected by his mother and uncle to prepare for leadership after his father's death. He prefers his own architectural practice, does not reject responsible ownership, and fears that refusing an executive role will be treated as betrayal. The simulated consultation distinguishes lack of desire from lack of preparation and fear of failure; explores family loyalty, grief, the mother's emotional expectations, possible uncle incentives, ownership versus executive management, and financial/legal dependencies. It recommends independent legal clarification before decisions and medical assessment of persistent sleep and concentration problems. The self-review identifies unresolved ownership documents, governance control, other family interests, financial sustainability of the practice, and the risk that training becomes another form of pressure. User evaluation: **10/10** (qualitative feedback, not independent supervision or competency assessment). Fictional reconstructed teaching simulation, not a verbatim transcript or real-client record.
 
 
 ### MI-30 — Family-business sale, legacy, and competing stakeholder interests
+
+Standalone reconstructed case summary: [dialogues/MI-30-family-business-sale-legacy-stakeholders.md](dialogues/MI-30-family-business-sale-legacy-stakeholders.md). This is a case summary, not a verbatim dialogue.
 
 Александр, 45, chairs a family-owned industrial group and is considering selling control to a strategic buyer. His sister sees a sale as betrayal of the founder's legacy; his brother fears losing his role and influence; their mother invokes the founder's wishes; the board is divided. The consultation compares sale and independent-development scenarios without presuming which is preferable. It distinguishes symbolic legacy from economic viability and explores employee, shareholder, buyer, governance, and adviser-conflict questions. It considers sleep disruption, irritability, reduced exercise, and family disengagement without diagnosing burnout. The client chooses an independent comparison of both scenarios, separate family conversations, verification of buyer commitments, clearer responsibility allocation, and medical advice. The self-review identifies unresolved legal rights, assets and licenses, buyer capability, employee participation, family financial interests, expert independence, and the client's own incentives. User evaluation: **10/10** (qualitative feedback, not independent supervision or competency assessment). Fictional reconstructed teaching simulation, not a verbatim transcript or real-client record.
 
 
 ### MI-31 — Ownership responsibility, family loyalty, and manager independence
 
+Standalone reconstructed case summary: [dialogues/MI-31-ownership-responsibility-family-loyalty-manager-independence.md](dialogues/MI-31-ownership-responsibility-family-loyalty-manager-independence.md). This is a case summary, not a verbatim dialogue.
+
 Артём, 36, inherited a 30% interest in a family investment group but does not want an operational role. The long-serving manager, Сергей, prepares and recommends investments and has professional relationships with some proposed funds. Артём fears that questioning him would betray his late father's trust and alienate his mother, yet worries that the manager has become too influential in setting the decision agenda. The consultation distinguishes ownership responsibility from daily management, governance vulnerability from proven misconduct, and family loyalty from professional accountability. It explores disclosure of relationships, independent review, alternative proposals, committee powers, and the client's prolonged sleep and concentration difficulties. The client chooses a measured discussion with his mother, independent strategy review, greater transparency, clarified committee authority, and medical advice. The self-review identifies missing legal, compensation, governance, financial-dependence, family-retaliation, and health questions. User evaluation: **10/10** (qualitative feedback, not independent supervision or competency assessment). Fictional reconstructed teaching simulation, not a verbatim transcript or real-client record.
 
 
 ### MI-32 — Professional independence under family and investment-board pressure
 
+Standalone reconstructed case summary: [dialogues/MI-32-professional-independence-family-board-pressure.md](dialogues/MI-32-professional-independence-family-board-pressure.md). This is a case summary, not a verbatim dialogue.
+
 Михаил, 49, manages a family investment office and faces pressure to support a related-party investment promoted by the family matriarch. He believes the project's risk/return profile is weak but fears being branded disloyal and losing his role. The consultation separates his formal advisory mandate from the board's approval authority; examines evidence of exclusion from meetings without assuming motive; tests whether his own caution may partly protect him from responsibility; and explores sleep disruption, concentration problems, and withdrawal from family and sport. The client chooses an evidence-based memo, independent review of the project and related parties, clarification of decision rights, a measured conversation with the family, documented professional dissent where appropriate, and medical assessment. Self-review identifies missing evidence about financial dependence, decision-makers behind exclusion, formal recusal rules, stakeholder effects, and health severity. User rating: maximum / 10/10 (qualitative feedback, not independent supervision). Fictional teaching simulation, not a verbatim transcript or real-client record.
 
 
 ### MI-33 — Integrated multi-stakeholder family-capital conflict
+
+Standalone reconstructed case summary: [dialogues/MI-33-integrated-multi-stakeholder-family-capital-conflict.md](dialogues/MI-33-integrated-multi-stakeholder-family-capital-conflict.md). This is a case summary, not a verbatim dialogue.
 
 Александр, 41, chairs a family investment council after the founder's death. The family is divided over governance, succession, a proposed €120m infrastructure investment, the long-serving manager's ambiguous mandate, a council member's professional connection to the fund, and the next generation's demand for transparency. The consultation explores the chair's need to prove himself as successor, sibling recognition, family legacy, the manager's loyalty and role, possible conflicts requiring disclosure, and the difference between ownership, governance, and operational authority. It avoids assigning motives to absent participants as facts. The client chooses a governance review, inclusion of his sister and mother, clarification of the manager's mandate, independent analysis of €50m/€80m/€120m scenarios, formal conflict review, better beneficiary information, and medical/psychological support for persistent changes in sleep, appetite, concentration, and activity. Self-review identifies missing family history, legal rights, economic interests, employee departure evidence, and the client's willingness to delegate. User rating: **10/10** (“блестяще”), qualitative feedback rather than independent supervision. Fictional teaching simulation, not a verbatim transcript or real-client record.
 
