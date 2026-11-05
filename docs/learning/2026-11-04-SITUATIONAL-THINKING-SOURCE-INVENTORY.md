@@ -18,16 +18,16 @@
 | Lesson 8 — “Несовместимые версии одного события” | User message, 2026-11-04 | ST-09 — Alexander, Marina and Denis | [Archived](../psychology/lessons/SITUATIONAL-THINKING-LESSON-08-INCOMPATIBLE-VERSIONS-OF-ONE-EVENT.md) |
 | Lesson 9 — “Когда человек защищает удобную версию событий” | User-uploaded original file, 2026-11-05 | ST-10 — Viktor; the case facts match the Casebook summary | [Archived in full](../psychology/lessons/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md) |
 | Lesson 10 — “Правда как инструмент введения в заблуждение” | User message, 2026-11-05 | ST-11 — Roman; full case and communication sequence match the Casebook summary | [Archived in full](../psychology/lessons/SITUATIONAL-THINKING-LESSON-10-TRUTH-AS-MISLEADING-TOOL.md) |
+| Lesson 11 — “Когда на человека давят сразу несколько сторон” | User-uploaded original file, 2026-11-05 | ST-12 — Elena; founder, team, gratitude, guilt, and professional independence match the Casebook summary | [Archived in full](../psychology/lessons/SITUATIONAL-THINKING-LESSON-11-MULTIPLE-SIDES-OF-PRESSURE.md) |
 
 ## Known sequence items whose full originals remain unverified
 
 | Course item | Title recorded in the user's sequence | Casebook material | Source status |
 |---|---|---|---|
-| Lesson 11 | “Когда на человека давят сразу несколько сторон” | ST-12 — Elena under pressure from founder, team and role expectations | Full original not located; mapping is plausible but not verified against the original |
 | Lesson 12 | “Когда правильного решения без потерь не существует” | ST-13 — Alexey and Mikhail, friendship versus team and leadership accountability | Full original not located; mapping is plausible but not verified against the original |
 | Lesson 13 | “Интеграционная практика” | ST-14 — Family Office Atlas, unclear authority and parallel instructions | Full original not located; mapping is plausible but not verified against the original |
 
-The ST-12–ST-14 correspondences below are **working hypotheses only**, based on thematic fit and sequence order. They are not accepted as verified crosswalk entries until each original is retrieved and compared.
+The ST-13–ST-14 correspondences below are **working hypotheses only**, based on thematic fit and sequence order. They are not accepted as verified crosswalk entries until each original is retrieved and compared.
 
 ## Separate practice block — four reconstructed dialogue simulations
 
@@ -60,4 +60,4 @@ Do not:
 
 When additional full source message bodies become accessible, export them without paraphrase, compare each file against the original, verify dialogue order and headings, then update the Casebook, Learning Log, and this inventory.
 
-**Current archive state:** Full originals for Lessons 1–10 are archived in this branch. Full originals for Lessons 11–13 remain unverified. ST-02 is a separate practice case. Module II-A remains an independent applied block; competency level remains E3 and is limited to user-reviewed simulations.
+**Current archive state:** Full originals for Lessons 1–11 are archived in this branch. Full originals for Lessons 12–13 remain unverified. ST-02 is a separate practice case. Module II-A remains an independent applied block; competency level remains E3 and is limited to user-reviewed simulations.
