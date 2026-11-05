@@ -7,7 +7,7 @@
 - [Learning log](../learning/LEARNING-LOG.md) — chronological learning evidence.
 - [Psychology standards and corrections](../continuity/CORRECTIONS-AND-STANDARDS.md) — mandatory user-reviewed corrections.
 
-The casebook contains structured case summaries, not a complete export of every historical dialogue. The situational-thinking originals for Lessons 1–8 are archived as standalone files, with the four-dialogue practice block kept separately and clearly labelled as reconstructed simulations. Summaries are not substitutes for full source material.
+The casebook contains structured case summaries, not a complete export of every historical dialogue. The situational-thinking originals for Lessons 1–9 are archived as standalone files, with the four-dialogue practice block kept separately and clearly labelled as reconstructed simulations. Summaries are not substitutes for full source material.
 - [Lesson 8 — Shame, guilt, and fear of status loss](lessons/LESSON-08-SHAME-GUILT-STATUS-LOSS.md) — investment-environment psychology, Streams A and B.
 - [Lesson 9 — Envy, rivalry, and competition between leaders](lessons/LESSON-09-ENVY-RIVALRY-LEADERSHIP-COMPETITION.md) — investment psychology, power dynamics, and professional relationships.
 - [Lesson 10 — Manipulation and hidden struggles for influence](lessons/LESSON-10-MANIPULATION-HIDDEN-POWER-STRUGGLES.md) — investment psychology, power, communication, and organizational behavior.
@@ -36,7 +36,7 @@ The source text of Lesson 2 contains embedded image/search-result captions and s
 
 This is an independent applied training block. It is not part of Module I, Module II (Psychodynamics of Personality), or Module III (Motivational Interviewing).
 
-**Verified full-original archive coverage: Lessons 1–8**
+**Verified full-original archive coverage: Lessons 1–9**
 - [Lesson 1 — First assessment](lessons/SITUATIONAL-THINKING-LESSON-01-FIRST-ASSESSMENT.md) — ST-01, Sergey and Zhanna.
 - [Lesson 2 — Conflicting accounts](lessons/SITUATIONAL-THINKING-LESSON-02-CONFLICTING-ACCOUNTS.md) — ST-03, Anna and Mikhail.
 - [Lesson 3 — Distorted memory and intentional omission](lessons/SITUATIONAL-THINKING-LESSON-03-DISTORTED-MEMORY-AND-OMISSION.md) — ST-04, Elena and Pavel.
@@ -46,8 +46,7 @@ This is an independent applied training block. It is not part of Module I, Modul
 - [Lesson 7 — Conflict of interest and rationalization](lessons/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md) — ST-08.
 - [Lesson 8 — Incompatible versions of one event](lessons/SITUATIONAL-THINKING-LESSON-08-INCOMPATIBLE-VERSIONS-OF-ONE-EVENT.md) — ST-09, Alexander, Marina and Denis.
 
-**Lesson 9 source located; GitHub export pending**
-- **Lesson 9 — “Когда человек защищает удобную версию событий”.** The complete user-supplied source is available in the Library file “Вставленный текст(3).txt”. Its Viktor case corresponds to the Casebook's ST-10 summary. It has not yet been exported as a GitHub lesson file; the full 13-item source/mapping audit is not yet complete. The eventual path must use the unique `SITUATIONAL-THINKING-LESSON-09-` prefix, never the investment-psychology `LESSON-09` path.
+- [Lesson 9 — “Когда человек защищает удобную версию событий”](lessons/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md) — full user-supplied original archived; Viktor case corresponds to ST-10. The archive filename is separate from the investment-psychology Lesson 9.
 
 **Lessons 10–13 — sequence titles recorded; full originals not yet verified**
 - **Lesson 10 — “Правда как инструмент введения в заблуждение”.**
@@ -60,4 +59,4 @@ The Casebook contains summaries ST-11–ST-14, but the full original texts for L
 **Separate practice block**
 - [Practice 1 — Four reconstructed dialogues](dialogues/SITUATIONAL-THINKING-PRACTICE-01-FOUR-RECONSTRUCTED-DIALOGUES.md) — Sergey/Zhanna (ST-01), Kolya/Sasha (ST-02), Anna/Mikhail (ST-03), Elena/Pavel (ST-04). These are reconstructed simulations, not four additional numbered lessons. ST-02 is an additional case, not a missing lesson.
 
-**Archive status:** Full originals for Lessons 1–8 are archived in this branch. Lesson 9's complete source is located in Library and awaits export after the full-sequence audit. Lessons 10–13 remain source-recovery items. The course is recorded as completed in the training history, but the GitHub archive must not be described as containing all 13 originals. Detailed source locations and the lesson-to-case crosswalk are maintained in the [Module II-A source inventory](../learning/2026-11-04-SITUATIONAL-THINKING-SOURCE-INVENTORY.md).
+**Archive status:** Full originals for Lessons 1–9 are archived in this branch. Lessons 10–13 remain source-recovery items. The course is recorded as completed in the training history, but the GitHub archive must not be described as containing all 13 originals. Detailed source locations and the lesson-to-case crosswalk are maintained in the [Module II-A source inventory](../learning/2026-11-04-SITUATIONAL-THINKING-SOURCE-INVENTORY.md).
