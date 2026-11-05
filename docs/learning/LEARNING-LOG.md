@@ -928,3 +928,19 @@
 - **Evidence level before → after:** No change.
 - **Project evidence pointer:** Module II-A Lesson 10 archive and source inventory.
 - **Register updated:** No.
+
+
+### 2026-11-05 — Module II-A: full original of situational-thinking Lesson 11 archived
+
+- **Project/chat:** Dasha — Module II-A, situational thinking and analysis of complex professional situations.
+- **Competency focus:** Multiple simultaneous loyalties; separating gratitude from obedience, real obligations from self-imposed debt, anticipatory rejection from established consequences, and personal psychological work from organizational decision-making.
+- **Question or task:** Preserve the complete original of Lesson 11, “Когда на человека давят сразу несколько сторон”, and verify its case mapping.
+- **Sources/material reviewed:** User-uploaded original text file, 192 lines and 11,037 characters.
+- **Dasha's actual contribution:** Read the supplied source in full; archived it under a unique Module II-A filename; updated the source inventory, Psychology README, Casebook crosswalk, CURRENT-STATE, and this Learning Log.
+- **Result/artifact:** `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-11-MULTIPLE-SIDES-OF-PRESSURE.md`.
+- **Case mapping:** ST-12 — Elena, managing director caught between the founder who supported her career and a team that opposes the founder's preferred appointment. The full original confirms the mapping.
+- **What was learned:** Gratitude does not create an unlimited duty to agree. A person may anticipate rejection and concede before the other party responds; this must be distinguished from real power asymmetry and actual career risk. The psychologist helps the client clarify chosen obligations, self-imposed obligations, values, and the price of trying to keep every party satisfied; the psychologist does not decide the appointment or promise that relationships will remain intact.
+- **Professional boundaries:** The source explicitly excludes candidate assessment, HR investigation, legal/compliance findings, and guarantees about career or relationship outcomes. Threats, harassment, or abuse of authority require appropriate organizational/legal processes.
+- **Verification:** The full source was read from the uploaded file and archived. The separate investment-psychology Lesson 11 was not targeted. ST-12 is now confirmed; ST-13 and ST-14 remain provisional until Lessons 12 and 13 originals are checked.
+- **Evidence level:** No competency promotion. Module II-A remains E3, limited to user-reviewed simulations; archival completion is not evidence of independent practice or clinical qualification.
+- **Register updated:** No.
