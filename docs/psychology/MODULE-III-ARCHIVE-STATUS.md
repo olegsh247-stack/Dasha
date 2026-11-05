@@ -47,7 +47,7 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 | MI-32 | Completion record and detailed learning-log evidence | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 | MI-33 | Completion record and detailed learning-log evidence | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 
-**Important distinction:** “Separate dialogue artifact: Yes” does not mean verbatim transcript. The existing MI-10…MI-15, MI-17…MI-22, MI-26, and newly split MI-23…MI-25 and MI-27…MI-33 files are reconstructed fictional teaching simulations or concise case records. They must retain their individual provenance labels.
+**Important distinction:** “Separate file: Yes” does not mean verbatim transcript. The existing MI-10…MI-15, MI-17…MI-22, MI-26, and newly split MI-23…MI-25 and MI-27…MI-33 files are reconstructed fictional teaching simulations or concise case records. They must retain their individual provenance labels.
 
 ## Confirmed recovery findings
 
