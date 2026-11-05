@@ -957,3 +957,17 @@
 - **Verification:** Original archived under a unique Module II-A filename. Source Inventory, Psychology README, Casebook, and CURRENT-STATE updated. Lesson 13 / ST-14 remains pending source verification.
 - **Evidence:** No competency promotion; Module II-A remains E3, limited to user-reviewed simulations.
 - **Register updated:** No.
+
+### 2026-11-05 — Module II-A: Lesson 13 archived; situational-thinking block source archive complete
+
+- **Project/chat:** Dasha — Module II-A, situational thinking and analysis of complex professional situations.
+- **User-supplied source:** Complete original “Занятие 13. Интеграционная практика — Когда конфликт уже стал системой”, supplied in this conversation on 2026-11-05.
+- **Artifact:** `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-13-INTEGRATION-PRACTICE.md`.
+- **Case mapping:** Lesson 13 → ST-14 — Family Office Atlas. The original confirms the existing Casebook case summary; the mapping is no longer provisional.
+- **Content preserved:** Mandate and confidentiality boundaries; five stakeholder interviews (founder, CEO, CFO, investment director, COO); verified organizational findings; separate individual psychological formulations; competing system-level hypotheses; management, psychological, and organizational recommendations; 6–8 week outcome checks; self-review and completion of the 13-lesson block.
+- **What was learned:** A leadership conflict can become a self-reinforcing organizational system. Formal delegation without psychological and operational completion of the former authority structure creates parallel power centres. Individual adaptation can sustain the system; responsibility remains asymmetric because leaders have more authority to change it than their subordinates. Psychological hypotheses must remain distinct from verified governance facts.
+- **Professional boundaries:** The simulation separates psychological work from financial review, HR investigation, legal/compliance assessment, and governance decisions. It explicitly acknowledges that all interviews are reconstructed and that only five stakeholder perspectives are represented.
+- **Verification:** The newly created GitHub file was fetched back. Title, 12 numbered sections, all five interview participants, Family Office Atlas setting, and the closing transition to motivational interviewing were checked. The ST-14 case mapping was compared with the Casebook summary. Source Inventory, Psychology README, Casebook, and CURRENT-STATE updated.
+- **Module status:** Full original archive coverage is now complete for Lessons 1–13. ST-02 remains a separate reconstructed practice case, not a numbered lesson.
+- **Evidence:** No competency promotion. Module II-A remains E3, limited to user-reviewed simulations; completing the archive does not establish independent practice, clinical qualification, or external validation.
+- **Register updated:** No.
