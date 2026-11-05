@@ -20,14 +20,11 @@
 | Lesson 10 — “Правда как инструмент введения в заблуждение” | User message, 2026-11-05 | ST-11 — Roman; full case and communication sequence match the Casebook summary | [Archived in full](../psychology/lessons/SITUATIONAL-THINKING-LESSON-10-TRUTH-AS-MISLEADING-TOOL.md) |
 | Lesson 11 — “Когда на человека давят сразу несколько сторон” | User-uploaded original file, 2026-11-05 | ST-12 — Elena; founder, team, gratitude, guilt, and professional independence match the Casebook summary | [Archived in full](../psychology/lessons/SITUATIONAL-THINKING-LESSON-11-MULTIPLE-SIDES-OF-PRESSURE.md) |
 | Lesson 12 — “Когда правильного решения без потерь не существует” | User message, 2026-11-05 | ST-13 — Alexey and Mikhail; the original confirms the conflict between friendship, responsibility to the team, guilt, and procedural fairness | [Archived in full](../psychology/lessons/SITUATIONAL-THINKING-LESSON-12-IRREVERSIBLE-TRADEOFFS.md) |
+| Lesson 13 — “Интеграционная практика: Когда конфликт уже стал системой” | User message, 2026-11-05 | ST-14 — Family Office Atlas; original confirms the case and its integrated psychological/organizational analysis | [Archived in full](../psychology/lessons/SITUATIONAL-THINKING-LESSON-13-INTEGRATION-PRACTICE.md) |
 
-## Known sequence items whose full originals remain unverified
+## Full-original archive status
 
-| Course item | Title recorded in the user's sequence | Casebook material | Source status |
-|---|---|---|---|
-| Lesson 13 | “Интеграционная практика” | ST-14 — Family Office Atlas, unclear authority and parallel instructions | Full original not located; mapping is plausible but not verified against the original |
-
-The ST-14 correspondence below is a **working hypothesis only**, based on thematic fit and sequence order. It is not accepted as a verified crosswalk entry until the original is retrieved and compared.
+All 13 original lessons in Module II-A are now archived as standalone files in this branch. Lesson-to-case mapping is verified through the supplied originals: Lesson 1 → ST-01; Lesson 2 → ST-03; Lesson 3 → ST-04; Lesson 4 → ST-05; Lesson 5 → ST-06; Lesson 6 → ST-07; Lesson 7 → ST-08; Lesson 8 → ST-09; Lesson 9 → ST-10; Lesson 10 → ST-11; Lesson 11 → ST-12; Lesson 12 → ST-13; Lesson 13 → ST-14.
 
 ## Separate practice block — four reconstructed dialogue simulations
 
@@ -45,7 +42,7 @@ These are explicitly reconstructed teaching simulations based on case conditions
 - `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md` contains case summaries for ST-01 through ST-14. These entries do not constitute the full original lessons or the four full simulations.
 - The Module II psychodynamics Lessons 1–6, Module III MI-1…MI-33, and investment-psychology lessons are separate curricula. Matching lesson numbers must not be used to fill gaps in Module II-A.
 - The investment-psychology `LESSON-09-ENVY-RIVALRY-LEADERSHIP-COMPETITION.md` is a different Lesson 9. Module II-A Lesson 9 must use the `SITUATIONAL-THINKING-LESSON-09-` namespace.
-- The course history records 13 completed items. That training-completion record must not be confused with verified full-original archive coverage.
+- The course history records 13 completed items; all 13 full originals are now archived in this branch. Training completion and archive coverage remain distinct records.ed full-original archive coverage.
 
 ## Retrieval limitation and handling rule
 
