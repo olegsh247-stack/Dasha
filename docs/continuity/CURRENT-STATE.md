@@ -47,9 +47,9 @@
 
 ### Module II-A — Situational thinking
 - This is a separate applied block, not a continuation or subpart of Module II psychodynamics and not part of Module III.
-- Training history records 13 completed items. Full-original GitHub archive coverage is confirmed for Lessons 1–9.
-- The complete user-supplied Lesson 9 original is archived in GitHub under the unique `SITUATIONAL-THINKING-LESSON-09-` path.
-- Full originals for Lessons 10–13 were not located in the accessible source set. Casebook summaries ST-11–ST-14 do not substitute for the original lessons; their lesson mapping remains unverified.
+- Training history records 13 completed items. Full-original GitHub archive coverage is confirmed for Lessons 1–10.
+- The complete user-supplied originals for Lessons 9 and 10 are archived in GitHub under unique `SITUATIONAL-THINKING-LESSON-09-` and `SITUATIONAL-THINKING-LESSON-10-` paths.
+- Lesson 10 maps to ST-11 (Roman), confirmed against the supplied original. Full originals for Lessons 11–13 remain unverified; Casebook summaries ST-12–ST-14 do not substitute for those source texts.
 - ST-02 (Kolya/Sasha) is an additional reconstructed practice case, not a numbered lesson. Do not treat ST identifiers as lesson numbers.
 - Situational thinking remains E3, limited to user-reviewed simulations. Source archiving does not establish independent professional practice, clinical qualification, or external validation.
 
