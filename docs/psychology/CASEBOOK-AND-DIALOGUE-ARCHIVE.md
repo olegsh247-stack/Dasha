@@ -39,16 +39,16 @@ The following ST entries are **case summaries**, not verbatim transcripts or ful
 | ST-09 — Alexander, Marina, and Denis | Participants remember a launch decision differently; records are ambiguous. | Confidence is not accuracy; reconstruct independently and separate what was heard from what was inferred. |
 | ST-10 — Viktor | Project lead knew of a material delay risk but omitted it from reporting and asked a colleague not to raise it. | Evidence supports conscious withholding; do not overstate this as fraud or personal gain without evidence. |
 | ST-11 — Roman | Reports true positive metrics while omitting context that changes the overall impression. | Truthful fragments can create a misleading whole; psychological analysis does not replace audit/compliance. |
-| ST-12 — Elena under pressure | Founder, team, and role expectations pull a managing director in different directions. | Explore gratitude, guilt, anticipatory fear, and actual authority without assuming manipulation. |
+| ST-12 — Elena under pressure | Founder asks Elena to support a preferred appointment; the team backs another candidate and threatens departures. Elena feels indebted to the founder and responsible for the team. | Separate gratitude from obedience, actual obligations from self-imposed debt, anticipatory rejection from established consequences, and psychological work from the hiring decision. |
 | ST-13 — Alexey and Mikhail | Longstanding friendship conflicts with responsibility for team complaints and leadership performance. | Separate loyalty, gratitude, management accountability, and procedural fairness. |
 | ST-14 — Family Office Atlas | Founder, CEO, CFO, investment director, and COO operate amid unclear authority and parallel instructions. | Integrate individual psychology with system design; formalize decision rights and review effects. |
 
 ### Course-to-case crosswalk and source status
 
-- **Verified full-original mapping:** Lesson 1 → ST-01; Lesson 2 → ST-03; Lesson 3 → ST-04; Lesson 4 → ST-05; Lesson 5 → ST-06; Lesson 6 → ST-07; Lesson 7 → ST-08; Lesson 8 → ST-09; Lesson 9 → ST-10; Lesson 10 → ST-11. The complete original files for Lessons 1–10 are archived as standalone files in this branch.
+- **Verified full-original mapping:** Lesson 1 → ST-01; Lesson 2 → ST-03; Lesson 3 → ST-04; Lesson 4 → ST-05; Lesson 5 → ST-06; Lesson 6 → ST-07; Lesson 7 → ST-08; Lesson 8 → ST-09; Lesson 9 → ST-10; Lesson 10 → ST-11; Lesson 11 → ST-12. The complete original files for Lessons 1–11 are archived as standalone files in this branch.
 - **Lesson 9 → ST-10 (Viktor):** The complete user-supplied original is archived at `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md`. The investment-psychology Lesson 9 file remains separate.
 - **Lesson 10 → ST-11 (Roman):** The complete original is archived at `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-10-TRUTH-AS-MISLEADING-TOOL.md`. Its Family Office case concerns truthful positive indicators presented without material context; the original supports the ST-11 correspondence.
-- **Lessons 11–13:** The sequence titles are known, but their complete original texts remain unverified. ST-12–ST-14 remain case summaries; their one-to-one lesson mappings are not yet verified.
+- **Lessons 12–13:** The sequence titles are known, but their complete original texts remain unverified. ST-13–ST-14 remain case summaries; their one-to-one lesson mappings are not yet verified.
 - **ST-02:** Kolya/Sasha is an additional reconstructed practice case in the separate four-dialogue block. It is not a numbered lesson and does not create a gap in lesson numbering.
 - The record of 13 completed training items is distinct from archive coverage. Do not describe all 13 originals as archived until the missing source texts have been recovered and checked.
 
