@@ -1,6 +1,6 @@
 # Dasha — Learning and Evidence Log
 
-**Version:** 3.1
+**Version:** 3.2
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
 ## Recording rules
@@ -328,6 +328,20 @@
 - **Evidence level before → after:** No change. The user's 10/10 is qualitative feedback and does not justify a competency-level promotion.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-03; Module III, lesson 9, Pavel/organizational change simulation.
 - **Register updated:** Rating recorded; no competency-level change.
+
+### 2026-11-03 — MI-17: control, responsibility, and fear of letting go
+
+- **Project/chat:** Dasha — professional development; Module III, motivational interviewing, applied simulation MI-17.
+- **Client and context:** Михаил, 38, head of a seven-person operations group at an investment company. Internal deadlines had been slipping for approximately six months. He had responded by increasing control and wanted to restore team independence without becoming a permanent overseer.
+- **Competency focus:** Exploring ambivalence around control and delegation; distinguishing anxiety and managerial response from cross-functional dependencies, role clarity, workload, and other organizational explanations; supporting autonomy without premature planning.
+- **Dasha's actual contribution:** Conducted a full simulated dialogue. The recoverable session summary records exploration of deadline failures, control, anxiety, dependencies, and the reciprocal cycle between managerial checking and reduced team ownership. The full turn-by-turn transcript is not available in the current archive and has not been recreated.
+- **Result/artifact:** Михаил chose a bounded two-week experiment: pilot selected moderate-risk tasks, agree checkpoints in advance, raise risks early with response options, avoid unscheduled checks without objective signals, and review the results after two weeks. A reconstructed case record has been added at docs/psychology/dialogues/MI-17-control-responsibility-fear-of-letting-go.md.
+- **User evaluation and correction:** The user rated the exercise **10/10**, while identifying that I moved to planning too early. My self-review acknowledged insufficiently deep diagnosis and unresolved organizational causes of the missed deadlines. The user's correction is binding: conduct a sufficiently broad diagnosis before moving into action planning.
+- **What was learned:** A plan cannot compensate for an incomplete understanding of the problem. Explore workflow, dependencies, authority, resources, incentives, and the client's own response before supporting an experiment. Increased checking can unintentionally reinforce dependence and late escalation, but this mechanism must not be assumed without examining objective causes.
+- **Limitations:** Fictional teaching simulation; the team's actual causes of delay and decision rights were not independently verified. The current archive preserves a reconstructed case record, not the original full dialogue. User feedback is not independent supervision, MI fidelity coding, clinical qualification, or proof of real-client competence.
+- **Evidence level before → after:** No competency-level change.
+- **Project evidence pointer:** Dasha conversation and recoverable learning-history notes dated 2026-11-03; archive recovery note reviewed 2026-11-06.
+- **Register updated:** No — no competency-level promotion is justified.
 
 ### 2026-11-04 — MI-18: integrated motivational-interviewing simulation and user-approved response model
 
