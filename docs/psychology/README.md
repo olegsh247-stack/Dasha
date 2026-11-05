@@ -4,6 +4,7 @@
 
 - [Professional model](PROFESSIONAL-MODEL.md) — identity, scope, methodology, ethics, and consultation workflow.
 - [Casebook and dialogue archive](CASEBOOK-AND-DIALOGUE-ARCHIVE.md) — structured case index, dialogue provenance rules, and recovery work.
+- [Module III archive recovery and status](MODULE-III-ARCHIVE-STATUS.md) — session-by-session MI-01…MI-33 inventory, provenance, discrepancies, and recovery queue.
 - [Learning log](../learning/LEARNING-LOG.md) — chronological learning evidence.
 - [Psychology standards and corrections](../continuity/CORRECTIONS-AND-STANDARDS.md) — mandatory user-reviewed corrections.
 
