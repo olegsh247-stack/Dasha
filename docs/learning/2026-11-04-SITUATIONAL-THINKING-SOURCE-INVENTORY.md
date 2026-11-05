@@ -16,7 +16,7 @@
 | Lesson 6 — “Скрытый интерес: чего человек добивается, не говоря об этом прямо” | User-supplied original, 2026-11-04 | ST-07 — Alexey, Viktor and Irina | [Archived](../psychology/lessons/SITUATIONAL-THINKING-LESSON-06-HIDDEN-INTEREST.md) |
 | Lesson 7 — “Конфликт интересов и рационализация” | User-supplied original, 2026-11-04 | ST-08 — Andrey, Mark, Irina and Viktor | [Archived](../psychology/lessons/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md) |
 | Lesson 8 — “Несовместимые версии одного события” | User message, 2026-11-04 | ST-09 — Alexander, Marina and Denis | [Archived](../psychology/lessons/SITUATIONAL-THINKING-LESSON-08-INCOMPATIBLE-VERSIONS-OF-ONE-EVENT.md) |
-| Lesson 9 — “Когда человек защищает удобную версию событий” | Library file “Вставленный текст(3).txt”; complete original located and read | ST-10 — Viktor; the case facts match the Casebook summary | **Not yet exported** — held pending completion of the full 13-item source audit |
+| Lesson 9 — “Когда человек защищает удобную версию событий” | User-uploaded original file, 2026-11-05 | ST-10 — Viktor; the case facts match the Casebook summary | [Archived in full](../psychology/lessons/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md) |
 
 ## Known sequence items whose full originals remain unverified
 
@@ -60,4 +60,4 @@ Do not:
 
 When additional full source message bodies become accessible, export them without paraphrase, compare each file against the original, verify dialogue order and headings, then update the Casebook, Learning Log, and this inventory.
 
-**Current archive state:** Full originals for Lessons 1–8 are archived in this branch. Lesson 9 is available in Library and awaits export. Full originals for Lessons 10–13 remain unverified. ST-02 is a separate practice case. Module II-A remains an independent applied block; competency level remains E3 and is limited to user-reviewed simulations.
+**Current archive state:** Full originals for Lessons 1–9 are archived in this branch. Full originals for Lessons 10–13 remain unverified. ST-02 is a separate practice case. Module II-A remains an independent applied block; competency level remains E3 and is limited to user-reviewed simulations.
