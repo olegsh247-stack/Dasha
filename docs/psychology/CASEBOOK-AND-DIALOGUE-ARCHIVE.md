@@ -45,10 +45,10 @@ The following ST entries are **case summaries**, not verbatim transcripts or ful
 
 ### Course-to-case crosswalk and source status
 
-- **Verified full-original mapping:** Lesson 1 → ST-01; Lesson 2 → ST-03; Lesson 3 → ST-04; Lesson 4 → ST-05; Lesson 5 → ST-06; Lesson 6 → ST-07; Lesson 7 → ST-08; Lesson 8 → ST-09; Lesson 9 → ST-10; Lesson 10 → ST-11; Lesson 11 → ST-12; Lesson 12 → ST-13. The complete original files for Lessons 1–12 are archived as standalone files in this branch.
+- **Verified full-original mapping:** Lesson 1 → ST-01; Lesson 2 → ST-03; Lesson 3 → ST-04; Lesson 4 → ST-05; Lesson 5 → ST-06; Lesson 6 → ST-07; Lesson 7 → ST-08; Lesson 8 → ST-09; Lesson 9 → ST-10; Lesson 10 → ST-11; Lesson 11 → ST-12; Lesson 12 → ST-13; Lesson 13 → ST-14. The complete original files for Lessons 1–13 are archived as standalone files in this branch.
 - **Lesson 9 → ST-10 (Viktor):** The complete user-supplied original is archived at `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md`. The investment-psychology Lesson 9 file remains separate.
 - **Lesson 10 → ST-11 (Roman):** The complete original is archived at `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-10-TRUTH-AS-MISLEADING-TOOL.md`. Its Family Office case concerns truthful positive indicators presented without material context; the original supports the ST-11 correspondence.
-- **Lesson 13:** The sequence title is known, but its complete original text remains unverified. ST-14 remains a case summary; its one-to-one lesson mapping is not yet verified.
+- **Lesson 13 → ST-14 (Family Office Atlas):** The complete original is archived at `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-13-INTEGRATION-PRACTICE.md`. The supplied integration practice confirms the mapping and integrates founder/CEO role transition, team adaptation to parallel authority, psychological hypotheses, governance defects, ethical mandate boundaries, and follow-up evaluation.
 - **ST-02:** Kolya/Sasha is an additional reconstructed practice case in the separate four-dialogue block. It is not a numbered lesson and does not create a gap in lesson numbering.
 - The record of 13 completed training items is distinct from archive coverage. Do not describe all 13 originals as archived until the missing source texts have been recovered and checked.
 
