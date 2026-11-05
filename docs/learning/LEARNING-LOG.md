@@ -944,3 +944,16 @@
 - **Verification:** The full source was read from the uploaded file and archived. The separate investment-psychology Lesson 11 was not targeted. ST-12 is now confirmed; ST-13 and ST-14 remain provisional until Lessons 12 and 13 originals are checked.
 - **Evidence level:** No competency promotion. Module II-A remains E3, limited to user-reviewed simulations; archival completion is not evidence of independent practice or clinical qualification.
 - **Register updated:** No.
+
+
+### 2026-11-05 — Module II-A: Lesson 12 archived
+
+- **Task:** Preserve the complete original “Когда правильного решения без потерь не существует” and verify its case mapping.
+- **Source:** Full text supplied by the user in this conversation on 2026-11-05.
+- **Artifact:** `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-12-IRREVERSIBLE-TRADEOFFS.md`.
+- **Mapping:** Lesson 12 → ST-13 (Alexey and Mikhail), confirmed against the supplied original.
+- **Focus:** Moral dilemmas, competing values, loyalty, responsibility for the team, guilt, shame, delayed intervention, and procedural fairness.
+- **Mandate and boundaries:** Confidential individual consultation; no investigation of complaints, validation of HR findings, or personnel decision by the psychologist.
+- **Verification:** Original archived under a unique Module II-A filename. Source Inventory, Psychology README, Casebook, and CURRENT-STATE updated. Lesson 13 / ST-14 remains pending source verification.
+- **Evidence:** No competency promotion; Module II-A remains E3, limited to user-reviewed simulations.
+- **Register updated:** No.
