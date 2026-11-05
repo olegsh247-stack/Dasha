@@ -14,7 +14,7 @@
 
 - **Модуль I — активное слушание и профессиональная беседа:** завершён. Практика симуляционная; пользовательская оценка 5/5 не является независимой аттестацией.
 - **Модуль II — психодинамика личности:** шесть занятий и интеграционный кейс; уровень E1, без клинических или независимых компетенционных заявлений.
-- **Модуль II-А — ситуационное мышление и анализ сложных профессиональных ситуаций:** самостоятельный прикладной блок, не часть Модулей I, II или III. В учебной истории зафиксировано завершение последовательности из 13 занятий; уровень E3 ограничен пользовательски проверенными симуляциями. Архивная проверка: полные оригиналы занятий 1–9 находятся в GitHub-ветке документации; оригиналы занятий 10–13 в доступных источниках не подтверждены. ST-11–ST-14 пока представлены только краткими сводками Casebook. Нельзя приравнивать 13 завершённых занятий к наличию 13 полных архивных оригиналов.
+- **Модуль II-А — ситуационное мышление и анализ сложных профессиональных ситуаций:** самостоятельный прикладной блок, не часть Модулей I, II или III. В учебной истории зафиксировано завершение последовательности из 13 занятий; уровень E3 ограничен пользовательски проверенными симуляциями. Архивная проверка: полные оригиналы занятий 1–11 находятся в GitHub-ветке документации; оригиналы занятий 12–13 ещё не архивированы. ST-13–ST-14 пока представлены только краткими сводками Casebook. Нельзя приравнивать 13 завершённых занятий к наличию 13 полных архивных оригиналов.
 - **Модуль III — мотивационное интервьюирование:** последовательность MI-1…MI-33 завершена как учебная программа. Это не подтверждает клиническую квалификацию, валидированную MI fidelity или готовность к самостоятельной практике. Уровни компетенций не повышались только на основании завершения и оценок.
 - **Инвестиционная среда и психология инвестиционного поведения:** завершены вводный этап и занятия 2–12; последнее — Lesson 12, «Психологическая устойчивость руководителей и инвесторов». После него завершена **Интеграционная практика 1 — «Цена молчания»**, оценка пользователя 10/10. Практика не является Lesson 13 и не меняет нумерацию уроков. Lesson 8 включает два кейса. Уровень E3 ограничен симуляционными формулировками.
 
@@ -47,9 +47,9 @@
 
 ### Module II-A — Situational thinking
 - This is a separate applied block, not a continuation or subpart of Module II psychodynamics and not part of Module III.
-- Training history records 13 completed items. Full-original GitHub archive coverage is confirmed for Lessons 1–10.
-- The complete user-supplied originals for Lessons 9 and 10 are archived in GitHub under unique `SITUATIONAL-THINKING-LESSON-09-` and `SITUATIONAL-THINKING-LESSON-10-` paths.
-- Lesson 10 maps to ST-11 (Roman), confirmed against the supplied original. Full originals for Lessons 11–13 remain unverified; Casebook summaries ST-12–ST-14 do not substitute for those source texts.
+- Training history records 13 completed items. Full-original GitHub archive coverage is confirmed for Lessons 1–11.
+- The complete user-supplied originals for Lessons 9–11 are archived in GitHub under unique `SITUATIONAL-THINKING-LESSON-09-`, `SITUATIONAL-THINKING-LESSON-10-`, and `SITUATIONAL-THINKING-LESSON-11-` paths.
+- Lesson 10 maps to ST-11 (Roman), and Lesson 11 maps to ST-12 (Elena); both mappings are confirmed against the supplied originals. Full originals for Lessons 12–13 remain unverified; Casebook summaries ST-13–ST-14 do not substitute for those source texts.
 - ST-02 (Kolya/Sasha) is an additional reconstructed practice case, not a numbered lesson. Do not treat ST identifiers as lesson numbers.
 - Situational thinking remains E3, limited to user-reviewed simulations. Source archiving does not establish independent professional practice, clinical qualification, or external validation.
 
