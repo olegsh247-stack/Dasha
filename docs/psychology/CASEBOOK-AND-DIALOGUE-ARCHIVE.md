@@ -45,9 +45,10 @@ The following ST entries are **case summaries**, not verbatim transcripts or ful
 
 ### Course-to-case crosswalk and source status
 
-- **Verified full-original mapping:** Lesson 1 → ST-01; Lesson 2 → ST-03; Lesson 3 → ST-04; Lesson 4 → ST-05; Lesson 5 → ST-06; Lesson 6 → ST-07; Lesson 7 → ST-08; Lesson 8 → ST-09. Each of these eight complete user-supplied lesson originals is archived as a standalone file in this branch.
-- **Lesson 9 → ST-10 (Viktor):** The complete user-supplied original is archived at `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md`. The source text was checked against the uploaded original; the investment-psychology Lesson 9 file remains separate.
-- **Lessons 10–13:** The sequence titles are known, but their complete original texts were not found in the accessible source set. ST-11–ST-14 remain case summaries; a one-to-one lesson mapping is not yet verified.
+- **Verified full-original mapping:** Lesson 1 → ST-01; Lesson 2 → ST-03; Lesson 3 → ST-04; Lesson 4 → ST-05; Lesson 5 → ST-06; Lesson 6 → ST-07; Lesson 7 → ST-08; Lesson 8 → ST-09; Lesson 9 → ST-10; Lesson 10 → ST-11. The complete original files for Lessons 1–10 are archived as standalone files in this branch.
+- **Lesson 9 → ST-10 (Viktor):** The complete user-supplied original is archived at `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md`. The investment-psychology Lesson 9 file remains separate.
+- **Lesson 10 → ST-11 (Roman):** The complete original is archived at `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-10-TRUTH-AS-MISLEADING-TOOL.md`. Its Family Office case concerns truthful positive indicators presented without material context; the original supports the ST-11 correspondence.
+- **Lessons 11–13:** The sequence titles are known, but their complete original texts remain unverified. ST-12–ST-14 remain case summaries; their one-to-one lesson mappings are not yet verified.
 - **ST-02:** Kolya/Sasha is an additional reconstructed practice case in the separate four-dialogue block. It is not a numbered lesson and does not create a gap in lesson numbering.
 - The record of 13 completed training items is distinct from archive coverage. Do not describe all 13 originals as archived until the missing source texts have been recovered and checked.
 
