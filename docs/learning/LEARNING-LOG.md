@@ -912,3 +912,19 @@
 - **Evidence level before → after:** No change.
 - **Project evidence pointer:** Module II-A Lesson 9 archive and source inventory.
 - **Register updated:** No.
+
+
+### 2026-11-05 — Module II-A: original situational-thinking Lesson 10 archived
+
+- **Project/chat:** Dasha — Module II-A, situational thinking and analysis of complex professional situations.
+- **Competency:** Analysis of half-truths, selective disclosure, contextual distortion, evasive answers, and impression management.
+- **Question or task:** Preserve the complete original of Lesson 10, “Правда как инструмент введения в заблуждение”, and verify its case mapping.
+- **Sources/material reviewed:** Complete lesson text supplied by the user in the conversation on 2026-11-05.
+- **Dasha's actual contribution:** Archived the supplied lesson text as a standalone Module II-A file without intentional abridgement; updated the source inventory, Psychology README, Casebook crosswalk, CURRENT-STATE, and Learning Log.
+- **Result/artifact:** `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-10-TRUTH-AS-MISLEADING-TOOL.md`.
+- **Verification:** The archive file was created and subsequently re-fetched from the target branch. The source describes Roman's Family Office reporting case, matching Casebook ST-11. Lessons 11–13 remain unverified.
+- **What was learned:** Literal truth of individual statements does not ensure an accurate overall impression. Analysis distinguishes half-truth, selective disclosure, contextual distortion, and evasive answers; establishes what the speaker knew and what they intended the recipient to infer; and separates conscious impression management from proven fraud or legal wrongdoing.
+- **Limitations / unresolved questions:** The source is a teaching simulation, not a real investigation. It does not establish fraud, personal gain, or actual investment loss. The originals and mappings for Lessons 11–13 still require verification.
+- **Evidence level before → after:** No change.
+- **Project evidence pointer:** Module II-A Lesson 10 archive and source inventory.
+- **Register updated:** No.
