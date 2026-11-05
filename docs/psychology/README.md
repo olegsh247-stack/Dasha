@@ -36,7 +36,7 @@ The source text of Lesson 2 contains embedded image/search-result captions and s
 
 This is an independent applied training block. It is not part of Module I, Module II (Psychodynamics of Personality), or Module III (Motivational Interviewing).
 
-**Verified full-original archive coverage: Lessons 1–11**
+**Verified full-original archive coverage: Lessons 1–12**
 - [Lesson 1 — First assessment](lessons/SITUATIONAL-THINKING-LESSON-01-FIRST-ASSESSMENT.md) — ST-01, Sergey and Zhanna.
 - [Lesson 2 — Conflicting accounts](lessons/SITUATIONAL-THINKING-LESSON-02-CONFLICTING-ACCOUNTS.md) — ST-03, Anna and Mikhail.
 - [Lesson 3 — Distorted memory and intentional omission](lessons/SITUATIONAL-THINKING-LESSON-03-DISTORTED-MEMORY-AND-OMISSION.md) — ST-04, Elena and Pavel.
@@ -49,14 +49,14 @@ This is an independent applied training block. It is not part of Module I, Modul
 - [Lesson 9 — “Когда человек защищает удобную версию событий”](lessons/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md) — full user-supplied original archived; Viktor case corresponds to ST-10. The archive filename is separate from the investment-psychology Lesson 9.
 - [Lesson 10 — “Правда как инструмент введения в заблуждение”](lessons/SITUATIONAL-THINKING-LESSON-10-TRUTH-AS-MISLEADING-TOOL.md) — full user-supplied original archived; Roman case corresponds to ST-11.
 - [Lesson 11 — “Когда на человека давят сразу несколько сторон”](lessons/SITUATIONAL-THINKING-LESSON-11-MULTIPLE-SIDES-OF-PRESSURE.md) — full user-uploaded original archived; Elena case corresponds to ST-12.
+- [Lesson 12 — “Когда правильного решения без потерь не существует”](lessons/SITUATIONAL-THINKING-LESSON-12-IRREVERSIBLE-TRADEOFFS.md) — full original archived; Alexey and Mikhail case corresponds to ST-13.
 
-**Lessons 12–13 — sequence titles recorded; full originals not yet verified**
-- **Lesson 12 — “Когда правильного решения без потерь не существует”.**
+**Lesson 13 — full original not yet verified**
 - **Lesson 13 — “Интеграционная практика”.**
 
-The Casebook contains summaries ST-13–ST-14; the full original texts for Lessons 12–13 and their sequential lesson-to-case correspondence remain unverified.
+The Casebook contains the ST-14 summary; the full original and its lesson-to-case correspondence remain unverified.
 
 **Separate practice block**
 - [Practice 1 — Four reconstructed dialogues](dialogues/SITUATIONAL-THINKING-PRACTICE-01-FOUR-RECONSTRUCTED-DIALOGUES.md) — Sergey/Zhanna (ST-01), Kolya/Sasha (ST-02), Anna/Mikhail (ST-03), Elena/Pavel (ST-04). These are reconstructed simulations, not four additional numbered lessons. ST-02 is an additional case, not a missing lesson.
 
-**Archive status:** Full originals for Lessons 1–11 are archived in this branch. Lessons 12–13 remain source-recovery items. The course is recorded as completed in the training history, but the GitHub archive must not be described as containing all 13 originals. Detailed source locations and the lesson-to-case crosswalk are maintained in the [Module II-A source inventory](../learning/2026-11-04-SITUATIONAL-THINKING-SOURCE-INVENTORY.md).
+**Archive status:** Full originals for Lessons 1–12 are archived in this branch. Lesson 13 remains a source-recovery item. The course is recorded as completed in the training history, but the GitHub archive must not be described as containing all 13 originals. Detailed source locations and the lesson-to-case crosswalk are maintained in the [Module II-A source inventory](../learning/2026-11-04-SITUATIONAL-THINKING-SOURCE-INVENTORY.md).
