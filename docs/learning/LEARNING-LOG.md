@@ -896,3 +896,19 @@
 - **Verification boundaries:** Lessons 1–8 and their ST mapping were checked against the archived full originals. Lesson 9 was read in full from the Library source and matched to the ST-10 Viktor summary. Lessons 10–13 and their ST mapping remain unverified. No missing source text was reconstructed. No duplicate lesson file was created.
 - **Evidence level:** No change. Situational thinking remains E3, limited to user-reviewed simulations; archive work does not establish independent practice, clinical qualification, or external validation.
 - **Register updated:** No.
+
+
+### 2026-11-05 — Module II-A: full original of situational-thinking Lesson 9 archived
+
+- **Project/chat:** Dasha — Module II-A, situational thinking and analysis of complex professional situations.
+- **Competency:** Chronology reconstruction; distinction between memory error, self-deception, conscious withholding, and intentional deception.
+- **Question or task:** Preserve and archive the complete original of Lesson 9, “Когда человек защищает удобную версию событий”.
+- **Sources/material reviewed:** User-uploaded original text (176 lines; 10,392 characters).
+- **Dasha's actual contribution:** Read the supplied original, created a uniquely named Module II-A lesson file, and checked the GitHub copy against the supplied source text. Updated the source inventory, Psychology README, Casebook crosswalk, and CURRENT-STATE.
+- **Result/artifact:** `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md`.
+- **Verification:** GitHub file content exactly matches the supplied source text. The separate investment-psychology `LESSON-09-ENVY-RIVALRY-LEADERSHIP-COMPETITION.md` was not modified. Lesson 9 is associated with ST-10 (Viktor), consistent with the Casebook summary. Lessons 10–13 remain unverified.
+- **What was learned:** Preserve the distinction between what a person knew, when they understood its significance, the decision to disclose or withhold it, and the later explanation of that decision. The lesson does not establish a personal-gain motive or prove an original plan to deceive.
+- **Limitations / unresolved questions:** The originals for Lessons 10–13 and their ST mappings still require source-level verification.
+- **Evidence level before → after:** No change.
+- **Project evidence pointer:** Module II-A Lesson 9 archive and source inventory.
+- **Register updated:** No.
