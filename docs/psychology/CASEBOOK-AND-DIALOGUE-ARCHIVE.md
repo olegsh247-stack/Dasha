@@ -20,9 +20,11 @@ For each case, future entries should contain: case ID/date/module/lesson; proven
 
 ---
 
-## A. Situational thinking — completed block
+## A. Module II-A — Situational thinking and analysis of complex professional situations
 
-The following are **case summaries**, not verbatim transcripts.
+This is a standalone applied block. It is separate from Module II (Psychodynamics of Personality) and Module III (Motivational Interviewing).
+
+The following ST entries are **case summaries**, not verbatim transcripts or full lesson texts.
 
 | Case | Core situation | Main learning |
 |---|---|---|
@@ -34,8 +36,6 @@ The following are **case summaries**, not verbatim transcripts.
 | ST-06 — Marina | Declines two promotions despite saying she wants advancement. | The offers lacked authority and had material costs; refusal may be rational, not avoidance. |
 | ST-07 — Alexey, Viktor, and Irina | Senior leader supports a former colleague for a role while a competing candidate has stronger formal indicators. | Separate professional preference, loyalty, influence, and uncertainty; use consistent independent assessment. |
 | ST-08 — Andrey and Viktor | Joint business interest may affect a hiring recommendation. | A conflict of interest is not proof of manipulation; disclose and independently manage the process. |
-
-**Full source archive status (2026-11-04):** Complete user-supplied originals for situational-thinking Lessons 1–8 are preserved as standalone files: [Lesson 1 / ST-01](lessons/SITUATIONAL-THINKING-LESSON-01-FIRST-ASSESSMENT.md), [Lesson 2 / ST-03](lessons/SITUATIONAL-THINKING-LESSON-02-CONFLICTING-ACCOUNTS.md), [Lesson 3 / ST-04](lessons/SITUATIONAL-THINKING-LESSON-03-DISTORTED-MEMORY-AND-OMISSION.md), [Lesson 4 / ST-05](lessons/SITUATIONAL-THINKING-LESSON-04-AMBIVALENCE-AND-ROLE-TRANSITION.md), [Lesson 5 / ST-06](lessons/SITUATIONAL-THINKING-LESSON-05-WORDS-AND-ACTIONS.md), [Lesson 6 / ST-07](lessons/SITUATIONAL-THINKING-LESSON-06-HIDDEN-INTEREST.md), [Lesson 7 / ST-08](lessons/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md), and [Lesson 8 / ST-09](lessons/SITUATIONAL-THINKING-LESSON-08-INCOMPATIBLE-VERSIONS-OF-ONE-EVENT.md). The [separate four-dialogue practice block](dialogues/SITUATIONAL-THINKING-PRACTICE-01-FOUR-RECONSTRUCTED-DIALOGUES.md) contains reconstructed simulations for ST-01, ST-02, ST-03 and ST-04; ST-02 remains an additional case, not a numbered lesson. The Casebook also contains summaries for ST-10–ST-14; these summaries do not establish that the corresponding full lesson texts are archived. Case summaries are not substitutes for full originals.
 | ST-09 — Alexander, Marina, and Denis | Participants remember a launch decision differently; records are ambiguous. | Confidence is not accuracy; reconstruct independently and separate what was heard from what was inferred. |
 | ST-10 — Viktor | Project lead knew of a material delay risk but omitted it from reporting and asked a colleague not to raise it. | Evidence supports conscious withholding; do not overstate this as fraud or personal gain without evidence. |
 | ST-11 — Roman | Reports true positive metrics while omitting context that changes the overall impression. | Truthful fragments can create a misleading whole; psychological analysis does not replace audit/compliance. |
@@ -43,18 +43,13 @@ The following are **case summaries**, not verbatim transcripts.
 | ST-13 — Alexey and Mikhail | Longstanding friendship conflicts with responsibility for team complaints and leadership performance. | Separate loyalty, gratitude, management accountability, and procedural fairness. |
 | ST-14 — Family Office Atlas | Founder, CEO, CFO, investment director, and COO operate amid unclear authority and parallel instructions. | Integrate individual psychology with system design; formalize decision rights and review effects. |
 
-**Important correction — ST-02 (user-reviewed professional standard):** Kolya's remark at the company party crossed the line of a harmless joke. It publicly questioned Sasha's professional achievements and implied that his position was secured through personal closeness to management. The absence of established malicious intent does not erase the impact or the reputational harm.
+### Course-to-case crosswalk and source status
 
-The appropriate response must:
-1. Name the public devaluation of Sasha's professional reputation directly; do not minimize it as a joke or a simple misunderstanding.
-2. Distinguish intent from impact. Do not equate the absence of proven malicious intent with the absence of harm.
-3. Establish whether this was an isolated incident or part of a repeated pattern of conduct.
-4. Require Kolya to take responsibility for what he said, without forcing a confession to motives that have not been established.
-5. Examine separately whether Sasha was subsequently excluded from work-related information and whether that exclusion affected his ability to do his job.
-
-**Boundary for any joint meeting:** It must not become a negotiation about whether Sasha has the right to regard the remark as offensive or harmful. That is not a matter for a vote. A joint meeting, if appropriate after separate assessment, should address accountable conduct, work arrangements, and future safeguards—not put the affected employee on trial for his reaction.
-
-**Provenance:** This is a user correction to a reconstructed teaching simulation, not evidence from a real workplace investigation. The full dialogue remains classified according to the archive's provenance rules; this correction must not be presented as a verbatim transcript.
+- **Verified full-original mapping:** Lesson 1 → ST-01; Lesson 2 → ST-03; Lesson 3 → ST-04; Lesson 4 → ST-05; Lesson 5 → ST-06; Lesson 6 → ST-07; Lesson 7 → ST-08; Lesson 8 → ST-09. Each of these eight complete user-supplied lesson originals is archived as a standalone file in this branch.
+- **Lesson 9:** The complete source “Когда человек защищает удобную версию событий” is available in Library. Its Viktor case matches the Casebook's ST-10 case summary. GitHub export is pending; use a unique `SITUATIONAL-THINKING-LESSON-09-` filename, not the investment-psychology `LESSON-09` path.
+- **Lessons 10–13:** The sequence titles are known, but their complete original texts were not found in the accessible source set. ST-11–ST-14 remain case summaries; a one-to-one lesson mapping is not yet verified.
+- **ST-02:** Kolya/Sasha is an additional reconstructed practice case in the separate four-dialogue block. It is not a numbered lesson and does not create a gap in lesson numbering.
+- The record of 13 completed training items is distinct from archive coverage. Do not describe all 13 originals as archived until the missing source texts have been recovered and checked.
 
 ## B. Motivational interviewing and work motivation — current module
 
