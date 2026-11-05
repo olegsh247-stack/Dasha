@@ -46,7 +46,7 @@ The following ST entries are **case summaries**, not verbatim transcripts or ful
 ### Course-to-case crosswalk and source status
 
 - **Verified full-original mapping:** Lesson 1 → ST-01; Lesson 2 → ST-03; Lesson 3 → ST-04; Lesson 4 → ST-05; Lesson 5 → ST-06; Lesson 6 → ST-07; Lesson 7 → ST-08; Lesson 8 → ST-09. Each of these eight complete user-supplied lesson originals is archived as a standalone file in this branch.
-- **Lesson 9:** The complete source “Когда человек защищает удобную версию событий” is available in Library. Its Viktor case matches the Casebook's ST-10 case summary. GitHub export is pending; use a unique `SITUATIONAL-THINKING-LESSON-09-` filename, not the investment-psychology `LESSON-09` path.
+- **Lesson 9 → ST-10 (Viktor):** The complete user-supplied original is archived at `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md`. The source text was checked against the uploaded original; the investment-psychology Lesson 9 file remains separate.
 - **Lessons 10–13:** The sequence titles are known, but their complete original texts were not found in the accessible source set. ST-11–ST-14 remain case summaries; a one-to-one lesson mapping is not yet verified.
 - **ST-02:** Kolya/Sasha is an additional reconstructed practice case in the separate four-dialogue block. It is not a numbered lesson and does not create a gap in lesson numbering.
 - The record of 13 completed training items is distinct from archive coverage. Do not describe all 13 originals as archived until the missing source texts have been recovered and checked.
