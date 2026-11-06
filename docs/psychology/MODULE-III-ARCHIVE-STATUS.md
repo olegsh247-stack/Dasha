@@ -14,7 +14,7 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 | Session | Learning evidence | Separate file | Current archive classification |
 |---|---|---|---|
 | MI-01 | Full original lesson supplied by the user; former Casebook summary integrated into the full file | Yes — `dialogues/MI-01-ambivalence.md` | Full original lesson; scientific references checked and completed |
-| MI-02 | Casebook summary and early learning record | No | Summary |
+| MI-02 | Full original lesson supplied by the user; former Casebook summary integrated into the full file | Yes — `dialogues/MI-02-focusing-agenda-mapping.md` | Full original lesson; focusing terminology and sources checked |
 | MI-03 | Casebook summary and learning record | No | Summary |
 | MI-04 | Casebook summary and learning record | No | Summary |
 | MI-05 | Casebook summary and learning record | No | Summary |
