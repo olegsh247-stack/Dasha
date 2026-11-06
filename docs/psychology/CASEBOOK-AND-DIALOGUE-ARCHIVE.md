@@ -59,7 +59,7 @@ These records are **case summaries** unless an original full dialogue is later a
 | Lesson | Case | Main learning |
 |---|---|---|
 | MI-01 | [Full original lesson: Ambivalence](dialogues/MI-01-ambivalence.md) — Alexander, managing partner, wants to delegate but fears losing control and significance. | Ambivalence; change talk and sustain talk; do not trigger the fixing reflex. The former short case record is integrated into the full lesson. |
-| MI-02 | Larisa, managing partner, brings several competing concerns. | Collaborative focusing and agenda mapping; choose a mutually agreed focus without hiding the organizational mandate. |
+| MI-02 | [Full original lesson: Focusing and agenda mapping](dialogues/MI-02-focusing-agenda-mapping.md) — Larisa, managing partner, brings several competing concerns. | Collaborative focusing and agenda mapping; choose a mutually agreed focus without hiding the organizational mandate. The former short case record is integrated into the full lesson. |
 | MI-03 | Alexander, 53, wants a strategic role but continues to control operations. | Elicit personally meaningful motivation; distinguish desire, reasons, ability, and readiness. |
 | MI-04 | Mikhail, 38, family-capital successor facing pressure from his father. | Distinguish external, introjected, identified, and integrated motivation; do not equate autonomy with rejecting family obligations. |
 | MI-05 | Kirill, 51, wants to delegate but fears losing control. | Translate intention into a small self-chosen experiment; distinguish intention, commitment, and implementation. |
