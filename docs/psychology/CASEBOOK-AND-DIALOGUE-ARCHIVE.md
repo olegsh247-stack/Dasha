@@ -54,7 +54,7 @@ The following ST entries are **case summaries**, not verbatim transcripts or ful
 
 ## B. Motivational interviewing and work motivation — current module
 
-These records are **case summaries** unless an original full dialogue is later attached.
+These records are **case summaries** unless a full original lesson or dialogue is linked.
 
 | Lesson | Case | Main learning |
 |---|---|---|
