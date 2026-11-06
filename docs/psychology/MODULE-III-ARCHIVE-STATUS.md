@@ -5,7 +5,7 @@
 
 ## Executive status
 
-The learning sequence MI-01…MI-33 is recorded as completed as a training programme. MI-01 now has a full original teaching lesson archived as a standalone file; this is not a claim that a verbatim historical dialogue transcript has been recovered. The wider archive remains incomplete as a dialogue collection. Completion of a simulation and preservation of its full dialogue are separate facts.
+The learning sequence MI-01…MI-33 is recorded as completed as a training programme. The archive is **not** complete as a dialogue collection. Completion of a simulation and preservation of its full dialogue are separate facts.
 
 MI-17 is now represented by a reconstructed case record based on the recoverable learning history. The session took place and received a 10/10 user rating, but its full dialogue is not available; no missing turns have been invented.
 
@@ -13,7 +13,7 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 
 | Session | Learning evidence | Separate file | Current archive classification |
 |---|---|---|---|
-| MI-01 | Full original lesson archived; former case summary superseded | [MI-01 full lesson](dialogues/MI-01-ambivalence.md) | Full lesson (not a verbatim historical transcript) |
+| MI-01 | Casebook summary and early learning record | No | Summary |
 | MI-02 | Casebook summary and early learning record | No | Summary |
 | MI-03 | Casebook summary and learning record | No | Summary |
 | MI-04 | Casebook summary and learning record | No | Summary |
