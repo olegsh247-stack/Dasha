@@ -159,15 +159,6 @@ When a source conversation becomes accessible, append the original turns without
 
 ### Archive rule reaffirmed
 
-## Module III — Motivational Interviewing: original lessons
-
-The following entries point to full original lessons supplied by the user. The Casebook is an index; the standalone files are the canonical lesson texts.
-
-| Lesson | Full original | Main learning |
-|---|---|---|
-| MI-01 — Ambivalence | [Full original lesson: Ambivalence](docs/psychology/dialogues/MI-01-ambivalence.md) — Alexander, managing partner, wants to delegate but fears losing control and significance. | Ambivalence; change talk and sustain talk; do not trigger the fixing reflex. The former short case record is integrated into the full lesson. |
-| MI-02 — Focusing | [Full original lesson: Focusing and agenda mapping](docs/psychology/dialogues/MI-02-focusing-agenda-mapping.md) — Larisa, managing partner, brings several competing concerns. | Collaborative focusing and agenda mapping; choose a mutually agreed focus without hiding the organizational mandate. The former short case record is integrated into the full lesson. |
-
 
 Every future psychology lesson should be captured as soon as practical. Preserve:
 1. the exact available dialogue turns and speaker labels;
