@@ -1,7 +1,9 @@
 # Dasha — Learning and Evidence Log
 
-**Version:** 3.2
+**Version:** 3.5  
 **Purpose:** Chronological record of significant learning events across chats and projects.
+
+**Reconciliation note (2026-11-05):** Version 3.5 retains the Library-only learning records and prior GitHub reconciliation, and adds the five verified 2026-11-05 Module II-A archive entries for situational-thinking Lessons 9–13. GitHub contains all 13 full original lesson files; the Library currently holds standalone full-text copies of Lessons 9, 11, and 13, while the other source files remain linked to GitHub pending file-by-file import. No competency level was changed by this consolidation.
 
 ## Recording rules
 
@@ -13,7 +15,7 @@
 - A failed attempt can be valuable learning evidence; do not hide it.
 - Update the Competency Register only when the evidence justifies a level change.
 - Do not duplicate long project reports here.
-- For the user's investment-environment psychology lesson sequence, the user has explicitly authorized a **10/10 user-feedback rating for every completed lesson in this sequence, including future lessons, unless the user changes this instruction**. Apply it consistently to the opening orientation and numbered lessons; record it as user feedback, not independent expert assessment or competency evidence. Normalize any accidental `100/100` notation in these lesson/dialogue records to `10/10` without changing the underlying rating.
+- For the user's investment-environment psychology lesson sequence, the user has explicitly authorized a **10/10 user-feedback rating for every completed lesson in this sequence, including future lessons, unless the user changes this instruction**. Apply consistently to the opening orientation and numbered lessons. This is qualitative user feedback, not independent expert assessment or competency evidence. Normalize accidental `100/100` notation in these lesson/dialogue records to `10/10` without changing the underlying rating.
 
 ## Entry format
 
@@ -219,11 +221,11 @@
 - **Sources/material reviewed:** SAMHSA, *TIP 35: Enhancing Motivation for Change in Substance Use Disorder Treatment*, Chapter 3 (2019), NCBI Bookshelf: https://www.ncbi.nlm.nih.gov/books/NBK571068/; Motivational Interviewing Network of Trainers (MINT), *Understanding Motivational Interviewing*: https://motivationalinterviewing.org/understanding-motivational-interviewing; MINT, *What New in MI-4*: https://motivationalinterviewing.org/sites/default/files/what_new_in_mi-4.pdf. SAMHSA's chapter is health-treatment guidance; its focusing principles were adapted cautiously to a simulated corporate-advisory context, not claimed as separately validated for investment firms.
 - **Dasha's actual contribution:** Explained the four interconnected MI processes; distinguished clear focus, agenda mapping, and sponsor/client agenda mismatch; conducted a full simulated dialogue with a managing partner presenting five concerns; jointly selected a concrete discussion focus; distinguished the client's controllable choices from systemic and other people's responsibilities; completed a self-review.
 - **Result/artifact:** Lesson 2 completed. The simulated client selected her own focus: examining what happens when she takes back decisions already delegated to her team. No action plan or forced commitment was introduced prematurely.
-- **Verification:** Cross-checked the explanation of focusing and agenda mapping against SAMHSA TIP 35 and MINT materials. Reviewed the dialogue for client choice, clear agreement on the focus, avoidance of premature planning, and avoidance of shifting organizational responsibility onto the client. The user has not supplied a separate numeric rating for this lesson in the current review; no independent MI coding or external expert review was performed.
+- **Verification:** Cross-checked the explanation of focusing and agenda mapping against SAMHSA TIP 35 and MINT materials. Reviewed the dialogue for client choice, clear agreement on the focus, avoidance of premature planning, and avoidance of shifting organizational responsibility onto the client. The user has not yet rated lesson 2; no independent MI coding or external expert review was performed.
 - **What was learned:** Focusing is a collaborative task, not a disguised persuasion technique. When several issues are present, map them and let the client choose a useful starting point. A specific focus should be concrete enough to guide exploration but must not be imposed. A sponsor's agenda must be disclosed and negotiated transparently; a systemic problem must not be reframed automatically as the client's personal defect.
 - **Limitations / unresolved questions:** One simulated case only. The primary source is a SAMHSA health-treatment protocol and the adaptation to a corporate advisory setting is conceptual. The recovered full lesson also clarifies confidentiality boundaries for employer-connected consultations. No real-client outcome, independent MI fidelity coding, or repeatable application is evidenced. This does not establish clinical qualification or authorization to provide licensed services.
 - **Evidence level before → after:** E0 → E2 (Explained) for the narrow competency of explaining MI focusing and collaborative agenda mapping, checked against reliable professional/regulator guidance. No E3 applied-competence claim and no broader MI competence claim.
-- **Project evidence pointer:** Dasha conversation dated 2026-11-03; full original lesson supplied again on 2026-11-06 and archived at `docs/psychology/dialogues/MI-02-focusing-agenda-mapping.md`.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-03; full original lesson supplied again on 2026-11-06 and archived at `docs/psychology/dialogues/MI-02-focusing-agenda-mapping.md` in GitHub and `/Dasha/Module III/MI-02-FOCUSING-AGENDA-MAPPING.md` in Library.
 - **Register updated:** Yes — added a narrowly scoped E2 focusing/agenda-mapping competency; overall MI application remains in progress and unassessed.
 
 ### 2026-11-03 — Motivational interviewing lesson 3: evoking personal motivation and exploring ambivalence
@@ -299,6 +301,7 @@
 - **Project evidence pointer:** Dasha conversation dated 2026-11-03; Module III, lesson 5, Kirill/managing-partner planning simulation and user's 10/10 review plus audience correction.
 - **Register updated:** No — the rating and one simulation do not justify a competency-level change.
 
+
 ### 2026-11-03 — User review of motivational-interviewing lesson 8: 10/10
 
 - **Project/chat:** Dasha professional development; Module III, lesson 8, “Мне всё равно”: disengagement, disappointment, protective distancing, and possible exhaustion.
@@ -329,79 +332,73 @@
 - **Project evidence pointer:** Dasha conversation dated 2026-11-03; Module III, lesson 9, Pavel/organizational change simulation.
 - **Register updated:** Rating recorded; no competency-level change.
 
-### 2026-11-03 — MI-17: control, responsibility, and fear of letting go
-
-- **Project/chat:** Dasha — professional development; Module III, motivational interviewing, applied simulation MI-17.
-- **Client and context:** Михаил, 38, head of a seven-person operations group at an investment company. Internal deadlines had been slipping for approximately six months. He had responded by increasing control and wanted to restore team independence without becoming a permanent overseer.
-- **Competency focus:** Exploring ambivalence around control and delegation; distinguishing anxiety and managerial response from cross-functional dependencies, role clarity, workload, and other organizational explanations; supporting autonomy without premature planning.
-- **Dasha's actual contribution:** Conducted a full simulated dialogue. The recoverable session summary records exploration of deadline failures, control, anxiety, dependencies, and the reciprocal cycle between managerial checking and reduced team ownership. The full turn-by-turn transcript is not available in the current archive and has not been recreated.
-- **Result/artifact:** Михаил chose a bounded two-week experiment: pilot selected moderate-risk tasks, agree checkpoints in advance, raise risks early with response options, avoid unscheduled checks without objective signals, and review the results after two weeks. A reconstructed case record has been added at docs/psychology/dialogues/MI-17-control-responsibility-fear-of-letting-go.md.
-- **User evaluation and correction:** The user rated the exercise **10/10**, while identifying that I moved to planning too early. My self-review acknowledged insufficiently deep diagnosis and unresolved organizational causes of the missed deadlines. The user's correction is binding: conduct a sufficiently broad diagnosis before moving into action planning.
-- **What was learned:** A plan cannot compensate for an incomplete understanding of the problem. Explore workflow, dependencies, authority, resources, incentives, and the client's own response before supporting an experiment. Increased checking can unintentionally reinforce dependence and late escalation, but this mechanism must not be assumed without examining objective causes.
-- **Limitations:** Fictional teaching simulation; the team's actual causes of delay and decision rights were not independently verified. The current archive preserves a reconstructed case record, not the original full dialogue. User feedback is not independent supervision, MI fidelity coding, clinical qualification, or proof of real-client competence.
-- **Evidence level before → after:** No competency-level change.
-- **Project evidence pointer:** Dasha conversation and recoverable learning-history notes dated 2026-11-03; archive recovery note reviewed 2026-11-06.
-- **Register updated:** No — no competency-level promotion is justified.
-
 ### 2026-11-04 — MI-18: integrated motivational-interviewing simulation and user-approved response model
 
-- **Project/chat:** Dasha professional development; Module III, MI applied simulation, Андрей, managing partner.
-- **Competency:** Integrating reflective listening, ambivalence exploration, evocation, autonomy support, organizational hypothesis testing, and a bounded client-chosen experiment.
-- **Dasha's actual contribution:** Completed the full simulated dialogue; explored control, status, fear of losing indispensability, decision rights, and delegation; elicited the client's own aspiration to build a system that works without constant intervention; completed a structured self-review.
-- **Result/artifact:** The user rated MI-18 **10/10** and designated its complete format as the ideal model for future psychology-learning simulations: autonomous end-to-end dialogue, structured self-review, strengths and errors, facts versus hypotheses, bounded competency assessment, and a concrete next learning target.
-- **What was learned:** The full simulation and self-review are both required. Future cases must include guarded, skeptical, strategically self-presenting clients and employees with limited authority; do not stop for the user to play the client.
-- **Limitations / unresolved questions:** One simulated case; no independent MI fidelity coding, expert supervision, real-client outcome, or clinical qualification. The user's rating is qualitative feedback, not independent validation.
-- **Evidence level before → after:** No competency-level change.
-- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-18.
-- **Register updated:** No — the rating establishes a user-approved learning format, not a competency promotion.
+- **Project/chat:** Dasha — professional development; Module III, motivational interviewing, applied simulation MI-18, "Control, status, and fear of losing indispensability".
+- **Competency:** Integrating reflective listening, exploration of ambivalence, evocation, autonomy support, collaborative focusing, organizational hypothesis testing, and a bounded transition from exploration to a client-chosen experiment.
+- **Question or task:** Conduct a complete simulated advisory conversation with a managing partner who resists delegation, then independently analyze the consultation, identify errors and limits, and define the next development target.
+- **Sources/material reviewed:** The established MI learning sequence and the Dasha professional-development framework. No new external literature review, independent MI fidelity coding, or expert supervision is claimed for this simulation.
+- **Dasha's actual contribution:** Completed the full dialogue without interrupting the exercise for user input; reflected the client's ambivalence about control and professional significance; explored objective organizational factors including unclear decision rights and inconsistent delegation; distinguished team-competence concerns from the client's own fears; elicited a client-generated aspiration to build a system that works without constant personal intervention; supported a limited experiment chosen by the simulated client; completed a structured self-review.
+- **Result/artifact:** MI-18 completed. The user explicitly rated the performance 10/10 and designated the MI-18 response as the ideal model for Dasha's psychology-learning process. The requested model includes: (1) independently conducting the entire simulation rather than stopping for the user to play the client; (2) a coherent, realistic client dialogue; (3) a clear professional self-review; (4) explicit strengths and errors; (5) separation of psychological hypotheses from organizational facts; (6) a bounded competency assessment and limitations; and (7) a concrete next development target. This is a process and presentation standard for future learning sessions, not a claim that the simulated intervention is clinically validated or that the demonstrated competence is independently established.
+- **Verification:** Checked that the dialogue included both change-oriented and status-quo concerns, did not explicitly prescribe delegation, considered organizational decision rights, and ended with a client-generated experiment. The self-review acknowledged that questions were somewhat directional and that the transition to planning may have been premature. The user's 10/10 is qualitative reviewer feedback, not independent expert assessment, standardized MI fidelity coding, real-client evidence, or proof of repeatable practice.
+- **What was learned:** Future psychology-learning simulations should be delivered end-to-end by Dasha, with the client and dialogue modeled autonomously. The user should not be required to act as the client or repeatedly prompt continuation. The post-dialogue analysis is an essential part of the learning artifact, not an optional add-on. Continue testing whether change talk is genuinely client-generated, whether alternative organizational explanations have been examined, and whether planning is timely rather than adviser-led.
+- **Limitations / unresolved questions:** One simulated case with a relatively reflective senior leader. The simulated client became unusually candid and cooperative; future practice must include guarded, skeptical, intellectually defensive, or strategically self-presenting clients, as well as non-managerial employees with limited authority. No real-client outcome, independent expert review, repeatable application, or formal MI fidelity assessment is available. No clinical qualification or independent professional practice is established.
+- **Evidence level before → after:** No competency-level change. Existing narrow MI competencies remain at their previously recorded levels; a single user-rated simulation does not justify promotion to E3/E4/E5 or any broader MI competence claim.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-18, Андрей/managing-partner delegation simulation and user's explicit 10/10 review.
+- **Register updated:** No — recorded the learning outcome and user-approved process standard in this log; no competency-level promotion is justified.
 
 ### 2026-11-04 — MI-19: reduced initiative after blocked proposals and limited authority
 
-- **Project/chat:** Dasha professional development; Module III, MI applied simulation, Ирина, senior analyst.
-- **Competency:** Distinguishing reduced motivation from blocked influence, role ambiguity, limited authority, unfair workload, and personal strain.
-- **Dasha's actual contribution:** Explored the sequence of rejected proposals, reduced initiative, limited decision rights, and reluctance to accept additional unsupported work. Treated organizational constraints as a serious explanation rather than assuming an individual motivation deficit.
-- **Result/artifact:** Simulation completed. The user emphasized that future assessments must consider stress, exhaustion, possible burnout, and personal circumstances where relevant. The user also clarified that Wendy Rhoades from *Billions* is a useful example of a professional working model, not a template to copy.
-- **What was learned:** Assess the whole person and the organizational environment together. Lower initiative may be a rational response to repeated blocked proposals or responsibility without authority. Do not diagnose burnout from a short interview or psychologize structural problems.
-- **Limitations / unresolved questions:** Simulated case only; no independent review, real-client outcome, or validated corporate MI protocol. No numeric user rating is recorded for this case.
+- **Project/chat:** Dasha — professional development; Module III, MI applied simulation, senior analyst Irina.
+- **Competency:** Exploring reduced motivation while distinguishing individual ambivalence from organizational constraints, role ambiguity, limited authority, and unfairly expanded workload.
+- **Question or task:** Conduct a complete simulated consultation with a senior analyst whose initiative declined after proposals were repeatedly blocked and responsibility expanded without corresponding authority.
+- **Dasha's actual contribution:** Explored the analyst's loss of interest, boundaries around unpaid/unsupported extra work, and the history of rejected proposals. Treated the organizational account as a serious competing explanation rather than assuming a personal motivation deficit.
+- **Result/artifact:** Simulation completed. The user responded positively and added a material instruction: assess stress, exhaustion, possible burnout, and personal circumstances when relevant; do not reduce the person to their job role. The user also asked that the Wendy Rhoades working model from *Billions* remain a useful reference example, not a template to copy.
+- **What was learned:** Lower initiative can be a rational response to blocked influence, unclear authority, and unrecognized work. Assess personal state and life circumstances alongside role design, workload, resources, and management behavior. Do not diagnose burnout from a short interview or treat structural problems as an individual's motivation failure.
+- **Limitations / unresolved questions:** Simulated case only; no independent review, real-client outcome, or validated corporate MI protocol. The user's positive feedback is qualitative and no numeric rating is recorded here.
 - **Evidence level before → after:** No level change.
-- **Project evidence pointer:** Dasha conversation dated 2026-11-02; Module III, MI-19.
-- **Register updated:** No — no competency promotion is justified.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-02; Module III, MI-19, Irina/senior analyst case and user's correction on stress, burnout, personal context, and the Wendy Rhoades reference.
+- **Register updated:** No — the correction informs future practice but does not justify a competency-level promotion.
 
 ### 2026-11-04 — MI-20: cumulative personal and organizational strain in a portfolio leader
 
-- **Project/chat:** Dasha professional development; Module III, MI applied simulation, Дмитрий, head of portfolio management.
-- **Competency:** Integrating motivational interviewing with non-diagnostic assessment of sleep, stress, caregiving, family responsibilities, organizational change, and loss of influence.
-- **Dasha's actual contribution:** Conducted a full simulated interview. Identified concurrent factors: reorganization and reduced influence, corporate politics, approximately three months of poor sleep, irritability, reduced sport and family engagement, the father's illness and caregiving demands, uneven family responsibilities, and professional disappointment. Avoided diagnosing burnout and considered appropriate medical assessment of persistent sleep problems.
-- **Result/artifact:** Simulation and self-review completed. Dasha identified that sleep and health should have been explored earlier, alongside functional impact, workplace relationships, and actual decision rights.
-- **What was learned:** Reduced engagement can reflect cumulative strain rather than one motivational issue. Check sleep, energy, health, family load, and functional changes early, while also testing organizational explanations. Persistent sleep disturbance deserves appropriate health assessment.
-- **Limitations / unresolved questions:** Simulated case only; no clinical assessment, real-client outcome, independent review, or competency promotion. No numeric user rating is recorded for this case.
+- **Project/chat:** Dasha — professional development; Module III, MI applied simulation, Dmitry, head of portfolio management.
+- **Competency:** Integrating motivational interviewing with a broader, non-diagnostic assessment of sustained stress, sleep, family caregiving, organizational change, and loss of influence.
+- **Question or task:** Explore formal agreement combined with declining participation in a leader whose work and personal functioning may be affected by several simultaneous pressures.
+- **Dasha's actual contribution:** Conducted a full simulated interview and identified several concurrent factors: reorganization and reduced influence, corporate politics, approximately three months of poor sleep, irritability, reduced sport and family engagement, the father's illness and caregiving demands, uneven family responsibilities, and professional disappointment. Avoided diagnosing burnout; considered whether medical assessment of persistent sleep problems was appropriate.
+- **Result/artifact:** Simulation and self-review completed. Dasha identified that sleep and health should have been assessed earlier and that functional impact, workplace relationships, and actual decision rights needed deeper exploration.
+- **What was learned:** A leader's reduced engagement may reflect cumulative load rather than a single motivational issue. Ask earlier about sleep, energy, health, family responsibilities, and functional changes while also testing organizational explanations. Persistent sleep disturbance warrants appropriate health assessment rather than casual reassurance or an unsupported burnout label.
+- **Limitations / unresolved questions:** Simulated case only; no clinical assessment, real-client outcome, independent review, or competency promotion. The available case record does not establish a user rating for MI-20.
 - **Evidence level before → after:** No level change.
-- **Project evidence pointer:** Dasha conversation dated 2026-11-02; Module III, MI-20.
-- **Register updated:** No — one simulation does not justify promotion.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-02; Module III, MI-20, Dmitry/portfolio-management leader case and self-audit.
+- **Register updated:** No — one simulation and its self-review do not justify a competency-level promotion.
 
 ### 2026-11-04 — MI-21: high performance alongside deteriorating team relationships
 
-- **Project/chat:** Dasha professional development; Module III, MI applied simulation, Алексей, highly profitable managing partner.
-- **Competency:** Working with power, status, defensiveness, and accountability while connecting team dynamics to investment decision quality.
-- **Dasha's actual contribution:** Maintained a non-collusive stance; linked the cost of disagreement to the quality of risk information reaching the leader; explored a concrete episode in which a useful analyst challenge was not acknowledged; elicited a client-chosen experiment to hear an alternative investment scenario without interruption. Also explored workload, sleep, and spillover into family life without treating them as an excuse.
-- **Result/artifact:** Complete dialogue and structured self-review delivered. The user rated MI-21 **10/10**.
-- **What was learned:** Challenge high-status clients through consequences they recognize, not moral accusation. Strong financial results do not settle the question of team health; strained relationships alone do not prove managerial failure. Assess whether the team can surface disconfirming evidence early.
-- **Limitations / unresolved questions:** One simulated case; no independent MI fidelity coding, expert supervision, real-team data, or real-client outcome. The user's rating is qualitative feedback.
+- **Project/chat:** Dasha — professional development; Module III, MI applied simulation, Alexey, a highly profitable managing partner.
+- **Competency:** Working with power, status, defensiveness, and accountability while linking team dynamics to investment decision quality; exploring personal strain without excusing harmful behavior.
+- **Question or task:** Conduct a complete consultation with a successful leader who believes results justify his management style, while several strong employees have left and remaining staff increasingly avoid disagreement.
+- **Dasha's actual contribution:** Maintained a non-collusive stance; connected the cost of disagreement to the quality of risk information reaching the leader; explored a concrete episode in which a useful analyst challenge was not acknowledged; elicited a client-chosen experiment to hear an alternative investment scenario without interruption. Also explored workload, sleep, and spillover into family life, without making them a blanket excuse.
+- **Result/artifact:** Complete dialogue and structured self-review delivered. The user rated the lesson 10/10. The case reinforced that strong P&L does not settle the question of team health, while strained relationships alone do not prove managerial failure; evidence and causal analysis are required.
+- **What was learned:** Challenge high-status clients through consequences they recognize, not moral accusation. Preserve the distinction between demanding standards and suppressing dissent. Evaluate whether the team can surface disconfirming evidence early, and whether a leader's stress is amplifying an established response pattern. Do not assume that financial success validates every management practice.
+- **Limitations / unresolved questions:** One simulated case with a self-reflective turn; no independent MI fidelity coding, external supervision, real-team data, or real-client outcome. User rating is qualitative feedback, not independent competency validation.
 - **Evidence level before → after:** No level change.
-- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-21.
-- **Register updated:** No — no competency promotion is justified.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-21, Alexey/managing-partner case and user's explicit 10/10 review.
+- **Register updated:** No — the rating is recorded as feedback, not as evidence for an E-level promotion.
 
 ### 2026-11-04 — MI-22: psychological language used as a tool of managerial pressure
 
-- **Project/chat:** Dasha professional development; Module III, MI applied simulation, Сергей, head of an investment direction.
+- **Project/chat:** Dasha — professional development; Module III, MI applied simulation, Sergey, investment-direction head.
 - **Competency:** Detecting pseudo-autonomy, covert pressure, motive attribution, and misuse of coaching/MI language in hierarchical relationships.
-- **Dasha's actual contribution:** Distinguished stated intentions from actual employee freedom; tested whether disagreement could occur without hidden career consequences; challenged the substitution of motive interpretation for examination of substantive arguments; identified the need for appropriately confidential independent feedback and evidence about departures and decision rights.
-- **Result/artifact:** Full dialogue and structured self-review delivered. The user rated MI-22 **10/10**. The user clarified that fictional characters should not be assigned professional credentials they do not have; Wendy Rhoades is a relevant example, while Taylor is not a psychologist by profession.
-- **What was learned:** MI must not become covert persuasion. A manager's influence over evaluation and career opportunities can make apparently voluntary conversations coercive in practice. Do not label a client manipulative without evidence; examine behavior, consequences, decision rights, and employees' real ability to disagree. Psychological tools cannot repair an organizational system that blocks change by design.
-- **Limitations / unresolved questions:** Simulated case only; intent and actual employee impact remain unknown. No independent expert review, real-client outcome, MI fidelity coding, or competency promotion is claimed.
+- **Question or task:** Conduct a complete consultation with a manager who publicly endorses autonomy and psychological safety but may steer employees toward a predetermined answer through reflective questions and interpretations of their motives.
+- **Dasha's actual contribution:** Distinguished the manager's stated intention from the actual freedom available to employees; tested whether disagreement could survive without hidden career consequences; challenged the substitution of motive interpretation for examination of an employee's substantive argument; identified the need for confidential, appropriately bounded independent feedback and evidence about departures and decision rights.
+- **Result/artifact:** Full dialogue and structured self-review delivered. The user rated the lesson 10/10. The user also clarified that Wendy Rhoades is a useful example of a professional working model in *Billions*, not a model to copy; references to other characters should not imply they are psychologists by profession. The show is a case-study source, not scientific evidence or a professional template.
+- **What was learned:** MI must not become covert persuasion. A manager's authority over evaluation and career opportunities can make apparently voluntary conversations coercive in practice. Do not label a client manipulative without evidence; examine observable behavior, consequences, decision rights, and employees' actual ability to disagree. Psychological tools cannot repair an organizational system that blocks change by design.
+- **Limitations / unresolved questions:** Simulated case only; the degree of intent and actual employee impact remain unknown. No independent expert review, real-client outcome, MI fidelity coding, or competency promotion is claimed.
 - **Evidence level before → after:** No level change.
-- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-22.
-- **Register updated:** No — user feedback and one simulation do not justify promotion.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-22, Sergey/investment-direction head case and user's explicit 10/10 review and correction about the series reference.
+- **Register updated:** No — qualitative user feedback and one simulation do not justify a competency-level promotion.
+
 
 ### 2026-11-04 — MI-26: family succession, loyalty, and professional boundaries
 
@@ -416,16 +413,14 @@
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-26 and reconstructed dialogue file.
 - **Register updated:** No — one simulation and qualitative user feedback do not justify competency promotion.
 
-
 ### 2026-11-04 — MI-23: organizational resistance and responsibility without authority
 
 - **Project/chat:** Dasha professional development; Module III, fictional case of Максим, 46, managing partner.
 - **Competency:** Motivational interviewing in organizational change; separating personal stress, formal mandate, informal power, and structural resistance.
-- **Case background:** Максим wants to change investment-decision culture, but two influential partners informally block changes through control of capital and appointments. He carries responsibility without corresponding authority. He reports several months of poor sleep, irritability, reduced running, and night-time email checking.
+- **Case background:** Максим wants to change investment-decision culture, but two influential partners informally block changes through control of capital and appointments. He carries responsibility without corresponding authority and reports several months of poor sleep, irritability, reduced running, and night-time email checking.
 - **Dasha's actual contribution:** Conducted a complete simulated dialogue and self-review; explored the gap between the autonomy Максим expects from his team and the limited mandate he himself has. Proposed mapping decision rights and documented reversals, discussing his actual mandate with the CEO, and separately addressing sleep and recovery.
-- **Result/artifact:** Completed case and structured self-review. The review identified missing exploration of partners' economic interests, allies, prior sanctions for dissent, family support, and formal governance documents.
 - **What was learned:** Do not ask a leader to create autonomy where the system withholds authority. Examine informal vetoes, incentives, and consequences alongside personal motivation. Persistent sleep problems warrant health assessment without premature diagnosis.
-- **Limitations / unresolved questions:** Fictional simulation; no independent review, real-client outcome, or competency promotion.
+- **Limitations / unresolved questions:** Fictional simulation; no independent review, real-client outcome, or competency promotion. The self-review identified missing exploration of partners' economic interests, allies, prior sanctions for dissent, family support, and formal governance documents.
 - **Evidence level before → after:** No level change.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-23.
 - **Register updated:** No.
@@ -434,10 +429,10 @@
 
 - **Project/chat:** Dasha professional development; Module III, fictional case of Елена, 39, investment-team leader.
 - **Competency:** Exploring control, professional identity, delegation, team capability, incentives, and personal strain without reducing the problem to a personality label.
-- **Case background:** Елена has strong investment results but has become the centre of nearly all decisions. Staff wait for her review; she believes the team is not sufficiently capable. She works evenings, sleeps poorly, has reduced exercise, and experiences family friction. The team's incentives reward individual results and do not reward developing colleagues.
-- **Dasha's actual contribution:** Conducted a complete simulated dialogue and self-review. Tested both the possibility of over-control and the possibility of genuine skill gaps; explored the leader's professional identity and the value she attaches to being the final quality safeguard. Elicited a limited experiment with decision limits, escalation criteria, and a conversation about authority and incentives.
+- **Case background:** Елена has strong investment results but has become the centre of nearly all decisions. Staff wait for her review; she believes the team is not sufficiently capable. She works evenings, sleeps poorly, has reduced exercise, and experiences family friction. Team incentives reward individual results and do not reward developing colleagues.
+- **Dasha's actual contribution:** Conducted a complete simulated dialogue and self-review. Tested both over-control and genuine skill gaps; explored professional identity and the value she attaches to being the final quality safeguard. Elicited a limited experiment with decision limits, escalation criteria, and a conversation about authority and incentives.
 - **Result/artifact:** Completed case and structured self-review. The user rated MI-24 **10/10**.
-- **What was learned:** A high-performing expert can become an organizational bottleneck, but control is not the only possible explanation. Assess employee competence, decision rights, incentives, error costs, workload, health, and family context before recommending delegation.
+- **What was learned:** A high-performing expert can become an organizational bottleneck, but control is not the only explanation. Assess employee competence, decision rights, incentives, error costs, workload, health, and family context before recommending delegation.
 - **Limitations / unresolved questions:** Fictional simulation; team capability and actual decision data were not independently verified. User rating is qualitative feedback, not independent supervision or competency evidence.
 - **Evidence level before → after:** No level change.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-24.
@@ -448,15 +443,13 @@
 - **Project/chat:** Dasha professional development; Module III, fictional case of Виктор, 44, managing director of an investment division.
 - **Competency:** Detecting pseudo-autonomy, social desirability, power asymmetry, consequences of dissent, and misuse of managerial authority.
 - **Case background:** Виктор publicly promotes independent thinking but employees who challenge him have lost access to important meetings or faced criticism for decisions within their stated limits. He describes these as ordinary management actions. He is also facing uncertainty after a change in the partnership and reports several months of poorer sleep and irritability.
-- **Dasha's actual contribution:** Conducted a full simulated interview and self-review. Distinguished stated values from observed actions and employee impact; avoided asserting manipulative intent; explored the manager's own need for control and uncertainty about his position. Elicited a limited experiment involving transparent decision rights, a conversation with an excluded analyst, and explicit public acknowledgement when a dissenting argument changes a decision.
+- **Dasha's actual contribution:** Conducted a full simulated interview and self-review. Distinguished stated values from observed actions and employee impact; avoided asserting manipulative intent; explored the manager's need for control and uncertainty about his position. Elicited a limited experiment involving transparent decision rights, a conversation with an excluded analyst, and explicit public acknowledgement when a dissenting argument changes a decision.
 - **Result/artifact:** Completed case and structured self-review. The user rated MI-25 **10/10**.
 - **What was learned:** Autonomy is meaningful only when employees can disagree without arbitrary damage to access, influence, or career prospects. Formal permission to speak does not establish psychological safety. Examine actual consequences, authority, criteria, and accountability rather than relying on stated intentions.
 - **Limitations / unresolved questions:** Fictional simulation; managerial intent and actual employee impact remain unverified. No independent supervision, real-client outcome, or competency promotion.
 - **Evidence level before → after:** No level change.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-25.
 - **Register updated:** No.
-
-
 
 ### 2026-11-04 — MI-27: independent judgment amid family-capital conflicts of interest
 
@@ -484,7 +477,6 @@
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-28.
 - **Register updated:** No — qualitative user feedback and a single simulation do not justify promotion.
 
-
 ### 2026-11-04 — MI-29: inheritance, autonomy, and unwanted succession
 
 - **Project/chat:** Dasha professional development; Module III, fictional case of Кирилл, 32, architect and beneficiary of a family investment group.
@@ -498,7 +490,6 @@
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-29.
 - **Register updated:** No — user feedback is qualitative and one simulation does not justify promotion.
 
-
 ### 2026-11-04 — MI-30: family-business sale, legacy, and competing stakeholder interests
 
 - **Project/chat:** Dasha professional development; Module III, MI-30; fictional case of Александр, 45, chair of a family-owned industrial group.
@@ -510,7 +501,6 @@
 - **Limitations:** Fictional simulation only; buyer capability, binding commitments, valuation, ownership rights, employee consequences, and family motives remain unverified. No independent supervision, real-client outcome, standardized MI fidelity assessment, or competency promotion is claimed.
 - **Evidence level:** No level change. **Register updated:** No.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-30.
-
 
 ### 2026-11-04 — MI-31: ownership responsibility, family loyalty, and manager independence
 
@@ -524,7 +514,6 @@
 - **Evidence level:** No level change. **Register updated:** No.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-31.
 
-
 ### 2026-11-04 — MI-32: professional independence under family and investment-board pressure
 
 - **Case:** Михаил, 49, family investment-office executive facing pressure to support a related-party investment promoted by the family matriarch.
@@ -536,7 +525,6 @@
 - **Learning:** A professional adviser should not confuse loyalty with agreement, nor caution with objectivity. Independent review must be capable of disproving the client's view. Distinguish the client's psychological experience from verifiable governance and process facts.
 - **Limitations:** Fictional teaching simulation; investment merits, legal duties, actual family motives, and clinical status are unverified. No competency promotion.
 - **Evidence level:** No level change. **Register updated:** No.
-
 
 ### 2026-11-04 — MI-33: integrated multi-stakeholder family-capital conflict
 
@@ -559,6 +547,18 @@
 - **Competency register:** No formal level promotion based solely on simulated cases or user ratings. Retain current levels pending external review and supervised practice.
 - **Next step:** Consolidate the learning system and update Dasha Assistant plugin instructions after review of current plugin files; preserve full case archive in the learning log/Casebook rather than copying every dialogue into the plugin.
 
+### 2026-11-04 — Module III completed: Motivational Interviewing, MI-1…MI-33
+
+- **Project/chat:** Dasha — professional development; applied MI practice sequence, culminating in MI-31, MI-32, and MI-33.
+- **Competency focus:** Collaborative stance, autonomy and ambivalence, client-generated action, self-interest and defensive explanations, family-capital dynamics, governance, conflicts of interest, stress and personal circumstances, and role boundaries.
+- **Dasha's actual contribution:** Conducted complete fictional teaching simulations, including a multi-stakeholder family investment conflict. Used reflective questions, tested alternative explanations, distinguished psychological hypotheses from organizational facts, and completed structured self-reviews.
+- **User feedback:** MI-31 rated 10/10; MI-32 maximum rating; MI-33 rated 10/10 (“блестяще”). These are qualitative user evaluations, not independent supervision, validated MI fidelity scores, or professional certification.
+- **What was learned:** Do not align automatically with the person who requested help; investigate their own interests and possible defensive explanations. Do not infer absent participants' motives. Distinguish ownership, governance, management, and professional accountability. Consider stress, sleep, health, family and caregiving pressures without diagnosing. Governance problems require organizational evidence; psychological insight alone cannot resolve them.
+- **Development priorities:** More systematic assessment of formal decision rights, financial dependence, legal/governance documents, third-party perspectives, health/functioning, disconfirming evidence, and MI process fidelity. External supervision remains necessary.
+- **Limitations:** All cases were fictional simulations. No real-client outcomes, independent supervision, clinical qualification, or unsupervised-practice readiness established.
+- **Evidence level:** No formal promotion. Existing competency levels retained pending external review and supervised practice.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-31…MI-33; GitHub learning log and Casebook in branch `docs/psychology-mi-19-22-2026-11-04`.
+- **Register updated:** No.
 
 ### 2026-11-04 — Investment-world map: capital providers, intermediaries, markets, and decision influence
 
@@ -572,7 +572,7 @@
 - **Verification:** The user explicitly confirmed that the submitted “Этап 1” material belongs at the very beginning of the investment-environment curriculum. Its position is therefore fixed as sequence item 1, followed by source-numbered Lessons 2 and 3. The prior 12-lesson investment-environment material remains to be reconciled; it must not be treated as earlier than this opening sequence without source evidence.
 - **What was learned:** Capital provider, asset manager, intermediary, service provider, and final decision-maker are distinct roles. Buy-side/sell-side is a useful professional distinction but not a complete legal or governance map. A client's economic importance or influence does not by itself prove a formal veto or decision right. In the practice case, the correct first step is to inspect the fund/mandate documents, investment policy, delegation of authority, committee terms of reference, reserved matters, and any client-specific consent or veto rights; only then map informal influence and potential psychological conflict.
 - **Limitations / unresolved questions:** The source is a high-level introductory overview and does not explain legal structures, fiduciary duties, fund documentation, investment committee mechanics, or jurisdictional differences. The exact relationship between this opening sequence and the previously archived 12-lesson material remains to be reconciled; the user has established that the present three-item sequence is the beginning. No user rating, external review, real-client outcome, or new competency evidence is recorded.
-- **User evaluation:** 10/10 (user-authorized retrospective rating, 2026-11-04). This is qualitative feedback on the lesson, not independent expert assessment or evidence of real-client competence.
+- **User evaluation:** 10/10 (user-authorized retrospective rating, 2026-11-04). Qualitative feedback on the lesson; not independent expert assessment or evidence of real-client competence.
 - **Evidence level before → after:** No change. This is source intake and classification, not evidence of a newly demonstrated competency. Existing E3 investment and financial behaviour psychology remains limited to simulated advisory case formulation.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; user-provided text “Этап 1. Как устроен инвестиционный мир”.
 - **Register updated:** No — no new applied demonstration or basis for a competency-level change.
@@ -590,7 +590,7 @@
 - **What was learned:** (1) Start with observable events and concrete examples, not the label “who is really in charge”. (2) Distinguish formal authority from the person's own choice not to oppose an influential founder. (3) A changed CIO recommendation requires examination of what new information emerged and how it affected the analysis; the change alone does not prove pressure. (4) Explore the personal meaning of disagreement without assuming that approval-seeking is the sole cause. (5) Test organizational, interpersonal, and individual explanations in parallel. (6) A proposed feedback loop — founder intervention, Andrey's self-doubt, CIO alignment, weakening of Andrey's autonomy, further founder intervention — remains a working model until supported by repeated observations.
 - **Further diagnostic work required:** The simulation correctly identifies the need to interview the CIO, compare several decision episodes, and inspect the actual decision process. To strengthen the assessment, future work should also establish the formal delegation and committee rules; reconstruct one or more decisions chronologically, including what information changed; compare cases where Andrey acted independently and cases where the founder intervened; assess the consequences for Andrey and the team; and test whether the founder's objections were substantively justified. These are next investigative steps, not facts established by the case.
 - **Limitations / unresolved questions:** This is a fictional teaching simulation, not a real-client transcript or evidence about an actual investment company. All answers attributed to Andrey are modeled. The source does not provide governance documents, independent CIO testimony, a series of verified decisions, jurisdiction, or fund structure. The feedback-loop model and psychological mechanisms remain hypotheses. No user rating, external expert review, real-client outcome, or standardized assessment is supplied.
-- **User evaluation:** 10/10 (user-authorized retrospective rating, 2026-11-04). This is qualitative feedback on the lesson, not independent expert assessment or evidence of real-client competence.
+- **User evaluation:** 10/10 (user-authorized retrospective rating, 2026-11-04). Qualitative feedback on the lesson; not independent expert assessment or evidence of real-client competence.
 - **Evidence level before → after:** No formal level change. The case adds a structured simulated demonstration to the learning record, but does not independently establish broader or repeatable professional competence. Existing E3 investment and financial behaviour psychology remains limited to simulated advisory case formulation.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; source titles “Занятие 2. Формальная власть и реальное влияние в инвестиционном бизнесе” and “Практический кейс. Андрей: руководитель, который не вполне свободен в принятии решений”.
 - **Register updated:** No — no new real-world application, independent assessment, or basis for a competency-level change.
@@ -607,7 +607,7 @@
 - **Verification:** Confirmed the explicit source title and the sequence of stages described. Preserved the source's qualification that investment committee voting, quorum, veto, and authority depend on the organization's governing documents and arrangements. Did not infer that sunk time alone proves Escalation of Commitment, that disagreement proves Groupthink, or that a preferred thesis proves Confirmation Bias. The source itself correctly treats these as possible mechanisms to investigate, not labels to assign automatically.
 - **What was learned:** (1) An investment decision is a multi-stage process, not just a committee vote. (2) Different participants and information flows matter at origination, screening, diligence, memorandum preparation, committee review, closing, and ownership. (3) A psychological assessment must not replace financial, legal, commercial, or operational diligence. (4) Confirmation Bias, Groupthink, and Escalation of Commitment are cognitive/organizational mechanisms, not clinical diagnoses. (5) In the customer-contract scenario, first quantify the economic effect and establish the information timeline; then examine decision ownership, incentives, pressure, and the decision-maker's ability to revise a prior view. (6) Time and resources already spent do not by themselves make continuation irrational or prove escalation; the decision should be assessed against current forward-looking costs, benefits, and alternatives.
 - **Limitations / unresolved questions:** The lesson is a high-level overview; it does not specify legal structures, transaction-specific governance, detailed valuation methodology, diligence standards, or jurisdictional requirements. The case is a hypothetical teaching scenario, not evidence about an actual transaction. The source does not provide a user rating, independent expert review, real-client outcome, or standardized assessment. No external links were independently reviewed.
-- **User evaluation:** 10/10 (user-authorized retrospective rating, 2026-11-04). This is qualitative feedback on the lesson, not independent expert assessment or evidence of real-client competence.
+- **User evaluation:** 10/10 (user-authorized retrospective rating, 2026-11-04). Qualitative feedback on the lesson; not independent expert assessment or evidence of real-client competence.
 - **Evidence level before → after:** No formal level change. This is learning-material intake with a structured hypothetical case analysis, not evidence of broader or repeatable professional competence. Existing E3 investment and financial behaviour psychology remains limited to simulated advisory case formulation.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; user-provided text “Занятие 3. Путь инвестиционного решения: от идеи до сделки”.
 - **Register updated:** No — no new independently assessed applied demonstration or basis for a competency-level change.
@@ -624,10 +624,11 @@
 - **Verification:** Confirmed the source's explicit Lesson 4 title and its placement after Lessons 2 and 3 in the opening sequence. Preserved the scenario as hypothetical; no actual committee, transaction, or employee behavior is established. Did not infer that unanimous approval proves Groupthink, that silence proves fear, or that later failure proves the decision was irrational at the time. The lesson correctly emphasizes contemporaneous evidence and separate accounts to reduce hindsight bias.
 - **What was learned:** (1) A committee is not merely a collection of experts; participants may have different roles, incentives, reputational concerns, and influence. (2) Authority effects, conformity, Groupthink, information asymmetry, and diffusion of responsibility are related but distinct mechanisms and should not be collapsed into “bad culture”. (3) Establish what each participant knew at the time, not only what became known after the outcome. (4) Distinguish a specialist's assessment that risk is acceptable from a belief that they cannot challenge or stop the decision. (5) Examine the process that allowed material objections to go unexamined, not only why individuals stayed silent. (6) Psychological work must not become a loyalty-screening instrument for management; its purpose is to understand conditions for professional, open discussion.
 - **Limitations / unresolved questions:** This is a hypothetical teaching case, not a real-client transcript or a verified post-mortem. No committee charter, voting rules, delegation matrix, written risk policy, contemporaneous memorandum, interview records, or actual deal outcome is supplied. The source does not establish whether the analyst's information was material, whether the risk manager had a veto, or why either participant acted as described. No user rating, independent expert review, real-client outcome, or standardized assessment is recorded. No external links were independently reviewed.
-- **User evaluation:** 10/10 (user-authorized retrospective rating, 2026-11-04). This is qualitative feedback on the lesson, not independent expert assessment or evidence of real-client competence.
+- **User evaluation:** 10/10 (user-authorized retrospective rating, 2026-11-04). Qualitative feedback on the lesson; not independent expert assessment or evidence of real-client competence.
 - **Evidence level before → after:** No formal level change. This adds conceptual learning and a structured hypothetical investigation plan, not evidence of independently assessed or repeatable professional competence. Existing E3 investment and financial behaviour psychology remains limited to simulated advisory case formulation.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; user-provided text “Занятие 4. Когда группа принимает решение, а отвечает один человек”.
 - **Register updated:** No — no independently assessed applied demonstration or basis for a competency-level change.
+
 
 ### 2026-11-04 — Lesson 5: psychology of money and wealth
 
@@ -641,7 +642,7 @@
 - **Verification:** Preserved the source's explicit caveat that the six concepts are research lenses, not diagnoses. Did not infer that reluctance to sell proves loss aversion, endowment effect, control dependency, or identity fusion. The case is a teaching simulation, not a real-client transcript. A financial decision about sale, valuation, governance, or succession remains with qualified financial, legal, tax, and business advisers. The psychological formulation remains preliminary and must be tested against operational facts and alternative explanations.
 - **What was learned:** (1) Money is not only an economic resource; it may also carry meanings of safety, freedom, power, status, control, identity, and legacy. (2) The psychology of earning can differ from the psychology of preserving and transferring wealth. (3) Loss Aversion, Endowment Effect, Mental Accounting, Social Comparison, Scarcity Mindset, and Hedonic Adaptation are concepts for inquiry, not labels to apply automatically. (4) In family and founder-owned businesses, capital, identity, authority, and intergenerational expectations may become intertwined. (5) A client's reluctance to exit may be psychologically meaningful, economically rational, or both; the analyst must investigate rather than assume. (6) The psychologist must not take over the financial or legal decision and should help the client clarify the meaning and personal consequences of available choices.
 - **Limitations / unresolved questions:** The source provides a broad introductory overview, not a research bibliography or empirical evidence review for each named concept. It does not establish the prevalence or strength of these mechanisms among wealthy clients. No user rating, independent expert review, real-client outcome, or standardized assessment is recorded. No external links were independently reviewed.
-- **User evaluation:** 10/10 (user-authorized retrospective rating, 2026-11-04). This is qualitative feedback on the lesson, not independent expert assessment or evidence of real-client competence.
+- **User evaluation:** 10/10 (user-authorized retrospective rating, 2026-11-04). Qualitative feedback on the lesson; not independent expert assessment or evidence of real-client competence.
 - **Evidence level before → after:** No formal level change. This adds conceptual learning and a structured hypothetical case formulation, not evidence of independently assessed or repeatable professional competence. Existing E3 investment and financial behaviour psychology remains limited to simulated advisory case formulation.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; user-provided text “Занятие 5. Психология денег и богатства”.
 - **Register updated:** No — no independently assessed applied demonstration or basis for a competency-level change.
@@ -658,10 +659,11 @@
 - **Verification:** Preserved the source's qualification that possible effects of power are not universal and depend on personality, situation, culture, and institutional constraints. Did not equate confidence with arrogance or high standards with dominance. Did not diagnose narcissism, personality pathology, or a control disorder. The case is a teaching simulation, not a real-client transcript. Organizational explanations must be checked before attributing behavior to individual psychology; the psychological hypotheses remain preliminary.
 - **What was learned:** (1) Capital ownership and the need for power or influence are distinct. (2) Control, recognition, autonomy, and dominance are different possible needs and should not be collapsed into one motive. (3) Leadership may rest on competence, trust, and voluntary followership; dominance relies more on asymmetry and subordination. (4) Power may affect feedback sensitivity, confidence, risk perception, and perspective-taking, but no effect should be presumed in an individual case. (5) Status is social recognition and position, not simply wealth. (6) A founder's wish to remain informed may be legitimate; the relevant inquiry is where strategic oversight ends and operational intervention begins. (7) The psychologist should not aim to deprive a client of power, but help clarify how it is exercised, what need it serves, and how it affects others' autonomy.
 - **Limitations / unresolved questions:** The source gives a conceptual overview but no research bibliography or empirical review of the cited power effects. The linked images and articles were not independently reviewed. The case provides no governance documents, delegation matrix, CIO account, team interviews, or examples beyond the one described; Victor's motives and the actual quality of management remain unverified. No user rating, independent expert review, real-client outcome, or standardized assessment is recorded.
-- **User evaluation:** 10/10 (user-authorized retrospective rating, 2026-11-04). This is qualitative feedback on the lesson, not independent expert assessment or evidence of real-client competence.
+- **User evaluation:** 10/10 (user-authorized retrospective rating, 2026-11-04). Qualitative feedback on the lesson; not independent expert assessment or evidence of real-client competence.
 - **Evidence level before → after:** No formal level change. This adds conceptual learning and a structured hypothetical case formulation, not evidence of independently assessed or repeatable professional competence. Existing E3 investment and financial behaviour psychology remains limited to simulated advisory case formulation.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; user-provided text “Занятие 6. Психология власти, статуса и контроля”.
 - **Register updated:** No — no independently assessed applied demonstration or basis for a competency-level change.
+
 
 ### 2026-11-04 — Lesson 7: narcissistic mechanisms in business settings
 
@@ -674,8 +676,8 @@
 - **Result/artifact:** Lesson 7 is recorded as conceptual learning with a hypothetical case formulation. The central professional distinction is preserved: ambition and confidence do not establish narcissism; a painful reaction to criticism does not establish a personality disorder; repeated patterns, context, flexibility, and consequences matter more than a single reaction. The psychologist should not try to dismantle a client's self-esteem or force an admission of fault, but help make behavior available for reflection and examine its impact.
 - **Verification:** Preserved the strict distinction between traits, defenses, and clinical diagnosis. No diagnosis is inferred from business behavior or a few interviews. No single reaction (including counterattack or devaluation) is treated as proof; even a defensive response may be justified in context. The case is a teaching simulation, not a real-client transcript. The psychologist must not become an ally of subordinates against the leader or an instrument of management against employees. No independent clinical assessment or research-source verification is claimed.
 - **What was learned:** (1) Ambition, professional success, and confidence are not synonymous with narcissism. (2) Narcissistic traits and defenses are not the same as narcissistic personality disorder. (3) A threatened self-image may be defended through grandiosity, demands for admiration, devaluation, or status competition, but these are hypotheses to test rather than labels. (4) Responses to criticism should be examined for repetition, context, and later capacity to reconsider. (5) A leader may be demanding without being narcissistic; organizational culture, incentives, fear of status loss, and real performance problems must remain in the differential formulation. (6) The psychologist should help the client tolerate disagreement and examine consequences without humiliating or attacking the client's self-worth. (7) Professional independence requires not taking sides in an internal conflict or becoming a tool for identifying supposedly disloyal employees.
-- **Limitations / unresolved questions:** The source offers a conceptual framework but no research bibliography, validated assessment instruments, or empirical review. It provides no interviews with Alexander's employees, performance records, longitudinal examples, or independent observations. The proposed pattern and its causes remain unverified. No user rating, independent expert review, real-client outcome, or standardized assessment is recorded.
-- **User evaluation:** 10/10 (user-authorized retrospective rating, 2026-11-04). This is qualitative feedback on the lesson, not independent expert assessment or evidence of real-client competence.
+- **Limitations / unresolved questions:** The source offers a conceptual framework but no research bibliography, validated assessment instruments, or empirical review. It provides no interviews with Alexander's employees, performance records, longitudinal examples, or independent observations. The proposed pattern and its causes remain unverified. No independent expert review, real-client outcome, or standardized assessment is recorded.
+- **User evaluation:** 10/10 (user-authorized retrospective rating, 2026-11-04). Qualitative feedback on the lesson; not independent expert assessment or evidence of real-client competence.
 - **Evidence level before → after:** No formal level change. This adds conceptual learning and a structured hypothetical case formulation, not evidence of independently assessed or repeatable professional competence. Existing E3 investment and financial behaviour psychology remains limited to simulated advisory case formulation.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; user-provided text “Занятие 7. Нарциссические механизмы в деловой среде”.
 - **Register updated:** No — no independently assessed applied demonstration or basis for a competency-level change.
@@ -697,6 +699,7 @@
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; user-provided text “Урок 8. Стыд, вина и страх потери статуса”.
 - **Register updated:** No — no independently assessed applied demonstration or basis for a competency-level change.
 
+
 ### 2026-11-04 — Lesson 8 expanded with second case: return of a valued employee after a personal crisis
 
 - **Project/chat:** Dasha — professional development; investment-environment psychology. Added source material supplied by the user in an attached text file to the existing Lesson 8; this is not a new lesson.
@@ -710,6 +713,7 @@
 - **Evaluation:** The existing Lesson 8 user evaluation remains 10/10 under the user's standing instruction. The addition is part of that lesson, not a separately scored lesson.
 - **Evidence level:** No competency-level change. The case adds structured simulated formulation and ethical boundary work; it does not establish independently assessed or repeatable professional competence.
 - **Register updated:** No — no independent practical assessment or basis for a competency-level change.
+
 
 ### 2026-11-04 — Lesson 9: envy, rivalry, and competition between leaders
 
@@ -725,6 +729,7 @@
 - **Evidence level:** No competency-level change. The lesson adds conceptual understanding and a structured hypothetical case formulation; it does not establish independently assessed or repeatable professional competence.
 - **Register updated:** No — no independent practical assessment or basis for a competency-level change.
 
+
 ### 2026-11-04 — Lesson 10: manipulation and hidden struggles for influence
 
 - **Project/chat:** Dasha — professional development; investment psychology, power, communication, and organizational behavior.
@@ -738,7 +743,6 @@
 - **Evaluation:** 10/10 under the user's standing instruction for this lesson sequence. This is user feedback, not independent expert supervision or a validated measure of professional competence.
 - **Evidence level:** No competency-level change. The lesson adds conceptual distinctions and a structured hypothetical case formulation; it does not establish independently assessed or repeatable professional competence.
 - **Register updated:** No — no independent practical assessment or basis for a competency-level change.
-
 
 ### 2026-11-04 — Lesson 11: psychological pressure, coercion, and financial fraud
 
@@ -763,7 +767,6 @@
 - **User evaluation:** High positive user feedback; this is qualitative feedback, not independent expert supervision or a validated competency measure.
 - **Evidence level:** No competency-level change. One simulated lesson and user feedback do not justify promotion of an existing or new applied competency.
 - **Register updated:** No — no independent practical assessment or basis for a competency-level change.
-
 
 ### 2026-11-04 — Integration practice 1: “The Price of Silence”
 
@@ -796,7 +799,6 @@
 - **Project evidence pointer:** GitHub branch `docs/archive-module-ii-lesson-01-internal-conflict`; files under `docs/psychology/lessons/MODULE-II-LESSON-03…06`.
 - **Register updated:** No — no new competency level was justified.
 
-
 ### 2026-11-04 — Module II: original Lessons 1–2 recovered and archived
 
 - **Project/chat:** Dasha — professional development; Module II, Psychodynamics of Personality.
@@ -810,7 +812,6 @@
 - **Evidence level before → after:** No change; Module II remains E1. Archiving user-supplied learning materials does not establish clinical competence or independent practice.
 - **Register updated:** No — no new competency level was justified.
 
-
 ### 2026-11-04 — Module II archive: final verification
 
 - **Scope:** Final audit of the six-lesson Module II archive and PR #6.
@@ -819,7 +820,6 @@
 - **Historical reconciliation:** The preceding archive-reconciliation entry records the earlier point at which Lessons 1–2 had not yet been recovered. The following recovery entry supersedes that interim status. The six-lesson archive is now complete; no lesson was duplicated or reconstructed.
 - **Boundary at the time of this check:** This entry recorded pre-merge verification. PR #6 was still open and `main` was unchanged at that point; the subsequent merge is recorded below.
 
-
 ### 2026-11-04 — Module II archive merged to main
 
 - **Action:** After the user's explicit approval, PR #6 was marked ready for review and squash-merged into `main`.
@@ -827,7 +827,6 @@
 - **Merge commit:** `c6351daa56621d0a0b46a23a5afb9912590f5bd8`.
 - **Post-merge verification:** Confirmed PR #6 is closed and merged; all six lesson files are present on `main`; the Psychology README indexes Lessons 1–6; CURRENT-STATE records the complete archive; the final verification entry is present in this log.
 - **Competency boundary:** Competency Register was not changed. Module II remains E1; archiving does not establish clinical qualification or independent professional competence.
-
 
 ### 2026-11-04 — Situational thinking: immediate archive of Lessons 1, 2, 4 and four-dialogue practice
 
@@ -842,7 +841,6 @@
 - **Evidence level:** No competency level changed. Situational thinking remains E3; archiving material and user-provided simulated exercises do not establish E4/E5, independent professional practice, clinical qualification, or external validation.
 - **Register updated:** No — no competency promotion was justified.
 
-
 ## 2026-11-04 — Situational thinking, Lesson 5 archived immediately
 
 - **Source:** The user supplied the complete original text of “Ситуационное мышление · Занятие 5 — Когда поступки противоречат словам — но человек может быть совершенно рационален”.
@@ -852,7 +850,6 @@
 - **Provenance:** user-supplied original; fictional teaching consultation, not a real-client transcript.
 - **Verification:** full file fetched back from GitHub; exact title, dialogue speaker turns, all five hypotheses, recommendations and final conclusion checked. Duplicate-path check completed. Casebook, psychology README, and source inventory updated. PR #7 remains open and unmerged.
 - **Competency:** no level change; situational thinking remains E3. Archiving a lesson does not establish independent professional mastery.
-
 
 ### 2026-11-04 — Situational thinking Lesson 3: distorted memory and intentional omission archived
 
@@ -869,7 +866,6 @@
 - **Project evidence pointer:** `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-03-DISTORTED-MEMORY-AND-OMISSION.md`; ST-04 in `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md`.
 - **Register updated:** No.
 
-
 ### 2026-11-04 — Situational thinking Lesson 8: incompatible versions of one event archived
 
 - **Project/chat:** Dasha — psychology learning archive; situational-thinking track.
@@ -885,7 +881,6 @@
 - **Project evidence pointer:** `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-08-INCOMPATIBLE-VERSIONS-OF-ONE-EVENT.md`; ST-09 in `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md`.
 - **Register updated:** No.
 
-
 ### 2026-11-04 — Repository archive audit, duplicate cleanup, and status reconciliation
 
 - **Project/chat:** Dasha — psychology learning archive and documentation repository.
@@ -896,21 +891,43 @@
 - **Verification:** Each changed document was fetched back from GitHub and compared with the intended content. Relative links in the core navigation/archive documents were checked. Competency levels were not changed; situational thinking remains E3 and investment psychology remains E3.
 - **Boundaries:** This audit does not establish independent professional practice, clinical qualification, or external supervision. PR #7 remains open and unmerged; no merge or production action was taken.
 
+### 2026-11-04 — Library reconciliation: investment Lessons 8–12 and integration practice
 
-### 2026-11-05 — Module II-A situational-thinking source audit and curriculum separation
-
-- **Project/chat:** Dasha — psychology learning archive; situational-thinking curriculum.
-- **User decision:** Classify the situational-thinking sequence as **Module II-A — Situational thinking and analysis of complex professional situations**, an independent applied block. It is not part of Module I, Module II (Psychodynamics of Personality), or Module III (Motivational Interviewing).
-- **Sources/material reviewed:** Current documentation branch `docs/update-root-readme-landing-page`; full lesson originals 1–8 in `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-01…08`; Casebook ST-01…ST-14; Library source file “Вставленный текст(3).txt” containing the complete user-supplied Lesson 9; source inventory and current-state records.
-- **Verified lesson-to-case mapping:** Lesson 1 → ST-01; Lesson 2 → ST-03; Lesson 3 → ST-04; Lesson 4 → ST-05; Lesson 5 → ST-06; Lesson 6 → ST-07; Lesson 7 → ST-08; Lesson 8 → ST-09. The complete Lesson 9 source concerns Viktor and matches the Casebook's ST-10 summary; the source is located in Library but has not yet been exported to GitHub.
-- **Separate practice case:** ST-02 (Kolya/Sasha) belongs to the four-dialogue reconstructed practice block. It is not a numbered lesson and does not create a gap in the course sequence.
-- **Unresolved source coverage:** The user-provided sequence identifies Lessons 10–13 as “Правда как инструмент введения в заблуждение”, “Когда на человека давят сразу несколько сторон”, “Когда правильного решения без потерь не существует”, and “Интеграционная практика”. Complete original texts for these four items were not found in the accessible source set. Casebook summaries ST-11–ST-14 are not substitutes; any sequential crosswalk is provisional until originals are compared.
-- **Dasha's actual contribution:** Audited the repository branch and Library source material; distinguished training completion from full-original archive coverage; identified a malformed Casebook section where the archive-status paragraph interrupted the ST table; prepared a corrected crosswalk and archive-status record; preserved the distinction between Module II-A and the investment-psychology Lesson 9.
-- **Result/artifacts:** Psychology README, CURRENT-STATE, Casebook, and the situational-thinking source inventory updated on this branch to use Module II-A consistently and to state verified/pending source coverage. No Lesson 9 GitHub file was created because the user's sequence requires the full 13-item audit before that export. The existing investment file `LESSON-09-ENVY-RIVALRY-LEADERSHIP-COMPETITION.md` was not changed.
-- **Verification boundaries:** Lessons 1–8 and their ST mapping were checked against the archived full originals. Lesson 9 was read in full from the Library source and matched to the ST-10 Viktor summary. Lessons 10–13 and their ST mapping remain unverified. No missing source text was reconstructed. No duplicate lesson file was created.
-- **Evidence level:** No change. Situational thinking remains E3, limited to user-reviewed simulations; archive work does not establish independent practice, clinical qualification, or external validation.
+- **Project/chat:** Dasha — investment-environment psychology archive.
+- **Reconciliation:** Added the later GitHub learning records that were absent from the Library Version 3.2 copy. The Library's fuller MI-19 and MI-20 records and the separate MI-1…MI-33 completion record were retained.
+- **Lessons added to the Library chronology:** Lesson 8 (shame, guilt, and fear of status loss), the second Lesson 8 case (return of a valued employee after a personal crisis), Lesson 9 (envy, rivalry, and competition between leaders), Lesson 10 (manipulation and hidden struggles for influence), Lesson 11 (psychological pressure, coercion, and financial fraud), and Lesson 12 (psychological resilience of leaders and investors).
+- **Integration Practice 1:** “The Price of Silence” is a separate integration exercise after Lesson 12, not Lesson 13. The user rated it 10/10; this remains qualitative feedback, not independent assessment or a competency promotion.
+- **Durable learning:** Distinguish shame, guilt and status threat; do not infer envy or manipulation from criticism alone; test benign and organizational explanations; treat fraud indicators as reasons to pause and verify, not proof; assess sleep, recovery, health and organizational strain without diagnosing.
+- **Evidence limits:** These are teaching simulations. No real-client outcomes, independent expert supervision, clinical qualification, or unsupervised professional readiness is established. Investment psychology remains E3, limited to simulated advisory case formulation.
 - **Register updated:** No.
 
+### 2026-11-04 — Module II archive reconciliation and completion
+
+- **Project/chat:** Dasha — Module II, Psychodynamics of Personality.
+- **Historical sequence preserved:** The initial archive audit found Lessons 1–2 missing while Lessons 3–6 were being archived. The complete original texts of Lessons 1 and 2 were subsequently recovered and archived; all six lessons were fetched back and verified, indexed, and merged to `main` through PR #6.
+- **Archive:** Six source lessons: internal conflict; defense mechanisms; repeating scenarios; transference/countertransference; mature defenses; integration case. Lesson 6 was supplied twice with identical content and is archived once.
+- **Provenance:** Original user-supplied lesson texts are preserved. Embedded image/search captions and source labels in Lesson 2 were retained as provenance, not treated as a verified scholarly bibliography.
+- **Evidence boundary:** Module II remains E1. Archiving does not establish clinical competence, diagnosis, independent practice, or external supervision.
+- **Register updated:** No.
+
+### 2026-11-04 — Situational-thinking archive: source coverage and immediate lesson capture
+
+- **Project/chat:** Dasha — separate situational-thinking track.
+- **User instruction:** Archive each supplied lesson immediately; do not accumulate lessons in batches.
+- **Training status:** Thirteen lessons are reported complete in continuity records. The full user-supplied original texts currently confirmed in GitHub are Lessons 1–8. This is archive coverage, not a claim that all thirteen full originals are present.
+- **Additional material:** Four practice dialogues (Sergey/Zhanna, Kolya/Sasha, Anna/Mikhail, Elena/Pavel) are explicitly reconstructed teaching simulations. The Alexey/candidate-selection case is separately indexed. ST-10…ST-14 in the Casebook are summaries, not full source exports.
+- **Archived originals:** Lesson 3 (distorted memory and intentional omission), Lesson 5 (words and actions; Marina), and Lesson 8 (incompatible versions of one event) were separately exported from user-supplied originals and checked after upload. Lessons 1, 2 and 4 were archived earlier. Lessons 6–7 have their own source/archive record.
+- **Durable learning:** Conflicting accounts do not prove lying; memory confidence is not accuracy; words and actions can diverge for rational reasons; hidden interests and conflicts require evidence; distinguish facts, reports, hypotheses and unknowns.
+- **Evidence boundary:** Situational thinking remains E3, limited to user-reviewed simulations. Archive completion does not establish independent professional practice, E4/E5, clinical qualification, or external validation.
+- **Register updated:** No.
+
+### 2026-11-04 — Repository archive audit and Library synchronization baseline
+
+- **Project/chat:** Dasha — psychology learning archive and documentation repository.
+- **GitHub audit:** Two exact duplicate snapshot pairs were removed from the working branch: Competency Register v1.3 (identical to v1.4) and Learning Log v1.3 (identical to v1.4). The v1.4 snapshots were retained. The canonical charter and its plugin-skill mirror are intentional identical copies. Near-duplicate historical v1.2 Learning Log snapshots and the Competency Register v1.5 filename/internal-Version mismatch were preserved and documented.
+- **Library findings:** The Library Learning Log labelled v3.2 was incomplete compared with GitHub v3.1: it omitted later investment Lessons 8–12, Integration Practice 1, Module II archive reconciliation, situational-thinking source-archive records, and the repository audit. It did contain fuller MI-19 and MI-20 entries and a distinct MI-1…MI-33 completion record; those were retained.
+- **Reconciliation result:** This Library copy is now Version 3.3 and includes the missing milestone/status records while preserving the Library-only MI details. The full lesson/dialogue artifacts remain in the GitHub repository; this log is not a substitute for those source files.
+- **Verification boundaries:** Competency levels were not changed. Situational thinking remains E3 and investment psychology remains E3. No independent professional practice, clinical qualification, or external supervision is claimed.
 
 ### 2026-11-05 — Module II-A: full original of situational-thinking Lesson 9 archived
 
@@ -920,13 +937,12 @@
 - **Sources/material reviewed:** User-uploaded original text (176 lines; 10,392 characters).
 - **Dasha's actual contribution:** Read the supplied original, created a uniquely named Module II-A lesson file, and checked the GitHub copy against the supplied source text. Updated the source inventory, Psychology README, Casebook crosswalk, and CURRENT-STATE.
 - **Result/artifact:** `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md`.
-- **Verification:** GitHub file content exactly matches the supplied source text. The separate investment-psychology `LESSON-09-ENVY-RIVALRY-LEADERSHIP-COMPETITION.md` was not modified. Lesson 9 is associated with ST-10 (Viktor), consistent with the Casebook summary. Lessons 10–13 remain unverified.
+- **Verification:** GitHub file content exactly matches the supplied source text. The separate investment-psychology `LESSON-09-ENVY-RIVALRY-LEADERSHIP-COMPETITION.md` was not modified. Lesson 9 is associated with ST-10 (Viktor), consistent with the Casebook summary. Lessons 10–13 were subsequently archived and verified.
 - **What was learned:** Preserve the distinction between what a person knew, when they understood its significance, the decision to disclose or withhold it, and the later explanation of that decision. The lesson does not establish a personal-gain motive or prove an original plan to deceive.
-- **Limitations / unresolved questions:** The originals for Lessons 10–13 and their ST mappings still require source-level verification.
+- **Limitations / unresolved questions:** The source is a teaching simulation, not a real investigation or real-client transcript.
 - **Evidence level before → after:** No change.
 - **Project evidence pointer:** Module II-A Lesson 9 archive and source inventory.
 - **Register updated:** No.
-
 
 ### 2026-11-05 — Module II-A: original situational-thinking Lesson 10 archived
 
@@ -936,13 +952,12 @@
 - **Sources/material reviewed:** Complete lesson text supplied by the user in the conversation on 2026-11-05.
 - **Dasha's actual contribution:** Archived the supplied lesson text as a standalone Module II-A file without intentional abridgement; updated the source inventory, Psychology README, Casebook crosswalk, CURRENT-STATE, and Learning Log.
 - **Result/artifact:** `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-10-TRUTH-AS-MISLEADING-TOOL.md`.
-- **Verification:** The archive file was created and subsequently re-fetched from the target branch. The source describes Roman's Family Office reporting case, matching Casebook ST-11. Lessons 11–13 remain unverified.
+- **Verification:** The archive file was created and subsequently re-fetched from the target branch. The source describes Roman's Family Office reporting case, matching Casebook ST-11. Lessons 11–13 were subsequently verified.
 - **What was learned:** Literal truth of individual statements does not ensure an accurate overall impression. Analysis distinguishes half-truth, selective disclosure, contextual distortion, and evasive answers; establishes what the speaker knew and what they intended the recipient to infer; and separates conscious impression management from proven fraud or legal wrongdoing.
-- **Limitations / unresolved questions:** The source is a teaching simulation, not a real investigation. It does not establish fraud, personal gain, or actual investment loss. The originals and mappings for Lessons 11–13 still require verification.
+- **Limitations / unresolved questions:** The source is a teaching simulation, not a real investigation. It does not establish fraud, personal gain, or actual investment loss.
 - **Evidence level before → after:** No change.
 - **Project evidence pointer:** Module II-A Lesson 10 archive and source inventory.
 - **Register updated:** No.
-
 
 ### 2026-11-05 — Module II-A: full original of situational-thinking Lesson 11 archived
 
@@ -955,10 +970,9 @@
 - **Case mapping:** ST-12 — Elena, managing director caught between the founder who supported her career and a team that opposes the founder's preferred appointment. The full original confirms the mapping.
 - **What was learned:** Gratitude does not create an unlimited duty to agree. A person may anticipate rejection and concede before the other party responds; this must be distinguished from real power asymmetry and actual career risk. The psychologist helps the client clarify chosen obligations, self-imposed obligations, values, and the price of trying to keep every party satisfied; the psychologist does not decide the appointment or promise that relationships will remain intact.
 - **Professional boundaries:** The source explicitly excludes candidate assessment, HR investigation, legal/compliance findings, and guarantees about career or relationship outcomes. Threats, harassment, or abuse of authority require appropriate organizational/legal processes.
-- **Verification:** The full source was read from the uploaded file and archived. The separate investment-psychology Lesson 11 was not targeted. ST-12 is now confirmed; ST-13 and ST-14 remain provisional until Lessons 12 and 13 originals are checked.
+- **Verification:** The full source was read from the uploaded file and archived. The separate investment-psychology Lesson 11 was not targeted. ST-12 is confirmed.
 - **Evidence level:** No competency promotion. Module II-A remains E3, limited to user-reviewed simulations; archival completion is not evidence of independent practice or clinical qualification.
 - **Register updated:** No.
-
 
 ### 2026-11-05 — Module II-A: Lesson 12 archived
 
@@ -968,7 +982,7 @@
 - **Mapping:** Lesson 12 → ST-13 (Alexey and Mikhail), confirmed against the supplied original.
 - **Focus:** Moral dilemmas, competing values, loyalty, responsibility for the team, guilt, shame, delayed intervention, and procedural fairness.
 - **Mandate and boundaries:** Confidential individual consultation; no investigation of complaints, validation of HR findings, or personnel decision by the psychologist.
-- **Verification:** Original archived under a unique Module II-A filename. Source Inventory, Psychology README, Casebook, and CURRENT-STATE updated. Lesson 13 / ST-14 remains pending source verification.
+- **Verification:** Original archived under a unique Module II-A filename. Source Inventory, Psychology README, Casebook, and CURRENT-STATE updated. Lesson 13 / ST-14 was subsequently source-verified.
 - **Evidence:** No competency promotion; Module II-A remains E3, limited to user-reviewed simulations.
 - **Register updated:** No.
 
@@ -984,4 +998,3 @@
 - **Verification:** The newly created GitHub file was fetched back. Title, 12 numbered sections, all five interview participants, Family Office Atlas setting, and the closing transition to motivational interviewing were checked. The ST-14 case mapping was compared with the Casebook summary. Source Inventory, Psychology README, Casebook, and CURRENT-STATE updated.
 - **Module status:** Full original archive coverage is now complete for Lessons 1–13. ST-02 remains a separate reconstructed practice case, not a numbered lesson.
 - **Evidence:** No competency promotion. Module II-A remains E3, limited to user-reviewed simulations; completing the archive does not establish independent practice, clinical qualification, or external validation.
-- **Register updated:** No.
