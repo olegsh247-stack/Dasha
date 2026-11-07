@@ -23,6 +23,7 @@ Full original lessons supplied by the user and preserved separately from the Cas
 - [MI-02 — Focusing and agenda mapping](dialogues/MI-02-focusing-agenda-mapping.md)
 - [MI-03 — Evoking personal motivation](dialogues/MI-03-evoking-personal-motivation.md)
 - [MI-04 — External and internal motivation](dialogues/MI-04-external-and-internal-motivation.md)
+- [MI-05 — From intention to action](dialogues/MI-05-from-intention-to-action.md)
 
 ## Integration practices
 
