@@ -15,6 +15,15 @@ The casebook contains structured case summaries, not a complete export of every 
 - [Lesson 11 — Psychological pressure, coercion, and financial fraud](lessons/LESSON-11-PSYCHOLOGICAL-PRESSURE-COERCION-FINANCIAL-FRAUD.md) — pressure mechanisms, investment-fraud patterns, and protective response.
 - [Lesson 12 — Psychological resilience of leaders and investors](lessons/LESSON-12-PSYCHOLOGICAL-RESILIENCE-LEADERS-INVESTORS.md) — resilience under prolonged pressure, behavioral traps, competing hypotheses, and a four-week recovery plan.
 
+## Module III — Motivational Interviewing
+
+Full original lessons supplied by the user and preserved separately from the Casebook summaries:
+
+- [MI-01 — Ambivalence](dialogues/MI-01-ambivalence.md)
+- [MI-02 — Focusing and agenda mapping](dialogues/MI-02-focusing-agenda-mapping.md)
+- [MI-03 — Evoking personal motivation](dialogues/MI-03-evoking-personal-motivation.md)
+- [MI-04 — External and internal motivation](dialogues/MI-04-external-and-internal-motivation.md)
+
 ## Integration practices
 
 - [Integration Practice 1 — The Price of Silence](lessons/INTEGRATION-PRACTICE-01-PRICE-OF-SILENCE.md) — integrated simulated advisory case combining interviewing, authority and status analysis, sustained stress, competing hypotheses, organizational context, and professional boundaries; user rating 10/10.
