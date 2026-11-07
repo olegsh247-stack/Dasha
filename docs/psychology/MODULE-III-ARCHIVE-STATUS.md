@@ -15,9 +15,9 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 |---|---|---|---|
 | MI-01 | Full original lesson supplied by the user; former Casebook summary integrated into the full file | Yes — `dialogues/MI-01-ambivalence.md` | Full original lesson; scientific references checked and completed |
 | MI-02 | Full original lesson supplied by the user; former Casebook summary integrated into the full file | Yes — `dialogues/MI-02-focusing-agenda-mapping.md` | Full original lesson; focusing terminology and sources checked |
-| MI-03 | Full original lesson supplied by the user; existing Casebook summary integrated and linked | Yes — `dialogues/MI-03-evoking-personal-motivation.md` | Full original lesson; SDT and MI process evidence checked; no user rating supplied |
-| MI-04 | Full original lesson supplied by the user; pre-existing Casebook summary integrated and linked | Yes — `dialogues/MI-04-external-and-internal-motivation.md` | Full original lesson; 124-sample work-motivation meta-analysis checked; no user rating supplied |
-| MI-05 | Casebook summary and learning record | No | Summary |
+| MI-03 | Full original lesson supplied by the user; existing Casebook summary integrated and linked | Yes — `dialogues/MI-03-evoking-personal-motivation.md` | Full original lesson; SDT and MI process evidence checked; 10/10 qualitative feedback under standing instruction |
+| MI-04 | Full original lesson supplied by the user; pre-existing Casebook summary integrated and linked | Yes — `dialogues/MI-04-external-and-internal-motivation.md` | Full original lesson; 124-sample work-motivation meta-analysis checked; 10/10 qualitative feedback under standing instruction |
+| MI-05 | Full original lesson supplied by the user; pre-existing Casebook summary integrated and linked | Yes — `dialogues/MI-05-from-intention-to-action.md` | Full original lesson; implementation-intention and goal-commitment sources checked; 10/10 qualitative feedback under standing instruction |
 | MI-06 | Casebook summary; no separate detailed log entry located in the reviewed snapshot | No | Summary; source recovery pending |
 | MI-07 | Casebook summary; no separate detailed log entry located in the reviewed snapshot | No | Summary; source recovery pending |
 | MI-08 | Casebook summary; source-chat dialogue is referenced in the transcript-retrieval ledger | No imported transcript | Summary; original-text import pending |
