@@ -18,7 +18,7 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 | MI-03 | Full original lesson supplied by the user; existing Casebook summary integrated and linked | Yes — `dialogues/MI-03-evoking-personal-motivation.md` | Full original lesson; SDT and MI process evidence checked; 10/10 qualitative feedback under standing instruction |
 | MI-04 | Full original lesson supplied by the user; pre-existing Casebook summary integrated and linked | Yes — `dialogues/MI-04-external-and-internal-motivation.md` | Full original lesson; 124-sample work-motivation meta-analysis checked; 10/10 qualitative feedback under standing instruction |
 | MI-05 | Full original lesson supplied by the user; pre-existing Casebook summary integrated and linked | Yes — `dialogues/MI-05-from-intention-to-action.md` | Full original lesson; implementation-intention and goal-commitment sources checked; 10/10 qualitative feedback under standing instruction |
-| MI-06 | Casebook summary; no separate detailed log entry located in the reviewed snapshot | No | Summary; source recovery pending |
+| MI-06 | Complete original lesson supplied by the user on 2026-11-07; existing Casebook summary linked; learning-log entry added | Yes — `dialogues/MI-06-return-to-previous-behaviour.md` | Full user-supplied original lesson; scientific references checked and qualified; no user rating recorded in this submission |
 | MI-07 | Casebook summary; no separate detailed log entry located in the reviewed snapshot | No | Summary; source recovery pending |
 | MI-08 | Casebook summary; source-chat dialogue is referenced in the transcript-retrieval ledger | No imported transcript | Summary; original-text import pending |
 | MI-09 | Casebook summary; source-chat dialogue is referenced in the transcript-retrieval ledger | No imported transcript | Summary; original-text import pending |
@@ -56,6 +56,10 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 The session was conducted on 2026-11-03 with Михаил, 38, head of a seven-person operations group at an investment company. Internal deadlines had been slipping for about six months. He had intensified control and wanted to restore team independence. The recoverable outcome was a two-week experiment with agreed checkpoints, early risk reporting with response options, and no unscheduled checking without an objective signal.
 
 The user rated the exercise 10/10 and corrected the premature move into planning. The durable lesson is to complete a sufficiently broad diagnosis before proposing or supporting an action plan. The new MI-17 record preserves these facts and explicitly states that the full dialogue is unavailable.
+
+### MI-06
+
+The user supplied the complete original lesson for Artem, 32, on 2026-11-07. The existing Casebook summary refers to the same case and has been linked to the full original; no duplicate was created. The lesson distinguishes skill, resources, environmental constraints, emotions, and goal-fit explanations. The scientific note corrects the characterization of the 2025 workplace trial: it found no substantive average effect on self-reported progress and reported an unexpected increase in anxiety. MI-06 is now archived as a full user-supplied original; no numeric user rating was supplied in this submission.
 
 ### MI-08 and MI-09
 
