@@ -24,6 +24,7 @@ Full original lessons supplied by the user and preserved separately from the Cas
 - [MI-03 — Evoking personal motivation](dialogues/MI-03-evoking-personal-motivation.md)
 - [MI-04 — External and internal motivation](dialogues/MI-04-external-and-internal-motivation.md)
 - [MI-05 — From intention to action](dialogues/MI-05-from-intention-to-action.md)
+- [MI-06 — When a person returns to previous behaviour](dialogues/MI-06-return-to-previous-behaviour.md)
 
 ## Integration practices
 
