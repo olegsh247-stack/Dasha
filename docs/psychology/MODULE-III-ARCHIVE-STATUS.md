@@ -1,6 +1,6 @@
 # Module III — Motivational Interviewing archive recovery and status
 
-**Review date:** 2026-11-06  
+**Review date:** 2026-11-07  
 **Scope:** MI-01…MI-33 only. This document tracks archive completeness; it does not reopen or renumber completed training sessions.
 
 ## Executive status
@@ -15,7 +15,7 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 |---|---|---|---|
 | MI-01 | Full original lesson supplied by the user; former Casebook summary integrated into the full file | Yes — `dialogues/MI-01-ambivalence.md` | Full original lesson; scientific references checked and completed |
 | MI-02 | Full original lesson supplied by the user; former Casebook summary integrated into the full file | Yes — `dialogues/MI-02-focusing-agenda-mapping.md` | Full original lesson; focusing terminology and sources checked |
-| MI-03 | Casebook summary and learning record | No | Summary |
+| MI-03 | Full original lesson supplied by the user; existing Casebook summary integrated and linked | Yes — `dialogues/MI-03-evoking-personal-motivation.md` | Full original lesson; SDT and MI process evidence checked; no user rating supplied |
 | MI-04 | Casebook summary and learning record | No | Summary |
 | MI-05 | Casebook summary and learning record | No | Summary |
 | MI-06 | Casebook summary; no separate detailed log entry located in the reviewed snapshot | No | Summary; source recovery pending |
