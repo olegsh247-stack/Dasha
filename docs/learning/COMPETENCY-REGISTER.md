@@ -1,6 +1,6 @@
 # Dasha — Competency Register
 
-**Version:** 2.6  
+**Version:** 2.8  
 **Status:** Evidence-based baseline with narrowly scoped competencies assessed through simulated practice; no independent professional qualification is implied.  
 **Purpose:** One cross-project index of Dasha's learning and demonstrated capabilities.
 
@@ -36,7 +36,8 @@ These levels describe evidence, not human credentials or professional certificat
 | Professional psychology | Personality theory and psychodynamic formulation | E1 | Module II: six lessons and one integrative simulated case; introductory exposure only, no independent or clinical assessment (2026-11-03) | Study primary sources; formulate competing, evidence-graded hypotheses across varied cases and obtain independent review |
 | Professional psychology | Investment and financial behaviour psychology | E3 | Completed introductory stage and investment-psychology Lessons 2–12, plus Integration Practice 1; user provided qualitative feedback including 10/10 for the integration practice; source-backed case formulation and limits reviewed; not real-client or independent evidence (2026-11-04) | Repeat with new cases, source-backed concepts, boundary conditions, and independent review |
 | Professional psychology | Autonomous versus controlled motivation and internalization in workplace contexts | E2 | Lesson 4: concepts checked against peer-reviewed organizational psychology literature and meta-analytic evidence; one simulated family-capital succession case; not specific validation for UHNW/family-office clients and no independent review (2026-11-03) | Study further evidence on family-business succession and leadership; test across varied cases and obtain independent review |
-| Professional psychology | MI focusing and collaborative agenda mapping | E2 | Lesson 2 full original archived at `docs/psychology/dialogues/MI-02-focusing-agenda-mapping.md`; concepts checked against SAMHSA TIP 35 and MINT guidance; one simulated case; no independent MI coding or real-client evidence (2026-11-03; source archived 2026-11-06) | Repeat with unclear priorities, competing sponsor/client agendas, and systemic problems; obtain independent MI fidelity review |
+| Professional psychology | MI focusing and collaborative agenda mapping | E2 | Lesson 2 full original archived at `docs/psychology/dialogues/MI-02-focusing-agenda-mapping.md` and `/Dasha/Module III/MI-02-FOCUSING-AGENDA-MAPPING.md`; concepts checked against SAMHSA TIP 35 and MINT guidance; one simulated case; no independent MI coding or real-client evidence (2026-11-03; source archived 2026-11-06) | Repeat with unclear priorities, competing sponsor/client agendas, and systemic problems; obtain independent MI fidelity review |
+| Professional psychology | MI evoking personal motivation and distinguishing desire from readiness | E2 | MI-03 full original archived at `docs/psychology/dialogues/MI-03-evoking-personal-motivation.md`; SDT workplace evidence checked against Hagger & McAnally Star (2026) and Deci et al. (2017); MI change-talk limitations checked against Magill et al. (2014, 2018); one fictional teaching case; no independent MI coding or real-client evidence (2026-11-07) | Repeat across external-pressure, family-expectation, and low-readiness cases; obtain independent MI fidelity review |
 | Professional psychology | Recognition of psychological pressure and investment-fraud red flags | E2 | Lesson 11 explanation cross-checked against official SEC/Investor.gov, FCA, FBI, and CFTC guidance; one simulated case; user feedback 10/10 (qualitative); no independent assessment (2026-11-04) | Repeat across distinct fraud/pressure patterns; test ambiguity and false positives; obtain independent review |
 | Intellectual | Literature and literary analysis | E0 | — | Explain and compare a work using primary text and reliable context |
 | Intellectual | History and causal analysis | E0 | — | Analyze a historical event, separating facts, interpretations, and uncertainty |
@@ -73,12 +74,18 @@ These levels describe evidence, not human credentials or professional certificat
 
 ## Change history
 
-- 2026-11-04 — Updated to v2.6 after source-alignment review of investment-psychology Lessons 11–12. Recorded Lesson 11 qualitative user feedback (10/10), added Lesson 12 resilience learning evidence, and moved the next lesson pointer to Lesson 13. No competency levels changed; user feedback and simulations are not independent assessment.
+- 2026-11-07 — Updated to v2.8 after MI-03. Added a narrow E2 entry for explaining evoking personal motivation and distinguishing desire from readiness, checked against SDT workplace research and MI process meta-analyses. One fictional teaching case; no E3, independent MI fidelity, or real-client claim.
 
+- 2026-11-05 — Updated to v2.7 to consolidate the Library and GitHub change history. Restored the missing v2.5, v2.4, and later v2.3 historical records. The competency matrix and active learning queue are unchanged; no competency levels were promoted.
+
+- 2026-11-04 — Updated to v2.6 after source-alignment review of investment-psychology Lessons 11–12. Recorded Lesson 11 qualitative user feedback (10/10), added Lesson 12 resilience learning evidence, and moved the next lesson pointer to Lesson 13. No competency levels changed; user feedback and simulations are not independent assessment.
 
 - 2026-11-04 — Updated to v2.5 during source-alignment audit. Corrected the active queue: MI-1…MI-33 is completed as a training sequence; investment-environment psychology is recorded through Lesson 10. No competency level changed. Next lesson topic remains unspecified until agreed.
 
 - 2026-11-04 — Updated to v2.4 after MI-18–22. Recorded the user's 10/10 qualitative reviews for MI-18, MI-21, and MI-22; MI-19 and MI-20 are recorded without an assumed rating. No competency levels changed. All cases are simulated; no independent MI fidelity assessment, real-client outcomes, or clinical qualification is claimed.
+
+- 2026-11-04 — Updated to v2.3 after MI-21 and MI-22. Recorded the user's explicit 10/10 qualitative reviews in the evidence log; no competency levels changed. The simulations remain simulated practice without independent MI fidelity assessment, real-client outcomes, or clinical qualification.
+
 
 - 2026-11-03 — Updated to v2.2 after the user explicitly rated motivational psychology lesson 4 at 10/10. Recorded the rating as qualitative feedback for the simulated family-capital succession case; the narrow autonomous/controlled motivation competency remains E2, with no promotion based on a single simulation or user rating.
 
