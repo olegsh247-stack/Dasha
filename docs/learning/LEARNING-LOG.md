@@ -1,6 +1,6 @@
 # Dasha — Learning and Evidence Log
 
-**Version:** 3.7  
+**Version:** 3.8  
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
 **Reconciliation note (2026-11-05):** Version 3.5 retains the Library-only learning records and prior GitHub reconciliation, and adds the five verified 2026-11-05 Module II-A archive entries for situational-thinking Lessons 9–13. GitHub contains all 13 full original lesson files; the Library currently holds standalone full-text copies of Lessons 9, 11, and 13, while the other source files remain linked to GitHub pending file-by-file import. No competency level was changed by this consolidation.
@@ -1054,3 +1054,17 @@
 - **Evidence boundary:** Artem and the consultation are fictional. The goal-adjustment meta-analysis is not an MI trial; the workplace intervention studied health and wellbeing rather than general productivity or this specific dialogue. Neither source validates this case as an MI protocol for investment firms. No real-client outcome or independent MI fidelity assessment is established.
 - **Rating:** No numeric user rating was supplied with this lesson. No rating is inferred.
 - **Competency:** No Competency Register change. The lesson adds a useful example of context-sensitive formulation but does not establish a new level, independent MI practice, or real-client outcome.
+
+
+### 2026-11-07 — Module III / MI-07: full original lesson archived
+
+- **Project/chat:** Dasha — Module III, Motivational Interviewing.
+- **User-supplied source:** Complete original lesson “Когда человек хочет не изменений, а чтобы от него отстали”, supplied as an attached text on 2026-11-07.
+- **Case mapping:** MI-07 — Marina, 29, operations specialist whose management interprets reduced voluntary initiative as lost motivation. The existing concise Casebook record describes this same fictional case; it is now linked to the full original. No duplicate case was created.
+- **Artifact:** `docs/psychology/dialogues/MI-07-when-person-wants-to-be-left-alone.md`; Library copy `/Dasha/Module III/MI-07-WHEN-PERSON-WANTS-TO-BE-LEFT-ALONE.md`.
+- **Content preserved:** The full user-supplied source is retained verbatim. It covers the HR mandate and confidentiality boundary, three different employee situations, the complete Marina dialogue, competing hypotheses, professional confrontation, recommendations for the employee and organization, self-review, and transition to MI-08. A separate research note is appended without altering the original.
+- **Scientific verification:** Identified the cited 2026 workplace SDT meta-analysis as Hagger & McAnally Star (2026), *Stress and Health*, 42(1), e70151, DOI 10.1002/smi.70151, PMID 41664590, PMCID PMC12887546. The final synthesis included 192 studies and 93,552 participants. The authors report SDT-consistent associations and moderation by work type, employee type, country cultural orientation, and GDP ranking. Importantly, all included studies used correlational designs; the authors explicitly caution that causal inference is not supported and call for experimental/intervention research. The lesson's summary is directionally accurate, but the causal and universal claims must remain limited.
+- **What was learned:** A corporate label such as “unmotivated” is a stakeholder interpretation, not a psychological finding. Clarify whose goal is being pursued, whether the employee endorses it, what previous experience shaped their response, and whether the organization is offering real role/compensation changes or merely more work. Respect autonomy without automatically endorsing the employee's account; use direct but non-coercive confrontation to examine the difference between stated career aspirations and readiness to consider alternatives.
+- **Evidence boundary:** Marina and the consultation are fictional. The meta-analysis is correlational and does not validate this dialogue as an MI protocol for investment companies. No real-client outcome, independent MI fidelity assessment, or organizational facts have been verified.
+- **Rating:** 10/10 qualitative user-feedback entry recorded under the standing instruction to record each completed lesson in this learning series as 10/10. This is not independent expert assessment or competency evidence.
+- **Competency:** No Competency Register change. The lesson reinforces existing E2-level understanding of autonomous versus controlled motivation and organizational context, but one simulation does not justify E3 promotion, independent MI practice, or a broader competence claim.
