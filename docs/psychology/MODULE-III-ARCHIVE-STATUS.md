@@ -19,7 +19,7 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 | MI-04 | Full original lesson supplied by the user; pre-existing Casebook summary integrated and linked | Yes — `dialogues/MI-04-external-and-internal-motivation.md` | Full original lesson; 124-sample work-motivation meta-analysis checked; 10/10 qualitative feedback under standing instruction |
 | MI-05 | Full original lesson supplied by the user; pre-existing Casebook summary integrated and linked | Yes — `dialogues/MI-05-from-intention-to-action.md` | Full original lesson; implementation-intention and goal-commitment sources checked; 10/10 qualitative feedback under standing instruction |
 | MI-06 | Complete original lesson supplied by the user on 2026-11-07; existing Casebook summary linked; learning-log entry added | Yes — `dialogues/MI-06-return-to-previous-behaviour.md` | Full user-supplied original lesson; scientific references checked and qualified; no user rating recorded in this submission |
-| MI-07 | Casebook summary; no separate detailed log entry located in the reviewed snapshot | No | Summary; source recovery pending |
+| MI-07 | Complete original lesson supplied by the user on 2026-11-07; existing Casebook summary linked; learning-log entry added | Yes — `dialogues/MI-07-when-person-wants-to-be-left-alone.md` | Full user-supplied original lesson; SDT meta-analysis identified and its correlational limits recorded; 10/10 qualitative feedback under standing instruction |
 | MI-08 | Casebook summary; source-chat dialogue is referenced in the transcript-retrieval ledger | No imported transcript | Summary; original-text import pending |
 | MI-09 | Casebook summary; source-chat dialogue is referenced in the transcript-retrieval ledger | No imported transcript | Summary; original-text import pending |
 | MI-10 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
@@ -60,6 +60,10 @@ The user rated the exercise 10/10 and corrected the premature move into planning
 ### MI-06
 
 The user supplied the complete original lesson for Artem, 32, on 2026-11-07. The existing Casebook summary refers to the same case and has been linked to the full original; no duplicate was created. The lesson distinguishes skill, resources, environmental constraints, emotions, and goal-fit explanations. The scientific note corrects the characterization of the 2025 workplace trial: it found no substantive average effect on self-reported progress and reported an unexpected increase in anxiety. MI-06 is now archived as a full user-supplied original; no numeric user rating was supplied in this submission.
+
+### MI-07
+
+The user supplied the complete original lesson “Когда человек хочет не изменений, а чтобы от него отстали” on 2026-11-07. The existing Casebook summary for Marina, 29, was linked to the full original; no duplicate case was created. The cited 2026 workplace SDT meta-analysis was identified as Hagger & McAnally Star (2026), DOI 10.1002/smi.70151. It includes 192 studies and 93,552 participants, but all included studies were correlational; causal inference is not supported. The lesson is archived as a full user-supplied teaching simulation, with 10/10 qualitative feedback under the standing instruction. No competency level was changed.
 
 ### MI-08 and MI-09
 
