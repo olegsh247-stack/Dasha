@@ -1,6 +1,6 @@
 # Dasha — Learning and Evidence Log
 
-**Version:** 3.6  
+**Version:** 3.7  
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
 **Reconciliation note (2026-11-05):** Version 3.5 retains the Library-only learning records and prior GitHub reconciliation, and adds the five verified 2026-11-05 Module II-A archive entries for situational-thinking Lessons 9–13. GitHub contains all 13 full original lesson files; the Library currently holds standalone full-text copies of Lessons 9, 11, and 13, while the other source files remain linked to GitHub pending file-by-file import. No competency level was changed by this consolidation.
@@ -1012,7 +1012,7 @@
 - **Scientific verification:** The workplace meta-analysis of 192 studies is identified as Hagger & McAnally Star (2026), DOI 10.1002/smi.70151. Deci, Olafsen & Ryan (2017) supports the SDT framework in organizations. Magill et al. (2014, 2018) support the caution that change talk alone is not a guaranteed predictor of subsequent outcomes.
 - **What was learned:** Explore a person's own reasons and meaning without adopting the sponsor's goal; distinguish autonomous from controlled motivation; do not treat expressed desire or change talk as proof of readiness or future action; preserve organizational explanations alongside psychological hypotheses.
 - **Evidence boundary:** The dialogue is a fictional teaching adaptation, not a validated protocol for investment executives, UHNW clients, or Family Offices. The cited SDT evidence concerns workplace contexts; MI mechanism research is mainly from clinical/behavioral settings. No real-client outcome or independent MI fidelity assessment is established.
-- **Rating:** No separate user rating for MI-03 was supplied; none is inferred.
+- **Rating:** 10/10 qualitative user-feedback rating recorded under the standing instruction for every completed lesson in this investment-environment psychology sequence. This is not independent expert assessment or competency evidence.
 - **Competency:** A narrow E2 entry for explaining MI evoking/personal motivation and its evidence limits is added. No E3+ or independent-practice claim.
 
 ### 2026-11-07 — Module III / MI-04: full original lesson archived
@@ -1025,5 +1025,18 @@
 - **Scientific verification:** The 124-sample work-motivation meta-analysis is Van den Broeck et al. (2021), *Organizational Psychology Review*, 11(3), 240–273, DOI 10.1177/20413866211006173. It supports differentiated associations between motivation types and work outcomes; introjected regulation has both positive and negative consequences. The source concerns work motivation broadly, not specifically family-capital successors or Family Offices.
 - **What was learned:** External influence does not automatically make a goal inauthentic. The useful question is whether the person has understood and personally endorsed the goal, while allowing for mixed motives and family obligations. Autonomy does not require rejecting family responsibility.
 - **Evidence boundary:** The Mikhail dialogue is a fictional teaching simulation, not a real-client record or validated protocol for UHNW clients, investment executives, or Family Offices. The father's actual response and Mikhail's professional readiness remain unknown.
-- **Rating:** No user rating for MI-04 was supplied; none is inferred. The earlier 10/10 feedback for MI-03 is not transferred to MI-04.
+- **Rating:** 10/10 qualitative user-feedback rating recorded under the standing instruction for every completed lesson in this investment-environment psychology sequence. This is not independent expert assessment or competency evidence.
 - **Competency:** Existing narrow E2 evidence for explaining autonomous/controlled motivation and internalization is clarified to point to the full MI-04 source. No level promotion; no independent MI coding, real-client outcome, or professional qualification is claimed.
+
+### 2026-11-07 — Module III / MI-05: full original lesson archived
+
+- **Project/chat:** Dasha — Module III, Motivational Interviewing.
+- **User-supplied source:** Complete original “Занятие 5. От намерения к действию”, supplied in this conversation on 2026-11-07.
+- **Case mapping:** MI-05 — Kirill, 51, managing partner who wants to delegate but fears losing control. The Casebook already contained a concise summary of this case; it is now linked to the full original. No duplicate case or second lesson was created.
+- **Artifact:** `docs/psychology/dialogues/MI-05-from-intention-to-action.md`; Library copy `/Dasha/Module III/MI-05-FROM-INTENTION-TO-ACTION.md`.
+- **Content preserved:** Distinction between desire, intention, commitment, and plan; self-determination theory and goal setting; implementation intentions; full Kirill dialogue; a small, reversible experiment; a self-review; and explicit limits on assessing report quality or team competence.
+- **Scientific verification:** Sheeran, Listrom & Gollwitzer (2025), 642 independent tests of implementation intentions; Klein et al. (1999), meta-analysis of 83 independent samples on goal commitment; Gollwitzer & Sheeran (2006), 94-test meta-analysis of implementation intentions. The 2025 review reports positive effects but notes heterogeneous outcomes and sensitivity to publication bias; the plan is not proof of autonomous motivation or future follow-through.
+- **What was learned:** A goal statement is not the same as intention, commitment, or an implementation plan. A small if–then experiment can help translate a self-endorsed intention into behaviour, but planning must not be used to manufacture agreement or override the person's right to revise or decline.
+- **Evidence boundary:** Kirill and the consultation are fictional. No real-world follow-through, report quality, team capability, MI fidelity, or Family Office-specific validation was assessed.
+- **Rating:** 10/10 qualitative user-feedback rating recorded under the standing instruction for every completed lesson in this investment-environment psychology sequence. This is not independent expert assessment or competency evidence.
+- **Competency:** A narrow E2 evidence note is added for explaining the distinction between intention, goal commitment, and implementation intentions, including limits of planning. No E3 promotion, independent MI practice, or real-client outcome is claimed.
