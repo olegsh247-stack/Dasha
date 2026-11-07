@@ -1,6 +1,6 @@
 # Dasha — Learning and Evidence Log
 
-**Version:** 3.8  
+**Version:** 3.9  
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
 **Reconciliation note (2026-11-05):** Version 3.5 retains the Library-only learning records and prior GitHub reconciliation, and adds the five verified 2026-11-05 Module II-A archive entries for situational-thinking Lessons 9–13. GitHub contains all 13 full original lesson files; the Library currently holds standalone full-text copies of Lessons 9, 11, and 13, while the other source files remain linked to GitHub pending file-by-file import. No competency level was changed by this consolidation.
@@ -1068,3 +1068,18 @@
 - **Evidence boundary:** Marina and the consultation are fictional. The meta-analysis is correlational and does not validate this dialogue as an MI protocol for investment companies. No real-client outcome, independent MI fidelity assessment, or organizational facts have been verified.
 - **Rating:** 10/10 qualitative user-feedback entry recorded under the standing instruction to record each completed lesson in this learning series as 10/10. This is not independent expert assessment or competency evidence.
 - **Competency:** No Competency Register change. The lesson reinforces existing E2-level understanding of autonomous versus controlled motivation and organizational context, but one simulation does not justify E3 promotion, independent MI practice, or a broader competence claim.
+
+
+### 2026-11-07 — Module III / MI-08: full original lesson archived
+
+- **Project/chat:** Dasha — Module III, Motivational Interviewing.
+- **User-supplied source:** Complete original lesson “Мне всё равно: безразличие, истощение или защита?”, supplied as an attached text on 2026-11-07.
+- **Case mapping:** MI-08 — Ilya, 35, operations-support specialist who stopped volunteering extra effort after a promotion decision. The existing concise Casebook record refers to the same fictional case and is now linked to the full original. No duplicate case was created.
+- **Artifact:** `docs/psychology/dialogues/MI-08-indifference-exhaustion-or-defence.md`; Library copy `/Dasha/Module III/MI-08-INDIFFERENCE-EXHAUSTION-OR-DEFENCE.md`.
+- **Content preserved:** Full user-supplied lesson, including the five possible interpretations of “I don't care,” complete Ilya dialogue, competing hypotheses, practical next steps, error checks, self-review, and transition to MI-09. A separate archival research/professional-boundaries note is appended without changing the lesson's substantive wording.
+- **Scientific verification:** WHO's ICD-11 definition identifies burnout as an occupational phenomenon characterized by exhaustion, mental distance/negativism/cynicism toward the job, and reduced professional efficacy; it is not classified as a medical condition. Wendsche & Lohmann-Haislah (2017), *A Meta-Analysis on Antecedents and Outcomes of Detachment from Work*, Frontiers in Psychology, 7, 2072, DOI 10.3389/fpsyg.2016.02072, included 86 publications, 91 independent samples, and 38,124 employees. It found associations between psychological detachment from work during non-work time and better recovery-related outcomes. These are associations; this construct must not be conflated with workplace cynicism, loss of meaning, or persistent disengagement.
+- **Professional boundary review:** Since HR referred Ilya, the psychologist should clarify the client relationship, referral purpose, confidentiality limits, and any reporting to HR before the conversation. Preparing a manager conversation is appropriate only with Ilya's consent and should not become representation in a workplace dispute. Reduced interest outside work is not assessed by one question and does not itself rule out a mood disorder. Ilya's account of the promotion process remains unverified; do not conclude that the employer acted unfairly.
+- **What was learned:** “I don't care” is not a sufficient formulation. Distinguish recovery-oriented off-job detachment from on-job cynicism/disengagement; explore disappointment, loss of trust, defensive withdrawal, exhaustion, and changed professional interests. Do not impose career ambition or push a return to previous enthusiasm as the only successful outcome.
+- **Evidence boundary:** Ilya and the consultation are fictional. The meta-analysis does not validate this MI dialogue or establish the facts/fairness of the promotion decision. WHO's occupational framing is not a diagnosis of this fictional employee. No real-client outcome or independent MI fidelity assessment is established.
+- **Rating:** 10/10 qualitative user-feedback entry recorded under the standing instruction to record each completed lesson in this learning series as 10/10. This is not independent expert assessment or competency evidence.
+- **Competency:** No Competency Register change. The lesson reinforces contextual formulation and professional boundaries but does not establish E3, independent MI practice, or real-client outcomes.
