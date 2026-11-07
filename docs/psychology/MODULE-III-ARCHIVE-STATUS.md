@@ -20,7 +20,7 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 | MI-05 | Full original lesson supplied by the user; pre-existing Casebook summary integrated and linked | Yes — `dialogues/MI-05-from-intention-to-action.md` | Full original lesson; implementation-intention and goal-commitment sources checked; 10/10 qualitative feedback under standing instruction |
 | MI-06 | Complete original lesson supplied by the user on 2026-11-07; existing Casebook summary linked; learning-log entry added | Yes — `dialogues/MI-06-return-to-previous-behaviour.md` | Full user-supplied original lesson; scientific references checked and qualified; no user rating recorded in this submission |
 | MI-07 | Complete original lesson supplied by the user on 2026-11-07; existing Casebook summary linked; learning-log entry added | Yes — `dialogues/MI-07-when-person-wants-to-be-left-alone.md` | Full user-supplied original lesson; SDT meta-analysis identified and its correlational limits recorded; 10/10 qualitative feedback under standing instruction |
-| MI-08 | Casebook summary; source-chat dialogue is referenced in the transcript-retrieval ledger | No imported transcript | Summary; original-text import pending |
+| MI-08 | Complete original lesson supplied by the user on 2026-11-07; existing Casebook summary linked; learning-log entry added | Yes — `dialogues/MI-08-indifference-exhaustion-or-defence.md` | Full user-supplied original lesson; WHO burnout definition and work-detachment meta-analysis checked; HR mandate/confidentiality boundary noted; 10/10 qualitative feedback under standing instruction |
 | MI-09 | Casebook summary; source-chat dialogue is referenced in the transcript-retrieval ledger | No imported transcript | Summary; original-text import pending |
 | MI-10 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
 | MI-11 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue; rating conflict requires source check |
@@ -65,9 +65,13 @@ The user supplied the complete original lesson for Artem, 32, on 2026-11-07. The
 
 The user supplied the complete original lesson “Когда человек хочет не изменений, а чтобы от него отстали” on 2026-11-07. The existing Casebook summary for Marina, 29, was linked to the full original; no duplicate case was created. The cited 2026 workplace SDT meta-analysis was identified as Hagger & McAnally Star (2026), DOI 10.1002/smi.70151. It includes 192 studies and 93,552 participants, but all included studies were correlational; causal inference is not supported. The lesson is archived as a full user-supplied teaching simulation, with 10/10 qualitative feedback under the standing instruction. No competency level was changed.
 
-### MI-08 and MI-09
+### MI-08
 
-The Casebook's transcript-retrieval ledger identifies source-chat dialogues for MI-08 (Ilya) and MI-09 (Pavel). Their complete message bodies were not imported into the reviewed archive. Until the original turns are recovered and checked, the current entries remain summaries.
+The user supplied the complete original lesson “Мне всё равно: безразличие, истощение или защита?” on 2026-11-07. The existing Casebook summary for Ilya, 35, was linked to the full original; no duplicate case was created. The lesson distinguishes work detachment from recovery outside working hours, considers resentment and loss of trust after a promotion decision, and avoids inferring burnout or depression from a single statement. The cited Wendsche & Lohmann-Haislah meta-analysis (86 publications, 91 independent samples, 38,124 employees; DOI 10.3389/fpsyg.2016.02072) was verified. WHO's ICD-11 framing of burnout as an occupational phenomenon, not a medical condition, was also checked. The archive note adds an HR referral/confidentiality boundary and limits the case's claims to a fictional simulation. MI-08 is now archived as a full user-supplied original; 10/10 qualitative feedback is recorded under the standing instruction. No competency level was changed.
+
+### MI-09
+
+The Casebook's transcript-retrieval ledger identifies the source-chat dialogue for MI-09 (Pavel). Its complete message body has not been imported into the reviewed archive. Until the original turns are recovered and checked, the entry remains a summary.
 
 ## Rating and metadata discrepancies to resolve
 
