@@ -1,6 +1,6 @@
 # Dasha — Competency Register
 
-**Version:** 2.9  
+**Version:** 3.0  
 **Status:** Evidence-based baseline with narrowly scoped competencies assessed through simulated practice; no independent professional qualification is implied.  
 **Purpose:** One cross-project index of Dasha's learning and demonstrated capabilities.
 
@@ -38,6 +38,7 @@ These levels describe evidence, not human credentials or professional certificat
 | Professional psychology | Autonomous versus controlled motivation and internalization in workplace contexts | E2 | MI-04 full original archived at `docs/psychology/dialogues/MI-04-external-and-internal-motivation.md`; four forms of regulation checked against Van den Broeck et al. (2021), a 124-sample work-motivation meta-analysis; one fictional family-capital succession case; not validated specifically for UHNW/Family Office contexts and no independent review (original case evidence 2026-11-03; full-source recovery 2026-11-07) | Test across materially different cases and family-business succession contexts; obtain independent review |
 | Professional psychology | MI focusing and collaborative agenda mapping | E2 | Lesson 2 full original archived at `docs/psychology/dialogues/MI-02-focusing-agenda-mapping.md` and `/Dasha/Module III/MI-02-FOCUSING-AGENDA-MAPPING.md`; concepts checked against SAMHSA TIP 35 and MINT guidance; one simulated case; no independent MI coding or real-client evidence (2026-11-03; source archived 2026-11-06) | Repeat with unclear priorities, competing sponsor/client agendas, and systemic problems; obtain independent MI fidelity review |
 | Professional psychology | MI evoking personal motivation and distinguishing desire from readiness | E2 | MI-03 full original archived at `docs/psychology/dialogues/MI-03-evoking-personal-motivation.md`; SDT workplace evidence checked against Hagger & McAnally Star (2026) and Deci et al. (2017); MI change-talk limitations checked against Magill et al. (2014, 2018); one fictional teaching case; no independent MI coding or real-client evidence (2026-11-07) | Repeat across external-pressure, family-expectation, and low-readiness cases; obtain independent MI fidelity review |
+| Professional psychology | MI intention-to-action planning and implementation intentions | E2 | MI-05 full original archived at `docs/psychology/dialogues/MI-05-from-intention-to-action.md`; distinctions among desire, intention, commitment, and plan checked against Sheeran et al. (2025), Klein et al. (1999), and Gollwitzer & Sheeran (2006); one fictional teaching case; no observed real-world follow-through or independent MI fidelity review (2026-11-07) | Test across failed follow-through, changing circumstances, and low-readiness cases; obtain independent MI fidelity review |
 | Professional psychology | Recognition of psychological pressure and investment-fraud red flags | E2 | Lesson 11 explanation cross-checked against official SEC/Investor.gov, FCA, FBI, and CFTC guidance; one simulated case; user feedback 10/10 (qualitative); no independent assessment (2026-11-04) | Repeat across distinct fraud/pressure patterns; test ambiguity and false positives; obtain independent review |
 | Intellectual | Literature and literary analysis | E0 | — | Explain and compare a work using primary text and reliable context |
 | Intellectual | History and causal analysis | E0 | — | Analyze a historical event, separating facts, interpretations, and uncertainty |
@@ -73,6 +74,9 @@ These levels describe evidence, not human credentials or professional certificat
 | Deferred | UX research, UI, responsive design, accessibility, design systems | Design | Preserve the agreed future direction without displacing the current psychology focus | Revisit later | Deferred by user |
 
 ## Change history
+
+- 2026-11-07 — Updated to v3.0 after MI-05. Added narrow E2 evidence for explaining intention, goal commitment, and implementation intentions, checked against two meta-analyses and a review of 642 tests. One fictional case; no competency promotion or real-world outcome claim.
+
 
 - 2026-11-07 — Updated to v2.9 after recovery of the complete MI-04 original. Clarified the existing E2 autonomous/controlled motivation evidence and linked it to the full Mikhail succession case and Van den Broeck et al. (2021). No competency level changed; one simulation does not establish independent MI practice or Family Office-specific validation.
 
