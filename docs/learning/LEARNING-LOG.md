@@ -1014,3 +1014,16 @@
 - **Evidence boundary:** The dialogue is a fictional teaching adaptation, not a validated protocol for investment executives, UHNW clients, or Family Offices. The cited SDT evidence concerns workplace contexts; MI mechanism research is mainly from clinical/behavioral settings. No real-client outcome or independent MI fidelity assessment is established.
 - **Rating:** No separate user rating for MI-03 was supplied; none is inferred.
 - **Competency:** A narrow E2 entry for explaining MI evoking/personal motivation and its evidence limits is added. No E3+ or independent-practice claim.
+
+### 2026-11-07 — Module III / MI-04: full original lesson archived
+
+- **Project/chat:** Dasha — Module III, Motivational Interviewing.
+- **User-supplied source:** Complete original “Занятие 4. Чья это мотивация — самого человека или его окружения?”, supplied in this conversation on 2026-11-07.
+- **Case mapping:** MI-04 — Mikhail, 38, family-capital successor facing expectations from his father. The Casebook already contained a concise record of this same case; it is now linked to the full original. No duplicate case or second lesson was created.
+- **Artifact:** `docs/psychology/dialogues/MI-04-external-and-internal-motivation.md`; Library copy `/Dasha/Module III/MI-04-EXTERNAL-AND-INTERNAL-MOTIVATION.md`.
+- **Content preserved:** Four forms of motivation in Self-Determination Theory (external regulation, introjected regulation, identified regulation, integrated regulation); mixed motives; full Mikhail dialogue; competing hypotheses; questions for exploring personal endorsement; self-review; professional and evidentiary boundaries; and the transition to the next MI lesson.
+- **Scientific verification:** The 124-sample work-motivation meta-analysis is Van den Broeck et al. (2021), *Organizational Psychology Review*, 11(3), 240–273, DOI 10.1177/20413866211006173. It supports differentiated associations between motivation types and work outcomes; introjected regulation has both positive and negative consequences. The source concerns work motivation broadly, not specifically family-capital successors or Family Offices.
+- **What was learned:** External influence does not automatically make a goal inauthentic. The useful question is whether the person has understood and personally endorsed the goal, while allowing for mixed motives and family obligations. Autonomy does not require rejecting family responsibility.
+- **Evidence boundary:** The Mikhail dialogue is a fictional teaching simulation, not a real-client record or validated protocol for UHNW clients, investment executives, or Family Offices. The father's actual response and Mikhail's professional readiness remain unknown.
+- **Rating:** No user rating for MI-04 was supplied; none is inferred. The earlier 10/10 feedback for MI-03 is not transferred to MI-04.
+- **Competency:** Existing narrow E2 evidence for explaining autonomous/controlled motivation and internalization is clarified to point to the full MI-04 source. No level promotion; no independent MI coding, real-client outcome, or professional qualification is claimed.
