@@ -998,3 +998,19 @@
 - **Verification:** The newly created GitHub file was fetched back. Title, 12 numbered sections, all five interview participants, Family Office Atlas setting, and the closing transition to motivational interviewing were checked. The ST-14 case mapping was compared with the Casebook summary. Source Inventory, Psychology README, Casebook, and CURRENT-STATE updated.
 - **Module status:** Full original archive coverage is now complete for Lessons 1–13. ST-02 remains a separate reconstructed practice case, not a numbered lesson.
 - **Evidence:** No competency promotion. Module II-A remains E3, limited to user-reviewed simulations; completing the archive does not establish independent practice, clinical qualification, or external validation.
+- **Register updated:** No.
+
+
+
+### 2026-11-07 — Module III / MI-03: full original lesson archived
+
+- **Project/chat:** Dasha — Module III, Motivational Interviewing.
+- **User-supplied source:** Complete original “Занятие 3. Как помогать человеку находить собственные причины для изменений”, supplied in this conversation on 2026-11-07.
+- **Case mapping:** MI-03 — Alexander, 53, managing partner who wants to focus on strategy but continues to control operations. The existing Casebook summary is now linked to the full original; no duplicate case was created.
+- **Artifact:** `docs/psychology/dialogues/MI-03-evoking-personal-motivation.md`; Library copy `/Dasha/Module III/MI-03-EVOKING-PERSONAL-MOTIVATION.md`.
+- **Content preserved:** Self-determination theory; autonomous and controlled motivation; autonomy, competence, and relatedness; full Alexander dialogue; analysis of the conversation; four MI techniques; five competing hypotheses; professional boundaries; self-review; and the transition to the next topic.
+- **Scientific verification:** The workplace meta-analysis of 192 studies is identified as Hagger & McAnally Star (2026), DOI 10.1002/smi.70151. Deci, Olafsen & Ryan (2017) supports the SDT framework in organizations. Magill et al. (2014, 2018) support the caution that change talk alone is not a guaranteed predictor of subsequent outcomes.
+- **What was learned:** Explore a person's own reasons and meaning without adopting the sponsor's goal; distinguish autonomous from controlled motivation; do not treat expressed desire or change talk as proof of readiness or future action; preserve organizational explanations alongside psychological hypotheses.
+- **Evidence boundary:** The dialogue is a fictional teaching adaptation, not a validated protocol for investment executives, UHNW clients, or Family Offices. The cited SDT evidence concerns workplace contexts; MI mechanism research is mainly from clinical/behavioral settings. No real-client outcome or independent MI fidelity assessment is established.
+- **Rating:** No separate user rating for MI-03 was supplied; none is inferred.
+- **Competency:** A narrow E2 entry for explaining MI evoking/personal motivation and its evidence limits is added. No E3+ or independent-practice claim.
