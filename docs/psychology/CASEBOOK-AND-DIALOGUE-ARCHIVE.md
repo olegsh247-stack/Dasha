@@ -177,7 +177,12 @@ Do not wait until the end of a long course to capture material. For older lesson
 
 ### MI-10 — When an employee genuinely does not want to change
 
-A full reconstructed teaching dialogue and analysis is preserved in [`dialogues/MI-10-when-employee-does-not-want-change.md`](dialogues/MI-10-when-employee-does-not-want-change.md). The case follows Denis, an operations specialist who rejects a new workflow because of reported system failures, unclear accountability, and exclusion from the decision. The consultation distinguishes reasoned disagreement from anxiety and distrust, and includes concrete in-session preparation for a conversation with his manager. This is a fictional teaching simulation, not a verbatim real-client transcript. No user rating recorded.
+Two distinct artifacts are preserved for the Denis case:
+
+- [Full user-supplied original lesson, received 2026-11-08](dialogues/MI-10-original-user-supplied-lesson.md). The 231-line source contains the complete Denis dialogue, six competing explanations, the distinction between sustain talk and discord, scientific references, self-review, and the transition to MI-11. A research note is appended separately without rewriting the original.
+- [Earlier reconstructed teaching dialogue, dated 2026-11-03](dialogues/MI-10-when-employee-does-not-want-change.md). This remains preserved as a separate reconstruction; it is not the same artifact as the newly recovered original.
+
+Both versions describe fictional teaching simulations, not real-client records. The original source explicitly says no rating had been given for that lesson; its rating remains unrecorded. The earlier reconstructed version retains its separate 10/10 user evaluation dated 2026-11-03. These ratings are not transferable between artifacts.
 
 
 ### MI-11 — Career growth without becoming a manager
