@@ -1028,6 +1028,7 @@
 - **Rating:** 10/10 qualitative user-feedback rating recorded under the standing instruction for every completed lesson in this investment-environment psychology sequence. This is not independent expert assessment or competency evidence.
 - **Competency:** Existing narrow E2 evidence for explaining autonomous/controlled motivation and internalization is clarified to point to the full MI-04 source. No level promotion; no independent MI coding, real-client outcome, or professional qualification is claimed.
 
+
 ### 2026-11-07 — Module III / MI-05: full original lesson archived
 
 - **Project/chat:** Dasha — Module III, Motivational Interviewing.
@@ -1041,19 +1042,19 @@
 - **Rating:** 10/10 qualitative user-feedback rating recorded under the standing instruction for every completed lesson in this investment-environment psychology sequence. This is not independent expert assessment or competency evidence.
 - **Competency:** A narrow E2 evidence note is added for explaining the distinction between intention, goal commitment, and implementation intentions, including limits of planning. No E3 promotion, independent MI practice, or real-client outcome is claimed.
 
-
 ### 2026-11-07 — Module III / MI-06: full original lesson archived
 
 - **Project/chat:** Dasha — Module III, Motivational Interviewing.
 - **User-supplied source:** Complete original “Занятие 6. Когда человек согласился измениться, но возвращается к прежнему поведению”, supplied in this conversation on 2026-11-07.
 - **Case mapping:** MI-06 — Artem, 32, operations specialist facing repeated urgent assignments and fear of job loss. The Casebook already contained a concise record of this same case; it is now linked to the full original. No duplicate case was created.
-- **Artifact:** `docs/psychology/dialogues/MI-06-return-to-previous-behaviour.md`; intended Library copy `/Dasha/Module III/MI-06-RETURN-TO-PREVIOUS-BEHAVIOUR.md`.
+- **Artifact:** `docs/psychology/dialogues/MI-06-return-to-previous-behaviour.md`; Library copy `/Dasha/Module III/MI-06-RETURN-TO-PREVIOUS-BEHAVIOUR.md`.
 - **Content preserved:** Distinguishes skill, resources, environment, emotions, and goal-fit explanations for a return to previous behaviour; preserves the full Artem dialogue, competing hypotheses, individual and organizational workstreams, confidentiality and mandate boundaries, self-review, and transition to MI-07.
-- **Scientific verification:** Riddell et al. (2025), *Nature Human Behaviour*, DOI 10.1038/s41562-025-02312-4, synthesizes 235 studies and 1,421 effects on goal adjustment; the authors rate the accumulated evidence low to moderate because of heterogeneity, cross-sectional evidence, and publication-bias risk. A 2025 cluster-randomized workplace trial across 28 sites and 225 staff (DOI 10.3390/ijerph22030398; PMID 40238435; PMCID PMC11941803) found no substantive average effect on self-reported progress at four weeks and reported an unexpected increase in anxiety. Its qualitative findings included a mismatch between an internally focused intervention and external barriers. This corrects any overly positive reading of the trial in the supplied lesson.
+- **Scientific verification:** Riddell et al. (2025), *Nature Human Behaviour*, DOI 10.1038/s41562-025-02312-4, synthesizes 235 studies and 1,421 effects on goal adjustment; the authors rate the accumulated evidence low to moderate because of heterogeneity, cross-sectional evidence, and publication-bias risk. A 2025 cluster-randomized workplace trial across 28 sites and 225 staff (DOI 10.3390/ijerph22030398; PMID 40238435; PMCID PMC11941803) found no substantive average effect on self-reported progress at four weeks and reported an unexpected increase in anxiety. Its qualitative findings included a mismatch between an internally focused intervention and external barriers. This corrects the characterization of the trial in the supplied lesson.
 - **What was learned:** A return to previous behaviour does not by itself establish weak motivation or insincerity. Reassess the context at the moment of action, including power asymmetry, financial dependence, workload, practical resources, and whether the goal remains personally endorsed. Do not make the employee solely responsible for constraints controlled by the organization.
 - **Evidence boundary:** Artem and the consultation are fictional. The goal-adjustment meta-analysis is not an MI trial; the workplace intervention studied health and wellbeing rather than general productivity or this specific dialogue. Neither source validates this case as an MI protocol for investment firms. No real-client outcome or independent MI fidelity assessment is established.
 - **Rating:** No numeric user rating was supplied with this lesson. No rating is inferred.
 - **Competency:** No Competency Register change. The lesson adds a useful example of context-sensitive formulation but does not establish a new level, independent MI practice, or real-client outcome.
+
 
 
 ### 2026-11-07 — Module III / MI-07: full original lesson archived
@@ -1069,7 +1070,6 @@
 - **Rating:** 10/10 qualitative user-feedback entry recorded under the standing instruction to record each completed lesson in this learning series as 10/10. This is not independent expert assessment or competency evidence.
 - **Competency:** No Competency Register change. The lesson reinforces existing E2-level understanding of autonomous versus controlled motivation and organizational context, but one simulation does not justify E3 promotion, independent MI practice, or a broader competence claim.
 
-
 ### 2026-11-07 — Module III / MI-08: full original lesson archived
 
 - **Project/chat:** Dasha — Module III, Motivational Interviewing.
@@ -1084,7 +1084,6 @@
 - **Rating:** 10/10 qualitative user-feedback entry recorded under the standing instruction to record each completed lesson in this learning series as 10/10. This is not independent expert assessment or competency evidence.
 - **Competency:** No Competency Register change. The lesson reinforces contextual formulation and professional boundaries but does not establish E3, independent MI practice, or real-client outcomes.
 
-
 ### 2026-11-08 — Module III / MI-09: full original lesson archived
 
 - **Project/chat:** Dasha — Module III, Motivational Interviewing.
@@ -1097,6 +1096,7 @@
 - **Evidence boundary:** Pavel and the warehouse case are fictional. The system's technical failures, the manager's actual conduct, and the earlier shift-scheduling incident are not independently verified. MI principles are used as a bounded educational adaptation, not a validated organizational-change protocol. No real-client outcome or independent MI fidelity assessment is established.
 - **Rating:** 10/10 qualitative user-feedback rating recorded under the standing instruction for each completed lesson in this sequence. This is not independent expert assessment or competency evidence.
 - **Competency:** No Competency Register change. The lesson reinforces existing E2-level conceptual understanding; one simulation and user feedback do not justify E3 promotion or a broader MI competence claim.
+
 
 
 ### 2026-11-08 — Module III / MI-10: full original lesson archived
