@@ -1,6 +1,6 @@
 # Dasha — Learning and Evidence Log
 
-**Version:** 4.5  
+**Version:** 4.6  
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
 **Reconciliation note (2026-11-05):** Version 3.5 retains the Library-only learning records and prior GitHub reconciliation, and adds the five verified 2026-11-05 Module II-A archive entries for situational-thinking Lessons 9–13. GitHub contains all 13 full original lesson files; the Library currently holds standalone full-text copies of Lessons 9, 11, and 13, while the other source files remain linked to GitHub pending file-by-file import. No competency level was changed by this consolidation.
@@ -1149,3 +1149,16 @@
 - **Rating:** The supplied source contains no numeric rating. Under the standing user-feedback convention, the completed lesson is recorded as 10/10 qualitative user feedback; this is not independent supervision or competency assessment.
 - **Competency:** No Competency Register change. The lesson reinforces conceptual understanding only; it does not establish E3/E4 competence, independent MI fidelity, clinical qualification, or real-client outcomes.
 
+
+
+### 2026-11-08 — Module III, MI-14: Salary review, gratitude, and felt obligation
+
+- **User-supplied source:** “Я хочу попросить повышение зарплаты, но чувствую, что обязан компании” (94 lines; 6,058 characters before the separately appended research note), supplied on 2026-11-08.
+- **Case mapping:** MI-14 — Андрей, 31, financial-reporting specialist in a family investment office; four years with the company. The employer previously accommodated him during difficult family circumstances. His duties later expanded to additional reporting blocks and training a new employee, while salary remained unchanged.
+- **Canonical artifact:** `docs/psychology/dialogues/MI-14-salary-review-and-gratitude.md`; Library copy `/Dasha/Module III/MI-14-salary-review-and-gratitude.md`. The previous reconstructed English dialogue is superseded and replaced in place.
+- **Content preserved:** Complete user-supplied original, including consultation dialogue, four competing hypotheses, outcomes, and self-review. A separately labelled research note is appended without changing the source wording.
+- **Scientific verification:** Eisenberger et al. (2023), DOI 10.1177/10596011231180388, report three field studies distinguishing gratitude from felt obligation in perceived organizational support and employee outcomes. Hagger & McAnally Star (2026), DOI 10.1002/smi.70151, meta-analyse 192 workplace studies (93,552 participants) on SDT constructs, motivation, and work outcomes. Miller & Rollnick (2023), *Motivational Interviewing*, 4th ed., provides the MI framework. These sources do not establish a salary entitlement or predict negotiation outcomes.
+- **What was learned:** Gratitude can remain genuine without becoming an indefinite obligation to avoid discussing current compensation. The consultant should explore the client's meaning and fear without presuming the employer's response, distinguish facts from assumptions about budget constraints, and support a self-chosen, non-confrontational conversation.
+- **Evidence boundary:** Андрей and the case are fictional. Actual job expectations, documented results, internal compensation bands, company policy, and salary budget are unknown. Expanded duties are a legitimate topic for review but do not by themselves prove that a raise is due. MI in this corporate context is an adaptation; this simulation does not establish independent MI fidelity, clinical competence, or real-client outcomes.
+- **Rating:** The separate pre-existing 10/10 user evaluation dated 2026-11-03 is retained as qualitative feedback, not inserted into the original or treated as independent assessment.
+- **Competency:** No Competency Register change.
