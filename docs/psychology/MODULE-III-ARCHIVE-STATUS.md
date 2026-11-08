@@ -7,7 +7,7 @@
 
 The learning sequence MI-01…MI-33 is recorded as completed as a training programme. The archive is **not** complete as a dialogue collection. Completion of a simulation and preservation of its full dialogue are separate facts.
 
-MI-17 is now represented by a reconstructed case record based on the recoverable learning history. The session took place and received a 10/10 user rating, but its full dialogue is not available; no missing turns have been invented.
+MI-17 is now preserved as a complete user-supplied original lesson, including the full consultation and self-review, with a separately labelled research note and follow-up user correction. The earlier reconstructed record has been superseded; the full source is the sole canonical lesson.
 
 ## Per-session archive map
 
@@ -29,7 +29,7 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 | MI-14 | Complete user-supplied original supplied 2026-11-08; Casebook and Learning Log | Yes — `dialogues/MI-14-salary-review-and-gratitude.md` | Full user-supplied original; separate research note; 10/10 qualitative user feedback |
 | MI-15 | Complete user-supplied original supplied 2026-11-08; Casebook and Learning Log | Yes — `dialogues/MI-15-promotion-and-readiness.md` | Full user-supplied original; separate research note; 10/10 qualitative user feedback |
 | MI-16 | Complete user-supplied original received 2026-11-08; previous reconstruction superseded | Yes — `dialogues/MI-16-client-abuse-and-boundaries.md` | Full user-supplied original; separate research note; maximum / 10/10 qualitative user feedback |
-| MI-17 | Recoverable learning-history and audit evidence; user rating 10/10 | Added in this recovery branch | Reconstructed case record; original full dialogue unavailable |
+| MI-17 | Complete original lesson supplied by the user; 10/10 qualitative feedback; follow-up user correction | Yes — `dialogues/MI-17-control-responsibility-fear-of-letting-go.md` | Full user-supplied original; separate research note; three-level formulation and MI boundary recorded |
 | MI-18 | Detailed learning-log entry and Casebook | Yes | Concise reconstructed case record |
 | MI-19 | Detailed learning-log entry and Casebook | Yes | Concise reconstructed case record |
 | MI-20 | Detailed learning-log entry and Casebook | Yes | Concise reconstructed case record |
@@ -135,3 +135,8 @@ The complete user-supplied original “Мне предлагают повыше�
 ### MI-16 — canonical source confirmation (2026-11-08)
 
 The complete user-supplied original “Я должен терпеть такое обращение от клиента?” (89 lines; 6,313 characters before the separately appended research note) is the sole canonical MI-16 lesson, preserved in `dialogues/MI-16-client-abuse-and-boundaries.md`. It replaces the previous concise reconstructed case record in place; no second lesson is retained. The Casebook and Learning Log point to this full original. Research notes cover customer mistreatment and supervisory context while distinguishing population-level evidence from conclusions about Анна. The original records the user's maximum / 10/10 rating. No Competency Register change was made.
+
+
+### MI-17 — canonical source and follow-up correction (2026-11-08)
+
+The complete user-supplied original “Контроль, ответственность и страх отпустить” is preserved in `dialogues/MI-17-control-responsibility-fear-of-letting-go.md`. It replaces the previous reconstructed record; no missing dialogue has been invented. The Casebook and Learning Log now point to the full original. The user's follow-up identifies three connected but distinct levels — organizational conditions, psychological mechanisms, and reciprocal influence — and reinforces the MI boundary: evoke the client's own ambivalence and reasons for change rather than steering toward the consultant's preferred management decision. The user's 10/10 rating is qualitative feedback, not independent supervision or competency evidence. No Competency Register change.
