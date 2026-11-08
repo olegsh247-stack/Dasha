@@ -7,7 +7,7 @@
 
 The learning sequence MI-01…MI-33 is recorded as completed as a training programme. The archive is **not** complete as a dialogue collection. Completion of a simulation and preservation of its full dialogue are separate facts.
 
-MI-20 and MI-21 are now preserved as complete user-supplied original lessons, including their full consultation simulations and professional self-reviews. Their earlier concise reconstructed case records are retained only as superseded provenance.
+MI-20, MI-21, and MI-22 are now preserved as complete user-supplied original lessons, including their full consultation simulations and professional self-reviews. Earlier concise reconstructions for MI-20 and MI-21 are retained only as superseded provenance. MI-22's prior concise Casebook/Learning Log record is now linked to its full canonical original.
 
 MI-17 is now preserved as a complete user-supplied original lesson, including the full consultation and self-review, with a separately labelled research note and follow-up user correction. The earlier reconstructed record has been superseded; the full source is the sole canonical lesson.
 
@@ -36,7 +36,7 @@ MI-17 is now preserved as a complete user-supplied original lesson, including th
 | MI-19 | Complete user-supplied original received 2026-11-08; Casebook and Learning Log updated | Yes — `dialogues/MI-19-when-change-seems-impossible.md` | Full consultation and self-review; no numeric user rating; no competency-level change |
 | MI-20 | Complete user-supplied original lesson received 2026-11-08; full consultation and self-review | Yes — `dialogues/MI-20-cumulative-strain-and-portfolio-leadership.md` | Full user-supplied original; 10/10 qualitative user feedback; no competency-level change |
 | MI-21 | Complete user-supplied original lesson received 2026-11-08; full consultation and self-review | Yes — `dialogues/MI-21-high-performance-and-team-silence.md` | Full user-supplied original; 10/10 qualitative user feedback; no competency-level change |
-| MI-22 | Detailed learning-log entry and Casebook | Yes | Concise reconstructed case record |
+| MI-22 | Complete user-supplied original received 2026-11-08; full consultation and self-review | Yes — `dialogues/MI-22-psychological-language-as-pressure.md` | Full user-supplied original; 10/10 qualitative user feedback; no competency-level change |
 | MI-23 | Learning-log and Casebook summary | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 | MI-24 | Detailed learning-log entry and Casebook | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 | MI-25 | Detailed learning-log entry and Casebook | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
@@ -152,3 +152,8 @@ The complete user-supplied original “Когда клиент хочет изм
 ### MI-19 — canonical source confirmation (2026-11-08)
 
 The complete user-supplied original “Когда человек перестал верить, что что-то можно изменить” is preserved in `dialogues/MI-19-when-change-seems-impossible.md` and is the sole canonical MI-19. The earlier reconstruction `dialogues/MI-19-initiative-after-blocked-proposals.md` is marked **superseded** and retained only for historical provenance; it is not a second active lesson. The canonical original includes the case context, full consultation, professional self-review, limitations, and next-practice target MI-20. No numeric user rating was supplied and no competency-level change was made.
+
+
+### MI-22 — canonical source confirmation (2026-11-08)
+
+The complete user-supplied original “Когда психологический язык становится инструментом давления” is preserved in `dialogues/MI-22-psychological-language-as-pressure.md`, including the full consultation simulation, self-review, autonomy/pseudo-autonomy model, research questions, and competency assessment. The earlier concise case record is now superseded by this canonical full source and remains represented in the Casebook only as an index/summary. The separate 10/10 user evaluation is qualitative feedback, not independent supervision or competency validation. No Competency Register change was made.
