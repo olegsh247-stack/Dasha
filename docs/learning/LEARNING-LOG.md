@@ -1139,7 +1139,7 @@
 
 ### 2026-11-08 — Module III, MI-13: Leaving without feeling that she is abandoning the team
 
-- **User-supplied source:** “Модуль III. Занятие №13. Я хочу уйти, но чувствую, что подвожу команду” (103 lines; 6,535 characters before the separately appended research note), supplied on 2026-11-08.
+- **User-supplied source:** “Модуль III. Занятие №13. Я хочу уйти, но чувствую, что подвожу команду” (100 lines; 6,378 characters before the separately appended research note), supplied on 2026-11-08.
 - **Case mapping:** MI-13 — Elena, 34, operations-group coordinator in an asset-management company. For eighteen months she has effectively performed senior-coordinator duties without formal promotion; following process changes and two colleagues' departures, her workload increased. She has begun looking for another job and received an interview invitation, but feels responsible for the remaining team.
 - **Canonical artifact:** `docs/psychology/dialogues/MI-13-original-user-supplied-lesson.md`; Library copy `/Dasha/Module III/MI-13-ORIGINAL-USER-SUPPLIED-LESSON.md`.
 - **Content preserved:** Complete user-supplied lesson, consultation, four competing interpretations, concrete outcomes, and self-review. A separately labelled research note is appended without changing the source text.
