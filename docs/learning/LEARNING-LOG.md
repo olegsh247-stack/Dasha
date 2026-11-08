@@ -1,6 +1,6 @@
 # Dasha — Learning and Evidence Log
 
-**Version:** 4.4  
+**Version:** 4.5  
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
 **Reconciliation note (2026-11-05):** Version 3.5 retains the Library-only learning records and prior GitHub reconciliation, and adds the five verified 2026-11-05 Module II-A archive entries for situational-thinking Lessons 9–13. GitHub contains all 13 full original lesson files; the Library currently holds standalone full-text copies of Lessons 9, 11, and 13, while the other source files remain linked to GitHub pending file-by-file import. No competency level was changed by this consolidation.
@@ -1135,5 +1135,17 @@
 - **What was learned:** A public error does not reduce the problem to individual confidence. The consultation must keep separate the analytical validity of the original calculation, the employee's response to the incident, and the team's actual feedback climate. A bounded experiment can generate information without promising that the organization will respond well.
 - **Evidence boundary:** Maksim and the case are fictional. The provider's data revision, the calculation standard, the manager's usual feedback pattern, and the committee's wider climate are not independently verified. One reported incident cannot establish a toxic environment or causal effect. MI use in a corporate setting is a cautious adaptation; this simulation does not establish MI fidelity, clinical competence, or real-client outcomes.
 - **Rating:** The supplied source contains no numeric rating. The separate pre-existing archive record documents a 10/10 user evaluation dated 2026-11-03; it remains qualitative user feedback, not independent supervision or competency assessment.
+- **Competency:** No Competency Register change. The lesson reinforces conceptual understanding only; it does not establish E3/E4 competence, independent MI fidelity, clinical qualification, or real-client outcomes.
+
+### 2026-11-08 — Module III, MI-13: Leaving without feeling that she is abandoning the team
+
+- **User-supplied source:** “Модуль III. Занятие №13. Я хочу уйти, но чувствую, что подвожу команду” (103 lines; 6,535 characters before the separately appended research note), supplied on 2026-11-08.
+- **Case mapping:** MI-13 — Elena, 34, operations-group coordinator in an asset-management company. For eighteen months she has effectively performed senior-coordinator duties without formal promotion; following process changes and two colleagues' departures, her workload increased. She has begun looking for another job and received an interview invitation, but feels responsible for the remaining team.
+- **Canonical artifact:** `docs/psychology/dialogues/MI-13-original-user-supplied-lesson.md`; Library copy `/Dasha/Module III/MI-13-ORIGINAL-USER-SUPPLIED-LESSON.md`.
+- **Content preserved:** Complete user-supplied lesson, consultation, four competing interpretations, concrete outcomes, and self-review. A separately labelled research note is appended without changing the source text.
+- **Scientific verification:** Bowling et al. (2015), DOI 10.1080/02678373.2015.1033037, meta-analysis of workload research (336 effects), reports a positive association between workload and turnover intention (ρ = .16). Michel et al. (2011), DOI 10.1002/job.695, meta-analytic review of 178 samples, examines role stressors including role conflict, ambiguity, and overload as antecedents of work–family conflict. These are population-level associations, not proof of why Elena is considering leaving or what she should decide.
+- **What was learned:** MI should preserve both sides of ambivalence: care for colleagues and a wish to leave an unsustainable role. The consultant can help convert a vague moral obligation into bounded, self-chosen commitments (a responsible handover, a defined availability boundary) while keeping staffing, workload, role design, and management promises as organizational questions.
+- **Evidence boundary:** Elena and the case are fictional. The actual job description, formal authority, compensation, contract, notice period, management commitments, financial safety of a transition, and conditions at the prospective employer are not verified. The source does not support a recommendation to resign or stay. MI in this corporate context is an adaptation; this simulation does not establish independent MI fidelity, clinical competence, or real-client outcomes.
+- **Rating:** The supplied source contains no numeric rating. Under the standing user-feedback convention, the completed lesson is recorded as 10/10 qualitative user feedback; this is not independent supervision or competency assessment.
 - **Competency:** No Competency Register change. The lesson reinforces conceptual understanding only; it does not establish E3/E4 competence, independent MI fidelity, clinical qualification, or real-client outcomes.
 
