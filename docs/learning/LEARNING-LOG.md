@@ -363,6 +363,9 @@
 - **Project evidence pointer:** Dasha conversation dated 2026-11-02; Module III, MI-19, Irina/senior analyst case and user's correction on stress, burnout, personal context, and the Wendy Rhoades reference.
 - **Register updated:** No — the correction informs future practice but does not justify a competency-level promotion.
 
+- **Canonical full source:** `docs/psychology/dialogues/MI-19-when-change-seems-impossible.md` — complete user-supplied original consultation and self-review, now replacing the prior concise reconstruction in the Casebook.
+- **Archive correction:** The original is preserved in full; no numeric user rating or competency-level promotion is recorded.
+
 ### 2026-11-04 — MI-20: cumulative personal and organizational strain in a portfolio leader
 
 - **Project/chat:** Dasha — professional development; Module III, MI applied simulation, Dmitry, head of portfolio management.
