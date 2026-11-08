@@ -350,7 +350,7 @@
 - **Canonical full source:** `docs/psychology/dialogues/MI-18-control-status-indispensability.md` — complete user-supplied original consultation and self-review, replacing the earlier concise reconstruction. The original is also stored in `/Dasha/Module III/MI-18-control-status-indispensability.md` in Library.
 - **Archive correction:** The earlier Casebook/Archive Status description of MI-18 as a concise reconstructed record is superseded. The original has been preserved verbatim; no competency-level promotion was made.
 
-### 2026-11-04 — MI-19: reduced initiative after blocked proposals and limited authority
+### 2026-11-04 — MI-19: reduced initiative after blocked proposals and limited authority (historical reconstruction; superseded 2026-11-08)
 
 - **Project/chat:** Dasha — professional development; Module III, MI applied simulation, senior analyst Irina.
 - **Competency:** Exploring reduced motivation while distinguishing individual ambivalence from organizational constraints, role ambiguity, limited authority, and unfairly expanded workload.
@@ -363,8 +363,8 @@
 - **Project evidence pointer:** Dasha conversation dated 2026-11-02; Module III, MI-19, Irina/senior analyst case and user's correction on stress, burnout, personal context, and the Wendy Rhoades reference.
 - **Register updated:** No — the correction informs future practice but does not justify a competency-level promotion.
 
-- **Canonical full source:** `docs/psychology/dialogues/MI-19-when-change-seems-impossible.md` — complete user-supplied original consultation and self-review, now replacing the prior concise reconstruction in the Casebook.
-- **Archive correction:** The original is preserved in full; no numeric user rating or competency-level promotion is recorded.
+- **Canonical full source:** `docs/psychology/dialogues/MI-19-when-change-seems-impossible.md` — complete user-supplied original consultation and self-review; this is the sole canonical MI-19 source.
+- **Archive correction:** The earlier reconstructed record and `docs/psychology/dialogues/MI-19-initiative-after-blocked-proposals.md` are superseded and retained for historical provenance only, not as a second active case. The original is preserved in full; no numeric user rating or competency-level promotion is recorded.
 
 ### 2026-11-04 — MI-20: cumulative personal and organizational strain in a portfolio leader
 
