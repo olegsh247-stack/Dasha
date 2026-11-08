@@ -184,7 +184,9 @@ Denis and the organizational scenario are a fictional teaching simulation, not a
 
 ### MI-11 — Career growth without becoming a manager
 
-A full reconstructed teaching dialogue and analysis is preserved in [`dialogues/MI-11-career-growth-without-management.md`](dialogues/MI-11-career-growth-without-management.md). The fictional case follows Irina, a senior investment-operations specialist offered a team-lead role while wanting more influence but wishing to retain expert work. The consultation distinguishes career growth from people management, explores competing explanations for ambivalence, and prepares concrete questions about authority, accountability, workload, and expert career paths. This is a reconstructed teaching simulation, not a verbatim real-client transcript. User evaluation: **10/10** (feedback on this lesson, not independent competency assessment).
+The single canonical full source is the [user-supplied original lesson, received 2026-11-08](dialogues/MI-11-original-user-supplied-lesson.md). It preserves the complete 152-line lesson and dialogue for Irina, 39, a senior investment-operations specialist in a Family Office who wants more influence and career growth but does not assume that growth must mean people management. The lesson distinguishes recognition, influence, and expert identity; retains four competing hypotheses; and prepares specific questions about decision rights, accountability, workload, expert work, and alternative career paths. A separately labelled research note is appended without rewriting the original.
+
+The case is a fictional teaching simulation, not a real-client record. The source itself ends with the rating still pending; a pre-existing archive record separately documents the user's 10/10 evaluation dated 2026-11-03. The evaluation remains qualitative user feedback, not independent supervision or competency assessment. The original is the sole canonical MI-11 lesson record.
 
 
 ### MI-12 — Speaking up after a public mistake
