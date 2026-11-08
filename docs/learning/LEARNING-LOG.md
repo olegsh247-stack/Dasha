@@ -347,6 +347,9 @@
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-18, Андрей/managing-partner delegation simulation and user's explicit 10/10 review.
 - **Register updated:** No — recorded the learning outcome and user-approved process standard in this log; no competency-level promotion is justified.
 
+- **Canonical full source:** `docs/psychology/dialogues/MI-18-control-status-indispensability.md` — complete user-supplied original consultation and self-review, replacing the earlier concise reconstruction. The original is also stored in `/Dasha/Module III/MI-18-control-status-indispensability.md` in Library.
+- **Archive correction:** The earlier Casebook/Archive Status description of MI-18 as a concise reconstructed record is superseded. The original has been preserved verbatim; no competency-level promotion was made.
+
 ### 2026-11-04 — MI-19: reduced initiative after blocked proposals and limited authority
 
 - **Project/chat:** Dasha — professional development; Module III, MI applied simulation, senior analyst Irina.
