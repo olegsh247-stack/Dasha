@@ -242,7 +242,7 @@ Cambridge Core+1
 
 2. **Hagger, M. S., & McAnally Star, K. (2026).** *Self-Determination Theory and Workplace Outcomes: A Meta-Analysis*. Stress and Health, 42(1), e70151. DOI: 10.1002/smi.70151. PMID: 41664590; PMCID: PMC12887546.
 
-   Обзорная запись и публикация подтверждают метаанализ 192 исследований рабочей среды. Результаты согласуются с ролью автономии, компетентности и связанности в рабочих исходах, однако все включённые исследования были корреляционными. Нельзя выводить причинность или гарантировать результат для конкретного сотрудника.
+   Публикация подтверждает метаанализ 192 исследований рабочей среды. Результаты согласуются с ролью автономии, компетентности и связанности в рабочих исходах, однако все включённые исследования были корреляционными. Нельзя выводить причинность или гарантировать результат для конкретного сотрудника.
 
 3. **Magill, M., Apodaca, T. R., Borsari, B., Gaume, J., Hoadley, A., Gordon, R. E. F., Tonigan, J. S., & Moyers, T. (2018).** *A Meta-Analysis of Motivational Interviewing Process: Technical, Relational, and Conditional Process Models of Change*. Journal of Consulting and Clinical Psychology, 86(2), 140–157. DOI: 10.1037/ccp0000250. PMID: 29265832; PMCID: PMC5958907.
 
