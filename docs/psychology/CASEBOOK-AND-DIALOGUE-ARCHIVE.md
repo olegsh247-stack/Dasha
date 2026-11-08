@@ -224,7 +224,7 @@ The complete user-supplied original lesson is preserved in `dialogues/MI-17-cont
 
 ## Recent Module III cases: MI-18–MI-22
 
-MI-18 and MI-19 are preserved as complete user-supplied original lessons in `dialogues/MI-18-control-status-indispensability.md` and `dialogues/MI-19-when-change-seems-impossible.md`. MI-21–MI-22 remain reconstructed fictional teaching records based on the corresponding Dasha learning sessions; they are concise case records, not verbatim transcript exports or real-client records. MI-20 is now preserved as a complete user-supplied original lesson, including the full consultation simulation and professional self-review. The earlier file `dialogues/MI-19-initiative-after-blocked-proposals.md` is explicitly superseded and retained only for historical provenance; it is not a second active MI-19.
+MI-18 and MI-19 are preserved as complete user-supplied original lessons in `dialogues/MI-18-control-status-indispensability.md` and `dialogues/MI-19-when-change-seems-impossible.md`. MI-21–MI-22 remain reconstructed fictional teaching records based on the corresponding Dasha learning sessions; they are concise case records, not verbatim transcript exports or real-client records. MI-20 and MI-21 are now preserved as complete user-supplied original lessons, including their full consultation simulations and professional self-reviews. The earlier concise reconstructed case records are retained separately as superseded provenance; they are not active duplicate lessons. The earlier file `dialogues/MI-19-initiative-after-blocked-proposals.md` is explicitly superseded and retained only for historical provenance; it is not a second active MI-19.
 
 ### MI-18 — Control, status, and fear of losing indispensability
 
@@ -240,7 +240,7 @@ The complete user-supplied original lesson was received on 2026-11-08 and is pre
 
 ### MI-21 — High performance and deteriorating team relationships
 
-Алексей, a highly profitable managing partner, believes financial results justify his demanding style. Three strong employees have left and remaining staff increasingly avoid disagreement. The consultation links the cost of dissent to the quality of investment-risk information, explores a concrete missed opportunity to acknowledge a useful challenge, and elicits a limited experiment for the next investment committee. Workload, sleep, and family spillover are considered without excusing harmful behavior. User evaluation: **10/10** (qualitative feedback only).
+Алексей, 46, is one of the firm's most profitable managing partners. Three strong specialists have left, and the remaining team increasingly avoids disagreement and asks permission for routine decisions. The complete user-supplied original is preserved in `dialogues/MI-21-high-performance-and-team-silence.md`, including the full consultation and professional self-review. The dialogue explores the tension between final decision authority and the team's ability to surface dissent, a concrete missed opportunity to acknowledge useful analysis, workload and sleep strain, and a client-chosen experiment: hear an alternative investment scenario without interruption at the next committee. The self-review explicitly notes that causes of departures, sanctions for dissent, and independent team evidence remain unknown. User evaluation: **10/10** (qualitative feedback only); no competency-level promotion.
 
 ### MI-22 — Psychological language as managerial pressure
 
