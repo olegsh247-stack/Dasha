@@ -1,115 +1,121 @@
-# MI-14 — Asking for a salary review while feeling indebted to the employer
+# MI-14 — Salary review, gratitude, and felt obligation
 
-**Date:** 2026-11-03 (Europe/Riga)  
+**Date archived:** 2026-11-08  
 **Module:** III — Motivational Interviewing  
-**Provenance:** Reconstructed teaching dialogue based on the lesson preserved in the active conversation. Fictional simulation, not a verbatim real-client transcript.  
-**User evaluation:** **10/10** — feedback on this lesson, not independent supervision or competency assessment.
+**Provenance:** Complete user-supplied original lesson, preserved verbatim below. This replaces the earlier reconstructed English dialogue; it is the sole canonical MI-14 source.  
+**Case:** Андрей, 31, financial-reporting specialist in a family investment office.  
+**User evaluation:** 10/10 — qualitative feedback retained separately from the original; not independent supervision or competency assessment.  
 
-## Case and mandate
+## User-supplied original — preserved verbatim
 
-Andrey, 31, financial-reporting specialist at a family investment office. Four years with the company. A year earlier, during difficult family circumstances, the employer accommodated him with a flexible schedule and several months of remote work. He is grateful.
+MI Module III — занятие №14
+Тема: «Я хочу попросить повышение зарплаты, но чувствую, что обязан компании»
 
-Over the last year, his responsibilities expanded: additional reporting blocks and training a new colleague. His salary has not changed. He wants to discuss a raise but feels uncomfortable: “After they helped me then, it feels awkward to ask for more.”
+Новая роль — специалист без управленческих полномочий. Исследуем благодарность, чувство долга и право обсуждать собственную ценность, не подталкивая человека к конфликту или ультиматуму.
 
-**Mandate:** Help Andrey understand his motives and hesitation, distinguish gratitude from an indefinite obligation, and prepare a conversation about compensation. Do not claim the company owes him a raise or promise a negotiation outcome.
+Клиент: Андрей, 31 год, специалист по финансовой отчётности в семейном инвестиционном офисе. Четыре года в компании. Год назад у него были сложные семейные обстоятельства, и работодатель пошёл навстречу: разрешил гибкий график и несколько месяцев удалённой работы. Андрей это ценит.
 
-## Reconstructed dialogue
+За последний год его обязанности расширились: он стал отвечать за дополнительные отчётные блоки и обучать нового сотрудника. Зарплата не менялась. Он хотел бы обсудить повышение, но говорит: «После того, как они меня тогда поддержали, как-то неудобно просить больше».
 
-**Dasha:** What made you start thinking about a raise now?
+Мандат: помочь Андрею понять собственные мотивы и сомнения, отделить благодарность от бессрочного обязательства и подготовить разговор о компенсации. Не утверждать, что компания ему что-то должна, и не обещать результат переговоров.
 
-**Andrey:** The workload has grown. I handle more reporting and train a new person. It feels like a different level of responsibility.
+Начало консультации
+Даша: Что заставило тебя задуматься о повышении именно сейчас?
 
-**Dasha:** And you would like the change in your work to be reflected in your compensation?
+Андрей: Объём работы вырос. Я веду больше отчётности, обучаю нового человека. Мне кажется, это уже другой уровень ответственности.
 
-**Andrey:** Yes. But every time I think about it, I remember how the company helped me last year.
+Даша: И ты хотел бы, чтобы изменения в работе отразились на компенсации?
 
-**Dasha:** What about that history makes the salary conversation uncomfortable?
+Андрей: Да. Но каждый раз, когда думаю об этом, вспоминаю, как компания помогла мне в прошлом году.
 
-**Andrey:** They didn't have to change my schedule. They helped when I was in a difficult situation. I don't want to look like someone who received help and now immediately demands more.
+Даша: Что именно в этой истории делает разговор о зарплате неудобным?
 
-**Dasha:** You see their support as something important and want to remain grateful. But asking for a review feels as though it might call that gratitude into question.
+Андрей: Они могли вообще не менять мне график. А пошли навстречу. Я тогда был в сложной ситуации. Не хочу выглядеть человеком, который получил помощь и теперь сразу требует ещё.
 
-**Andrey:** Exactly. Although I don't think my work has got worse. I actually have more tasks.
+Даша: Ты воспринимаешь тот поступок как нечто важное, за что хочется сохранить благодарность. А просьба о пересмотре зарплаты будто бы может поставить эту благодарность под сомнение.
 
-**Dasha:** How do you understand the difference between gratitude for the past support and an assessment of your current work?
+Андрей: Именно. Хотя я не считаю, что работаю хуже. Наоборот, задач стало больше.
 
-**Andrey:** I suppose they're different things. Emotionally, though, I've mixed them up.
+Даша: Как ты сам понимаешь разницу между благодарностью компании и оценкой твоей нынешней работы?
 
-**Dasha:** If the company hadn't helped you then, would you consider a salary conversation justified now?
+Андрей: Наверное, это разные вещи. Но эмоционально они у меня смешались.
 
-**Andrey:** Yes, probably. I'd prepare my arguments and speak to my manager.
+Даша: Если бы компания не помогла тебе тогда, ты бы сейчас считал разговор о повышении оправданным?
 
-**Dasha:** So the question isn't so much whether there are grounds to discuss compensation, but whether the conversation itself might look ungrateful.
+Андрей: Да, скорее всего. Я бы просто подготовил аргументы и пошёл к руководителю.
 
-**Andrey:** Yes. And I don't know how they'll react now. Budgets aren't unlimited.
+Даша: Значит, вопрос не столько в том, есть ли основания обсуждать компенсацию, сколько в том, не будет ли сам разговор выглядеть неблагодарностью.
 
-**Dasha:** What do you know about the company's situation, and what are you assuming?
+Андрей: Да. И ещё я не знаю, как они воспримут это сейчас. Бюджеты не бесконечные.
 
-**Andrey:** I only know that some expenses were cut this year. I don't know anything about the salary budget.
+Даша: Что ты знаешь о возможностях компании, а что пока предполагаешь?
 
-**Dasha:** So you have a concern, but no confirmation that a review is impossible.
+Андрей: Знаю только, что в этом году несколько расходов сократили. Но о бюджете на зарплаты мне ничего не известно.
 
-**Andrey:** That's true.
+Даша: Тогда пока у тебя есть опасение, но нет подтверждения, что пересмотр невозможен.
 
-**Dasha:** What would you like to get from the conversation besides a specific amount?
+Андрей: Верно.
 
-**Andrey:** To understand how management evaluates my new responsibilities and whether I have room to grow here.
+Даша: Что ты хотел бы получить от разговора, кроме конкретной суммы?
 
-**Dasha:** If a salary change isn't possible now, what would still make the conversation useful?
+Андрей: Понять, как руководство оценивает мои новые обязанности. И есть ли у меня перспектива роста здесь.
 
-**Andrey:** Clear criteria and a date to review it again. Not just “we'll come back to it later.”
+Даша: Если сейчас не получится изменить зарплату, что было бы для тебя полезным результатом разговора?
 
-**Dasha:** Let's prepare an opening that doesn't require an apology or an immediate demand.
+Андрей: Понятные критерии и сроки пересмотра. Не просто «вернёмся к этому потом».
 
-**Andrey:** “Over the last year my responsibilities have expanded: I handle additional reporting blocks and help train a new colleague. I'd like to discuss how the company evaluates this scope of work and whether my compensation can be reviewed in light of my current responsibilities.”
+Даша: Давай подготовим начало разговора. Без оправданий и без требования немедленного решения.
 
-**Dasha:** And if your manager reminds you of the flexible schedule and support last year?
+Андрей: «За последний год моя зона ответственности расширилась: я веду дополнительные отчётные блоки и участвую в обучении нового сотрудника. Хотел бы обсудить, как компания оценивает этот объём работы и возможен ли пересмотр моей компенсации с учётом текущих обязанностей».
 
-**Andrey:** I'd say that I appreciate it.
+Даша: А если руководитель напомнит о гибком графике и поддержке в прошлом году?
 
-**Dasha:** How can you do that without abandoning your own request?
+Андрей: Наверное, я скажу, что очень ценю это.
 
-**Andrey:** “I am genuinely grateful for the support I received then. It matters to me. At the same time, I'd like to discuss my current workload separately and whether my compensation reflects it.”
+Даша: И как при этом не отказаться от собственного запроса?
 
-**Dasha:** Good. You aren't dismissing the past support or turning it into a bargaining chip. You're separating two circumstances.
+Андрей: «Я действительно благодарен за поддержку, которую получил тогда. Это для меня важно. При этом хотел бы отдельно обсудить нынешний объём работы и его соответствие моей компенсации».
 
-**Andrey:** That feels calmer.
+Даша: Хорошо. Ты не обесцениваешь прошлую помощь и не превращаешь её в предмет торга. Ты разделяешь два обстоятельства.
 
-**Dasha:** What are you prepared to do next?
+Андрей: Да. Мне так спокойнее.
 
-**Andrey:** Gather a list of my new responsibilities, prepare examples of results, and ask for a meeting. I won't demand a particular amount in advance; first I want to hear my manager's view.
+Даша: Что ты готов сделать дальше?
 
-**Dasha:** That's your choice. One more question: if your manager says a review isn't possible now, what kind of response would be acceptable to you?
+Андрей: Собрать список новых обязанностей, подготовить примеры результатов и попросить встречу. Не буду заранее требовать конкретную сумму, сначала хочу услышать позицию руководителя.
 
-**Andrey:** If they explain why, name the criteria, and set a date to revisit it. If it's just another vague “later”, I'll think about what to do next.
+Даша: Это твой выбор. И ещё один вопрос: если руководитель скажет, что сейчас пересмотр невозможен, какие условия ответа будут для тебя приемлемыми?
 
-## Analysis
+Андрей: Если объяснят причину, назовут критерии и конкретную дату возвращения к вопросу. Если опять будет неопределённое «потом», я буду думать, что делать дальше.
 
-### Client's stated aim
-Discuss compensation and career prospects without feeling that accepting past support obliges him to remain silent about current responsibilities.
+Предварительный разбор
+Конкурирующие гипотезы:
+1. Чувство морального долга. Андрей воспринимает поддержку работодателя как личное обязательство, которое мешает ему предъявлять собственные интересы.
+2. Страх испортить отношения. Он может опасаться, что просьба изменит отношение руководителя, даже если формально разговор допустим.
+3. Неопределённость относительно собственной рыночной и внутренней ценности. Возможно, ему не хватает данных о компенсациях и критериях должностного роста.
+4. Реалистичная оценка экономического положения компании. Сокращение расходов может действительно ограничивать бюджет, хотя пока это не подтверждено применительно к зарплатам.
 
-### Competing hypotheses
-1. **Moral indebtedness.** Andrey experiences the employer's accommodation as a personal debt that inhibits him from advocating for himself.
-2. **Fear of damaging the relationship.** He may expect the request to change his manager's attitude, although this has not been tested.
-3. **Uncertainty about his value.** He may lack information about internal compensation criteria and how the expanded role is evaluated.
-4. **Realistic concern about the company's finances.** Cost reductions may constrain salary budgets, but there is no confirmation about the relevant budget.
+Что удалось сделать на встрече:
+- Разделить благодарность за прошлую поддержку и оценку нынешней работы.
+- Сформулировать спокойный запрос на пересмотр компенсации.
+- Подготовить ответ, если руководитель напомнит о прежней помощи.
+- Определить приемлемый результат даже при отказе: объяснение, критерии и срок повторного обсуждения.
 
-These explanations may coexist. Do not assume the company is able or obliged to grant the request.
+Что мне ещё нужно проверить в этой консультации: не слишком ли быстро я приняла расширение обязанностей как достаточное основание для повышения. Это не психологический вывод — нужны конкретные результаты, должностные ожидания и внутренняя политика компании. Также стоит выяснить, хочет ли Андрей именно повышения зарплаты или в первую очередь признания нового уровня своей работы.
 
-### Practical help delivered
-- Separated gratitude for past support from evaluation of current work.
-- Prepared a neutral request for a compensation review.
-- Prepared a response if the manager refers to prior accommodation.
-- Defined a useful outcome even if the answer is no: reasons, criteria, and a date for reconsideration.
+---
 
-## Dasha's self-review
+## Отдельное исследовательское и методическое примечание (не часть исходного текста)
 
-**What worked:** did not frame the employer as owing a raise; helped distinguish gratitude from current role evaluation; explored what the client actually knows about budget constraints; prepared language that preserves both appreciation and the request.
+1. **Благодарность и чувство обязательства — связанные, но не тождественные переживания.** Eisenberger et al. (2023), в трёх полевых исследованиях отношений сотрудника и организации, рассматривали благодарность и переживаемое обязательство как отдельные посредующие механизмы. В исследованных моделях благодарность объясняла связь воспринимаемой поддержки организации с удовлетворённостью работой, аффективной приверженностью и дополнительным вкладом; её посредующая роль была сильнее, чем у чувства обязательства. Это не доказывает, что именно так устроено переживание Андрея, и не означает, что обязательство всегда вредно.
+   - Eisenberger, R., Wen, X., et al. (2023). “Does Felt Obligation or Gratitude Better Explain the Relationship Between Perceived Organizational Support and Outcomes?” *Group & Organization Management*. DOI: https://doi.org/10.1177/10596011231180388.
 
-**What to verify:** the expanded duties are a legitimate topic for review, but the case does not establish that they automatically justify a raise. A real assessment would require role expectations, documented results, and company compensation policy. Also clarify whether Andrey primarily wants higher pay, recognition of a changed role, or a clearer growth path.
+2. **Автономия и качество мотивации в рабочей среде.** Hagger & McAnally Star (2026) провели метаанализ 192 исследований (93,552 участника) и обнаружили согласующиеся с теорией самодетерминации связи между поддержкой психологических потребностей, автономной/контролируемой мотивацией и рабочими результатами. Это поддерживает полезность исследования того, что сам Андрей считает важным и выбирает, но не является исследованием переговоров о зарплате или доказательством права на повышение.
+   - Hagger, M. S., & McAnally Star, K. (2026). “Self-Determination Theory and Workplace Outcomes: A Meta-Analysis.” *Stress and Health*, 42(1), e70151. DOI: https://doi.org/10.1002/smi.70151.
 
-## Methodological notes
+3. **Методическая рамка MI.** Miller & Rollnick (2023) описывают четыре взаимосвязанные задачи MI: установление контакта, фокусирование, вызывание собственных мотивов человека и планирование. В этой симуляции заметны открытые вопросы, отражение амбивалентности, различение фактов и предположений, поддержка автономии и переход к планированию по выбору клиента. Корпоративное применение здесь — адаптация принципов MI, а не подтверждение клинической эффективности или независимой MI fidelity.
+   - Miller, W. R., & Rollnick, S. (2023). *Motivational Interviewing: Helping People Change and Grow* (4th ed.). Guilford Press. https://www.guilford.com/books/Motivational-Interviewing/Miller-Rollnick/9781462552795.
 
-MI skills: open questions, reflective listening, exploration of ambivalence, eliciting the client's own reasons, autonomy support, and preparation for a self-chosen conversation.
+**Границы вывода:** исследования не устанавливают, что компания обязана повысить Андрею зарплату, что расширение обязанностей автоматически оправдывает повышение или что переговоры завершатся успехом. Для оценки компенсации нужны проверяемые результаты, должностные ожидания, внутренние диапазоны и политика компании. Психологическая работа помогает Андрею прояснить собственную позицию и подготовиться к разговору, но не подменяет кадровую и финансовую оценку.
 
-This is a fictional teaching simulation, not a real-client transcript or evidence of clinical competence.
+**Оценка пользователя:** 10/10 — сохранена как отдельная качественная обратная связь из прежней архивной записи (2026-11-03), а не как часть исходного текста, независимая супервизия или оценка компетентности.
