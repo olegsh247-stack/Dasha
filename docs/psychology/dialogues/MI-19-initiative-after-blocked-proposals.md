@@ -1,3 +1,5 @@
+> **SUPERSEDED — historical reconstruction, not the canonical MI-19.** Retained only to preserve provenance of the earlier reconstructed learning-session record. The sole canonical MI-19 is the complete user-supplied original at `MI-19-when-change-seems-impossible.md`. Do not treat this file as a second active MI-19 lesson or cite it as the canonical source.
+
 # MI-19 — Reduced initiative after blocked proposals
 
 **Module:** III — Motivational Interviewing and work motivation  
