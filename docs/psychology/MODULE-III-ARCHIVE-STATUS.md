@@ -1,6 +1,6 @@
 # Module III — Motivational Interviewing archive recovery and status
 
-**Review date:** 2026-11-07  
+**Review date:** 2026-11-08  
 **Scope:** MI-01…MI-33 only. This document tracks archive completeness; it does not reopen or renumber completed training sessions.
 
 ## Executive status
@@ -21,7 +21,7 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 | MI-06 | Complete original lesson supplied by the user on 2026-11-07; existing Casebook summary linked; learning-log entry added | Yes — `dialogues/MI-06-return-to-previous-behaviour.md` | Full user-supplied original lesson; scientific references checked and qualified; no user rating recorded in this submission |
 | MI-07 | Complete original lesson supplied by the user on 2026-11-07; existing Casebook summary linked; learning-log entry added | Yes — `dialogues/MI-07-when-person-wants-to-be-left-alone.md` | Full user-supplied original lesson; SDT meta-analysis identified and its correlational limits recorded; 10/10 qualitative feedback under standing instruction |
 | MI-08 | Complete original lesson supplied by the user on 2026-11-07; existing Casebook summary linked; learning-log entry added | Yes — `dialogues/MI-08-indifference-exhaustion-or-defence.md` | Full user-supplied original lesson; WHO burnout definition and work-detachment meta-analysis checked; HR mandate/confidentiality boundary noted; 10/10 qualitative feedback under standing instruction |
-| MI-09 | Casebook summary; source-chat dialogue is referenced in the transcript-retrieval ledger | No imported transcript | Summary; original-text import pending |
+| MI-09 | Complete original lesson supplied by the user on 2026-11-08; existing Casebook summary linked; research note appended | Yes — `dialogues/MI-09-formal-agreement-internal-resistance.md` | Full user-supplied original lesson; Morrison (2023) and Oreg & Sverdlik (2026) verified; 10/10 qualitative feedback under standing instruction |
 | MI-10 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
 | MI-11 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue; rating conflict requires source check |
 | MI-12 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
@@ -71,7 +71,7 @@ The user supplied the complete original lesson “Мне всё равно: бе
 
 ### MI-09
 
-The Casebook's transcript-retrieval ledger identifies the source-chat dialogue for MI-09 (Pavel). Its complete message body has not been imported into the reviewed archive. Until the original turns are recovered and checked, the entry remains a summary.
+The user supplied the complete original lesson “Когда сотрудник внешне соглашается, но внутренне сопротивляется” on 2026-11-08. The source contains 182 rendered lines and 11,037 characters before the appended research note. The existing Casebook summary for Pavel, 41, was linked to the full original; no duplicate case was created. Morrison (2023), DOI 10.1146/annurev-orgpsych-120920-054654, and Oreg & Sverdlik (2026), DOI 10.1146/annurev-orgpsych-020924-064623, were identified and checked. The research note distinguishes employee voice/silence from inferred motive and describes organizational-change responses as multidimensional and context-dependent. Technical system failures, management conduct, and the previous scheduling incident remain unverified within the fictional case. The lesson is archived as a full user-supplied original with 10/10 qualitative feedback under the standing instruction. No competency level was changed.
 
 ## Rating and metadata discrepancies to resolve
 
@@ -96,7 +96,7 @@ The Casebook's transcript-retrieval ledger identifies the source-chat dialogue f
 
 ## Recovery queue
 
-1. Recover the source conversations for MI-08 and MI-09 and import only exact available turns.
+1. MI-08 and MI-09 full user-supplied originals have now been imported; verify any remaining transcript-retrieval ledger references against the new archive files.
 2. Verify MI-06 and MI-07 against source chats; do not infer missing dialogue from the Casebook summaries.
 3. Resolve MI-10 and MI-11 rating conflicts from their original source material.
 4. Decide whether separate concise case records are useful for MI-23…MI-25 and MI-27…MI-33. Create them only from recoverable learning evidence and label them as summaries/reconstructions, not transcripts.
