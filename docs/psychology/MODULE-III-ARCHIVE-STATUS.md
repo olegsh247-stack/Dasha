@@ -25,7 +25,7 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 | MI-10 | Complete user-supplied original lesson received 2026-11-08; sole canonical source | Yes — `dialogues/MI-10-original-user-supplied-lesson.md` | Original source 231 lines / 15,576 characters; research note appended; no numeric rating supplied |
 | MI-11 | Complete user-supplied original lesson received 2026-11-08; previous reconstruction superseded | Yes — `dialogues/MI-11-original-user-supplied-lesson.md` | Original source 152 lines / 11,645 characters; separate research note; 10/10 qualitative user feedback recorded separately from original |
 | MI-12 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
-| MI-13 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
+| MI-13 | Complete user-supplied original lesson received 2026-11-08; previous reconstruction superseded | Yes — `dialogues/MI-13-original-user-supplied-lesson.md` | Original source 103 lines / 6,535 characters; separate research note; 10/10 qualitative user feedback under standing convention |
 | MI-14 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
 | MI-15 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
 | MI-16 | Casebook and learning evidence | Short case record | Concise reconstructed record, not a full dialogue |
@@ -116,3 +116,7 @@ The complete user-supplied original “Занятие №11. Я хочу кар�
 ### MI-12 — canonical source confirmation (2026-11-08)
 
 The complete user-supplied original “Я хочу высказываться, но после прошлой ошибки предпочитаю молчать” (147 lines; 9,924 characters) is the sole canonical MI-12 lesson, preserved in `dialogues/MI-12-original-user-supplied-lesson.md` with a separately appended research note. The previous shorter reconstructed dialogue is superseded and removed. The original contains no numeric rating; the separate pre-existing 10/10 user-feedback record dated 2026-11-03 is retained as qualitative metadata, not inserted into the source. No Competency Register change was made.
+
+### MI-13 — canonical source confirmation (2026-11-08)
+
+The complete user-supplied original “Я хочу уйти, но чувствую, что подвожу команду” (103 lines; 6,535 characters before the separate research note) is the sole canonical MI-13 lesson, preserved in `dialogues/MI-13-original-user-supplied-lesson.md`. The previous shorter reconstructed dialogue is superseded and removed. The original source contains no numeric rating; the standing 10/10 user-feedback convention is recorded separately as qualitative metadata, not inserted into the source. No Competency Register change was made.
