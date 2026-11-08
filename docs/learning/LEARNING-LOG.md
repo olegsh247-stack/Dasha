@@ -1,6 +1,6 @@
 # Dasha — Learning and Evidence Log
 
-**Version:** 4.2  
+**Version:** 4.3  
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
 **Reconciliation note (2026-11-05):** Version 3.5 retains the Library-only learning records and prior GitHub reconciliation, and adds the five verified 2026-11-05 Module II-A archive entries for situational-thinking Lessons 9–13. GitHub contains all 13 full original lesson files; the Library currently holds standalone full-text copies of Lessons 9, 11, and 13, while the other source files remain linked to GitHub pending file-by-file import. No competency level was changed by this consolidation.
@@ -1111,3 +1111,16 @@
 - **Evidence boundary:** Denis and the organizational scenario are fictional. The reported lost tickets, system reliability, accountability arrangements, and management response are not independently verified. The conversation can help the employee state conditions and prepare questions, but cannot guarantee technical remediation, managerial agreement, or safe implementation. The case is a bounded educational adaptation, not a validated corporate MI protocol.
 - **Rating:** No numeric rating was supplied for this original lesson; no rating is recorded.
 - **Competency:** No Competency Register change. The lesson reinforces E2-level conceptual distinctions; source recovery and a fictional simulation do not establish E3/E4 competence, independent MI fidelity, or real-client outcomes.
+
+### 2026-11-08 — Module III / MI-11: full original lesson archived
+
+- **Project/chat:** Dasha — Module III, Motivational Interviewing.
+- **User-supplied source:** “Занятие №11. Я хочу карьерного роста, но не хочу становиться руководителем” (152 lines; 11,645 characters), supplied on 2026-11-08.
+- **Case mapping:** MI-11 — Irina, 39, senior investment-operations specialist in a Family Office, offered a team-lead role after seven years in the company. She wants recognition and greater influence over processes but values expert work and does not necessarily want people-management duties. The existing Casebook summary is linked to the full original; no duplicate case is maintained.
+- **Canonical artifact:** `docs/psychology/dialogues/MI-11-original-user-supplied-lesson.md`; Library copy `/Dasha/Module III/MI-11-ORIGINAL-USER-SUPPLIED-LESSON.md`.
+- **Content preserved:** Complete supplied lesson and dialogue, professional analysis, four competing hypotheses, MI skill review, self-review, limits, and the original closing passage. A separate research note is appended without altering the original.
+- **Scientific verification:** Magill et al. (2018), DOI 10.1037/ccp0000250, meta-analysis of 36 primary MI studies (N=3,025); Slemp et al. (2018), DOI 10.1007/s11031-018-9698-y, workplace autonomy-support meta-analysis of 72 studies, 83 samples and 32,870 participants. Clinical/behavioural MI evidence is not treated as proof of equivalent effectiveness in corporate career consultations; workplace autonomy-support associations are not presented as causal effects.
+- **What was learned:** Career growth is not synonymous with promotion into line management. Recognition, influence, expert identity, and preferred work content should be distinguished rather than collapsed into “fear of responsibility.” Organisational role design and decision rights must be verified, not psychologized.
+- **Evidence boundary:** Irina and the scenario are fictional. The actual job design, authority, accountability, workload, resources, compensation, deadline, and availability of an expert career path are not verified. The conversation cannot determine management potential or guarantee an alternative role.
+- **Rating:** The supplied source ends with the rating pending. A pre-existing archive record documents a 10/10 user evaluation dated 2026-11-03; it is retained as a separate qualitative feedback record, not inserted into the original or treated as independent assessment.
+- **Competency:** No Competency Register change. The lesson reinforces conceptual understanding only; it does not establish E3/E4 competence, independent MI fidelity, clinical qualification, or real-client outcomes.
