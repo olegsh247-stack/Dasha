@@ -26,7 +26,7 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 | MI-11 | Complete user-supplied original lesson received 2026-11-08; previous reconstruction superseded | Yes — `dialogues/MI-11-original-user-supplied-lesson.md` | Original source 152 lines / 11,645 characters; separate research note; 10/10 qualitative user feedback recorded separately from original |
 | MI-12 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
 | MI-13 | Complete user-supplied original lesson received 2026-11-08; previous reconstruction superseded | Yes — `dialogues/MI-13-original-user-supplied-lesson.md` | Original source 103 lines / 6,535 characters; separate research note; 10/10 qualitative user feedback under standing convention |
-| MI-14 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
+| MI-14 | Complete user-supplied original supplied 2026-11-08; Casebook and Learning Log | Yes — `dialogues/MI-14-salary-review-and-gratitude.md` | Full user-supplied original; separate research note; 10/10 qualitative user feedback |
 | MI-15 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
 | MI-16 | Casebook and learning evidence | Short case record | Concise reconstructed record, not a full dialogue |
 | MI-17 | Recoverable learning-history and audit evidence; user rating 10/10 | Added in this recovery branch | Reconstructed case record; original full dialogue unavailable |
@@ -120,3 +120,8 @@ The complete user-supplied original “Я хочу высказываться, �
 ### MI-13 — canonical source confirmation (2026-11-08)
 
 The complete user-supplied original “Я хочу уйти, но чувствую, что подвожу команду” (100 lines; 6,378 characters before the separate research note) is the sole canonical MI-13 lesson, preserved in `dialogues/MI-13-original-user-supplied-lesson.md`. The previous shorter reconstructed dialogue is superseded and removed. The original source contains no numeric rating; the standing 10/10 user-feedback convention is recorded separately as qualitative metadata, not inserted into the source. No Competency Register change was made.
+
+
+### MI-14 — canonical source confirmation (2026-11-08)
+
+The complete user-supplied original “Я хочу попросить повышение зарплаты, но чувствую, что обязан компании” (94 lines; 6,058 characters before the separately appended research note) is the sole canonical MI-14 lesson, preserved in `dialogues/MI-14-salary-review-and-gratitude.md`. It replaces the earlier reconstructed English dialogue in place; no second lesson is retained. The Casebook and Learning Log point to this original. The separate 10/10 user evaluation from the earlier archive record is retained as qualitative feedback, not inserted into the original. Research notes distinguish gratitude from felt obligation and state the limits of workplace evidence. No Competency Register change was made.
