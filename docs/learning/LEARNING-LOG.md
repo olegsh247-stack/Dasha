@@ -1,6 +1,6 @@
 # Dasha — Learning and Evidence Log
 
-**Version:** 4.0  
+**Version:** 4.1  
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
 **Reconciliation note (2026-11-05):** Version 3.5 retains the Library-only learning records and prior GitHub reconciliation, and adds the five verified 2026-11-05 Module II-A archive entries for situational-thinking Lessons 9–13. GitHub contains all 13 full original lesson files; the Library currently holds standalone full-text copies of Lessons 9, 11, and 13, while the other source files remain linked to GitHub pending file-by-file import. No competency level was changed by this consolidation.
@@ -1097,3 +1097,17 @@
 - **Evidence boundary:** Pavel and the warehouse case are fictional. The system's technical failures, the manager's actual conduct, and the earlier shift-scheduling incident are not independently verified. MI principles are used as a bounded educational adaptation, not a validated organizational-change protocol. No real-client outcome or independent MI fidelity assessment is established.
 - **Rating:** 10/10 qualitative user-feedback rating recorded under the standing instruction for each completed lesson in this sequence. This is not independent expert assessment or competency evidence.
 - **Competency:** No Competency Register change. The lesson reinforces existing E2-level conceptual understanding; one simulation and user feedback do not justify E3 promotion or a broader MI competence claim.
+
+
+### 2026-11-08 — Module III / MI-10: full original lesson recovered and archived
+
+- **Project/chat:** Dasha — Module III, Motivational Interviewing.
+- **User-supplied source:** “Занятие №10. Когда сотрудник не хочет меняться” (231 lines; 15,576 characters), supplied as an attached text on 2026-11-08.
+- **Case mapping:** MI-10 — Denis, 34, operations specialist who rejects a new ticket-processing system after reporting two lost tickets during testing, unclear accountability for failures, additional verification burden, and exclusion from the decision. The original lesson is now archived alongside the earlier reconstructed teaching dialogue; the latter has not been overwritten. No duplicate case was created.
+- **Artifact:** `docs/psychology/dialogues/MI-10-original-user-supplied-lesson.md`; Library copy `/Dasha/Module III/MI-10-ORIGINAL-USER-SUPPLIED-LESSON.md`. Earlier reconstruction: `docs/psychology/dialogues/MI-10-when-employee-does-not-want-change.md`.
+- **Content preserved:** The complete source lesson, including the full Denis consultation, six competing explanations for refusal, the distinction between sustain talk and discord, preparation for a manager conversation, limits of the psychologist's role, scientific references, self-review, and transition to MI-11. A separate research note is appended without altering the original.
+- **Scientific verification:** Slemp et al. (2018), DOI 10.1007/s11031-018-9698-y, meta-analysis of 72 studies, 83 samples and 32,870 participants on leader autonomy support; Hagger & McAnally Star (2026), DOI 10.1002/smi.70151, workplace SDT meta-analysis of 192 studies (correlational evidence only); Magill et al. (2018), DOI 10.1037/ccp0000250, meta-analysis of 36 primary MI studies (N=3,025); Miller (2023), *The Evolution of Motivational Interviewing*, DOI 10.1017/S1352465822000431; Oreg & Sverdlik (2026), DOI 10.1146/annurev-orgpsych-020924-064623. The research note limits causal claims and notes that clinical MI evidence does not directly validate this corporate teaching adaptation.
+- **What was learned:** Do not equate considered disagreement with pathology or a generalized resistance trait. Distinguish the content of sustain talk from relational discord. The person's concern may contain valid information about risk transfer, accountability, workload, and process design. Psychological clarification is not a technical audit or managerial decision.
+- **Evidence boundary:** Denis and the organizational scenario are fictional. The reported lost tickets, system reliability, accountability arrangements, and management response are not independently verified. The conversation can help the employee state conditions and prepare questions, but cannot guarantee technical remediation, managerial agreement, or safe implementation. The case is a bounded educational adaptation, not a validated corporate MI protocol.
+- **Rating:** The original source explicitly states that no numeric rating had been given; no rating is recorded for this original. The earlier reconstructed MI-10 dialogue retains its separate 10/10 user evaluation dated 2026-11-03. Ratings are not transferred between these distinct artifacts.
+- **Competency:** No Competency Register change. The lesson reinforces E2-level conceptual distinctions; source recovery and a fictional simulation do not establish E3/E4 competence, independent MI fidelity, or real-client outcomes.
