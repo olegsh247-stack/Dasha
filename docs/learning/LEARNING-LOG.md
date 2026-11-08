@@ -1205,3 +1205,13 @@
 - **Application:** Investigate organizational context before planning; distinguish facts from hypotheses; explore the client's own desired direction without preselecting the result.
 - **Rating and evidence boundary:** The user rated MI-17 10/10. This is qualitative feedback, not independent supervision, MI fidelity assessment, competency promotion, clinical qualification, or evidence of real-client outcomes.
 - **Competency:** No Competency Register change.
+
+
+### 2026-11-08 — Module III, MI-22: full original recovered and archived
+
+- **User-supplied source:** “Когда психологический язык становится инструментом давления”, complete original lesson supplied on 2026-11-08, including the consultation simulation, self-review, autonomy/pseudo-autonomy framework, research questions, and competency assessment.
+- **Canonical artifact:** `docs/psychology/dialogues/MI-22-psychological-language-as-pressure.md`; Library copy `/Dasha/Module III/MI-22-psychological-language-as-pressure.md`.
+- **Core learning:** Distinguish stated autonomy from employees' actual freedom to disagree; examine whether a leader tests the substance of an argument or replaces that examination with interpretations of the employee's motives; account for the implicit coercive force of authority over evaluations, career opportunities, and access to resources. MI must not be used as covert persuasion toward a preselected managerial answer.
+- **Professional boundary:** Do not label the manager manipulative without evidence. Preserve competing explanations, investigate observable behavior and consequences, and treat independent employee feedback as voluntary, confidential, and bounded by clear rules for employer access. Do not psychologize structural problems or use psychological techniques to repair an organization that blocks change.
+- **User evaluation:** 10/10, qualitative feedback only; not independent supervision, MI fidelity assessment, or competency certification.
+- **Evidence level before → after:** No level change. No Competency Register change.
