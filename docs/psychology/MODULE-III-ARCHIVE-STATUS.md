@@ -30,7 +30,7 @@ MI-17 is now preserved as a complete user-supplied original lesson, including th
 | MI-15 | Complete user-supplied original supplied 2026-11-08; Casebook and Learning Log | Yes — `dialogues/MI-15-promotion-and-readiness.md` | Full user-supplied original; separate research note; 10/10 qualitative user feedback |
 | MI-16 | Complete user-supplied original received 2026-11-08; previous reconstruction superseded | Yes — `dialogues/MI-16-client-abuse-and-boundaries.md` | Full user-supplied original; separate research note; maximum / 10/10 qualitative user feedback |
 | MI-17 | Complete original lesson supplied by the user; 10/10 qualitative feedback; follow-up user correction | Yes — `dialogues/MI-17-control-responsibility-fear-of-letting-go.md` | Full user-supplied original; separate research note; three-level formulation and MI boundary recorded |
-| MI-18 | Detailed learning-log entry and Casebook | Yes | Concise reconstructed case record |
+| MI-18 | Complete original lesson supplied by the user on 2026-11-08; Learning Log and Casebook updated | Yes — `dialogues/MI-18-control-status-indispensability.md` | Full user-supplied original consultation and self-review; 10/10 qualitative user feedback; no competency-level change |
 | MI-19 | Detailed learning-log entry and Casebook | Yes | Concise reconstructed case record |
 | MI-20 | Detailed learning-log entry and Casebook | Yes | Concise reconstructed case record |
 | MI-21 | Detailed learning-log entry and Casebook | Yes | Concise reconstructed case record |
@@ -140,3 +140,8 @@ The complete user-supplied original “Я должен терпеть такое
 ### MI-17 — canonical source and follow-up correction (2026-11-08)
 
 The complete user-supplied original “Контроль, ответственность и страх отпустить” is preserved in `dialogues/MI-17-control-responsibility-fear-of-letting-go.md`. It replaces the previous reconstructed record; no missing dialogue has been invented. The Casebook and Learning Log now point to the full original. The user's follow-up identifies three connected but distinct levels — organizational conditions, psychological mechanisms, and reciprocal influence — and reinforces the MI boundary: evoke the client's own ambivalence and reasons for change rather than steering toward the consultant's preferred management decision. The user's 10/10 rating is qualitative feedback, not independent supervision or competency evidence. No Competency Register change.
+
+
+### MI-18 — canonical source confirmation (2026-11-08)
+
+The complete user-supplied original “Когда клиент хочет измениться, но не хочет терять власть” is preserved in `dialogues/MI-18-control-status-indispensability.md`, replacing the prior concise reconstructed case record in place. The original includes the case context, five competing hypotheses, the full consultation, structured self-review, limitations, E2–E3 qualitative self-assessment, and the user's 10/10 feedback and format-standard decision. The rating remains qualitative feedback, not independent supervision or proof of competence. No competency-level change was made.
