@@ -1,6 +1,6 @@
 # Dasha — Learning and Evidence Log
 
-**Version:** 4.7  
+**Version:** 5.0  
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
 **Reconciliation note (2026-11-05):** Version 3.5 retains the Library-only learning records and prior GitHub reconciliation, and adds the five verified 2026-11-05 Module II-A archive entries for situational-thinking Lessons 9–13. GitHub contains all 13 full original lesson files; the Library currently holds standalone full-text copies of Lessons 9, 11, and 13, while the other source files remain linked to GitHub pending file-by-file import. No competency level was changed by this consolidation.
@@ -1186,4 +1186,16 @@
 - **What was learned:** Do not turn a workplace boundary problem into a demand that an employee become more tolerant. Distinguish the client's conduct, Анна's expectation of negative managerial judgment, and the organization's actual rules. A proposed call-ending phrase is not permission to end calls: authority, incident recording, escalation, and managerial backing must be confirmed first.
 - **Evidence boundary:** Анна and the case are fictional. The exact incidents, call recordings, policy, formal authority, and manager's response are unknown. The session does not establish organizational neglect, a clinical condition, or that client reassignment is the only solution. MI in this corporate context is an adaptation; this simulation does not establish independent MI fidelity, clinical competence, or real-client outcomes.
 - **Rating:** The user explicitly rated the lesson “максимум, 10/10.” This is qualitative feedback on the lesson, not independent supervision or competency assessment.
+- **Competency:** No Competency Register change.
+
+
+### 2026-11-08 — Module III / MI-17: full original and follow-up learning correction
+
+- **User-supplied source:** “Контроль, ответственность и страх отпустить” (full original dialogue, self-review, four competing hypotheses, and two-week experiment), supplied on 2026-11-08. The earlier reconstructed MI-17 record is superseded; the complete original is now the sole canonical lesson.
+- **Canonical artifact:** `docs/psychology/dialogues/MI-17-control-responsibility-fear-of-letting-go.md`; Library copy `/Dasha/Module III/MI-17-control-responsibility-fear-of-letting-go.md`.
+- **Research note:** Slemp et al. (2018), Lee, Willis & Tian (2018), and a 2024 professional-services delegation study are discussed with limits; population-level findings do not establish causes in Михаил's fictional team.
+- **User's follow-up correction:** Keep three levels distinct and connected: (1) organizational conditions — processes, authority, resources, dependencies, accountability; (2) psychological mechanisms — anxiety, need for control, difficulty tolerating uncertainty; (3) reciprocal influence — manager behaviour shapes team responses, and team responses can reinforce the manager's behaviour. Do not automatically blame the manager or employees.
+- **Core MI principle:** MI is not covert persuasion toward the consultant's preferred management decision. Help the client explore ambivalence, identify personally meaningful motives, and formulate their own reasons for change. Do not disguise a preselected outcome as autonomy support.
+- **Application:** Investigate organizational context before planning; distinguish facts from hypotheses; explore the client's own desired direction without preselecting the result.
+- **Rating and evidence boundary:** The user rated MI-17 10/10. This is qualitative feedback, not independent supervision, MI fidelity assessment, competency promotion, clinical qualification, or evidence of real-client outcomes.
 - **Competency:** No Competency Register change.
