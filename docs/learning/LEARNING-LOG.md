@@ -1,6 +1,6 @@
 # Dasha — Learning and Evidence Log
 
-**Version:** 4.6  
+**Version:** 4.7  
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
 **Reconciliation note (2026-11-05):** Version 3.5 retains the Library-only learning records and prior GitHub reconciliation, and adds the five verified 2026-11-05 Module II-A archive entries for situational-thinking Lessons 9–13. GitHub contains all 13 full original lesson files; the Library currently holds standalone full-text copies of Lessons 9, 11, and 13, while the other source files remain linked to GitHub pending file-by-file import. No competency level was changed by this consolidation.
@@ -1160,5 +1160,17 @@
 - **Scientific verification:** Eisenberger et al. (2023), DOI 10.1177/10596011231180388, report three field studies distinguishing gratitude from felt obligation in perceived organizational support and employee outcomes. Hagger & McAnally Star (2026), DOI 10.1002/smi.70151, meta-analyse 192 workplace studies (93,552 participants) on SDT constructs, motivation, and work outcomes. Miller & Rollnick (2023), *Motivational Interviewing*, 4th ed., provides the MI framework. These sources do not establish a salary entitlement or predict negotiation outcomes.
 - **What was learned:** Gratitude can remain genuine without becoming an indefinite obligation to avoid discussing current compensation. The consultant should explore the client's meaning and fear without presuming the employer's response, distinguish facts from assumptions about budget constraints, and support a self-chosen, non-confrontational conversation.
 - **Evidence boundary:** Андрей and the case are fictional. Actual job expectations, documented results, internal compensation bands, company policy, and salary budget are unknown. Expanded duties are a legitimate topic for review but do not by themselves prove that a raise is due. MI in this corporate context is an adaptation; this simulation does not establish independent MI fidelity, clinical competence, or real-client outcomes.
+- **Rating:** The separate pre-existing 10/10 user evaluation dated 2026-11-03 is retained as qualitative feedback, not inserted into the original or treated as independent assessment.
+- **Competency:** No Competency Register change.
+
+
+### 2026-11-08 — Module III, MI-15: Promotion offer and uncertainty about readiness
+
+- **User-supplied source:** “Мне предлагают повышение, но я не уверен, что справлюсь”, supplied on 2026-11-08. The complete original is preserved in `/Dasha/Module III/MI-15-promotion-and-readiness.md`; the earlier reconstructed dialogue is superseded, not retained as a second lesson.
+- **Case mapping:** MI-15 — Сергей, 42, client-service group manager in Private Wealth Management; eight years in the company. He is offered leadership of a larger division after the current director leaves.
+- **Core learning:** Do not equate doubts with impostor syndrome or lack of confidence. Hold five hypotheses: a real skills gap; unclear decision rights and accountability; professional-identity transition; fear of failure and status loss; and genuine ambivalence about the actual work of the new role.
+- **Practical outcome:** Сергей does not decide during the session. He prepares questions about decision rights, expected results, budget, team composition, and transition support. He wants to assess the actual job rather than accept or decline on the basis of status or fear.
+- **Scientific verification:** Jiang, Agolli & Harold (2026), DOI 10.1002/job.2897, systematically review 136 leader-role-transition articles and identify adjustment, identity transformation, and social construction. Tubre & Collins (2000), DOI 10.1016/S0149-2063(99)00035-5, report a negative meta-analytic association between role ambiguity and job performance (ρ = −.21), moderated by job type and rating source. Sturma (2021), DOI 10.1080/00208825.2021.1898101, synthesize 60 studies (99 effects) and report a role-clarity pathway in managerial planning/performance. Miller & Rollnick (2023), *Motivational Interviewing*, 4th ed., provides the four-task MI framework.
+- **Evidence boundary:** Сергей and the case are fictional. Actual decision rights, budget, resources, team quality, transition support, leadership expectations, and Сергей's preference for the day-to-day content of the role remain unknown. Research does not establish his individual readiness or justify accepting/rejecting the offer. MI in this corporate setting is an adaptation; this simulation does not establish independent MI fidelity, clinical competence, or real-client outcomes.
 - **Rating:** The separate pre-existing 10/10 user evaluation dated 2026-11-03 is retained as qualitative feedback, not inserted into the original or treated as independent assessment.
 - **Competency:** No Competency Register change.
