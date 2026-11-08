@@ -1,6 +1,6 @@
 # Dasha — Learning and Evidence Log
 
-**Version:** 3.9  
+**Version:** 4.0  
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
 **Reconciliation note (2026-11-05):** Version 3.5 retains the Library-only learning records and prior GitHub reconciliation, and adds the five verified 2026-11-05 Module II-A archive entries for situational-thinking Lessons 9–13. GitHub contains all 13 full original lesson files; the Library currently holds standalone full-text copies of Lessons 9, 11, and 13, while the other source files remain linked to GitHub pending file-by-file import. No competency level was changed by this consolidation.
@@ -1083,3 +1083,17 @@
 - **Evidence boundary:** Ilya and the consultation are fictional. The meta-analysis does not validate this MI dialogue or establish the facts/fairness of the promotion decision. WHO's occupational framing is not a diagnosis of this fictional employee. No real-client outcome or independent MI fidelity assessment is established.
 - **Rating:** 10/10 qualitative user-feedback entry recorded under the standing instruction to record each completed lesson in this learning series as 10/10. This is not independent expert assessment or competency evidence.
 - **Competency:** No Competency Register change. The lesson reinforces contextual formulation and professional boundaries but does not establish E3, independent MI practice, or real-client outcomes.
+
+
+### 2026-11-08 — Module III / MI-09: full original lesson archived
+
+- **Project/chat:** Dasha — Module III, Motivational Interviewing.
+- **User-supplied source:** Complete original lesson “Когда сотрудник внешне соглашается, но внутренне сопротивляется”, supplied as an attached text on 2026-11-08 (182 rendered lines; 11,037 characters).
+- **Case mapping:** MI-09 — Pavel, 41, senior warehouse specialist who formally agrees to a new scanning/inventory system but continues to use the previous workflow for some operations. The pre-existing Casebook summary is now linked to the full original; no duplicate case was created.
+- **Artifact:** `docs/psychology/dialogues/MI-09-formal-agreement-internal-resistance.md`; Library copy `/Dasha/Module III/MI-09-FORMAL-AGREEMENT-INTERNAL-RESISTANCE.md`.
+- **Content preserved:** The complete source lesson, including the full Pavel dialogue, competing explanations for silence and continued use of the old process, rehearsal of a concrete conversation with the manager, organizational and technical boundaries, self-review, and transition to MI-10. A separate research note is appended without rewriting the source.
+- **Scientific verification:** Morrison (2023), *Employee Voice and Silence: Taking Stock a Decade Later*, Annual Review of Organizational Psychology and Organizational Behavior, 10, 79–107, DOI 10.1146/annurev-orgpsych-120920-054654; Oreg & Sverdlik (2026), *Responses to Organizational Change: Evolution of the Concept, Established Findings, and Future Directions*, Annual Review of Organizational Psychology and Organizational Behavior, 13, 387–413, DOI 10.1146/annurev-orgpsych-020924-064623. The first reviews why employees speak up or remain silent; the second reviews multidimensional, context- and time-dependent responses to change, including ambivalence. Neither source identifies the motive of a specific employee or validates this dialogue as an intervention protocol.
+- **What was learned:** Formal agreement, silence, and task execution are distinct observations. Possible explanations include fear of consequences, distrust, substantive disagreement, misunderstanding, lack of resources, technical failure, and formal compliance. The employee's account must be heard without automatically accepting it as fact; technical and organizational claims require independent verification.
+- **Evidence boundary:** Pavel and the warehouse case are fictional. The system's technical failures, the manager's actual conduct, and the earlier shift-scheduling incident are not independently verified. MI principles are used as a bounded educational adaptation, not a validated organizational-change protocol. No real-client outcome or independent MI fidelity assessment is established.
+- **Rating:** 10/10 qualitative user-feedback rating recorded under the standing instruction for each completed lesson in this sequence. This is not independent expert assessment or competency evidence.
+- **Competency:** No Competency Register change. The lesson reinforces existing E2-level conceptual understanding; one simulation and user feedback do not justify E3 promotion or a broader MI competence claim.
