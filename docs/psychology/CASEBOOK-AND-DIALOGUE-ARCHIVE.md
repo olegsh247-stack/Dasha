@@ -224,7 +224,7 @@ The complete user-supplied original lesson is preserved in `dialogues/MI-17-cont
 
 ## Recent Module III cases: MI-18–MI-22
 
-MI-18 is now preserved as a complete user-supplied original lesson in `dialogues/MI-18-control-status-indispensability.md`. MI-19–MI-22 remain reconstructed fictional teaching records based on the corresponding Dasha learning sessions; they are concise case records, not verbatim transcript exports or real-client records.
+MI-18 and MI-19 are preserved as complete user-supplied original lessons in `dialogues/MI-18-control-status-indispensability.md` and `dialogues/MI-19-when-change-seems-impossible.md`. MI-20–MI-22 remain reconstructed fictional teaching records based on the corresponding Dasha learning sessions; they are concise case records, not verbatim transcript exports or real-client records. The earlier file `dialogues/MI-19-initiative-after-blocked-proposals.md` is explicitly superseded and retained only for historical provenance; it is not a second active MI-19.
 
 ### MI-18 — Control, status, and fear of losing indispensability
 
