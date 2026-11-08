@@ -1,53 +1,208 @@
-# MI-17 — Control, responsibility, and fear of letting go
+# MI-17 — Контроль, ответственность и страх отпустить
 
-**Module:** III — Motivational Interviewing and work motivation  
-**Session date:** 2026-11-03  
-**Archive status:** Reconstructed teaching case record from the available learning history and archive-audit notes. The session itself was conducted as a full simulated dialogue, but its complete turn-by-turn text is not available in the current archive. This file is therefore **not a verbatim transcript**.  
-**User evaluation:** 10/10. This is qualitative feedback on the exercise, not independent supervision, standardized MI fidelity coding, or proof of professional competence with real clients.
+**Дата архивации:** 2026-11-08  
+**Модуль:** III — мотивационное интервьюирование  
+**Происхождение:** полный оригинал, предоставленный пользователем; сохранён без изменений в разделе ниже. Заменяет прежнюю краткую реконструкцию MI-17 и является единственным каноническим источником.  
+**Клиент:** Михаил, 38 лет, руководитель операционной группы инвестиционной компании; семь сотрудников в подчинении.  
+**Оценка пользователя:** 10/10 — качественная обратная связь по занятию; не независимая супервизия или оценка компетентности.
 
-## Case and mandate
+## Оригинал пользователя — сохранён без изменений
 
-**Client:** Михаил, 38 лет, руководитель операционной группы инвестиционной компании.  
-**Team:** Seven specialists.  
-**Reported situation:** Internal deadlines had been missed for approximately six months. Михаил had responded by increasing his personal control and now wanted to restore the team's independence without becoming a permanent overseer.
+MI Module III — занятие №17
+Тема: «Контроль, ответственность и страх отпустить»
 
-The consultation explored the relationship between accountability, actual decision authority, anxiety about failure, managerial control, and the team's learned dependence on approval.
+Клиент: Михаил, 38 лет. Руководитель операционной группы инвестиционной компании. Семь сотрудников в подчинении.
 
-## What the session established
+Консультация
 
-The available record supports the following themes and learning points:
+Михаил:
+Я понимаю, что как руководитель должен добиваться результата. Но мне совершенно не нравится, каким я становлюсь. Постоянно всех контролирую, напоминаю, проверяю. Раньше команда работала самостоятельно. Я хочу это вернуть, но если перестану подталкивать людей, всё опять начнёт разваливаться. И честно говоря, я уже устал быть надзирателем.
 
-- The problem could not be explained solely as Михаил's anxiety or need for control. Cross-functional dependencies and possible organizational causes of missed deadlines remained unresolved.
-- Increased checking may have reduced Михаил's immediate uncertainty while also teaching the team to wait for his approval.
-- The interaction could become a reinforcing cycle: missed deadlines increase managerial control; increased control reduces initiative and early ownership; problems surface late; late surprises reinforce the manager's belief that tighter control is necessary.
-- The conversation distinguished objective delivery risks from the psychological response to those risks. The organizational causes of the six-month pattern were not conclusively established.
+Даша — консультант:
+Похоже, ты оказался между двумя вещами: хочешь доверять команде, но боишься, что без твоего постоянного участия работа начнёт срываться. И при этом сам контроль уже стал для тебя тяжёлой обязанностью.
 
-These are working interpretations from a fictional teaching simulation, not verified facts about a real team.
+Михаил:
+Да. Именно. Я ведь не хочу стоять у каждого над душой. Но когда не проверяю, обнаруживаю проблемы слишком поздно.
 
-## Client-chosen experiment
+Даша:
+А что происходит, когда ты всё-таки не вмешиваешься и даёшь людям самим организовать работу?
 
-Михаил selected a bounded two-week experiment:
+Михаил:
+Бывает по-разному. Кто-то справляется. Кто-то забывает о сроках. Иногда выясняется, что человек ждал ответа от другого отдела и просто ничего не делал. А потом отвечать за общий результат мне.
 
-1. Pilot a small number of moderate-risk tasks rather than changing the whole team's operating model at once.
-2. Agree on clear checkpoints in advance.
-3. Ask team members to raise risks early and include possible response options.
-4. Avoid unscheduled checks when there is no agreed checkpoint or objective warning signal.
-5. Review the experiment after two weeks, including whether deadlines, early escalation, and team ownership improved.
+Даша:
+То есть часть проблем действительно связана с поведением сотрудников, а часть — с зависимостями между подразделениями. Но ответственность за итог в любом случае остаётся на тебе.
 
-The experiment was not evidence that the underlying organizational causes had already been solved.
+Михаил:
+Да. И я не могу просто сказать: «Разбирайтесь сами».
 
-## Dasha's self-review and the user's correction
+Даша:
+И не должен. Самостоятельность команды не означает, что руководитель отказывается от ответственности. Возможно, вопрос не в том, чтобы перестать контролировать, а в том, чтобы понять, какой контроль действительно необходим, а какой ты уже взял на себя сверх необходимого.
 
-The user rated the exercise **10/10**, while also identifying a substantive weakness: I moved toward planning too early. My self-review acknowledged that the diagnostic phase had not been deep enough and that the reasons for the repeated deadline failures remained insufficiently established.
+Михаил:
+Наверное. Но я ловлю себя на том, что проверяю даже мелочи. Иногда открываю задачу просто посмотреть, не изменилось ли что-нибудь.
 
-**Binding learning correction:** diagnose broadly enough before moving into action planning. Explore the work process, dependencies, resources, authority, incentives, and the client's own response before helping formulate an experiment. A useful plan does not compensate for an incomplete understanding of the problem.
+Даша:
+Что ты чувствуешь в момент, когда решаешь проверить задачу?
 
-This correction must be carried into subsequent MI simulations. MI-18 followed as a separate session; MI-17 was not continued as an unfinished dialogue.
+Михаил:
+Напряжение. Как будто если я сейчас не посмотрю, то упущу момент, когда ещё можно всё исправить.
 
-## Limits and provenance
+Даша:
+Получается, проверка на короткое время снижает тревогу. Ты видишь, что происходит, и чувствуешь, что ситуация у тебя в руках. Но затем необходимость проверять возникает снова.
 
-- The original full dialogue is not present in the available archive; missing turns have not been recreated.
-- This is a reconstructed record of a fictional training simulation, not a real-client case or verbatim transcript.
-- The team's actual causes of delay, decision rights, workload, and cross-functional dependencies were not independently verified.
-- The user rating is qualitative feedback, not an independent professional assessment.
-- No competency-level promotion, clinical qualification, or unsupervised-practice readiness is implied.
+Михаил:
+Да. И я понимаю, что сам приучаю людей ждать моих напоминаний.
+
+Даша:
+Это важное наблюдение. Но я бы не стала сразу считать, что ты сам создал всю проблему. Давай разделим две вещи: где команде действительно не хватает ясных процессов и ответственности, а где тебе трудно выдерживать неопределённость, даже если человек работает нормально.
+
+Михаил:
+Хорошо. Думаю, и то и другое есть.
+
+Даша:
+Если представить, что через три месяца ситуация стала лучше, что именно изменилось бы в твоём рабочем дне?
+
+Михаил:
+Я не проверяю каждую задачу. У меня есть понятные контрольные точки. Люди сами сообщают о проблемах, а не ждут, пока я их обнаружу. И я могу заниматься своей работой, а не собирать всех по кусочкам.
+
+Даша:
+То есть ты хочешь не меньшей ответственности, а другой системы ответственности. Чтобы сотрудники раньше замечали проблемы и сами приносили варианты решений.
+
+Михаил:
+Да. Вот это было бы идеально.
+
+Даша:
+А что из этого ты уже можешь изменить, не дожидаясь, пока вся команда вдруг станет самостоятельнее?
+
+Михаил:
+Можно договориться, что по каждой задаче человек сам обозначает риск срыва и предлагает решение. Сейчас я часто сам спрашиваю, что происходит.
+
+Даша:
+Это уже конкретное изменение. Как думаешь, что может помешать ему сработать?
+
+Михаил:
+Кто-то может начать формально писать «всё нормально», а потом всё равно сорвать срок.
+
+Даша:
+Тогда важно не просто попросить сообщать о рисках, а сделать раннее сообщение безопаснее, чем попытку скрыть проблему. И одновременно договориться, что раннее предупреждение не освобождает от ответственности за дальнейшие действия.
+
+Михаил:
+Да. Я, кстати, иногда довольно резко реагирую, когда мне сообщают о проблеме в последний момент. Возможно, поэтому люди и тянут.
+
+Даша:
+Ты замечаешь связь между своей реакцией и тем, насколько рано сотрудники говорят о трудностях. Что бы ты хотел изменить в своей реакции, не отказываясь от требований к результату?
+
+Михаил:
+Сначала разбираться, что случилось, а не сразу спрашивать, почему опять всё провалили. Но если человек систематически не выполняет договорённости, последствия должны быть.
+
+Даша:
+Согласна: спокойная реакция на сообщение о риске — не то же самое, что отсутствие требований. Давай попробуем сформулировать правило, которое ты мог бы донести команде.
+
+Михаил:
+Если видишь риск — сообщи заранее, объясни причину и предложи варианты. Я помогу убрать препятствия, если они вне твоих полномочий. Но если ты просто молчишь и ждёшь, пока срок сорвётся, это уже вопрос твоей ответственности.
+
+Даша:
+Звучит достаточно ясно. А для себя какое правило ты мог бы установить, чтобы не возвращаться к постоянным проверкам?
+
+Михаил:
+Не открывать задачу без причины между контрольными точками. Если нет сигнала о риске, не вмешиваться. Но если есть объективный признак проблемы — реагировать.
+
+Даша:
+Это не отказ от контроля, а переход от постоянного наблюдения к контролю по понятным сигналам. Насколько ты уверен, что сможешь попробовать так работать хотя бы с частью задач?
+
+Михаил:
+С частью — вполне. Со всеми сразу пока нет.
+
+Даша:
+И не нужно начинать со всех. Выбери несколько задач, где риски умеренные, а ответственность и контрольные точки можно определить заранее. Через две недели оцени не только результат, но и то, что происходило с твоим напряжением и поведением команды.
+
+Михаил:
+Да. Мне кажется, это реально.
+
+Даша:
+Тогда у нас есть рабочая гипотеза: тебе не нужно становиться менее ответственным руководителем. Нужно перестать подменять собой ответственность сотрудников и выстроить систему, в которой проблемы становятся видны раньше. А свою тревогу ты сможешь исследовать отдельно — не принимая каждое её появление за сигнал немедленно вмешаться.
+
+Михаил:
+Это звучит разумно. Я впервые подумал, что могу отпустить часть контроля, не бросая команду.
+
+Саморазбор Даши
+
+1. Что я обнаружила
+
+У Михаила не одна проблема, а несколько пересекающихся факторов:
+
+| Гипотеза | Основание | Уверенность |
+|---|---|---|
+| Неясное распределение ответственности и зависимостей | Сотрудники ждут других подразделений, сроки срываются | Средняя |
+| Избыточный контроль как способ снизить тревогу | Проверяет задачи без объективной причины, получает временное облегчение | Средняя |
+| Коммуникационный цикл, поддерживающий сокрытие проблем | Резкая реакция руководителя может задерживать сообщения о рисках | Средняя |
+| Реальная недостаточная исполнительская дисциплина отдельных сотрудников | Есть забытые задачи и повторяющиеся нарушения сроков | Пока низкая–средняя |
+
+Я не могу пока утверждать, что сотрудники стали несамостоятельными именно из-за Михаила. Это возможный механизм, но не установленный факт.
+
+2. MI-навыки
+
+- Reflective listening: отразила противоречие между доверием и ответственностью.
+- Evocation: помогла Михаилу самому сформулировать желаемые изменения.
+- Change talk: он сам назвал признаки улучшения и предложил новые правила.
+- Autonomy support: не навязывала полный отказ от контроля.
+- Planning: перевела намерение в небольшой проверяемый эксперимент.
+
+3. Что можно было сделать лучше
+
+Я довольно быстро перешла к решению. До этого следовало подробнее выяснить:
+- как давно команда стала срывать сроки;
+- что изменилось за последние полгода;
+- одинаково ли ведут себя все семь сотрудников;
+- какие задачи Михаил контролирует объективно по своей должности;
+- что происходит с его руководителем, ресурсами и полномочиями.
+
+Это важно: нельзя психологизировать проблему, если у команды объективно не хватает ресурсов или полномочий.
+
+4. Практический результат встречи
+
+Михаил уходит не с абстрактным призывом «доверять людям», а с экспериментом:
+1. Выбрать несколько задач с умеренным риском.
+2. Установить контрольные точки.
+3. Договориться о раннем сообщении о рисках с предложением решения.
+4. Не проверять задачи между точками без объективного сигнала.
+5. Через две недели оценить результат, поведение команды и собственное напряжение.
+
+Моя оценка: встреча получилась полезной, но диагностическая часть недостаточно глубокая. Я не стала бы считать кейс полностью закрытым: реальная организационная причина срывов ещё не установлена.
+
+MI-17 — 10/10. Спасибо за точную оценку.
+
+---
+
+## Отдельное исследовательское и методическое примечание (не часть исходного текста)
+
+1. **Поддержка автономии руководителем не равна отказу от контроля.** Метаанализ Slemp et al. (2018) объединил 72 исследования, 83 независимые выборки и 32 870 участников. Восприятие автономно-поддерживающего поведения руководителя было связано с автономной рабочей мотивацией, благополучием и позитивным рабочим поведением; авторы описывают корреляционные данные и метааналитическую модель, а не доказательство того, что любой контроль следует отменить. Для этого кейса полезен именно баланс: предоставить сотрудникам инициативу и выбор в пределах ясных полномочий и обязательств.
+   - Slemp, G. R., Kern, M. L., Patrick, K. J., & Ryan, R. M. (2018). “Leader autonomy support in the workplace: A meta-analytic review.” *Motivation and Emotion*, 42, 706–724. DOI: https://doi.org/10.1007/s11031-018-9698-y. PMID: 30237648; PMCID: PMC6133074.
+
+2. **Делегирование зависит от задачи и условий наблюдения, а не только от готовности руководителя «отпустить».** Исследование 215 руководителей подразделений в профессиональных сервисных фирмах обнаружило связь делегирования полномочий с тем, насколько сотрудники обладают специфическим знанием, насколько часто задачи требуют исключений и насколько дорого руководителю отслеживать работу. Это поддерживает проверку реальных процессов, межфункциональных зависимостей и контрольных механизмов до вывода, что проблема заключается только в тревоге руководителя.
+   - “Following the chain of command? How managers balance benefits and risks in granting autonomy to employees.” *European Management Journal*, 42(1), 89–97 (2024). DOI: https://doi.org/10.1016/j.emj.2022.08.007.
+
+3. **Расширение полномочий и поддержка самостоятельности связаны с рабочими результатами, но не гарантируют их автоматически.** Метаанализ Lee, Willis & Tian (2018) на основе 105 выборок обнаружил положительные связи empowering leadership с индивидуальной и командной результативностью, организационным поведением и креативностью; доверие к руководителю и психологическое расширение полномочий выступали возможными посредниками. Это не доказывает причинность в случае Михаила и не отменяет необходимости ясных критериев исполнения.
+   - Lee, A., Willis, S., & Tian, A. W. (2018). “Empowering leadership: A meta-analytic examination of incremental contribution, mediation, and moderation.” *Journal of Organizational Behavior*, 39(3), 306–325. DOI: https://doi.org/10.1002/job.2220.
+
+**Методическая оценка кейса:** сильная сторона — Михаил сам формулирует желаемую систему ответственности и ограниченный эксперимент. Уязвимость — слишком быстрый переход к планированию до достаточного изучения причин шестимесячного ухудшения сроков. До расширения эксперимента следует отдельно выяснить: когда начались сбои и что изменилось; как распределены результаты по семи сотрудникам; какие зависимости и задержки находятся вне команды; какие полномочия, ресурсы и сроки доступны; какие контрольные точки объективно нужны по должности; как Михаил реагирует на ранние сообщения и что происходит после них. Важно проверить и альтернативу: часть контроля может быть обязательной из-за операционных, клиентских или регуляторных рисков.
+
+**Границы вывода:** Михаил и команда — учебная симуляция. Причины задержек, должностные полномочия, качество процессов, реальные показатели сотрудников и позиция вышестоящего руководителя не проверены. Снижение тревоги после проверки — правдоподобная гипотеза из рассказа клиента, но не клиническая оценка. Предложенный двухнедельный эксперимент — не доказательство эффективности и не готовая организационная политика. MI в корпоративной среде является адаптацией; эта симуляция не устанавливает независимую MI fidelity, клиническую квалификацию или результаты работы с реальными клиентами.
+
+**Компетенции:** изменений в Competency Register нет.
+
+
+## Follow-up reflection and professional development correction (2026-11-08)
+
+The user reviewed the complete MI-17 lesson and identified three levels that must remain distinct and be examined together:
+
+1. **Organizational conditions:** processes, decision rights, resources, dependencies, and accountability.
+2. **Psychological mechanisms:** anxiety, need for control, and difficulty tolerating uncertainty.
+3. **Reciprocal influence:** the manager's behaviour changes how the team responds, while the team's behaviour can reinforce the manager's control pattern.
+
+The user noted that the consultation did not automatically blame Михаил or his employees. This is an important strength: none of the competing explanations should be promoted to fact without further inquiry.
+
+**Core MI correction:** motivational interviewing must not be used to steer a person covertly toward the consultant's preferred management decision. Its purpose is to help the person explore their own ambivalence, identify personally meaningful motives, and develop their own reasons and readiness for change. The consultant may clarify discrepancies and evoke change talk, but should not disguise persuasion as autonomy support.
+
+**Development implication for future sessions:** before planning, investigate the client's account and the relevant organizational context sufficiently; keep organizational facts, psychological hypotheses, and reciprocal interaction patterns separate; then use MI to explore what the client wants and why, without preselecting the desired outcome. The user's feedback defines a learning priority, not proof of independent professional competence or clinical qualification.
