@@ -31,6 +31,7 @@ Full original lessons supplied by the user and preserved separately from the Cas
 - [MI-10 — When an employee does not want to change (full user-supplied original)](dialogues/MI-10-original-user-supplied-lesson.md)
 - [MI-11 — Career growth without becoming a manager (full user-supplied original)](dialogues/MI-11-original-user-supplied-lesson.md)
 - [MI-12 — Speaking up after a public mistake (full user-supplied original)](dialogues/MI-12-original-user-supplied-lesson.md)
+- [MI-13 — Wanting to leave without feeling that she is abandoning the team (full user-supplied original)](dialogues/MI-13-original-user-supplied-lesson.md)
 
 ## Integration practices
 
