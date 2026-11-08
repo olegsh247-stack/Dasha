@@ -94,7 +94,7 @@ The user supplied the complete original lesson “Когда сотрудник 
 
 ## Recovery queue
 
-1. MI-08, MI-09, MI-10, and MI-11 full user-supplied originals have now been imported; verify any remaining transcript-retrieval ledger references against the new archive files.
+1. MI-08, MI-09, MI-10, MI-11, and MI-12 full user-supplied originals have now been imported; verify any remaining transcript-retrieval ledger references against the new archive files.
 2. Verify MI-06 and MI-07 against source chats; do not infer missing dialogue from the Casebook summaries.
 3. Decide whether separate concise case records are useful for MI-23…MI-25 and MI-27…MI-33. Create them only from recoverable learning evidence and label them as summaries/reconstructions, not transcripts.
 4. Reconcile the Library master, GitHub Learning Log, Casebook, Archive Index, and Sync Gap Register after the content inventory is stable.
@@ -112,3 +112,7 @@ The complete user-supplied original “Занятие №10. Когда сотр
 ### MI-11 — canonical source confirmation (2026-11-08)
 
 The complete user-supplied original “Занятие №11. Я хочу карьерного роста, но не хочу становиться руководителем” (152 lines; 11,645 characters) is the sole canonical MI-11 lesson, preserved in `dialogues/MI-11-original-user-supplied-lesson.md` with a separately appended research note. The previous shorter reconstructed dialogue is superseded and removed. The original says the rating was pending when the lesson text was completed; the separate pre-existing 10/10 user-feedback record dated 2026-11-03 is retained as evaluation metadata, not inserted into the source. No Competency Register change was made.
+
+### MI-12 — canonical source confirmation (2026-11-08)
+
+The complete user-supplied original “Я хочу высказываться, но после прошлой ошибки предпочитаю молчать” (147 lines; 9,924 characters) is the sole canonical MI-12 lesson, preserved in `dialogues/MI-12-original-user-supplied-lesson.md` with a separately appended research note. The previous shorter reconstructed dialogue is superseded and removed. The original contains no numeric rating; the separate pre-existing 10/10 user-feedback record dated 2026-11-03 is retained as qualitative metadata, not inserted into the source. No Competency Register change was made.
