@@ -38,6 +38,7 @@ Full original lessons supplied by the user and preserved separately from the Cas
 - [MI-17 — Control, responsibility, and fear of letting go (full user-supplied original)](dialogues/MI-17-control-responsibility-fear-of-letting-go.md) — includes separate research note and the user's follow-up correction on three-level formulation and the purpose of MI.
 - [MI-18 — When a client wants to change but does not want to lose power (full user-supplied original)](dialogues/MI-18-control-status-indispensability.md) — complete consultation and self-review; 10/10 qualitative user feedback; no competency-level promotion.
 - [MI-19 — When a person stopped believing change was possible (full user-supplied original)](dialogues/MI-19-when-change-seems-impossible.md) — complete consultation and self-review; no numeric user rating or competency-level promotion recorded.
+- [MI-20 — Согласен со всем, но ничего не меняется (full user-supplied original)](dialogues/MI-20-cumulative-strain-and-portfolio-leadership.md) — complete consultation simulation and professional self-review; 10/10 qualitative user feedback; no competency-level promotion.
 
 ## Integration practices
 
