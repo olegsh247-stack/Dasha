@@ -34,6 +34,7 @@ Full original lessons supplied by the user and preserved separately from the Cas
 - [MI-13 — Wanting to leave without feeling that she is abandoning the team (full user-supplied original)](dialogues/MI-13-original-user-supplied-lesson.md)
 - [MI-14 — Salary review, gratitude, and felt obligation (full user-supplied original)](dialogues/MI-14-salary-review-and-gratitude.md)
 - [MI-15 — Promotion offer and uncertainty about readiness (full user-supplied original)](dialogues/MI-15-promotion-and-readiness.md)
+- [MI-16 — Client mistreatment and professional boundaries (full user-supplied original)](dialogues/MI-16-client-abuse-and-boundaries.md)
 
 ## Integration practices
 
