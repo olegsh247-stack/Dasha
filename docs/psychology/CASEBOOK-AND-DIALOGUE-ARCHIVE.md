@@ -224,11 +224,11 @@ The complete user-supplied original lesson is preserved in `dialogues/MI-17-cont
 
 ## Recent Module III cases: MI-18–MI-22
 
-The following are reconstructed fictional teaching records based on the corresponding Dasha learning sessions. They are concise case records, not verbatim transcript exports or real-client records.
+MI-18 is now preserved as a complete user-supplied original lesson in `dialogues/MI-18-control-status-indispensability.md`. MI-19–MI-22 remain reconstructed fictional teaching records based on the corresponding Dasha learning sessions; they are concise case records, not verbatim transcript exports or real-client records.
 
 ### MI-18 — Control, status, and fear of losing indispensability
 
-Андрей, a managing partner, resists delegation because control is tied to status, professional identity, and fear of losing indispensability. The consultation explores decision rights and inconsistent delegation, then elicits his own aspiration to build a system that can function without constant intervention. The user rated the full learning response **10/10** and designated its end-to-end dialogue plus structured self-review as the standard format for future training. This rating is qualitative feedback, not independent supervision or proof of competence.
+Андрей, 46, managing partner of an investment company with 24 employees, resists delegation amid a near-doubling of the company, partner-board pressure, and departures of several middle managers. The complete original consultation and self-review are preserved in `dialogues/MI-18-control-status-indispensability.md`. The case explores competing explanations: team capability, unclear quality standards, control and professional identity, perceived threat to status, and the management system. The self-review records that the questions may have steered toward delegation and that exploration moved to planning too quickly. The user rated the learning response **10/10** and designated its end-to-end dialogue plus structured self-review as the standard format for future training. This rating is qualitative feedback, not independent supervision or proof of competence.
 
 ### MI-19 — Reduced initiative after blocked proposals
 
