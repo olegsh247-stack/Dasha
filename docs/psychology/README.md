@@ -39,6 +39,7 @@ Full original lessons supplied by the user and preserved separately from the Cas
 - [MI-18 — When a client wants to change but does not want to lose power (full user-supplied original)](dialogues/MI-18-control-status-indispensability.md) — complete consultation and self-review; 10/10 qualitative user feedback; no competency-level promotion.
 - [MI-19 — When a person stopped believing change was possible (full user-supplied original)](dialogues/MI-19-when-change-seems-impossible.md) — complete consultation and self-review; no numeric user rating or competency-level promotion recorded.
 - [MI-20 — Согласен со всем, но ничего не меняется (full user-supplied original)](dialogues/MI-20-cumulative-strain-and-portfolio-leadership.md) — complete consultation simulation and professional self-review; 10/10 qualitative user feedback; no competency-level promotion.
+- [MI-21 — Сильный результат, слабая команда (full user-supplied original)](dialogues/MI-21-high-performance-and-team-silence.md) — complete consultation simulation and professional self-review; 10/10 qualitative user feedback; no competency-level promotion.
 
 ## Integration practices
 
