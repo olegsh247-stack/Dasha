@@ -27,6 +27,7 @@ Full original lessons supplied by the user and preserved separately from the Cas
 - [MI-06 — When a person returns to previous behaviour](dialogues/MI-06-return-to-previous-behaviour.md)
 - [MI-07 — When a person wants not change but to be left alone](dialogues/MI-07-when-person-wants-to-be-left-alone.md)
 - [MI-08 — “I don't care”: indifference, exhaustion, or defence?](dialogues/MI-08-indifference-exhaustion-or-defence.md)
+- [MI-09 — Formal agreement and internal resistance](dialogues/MI-09-formal-agreement-internal-resistance.md)
 
 ## Integration practices
 
