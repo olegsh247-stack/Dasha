@@ -7,7 +7,7 @@
 
 The learning sequence MI-01…MI-33 is recorded as completed as a training programme. The archive is **not** complete as a dialogue collection. Completion of a simulation and preservation of its full dialogue are separate facts.
 
-MI-20 is now preserved as a complete user-supplied original lesson, including its full consultation simulation and professional self-review. Its earlier concise reconstructed case record is retained only as superseded provenance.
+MI-20 and MI-21 are now preserved as complete user-supplied original lessons, including their full consultation simulations and professional self-reviews. Their earlier concise reconstructed case records are retained only as superseded provenance.
 
 MI-17 is now preserved as a complete user-supplied original lesson, including the full consultation and self-review, with a separately labelled research note and follow-up user correction. The earlier reconstructed record has been superseded; the full source is the sole canonical lesson.
 
@@ -35,7 +35,7 @@ MI-17 is now preserved as a complete user-supplied original lesson, including th
 | MI-18 | Complete original lesson supplied by the user on 2026-11-08; Learning Log and Casebook updated | Yes — `dialogues/MI-18-control-status-indispensability.md` | Full user-supplied original consultation and self-review; 10/10 qualitative user feedback; no competency-level change |
 | MI-19 | Complete user-supplied original received 2026-11-08; Casebook and Learning Log updated | Yes — `dialogues/MI-19-when-change-seems-impossible.md` | Full consultation and self-review; no numeric user rating; no competency-level change |
 | MI-20 | Complete user-supplied original lesson received 2026-11-08; full consultation and self-review | Yes — `dialogues/MI-20-cumulative-strain-and-portfolio-leadership.md` | Full user-supplied original; 10/10 qualitative user feedback; no competency-level change |
-| MI-21 | Detailed learning-log entry and Casebook | Yes | Concise reconstructed case record |
+| MI-21 | Complete user-supplied original lesson received 2026-11-08; full consultation and self-review | Yes — `dialogues/MI-21-high-performance-and-team-silence.md` | Full user-supplied original; 10/10 qualitative user feedback; no competency-level change |
 | MI-22 | Detailed learning-log entry and Casebook | Yes | Concise reconstructed case record |
 | MI-23 | Learning-log and Casebook summary | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 | MI-24 | Detailed learning-log entry and Casebook | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
@@ -49,7 +49,7 @@ MI-17 is now preserved as a complete user-supplied original lesson, including th
 | MI-32 | Completion record and detailed learning-log evidence | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 | MI-33 | Completion record and detailed learning-log evidence | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 
-**Important distinction:** “Separate file: Yes” does not mean verbatim transcript. The existing MI-12, MI-14, MI-17…MI-19, MI-21…MI-22, MI-26, and newly split MI-23…MI-25 and MI-27…MI-33 files are reconstructed fictional teaching simulations or concise case records. MI-10, MI-11, MI-13, MI-15, and MI-16 are complete user-supplied originals. They must retain their individual provenance labels.
+**Important distinction:** “Separate file: Yes” does not mean verbatim transcript. The existing MI-12, MI-14, MI-17…MI-19, MI-22, MI-26, and newly split MI-23…MI-25 and MI-27…MI-33 files are reconstructed fictional teaching simulations or concise case records. MI-10, MI-11, MI-13, MI-15, and MI-16 are complete user-supplied originals. They must retain their individual provenance labels.
 
 ## Confirmed recovery findings
 
