@@ -27,7 +27,7 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 | MI-12 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
 | MI-13 | Complete user-supplied original lesson received 2026-11-08; previous reconstruction superseded | Yes — `dialogues/MI-13-original-user-supplied-lesson.md` | Original source 103 lines / 6,535 characters; separate research note; 10/10 qualitative user feedback under standing convention |
 | MI-14 | Complete user-supplied original supplied 2026-11-08; Casebook and Learning Log | Yes — `dialogues/MI-14-salary-review-and-gratitude.md` | Full user-supplied original; separate research note; 10/10 qualitative user feedback |
-| MI-15 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
+| MI-15 | Complete user-supplied original supplied 2026-11-08; Casebook and Learning Log | Yes — `dialogues/MI-15-promotion-and-readiness.md` | Full user-supplied original; separate research note; 10/10 qualitative user feedback |
 | MI-16 | Casebook and learning evidence | Short case record | Concise reconstructed record, not a full dialogue |
 | MI-17 | Recoverable learning-history and audit evidence; user rating 10/10 | Added in this recovery branch | Reconstructed case record; original full dialogue unavailable |
 | MI-18 | Detailed learning-log entry and Casebook | Yes | Concise reconstructed case record |
@@ -47,7 +47,7 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 | MI-32 | Completion record and detailed learning-log evidence | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 | MI-33 | Completion record and detailed learning-log evidence | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 
-**Important distinction:** “Separate file: Yes” does not mean verbatim transcript. The existing MI-12…MI-15, MI-17…MI-22, MI-26, and newly split MI-23…MI-25 and MI-27…MI-33 files are reconstructed fictional teaching simulations or concise case records. MI-10 and MI-11 are complete user-supplied originals. They must retain their individual provenance labels.
+**Important distinction:** “Separate file: Yes” does not mean verbatim transcript. The existing MI-12, MI-14, MI-17…MI-22, MI-26, and newly split MI-23…MI-25 and MI-27…MI-33 files are reconstructed fictional teaching simulations or concise case records. MI-10, MI-11, MI-13, and MI-15 are complete user-supplied originals. They must retain their individual provenance labels.
 
 ## Confirmed recovery findings
 
@@ -125,3 +125,8 @@ The complete user-supplied original “Я хочу уйти, но чувству
 ### MI-14 — canonical source confirmation (2026-11-08)
 
 The complete user-supplied original “Я хочу попросить повышение зарплаты, но чувствую, что обязан компании” (94 lines; 6,058 characters before the separately appended research note) is the sole canonical MI-14 lesson, preserved in `dialogues/MI-14-salary-review-and-gratitude.md`. It replaces the earlier reconstructed English dialogue in place; no second lesson is retained. The Casebook and Learning Log point to this original. The separate 10/10 user evaluation from the earlier archive record is retained as qualitative feedback, not inserted into the original. Research notes distinguish gratitude from felt obligation and state the limits of workplace evidence. No Competency Register change was made.
+
+
+### MI-15 — canonical source confirmation (2026-11-08)
+
+The complete user-supplied original “Мне предлагают повышение, но я не уверен, что справлюсь” (77 lines; 5,339 characters before the separately appended research note) is the sole canonical MI-15 lesson, preserved in `dialogues/MI-15-promotion-and-readiness.md`. It replaces the earlier reconstructed teaching dialogue in place; no second lesson is retained. The Casebook and Learning Log point to this original. The separate 10/10 user evaluation from the earlier archive record is retained as qualitative feedback, not inserted into the original. Research notes distinguish leader-role transition and role ambiguity from individual readiness, and do not recommend accepting or declining the offer. No Competency Register change was made.
