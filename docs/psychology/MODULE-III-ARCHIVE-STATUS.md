@@ -22,7 +22,7 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 | MI-07 | Complete original lesson supplied by the user on 2026-11-07; existing Casebook summary linked; learning-log entry added | Yes — `dialogues/MI-07-when-person-wants-to-be-left-alone.md` | Full user-supplied original lesson; SDT meta-analysis identified and its correlational limits recorded; 10/10 qualitative feedback under standing instruction |
 | MI-08 | Complete original lesson supplied by the user on 2026-11-07; existing Casebook summary linked; learning-log entry added | Yes — `dialogues/MI-08-indifference-exhaustion-or-defence.md` | Full user-supplied original lesson; WHO burnout definition and work-detachment meta-analysis checked; HR mandate/confidentiality boundary noted; 10/10 qualitative feedback under standing instruction |
 | MI-09 | Complete original lesson supplied by the user on 2026-11-08; existing Casebook summary linked; research note appended | Yes — `dialogues/MI-09-formal-agreement-internal-resistance.md` | Full user-supplied original lesson; Morrison (2023) and Oreg & Sverdlik (2026) verified; 10/10 qualitative feedback under standing instruction |
-| MI-10 | Complete user-supplied original lesson received 2026-11-08; earlier reconstruction retained separately | Yes — `dialogues/MI-10-original-user-supplied-lesson.md`; reconstruction: `dialogues/MI-10-when-employee-does-not-want-change.md` | Original source 231 lines / 15,576 characters; research note appended; original has no rating; earlier reconstruction retains separate 10/10 (2026-11-03) |
+| MI-10 | Complete user-supplied original lesson received 2026-11-08; sole canonical source | Yes — `dialogues/MI-10-original-user-supplied-lesson.md` | Original source 231 lines / 15,576 characters; research note appended; no numeric rating supplied |
 | MI-11 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue; rating conflict requires source check |
 | MI-12 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
 | MI-13 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
@@ -47,7 +47,7 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 | MI-32 | Completion record and detailed learning-log evidence | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 | MI-33 | Completion record and detailed learning-log evidence | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 
-**Important distinction:** “Separate file: Yes” does not mean verbatim transcript. The existing MI-10…MI-15, MI-17…MI-22, MI-26, and newly split MI-23…MI-25 and MI-27…MI-33 files are reconstructed fictional teaching simulations or concise case records. They must retain their individual provenance labels.
+**Important distinction:** “Separate file: Yes” does not mean verbatim transcript. The existing MI-11…MI-15, MI-17…MI-22, MI-26, and newly split MI-23…MI-25 and MI-27…MI-33 files are reconstructed fictional teaching simulations or concise case records. MI-10 is a complete user-supplied original. They must retain their individual provenance labels.
 
 ## Confirmed recovery findings
 
@@ -75,7 +75,6 @@ The user supplied the complete original lesson “Когда сотрудник 
 
 ## Rating and metadata discrepancies to resolve
 
-- **MI-10 — resolved 2026-11-08:** the newly supplied original explicitly states that no rating had been given. Its rating remains unrecorded. The earlier reconstructed MI-10 dialogue retains its separate 10/10 dated 2026-11-03. These are different artifacts; do not transfer or normalize ratings between them.
 - **MI-11:** the file and Casebook state 10/10, but an internal user-review passage in the file reportedly says no numeric rating was supplied. Preserve the conflict until source verification.
 - **MI-17:** 10/10 is supported by the recovered learning history and audit record.
 - **MI-19, MI-20, and MI-23:** no numeric rating is established in the reviewed evidence. Do not infer one.
@@ -98,7 +97,7 @@ The user supplied the complete original lesson “Когда сотрудник 
 
 1. MI-08, MI-09, and MI-10 full user-supplied originals have now been imported; verify any remaining transcript-retrieval ledger references against the new archive files.
 2. Verify MI-06 and MI-07 against source chats; do not infer missing dialogue from the Casebook summaries.
-3. Resolve the MI-11 rating conflict from its original source material; the MI-10 discrepancy is resolved by the newly supplied original.
+3. Resolve the MI-11 rating conflict from its original source material.
 4. Decide whether separate concise case records are useful for MI-23…MI-25 and MI-27…MI-33. Create them only from recoverable learning evidence and label them as summaries/reconstructions, not transcripts.
 5. Reconcile the Library master, GitHub Learning Log, Casebook, Archive Index, and Sync Gap Register after the content inventory is stable.
 6. Keep the Competency Register unchanged unless new evidence genuinely justifies a level change.
@@ -108,6 +107,6 @@ The user supplied the complete original lesson “Когда сотрудник 
 This recovery snapshot is based on the GitHub Learning Log and Casebook, the existing dialogue files, the Library archive-audit note, and recoverable prior-conversation context. It does not claim access to every historical chat message. The Library master remains the newer project record; this GitHub branch is a proposed documentation repair and does not itself synchronize Library or the plugin.
 
 
-### MI-10 — original-source recovery (2026-11-08)
+### MI-10 — canonical source confirmation (2026-11-08)
 
-The user supplied the complete original “Занятие №10. Когда сотрудник не хочет меняться” (231 lines; 15,576 characters). It is preserved in `dialogues/MI-10-original-user-supplied-lesson.md`, with a separate research note appended after the untouched source. The earlier reconstructed teaching dialogue dated 2026-11-03 remains in `dialogues/MI-10-when-employee-does-not-want-change.md`; it has not been overwritten. The original explicitly says that no user rating had been given, so no rating is assigned to the original. The reconstruction's 10/10 dated 2026-11-03 remains attached only to that reconstruction. The source-specific rating discrepancy is resolved; no Competency Register change was made.
+The complete user-supplied original “Занятие №10. Когда сотрудник не хочет меняться” (231 lines; 15,576 characters) is the sole canonical MI-10 lesson, preserved in `dialogues/MI-10-original-user-supplied-lesson.md` with a separately appended research note. The source explicitly states that no numeric rating had been given; no rating is recorded. The Casebook and Learning Log link to this single source. No Competency Register change was made.
