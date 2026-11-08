@@ -224,7 +224,7 @@ The complete user-supplied original lesson is preserved in `dialogues/MI-17-cont
 
 ## Recent Module III cases: MI-18–MI-22
 
-MI-18 and MI-19 are preserved as complete user-supplied original lessons in `dialogues/MI-18-control-status-indispensability.md` and `dialogues/MI-19-when-change-seems-impossible.md`. MI-21–MI-22 remain reconstructed fictional teaching records based on the corresponding Dasha learning sessions; they are concise case records, not verbatim transcript exports or real-client records. MI-20 and MI-21 are now preserved as complete user-supplied original lessons, including their full consultation simulations and professional self-reviews. The earlier concise reconstructed case records are retained separately as superseded provenance; they are not active duplicate lessons. The earlier file `dialogues/MI-19-initiative-after-blocked-proposals.md` is explicitly superseded and retained only for historical provenance; it is not a second active MI-19.
+MI-18 and MI-19 are preserved as complete user-supplied original lessons in `dialogues/MI-18-control-status-indispensability.md` and `dialogues/MI-19-when-change-seems-impossible.md`. MI-21 and MI-22 are now preserved as complete user-supplied original lessons, including their full consultation simulations and professional self-reviews. Their canonical sources are `dialogues/MI-21-high-performance-and-team-silence.md` and `dialogues/MI-22-psychological-language-as-pressure.md`. Earlier concise reconstructions are not active duplicate lessons; MI-22's concise Casebook entry below now serves only as an index summary of the full original. The earlier file `dialogues/MI-19-initiative-after-blocked-proposals.md` is explicitly superseded and retained only for historical provenance; it is not a second active MI-19.
 
 ### MI-18 — Control, status, and fear of losing indispensability
 
@@ -244,7 +244,7 @@ The complete user-supplied original lesson was received on 2026-11-08 and is pre
 
 ### MI-22 — Psychological language as managerial pressure
 
-Сергей, head of an investment direction, publicly endorses autonomy and psychological safety but may steer employees toward a predetermined answer through reflective questions and interpretations of their motives. The case examines pseudo-autonomy, hidden career consequences, motive attribution, and the difference between testing an argument and explaining it away psychologically. It preserves uncertainty about intent and employee impact, and calls for appropriately confidential independent feedback. User evaluation: **10/10** (qualitative feedback only).
+Сергей, 43, head of an investment direction, publicly endorses autonomy and psychological safety but may steer employees toward a predetermined answer through reflective questions and interpretations of their motives. The complete user-supplied original consultation and self-review are preserved in `dialogues/MI-22-psychological-language-as-pressure.md`. The case examines pseudo-autonomy, hidden career consequences, motive attribution, and the difference between testing an argument and explaining it away psychologically. It preserves uncertainty about intent and employee impact, and calls for voluntary, confidential independent feedback with clear limits on employer access. User evaluation: **10/10** (qualitative feedback only; not competency validation). No competency-level change.
 
 ## Recent Module III cases: MI-23–MI-26
 
