@@ -191,7 +191,9 @@ The case is a fictional teaching simulation, not a real-client record. The sourc
 
 ### MI-12 — Speaking up after a public mistake
 
-A reconstructed teaching dialogue and analysis is preserved in `dialogues/MI-12-speaking-up-after-public-mistake.md`. The fictional case follows Maksim, a junior investment analyst who reduced his participation after a public correction concerning a data-provider metric later revised. The consultation distinguishes fear of humiliation, excessive checking, possible team-level psychological-safety concerns, and reasonable professional caution. It includes prepared language for presenting a qualified hypothesis and responding to personal criticism. User evaluation: **10/10** (feedback on this lesson, not independent competency assessment). This is a reconstructed simulation, not a verbatim real-client transcript.
+The sole canonical full source is the [complete user-supplied original lesson, received 2026-11-08](dialogues/MI-12-original-user-supplied-lesson.md). It preserves the complete 147-line lesson and dialogue for Maksim, 27, a junior investment analyst who reduced his participation after a public correction concerning a data-provider metric later revised. The consultation distinguishes responsibility for the analytical error, protective silence, possible team-level psychological-safety concerns, and reasonable professional caution. It includes a bounded experiment for the next investment committee, a qualified-hypothesis formulation, and language for returning personal criticism to the substance of the work. A separately labelled research note is appended without rewriting the original.
+
+The case is a fictional teaching simulation, not a real-client record. The original supplied lesson does not contain a numeric rating. The separate pre-existing archive record documents the user's 10/10 evaluation dated 2026-11-03; this remains qualitative feedback, not independent supervision or competency assessment. The original is the sole canonical MI-12 lesson record; the shorter reconstruction is superseded and removed.
 
 
 ### MI-13 — Wanting to leave without feeling that she is abandoning the team
