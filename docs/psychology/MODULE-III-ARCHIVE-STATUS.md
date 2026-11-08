@@ -23,7 +23,7 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 | MI-08 | Complete original lesson supplied by the user on 2026-11-07; existing Casebook summary linked; learning-log entry added | Yes — `dialogues/MI-08-indifference-exhaustion-or-defence.md` | Full user-supplied original lesson; WHO burnout definition and work-detachment meta-analysis checked; HR mandate/confidentiality boundary noted; 10/10 qualitative feedback under standing instruction |
 | MI-09 | Complete original lesson supplied by the user on 2026-11-08; existing Casebook summary linked; research note appended | Yes — `dialogues/MI-09-formal-agreement-internal-resistance.md` | Full user-supplied original lesson; Morrison (2023) and Oreg & Sverdlik (2026) verified; 10/10 qualitative feedback under standing instruction |
 | MI-10 | Complete user-supplied original lesson received 2026-11-08; sole canonical source | Yes — `dialogues/MI-10-original-user-supplied-lesson.md` | Original source 231 lines / 15,576 characters; research note appended; no numeric rating supplied |
-| MI-11 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue; rating conflict requires source check |
+| MI-11 | Complete user-supplied original lesson received 2026-11-08; previous reconstruction superseded | Yes — `dialogues/MI-11-original-user-supplied-lesson.md` | Original source 152 lines / 11,645 characters; separate research note; 10/10 qualitative user feedback recorded separately from original |
 | MI-12 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
 | MI-13 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
 | MI-14 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
@@ -47,7 +47,7 @@ MI-17 is now represented by a reconstructed case record based on the recoverable
 | MI-32 | Completion record and detailed learning-log evidence | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 | MI-33 | Completion record and detailed learning-log evidence | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 
-**Important distinction:** “Separate file: Yes” does not mean verbatim transcript. The existing MI-11…MI-15, MI-17…MI-22, MI-26, and newly split MI-23…MI-25 and MI-27…MI-33 files are reconstructed fictional teaching simulations or concise case records. MI-10 is a complete user-supplied original. They must retain their individual provenance labels.
+**Important distinction:** “Separate file: Yes” does not mean verbatim transcript. The existing MI-12…MI-15, MI-17…MI-22, MI-26, and newly split MI-23…MI-25 and MI-27…MI-33 files are reconstructed fictional teaching simulations or concise case records. MI-10 and MI-11 are complete user-supplied originals. They must retain their individual provenance labels.
 
 ## Confirmed recovery findings
 
@@ -75,7 +75,6 @@ The user supplied the complete original lesson “Когда сотрудник 
 
 ## Rating and metadata discrepancies to resolve
 
-- **MI-11:** the file and Casebook state 10/10, but an internal user-review passage in the file reportedly says no numeric rating was supplied. Preserve the conflict until source verification.
 - **MI-17:** 10/10 is supported by the recovered learning history and audit record.
 - **MI-19, MI-20, and MI-23:** no numeric rating is established in the reviewed evidence. Do not infer one.
 - Other ratings must remain qualitative user feedback, never independent competency certification.
@@ -95,12 +94,11 @@ The user supplied the complete original lesson “Когда сотрудник 
 
 ## Recovery queue
 
-1. MI-08, MI-09, and MI-10 full user-supplied originals have now been imported; verify any remaining transcript-retrieval ledger references against the new archive files.
+1. MI-08, MI-09, MI-10, and MI-11 full user-supplied originals have now been imported; verify any remaining transcript-retrieval ledger references against the new archive files.
 2. Verify MI-06 and MI-07 against source chats; do not infer missing dialogue from the Casebook summaries.
-3. Resolve the MI-11 rating conflict from its original source material.
-4. Decide whether separate concise case records are useful for MI-23…MI-25 and MI-27…MI-33. Create them only from recoverable learning evidence and label them as summaries/reconstructions, not transcripts.
-5. Reconcile the Library master, GitHub Learning Log, Casebook, Archive Index, and Sync Gap Register after the content inventory is stable.
-6. Keep the Competency Register unchanged unless new evidence genuinely justifies a level change.
+3. Decide whether separate concise case records are useful for MI-23…MI-25 and MI-27…MI-33. Create them only from recoverable learning evidence and label them as summaries/reconstructions, not transcripts.
+4. Reconcile the Library master, GitHub Learning Log, Casebook, Archive Index, and Sync Gap Register after the content inventory is stable.
+5. Keep the Competency Register unchanged unless new evidence genuinely justifies a level change.
 
 ## Source and safety boundary
 
@@ -110,3 +108,7 @@ This recovery snapshot is based on the GitHub Learning Log and Casebook, the exi
 ### MI-10 — canonical source confirmation (2026-11-08)
 
 The complete user-supplied original “Занятие №10. Когда сотрудник не хочет меняться” (231 lines; 15,576 characters) is the sole canonical MI-10 lesson, preserved in `dialogues/MI-10-original-user-supplied-lesson.md` with a separately appended research note. The source explicitly states that no numeric rating had been given; no rating is recorded. The Casebook and Learning Log link to this single source. No Competency Register change was made.
+
+### MI-11 — canonical source confirmation (2026-11-08)
+
+The complete user-supplied original “Занятие №11. Я хочу карьерного роста, но не хочу становиться руководителем” (152 lines; 11,645 characters) is the sole canonical MI-11 lesson, preserved in `dialogues/MI-11-original-user-supplied-lesson.md` with a separately appended research note. The previous shorter reconstructed dialogue is superseded and removed. The original says the rating was pending when the lesson text was completed; the separate pre-existing 10/10 user-feedback record dated 2026-11-03 is retained as evaluation metadata, not inserted into the source. No Competency Register change was made.
