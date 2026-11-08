@@ -177,12 +177,9 @@ Do not wait until the end of a long course to capture material. For older lesson
 
 ### MI-10 — When an employee genuinely does not want to change
 
-Two distinct artifacts are preserved for the Denis case:
+The single canonical full source is the [user-supplied original lesson, received 2026-11-08](dialogues/MI-10-original-user-supplied-lesson.md). It contains the complete Denis consultation, six competing explanations, the distinction between sustain talk and discord, scientific references, self-review, and the transition to MI-11. A separate research note is appended without rewriting the original.
 
-- [Full user-supplied original lesson, received 2026-11-08](dialogues/MI-10-original-user-supplied-lesson.md). The 231-line source contains the complete Denis dialogue, six competing explanations, the distinction between sustain talk and discord, scientific references, self-review, and the transition to MI-11. A research note is appended separately without rewriting the original.
-- [Earlier reconstructed teaching dialogue, dated 2026-11-03](dialogues/MI-10-when-employee-does-not-want-change.md). This remains preserved as a separate reconstruction; it is not the same artifact as the newly recovered original.
-
-Both versions describe fictional teaching simulations, not real-client records. The original source explicitly says no rating had been given for that lesson; its rating remains unrecorded. The earlier reconstructed version retains its separate 10/10 user evaluation dated 2026-11-03. These ratings are not transferable between artifacts.
+Denis and the organizational scenario are a fictional teaching simulation, not a real-client record. The original explicitly states that no numeric rating had been given; no rating is assigned. The original is the sole canonical MI-10 lesson record.
 
 
 ### MI-11 — Career growth without becoming a manager
