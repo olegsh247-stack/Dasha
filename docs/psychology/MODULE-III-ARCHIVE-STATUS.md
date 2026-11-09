@@ -7,7 +7,7 @@
 
 The learning sequence MI-01…MI-33 is recorded as completed as a training programme. The archive is **not** complete as a dialogue collection. Completion of a simulation and preservation of its full dialogue are separate facts.
 
-MI-20, MI-21, and MI-22 are now preserved as complete user-supplied original lessons, including their full consultation simulations and professional self-reviews. Earlier concise reconstructions for MI-20 and MI-21 are retained only as superseded provenance. MI-22's prior concise Casebook/Learning Log record is now linked to its full canonical original.
+MI-20, MI-21, MI-22, and MI-23 are now preserved as complete user-supplied original lessons, including their full consultation simulations and professional self-reviews. Earlier concise reconstructions for MI-20 and MI-21 are retained only as superseded provenance. MI-22's prior concise Casebook/Learning Log record is now linked to its full canonical original. MI-23's earlier concise reconstruction is retained only as superseded provenance; the newly supplied full original is canonical.
 
 MI-17 is now preserved as a complete user-supplied original lesson, including the full consultation and self-review, with a separately labelled research note and follow-up user correction. The earlier reconstructed record has been superseded; the full source is the sole canonical lesson.
 
@@ -37,7 +37,7 @@ MI-17 is now preserved as a complete user-supplied original lesson, including th
 | MI-20 | Complete user-supplied original lesson received 2026-11-08; full consultation and self-review | Yes — `dialogues/MI-20-cumulative-strain-and-portfolio-leadership.md` | Full user-supplied original; 10/10 qualitative user feedback; no competency-level change |
 | MI-21 | Complete user-supplied original lesson received 2026-11-08; full consultation and self-review | Yes — `dialogues/MI-21-high-performance-and-team-silence.md` | Full user-supplied original; 10/10 qualitative user feedback; no competency-level change |
 | MI-22 | Complete user-supplied original received 2026-11-08; full consultation and self-review | Yes — `dialogues/MI-22-psychological-language-as-pressure.md` | Full user-supplied original; 10/10 qualitative user feedback; no competency-level change |
-| MI-23 | Learning-log and Casebook summary | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
+| MI-23 | Complete user-supplied original received 2026-11-09; full consultation, self-review, three-level differential model, role boundaries, and MI-24 next-practice brief | Yes — `dialogues/MI-23-price-of-change-when-system-resists.md` | Full user-supplied original; 10/10 qualitative user feedback; no competency-level change |
 | MI-24 | Detailed learning-log entry and Casebook | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 | MI-25 | Detailed learning-log entry and Casebook | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 | MI-26 | Detailed learning-log entry and Casebook | Yes | Full reconstructed teaching dialogue and self-review |
@@ -49,7 +49,7 @@ MI-17 is now preserved as a complete user-supplied original lesson, including th
 | MI-32 | Completion record and detailed learning-log evidence | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 | MI-33 | Completion record and detailed learning-log evidence | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 
-**Important distinction:** “Separate file: Yes” does not mean verbatim transcript. The existing MI-12, MI-14, MI-17…MI-19, MI-22, MI-26, and newly split MI-23…MI-25 and MI-27…MI-33 files are reconstructed fictional teaching simulations or concise case records. MI-10, MI-11, MI-13, MI-15, and MI-16 are complete user-supplied originals. They must retain their individual provenance labels.
+**Important distinction:** “Separate file: Yes” does not mean verbatim transcript. The existing MI-12, MI-14, MI-17…MI-19, MI-26, and newly split MI-23…MI-25 and MI-27…MI-33 files are reconstructed fictional teaching simulations or concise case records. MI-10, MI-11, MI-13, MI-15, and MI-16 are complete user-supplied originals. They must retain their individual provenance labels.
 
 ## Confirmed recovery findings
 
@@ -78,7 +78,7 @@ The user supplied the complete original lesson “Когда сотрудник 
 ## Rating and metadata discrepancies to resolve
 
 - **MI-17:** 10/10 is supported by the recovered learning history and audit record.
-- **MI-19, MI-20, and MI-23:** no numeric rating is established in the reviewed evidence. Do not infer one.
+- **MI-19 and MI-20:** no numeric rating is established in the reviewed evidence. Do not infer one.
 - Other ratings must remain qualitative user feedback, never independent competency certification.
 
 ## Durable standards carried forward
@@ -98,7 +98,7 @@ The user supplied the complete original lesson “Когда сотрудник 
 
 1. MI-08, MI-09, MI-10, MI-11, and MI-12 full user-supplied originals have now been imported; verify any remaining transcript-retrieval ledger references against the new archive files.
 2. Verify MI-06 and MI-07 against source chats; do not infer missing dialogue from the Casebook summaries.
-3. Decide whether separate concise case records are useful for MI-23…MI-25 and MI-27…MI-33. Create them only from recoverable learning evidence and label them as summaries/reconstructions, not transcripts.
+3. Decide whether separate concise case records are useful for MI-24…MI-25 and MI-27…MI-33. Create them only from recoverable learning evidence and label them as summaries/reconstructions, not transcripts.
 4. Reconcile the Library master, GitHub Learning Log, Casebook, Archive Index, and Sync Gap Register after the content inventory is stable.
 5. Keep the Competency Register unchanged unless new evidence genuinely justifies a level change.
 
@@ -157,3 +157,8 @@ The complete user-supplied original “Когда человек переста�
 ### MI-22 — canonical source confirmation (2026-11-08)
 
 The complete user-supplied original “Когда психологический язык становится инструментом давления” is preserved in `dialogues/MI-22-psychological-language-as-pressure.md`, including the full consultation simulation, self-review, autonomy/pseudo-autonomy model, research questions, and competency assessment. The earlier concise case record is now superseded by this canonical full source and remains represented in the Casebook only as an index/summary. The separate 10/10 user evaluation is qualitative feedback, not independent supervision or competency validation. No Competency Register change was made.
+
+
+### MI-23 — canonical source confirmation (2026-11-09)
+
+The complete user-supplied original “Цена перемен: когда система сопротивляется” (356 source lines; 14,014 characters in the uploaded source file) is now the canonical MI-23 lesson, preserved in `dialogues/MI-23-price-of-change-when-system-resists.md` and Library `/Dasha/Module III/MI-23-price-of-change-when-system-resists.md`. The earlier concise reconstructed record is retained as SUPERSEDED provenance and is not an active lesson source. The original includes the full consultation, self-review, psychological/organizational/investment differential model, role boundaries, skill assessment, and MI-24 next-practice brief. User evaluation: 10/10, qualitative feedback only; no competency-level promotion. No Competency Register change.
