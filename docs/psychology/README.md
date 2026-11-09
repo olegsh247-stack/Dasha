@@ -92,4 +92,4 @@ This is an independent applied training block. It is not part of Module I, Modul
 
 ## Module III — Motivational Interviewing
 
-- [MI-28 — Семейный инвестиционный офис: наследник, супруг(а), управляющий и конфликт поколений](dialogues/MI-28-family-office-heir-spouse-manager-generational-conflict.md) — полный пользовательский оригинал; один канонический файл.
+- [MI-28 — Семейный инвестиционный офис: наследник, супруг(а), управляющий и конфликт поколений](dialogues/MI-28-family-system-conflict-family-office-governance.md) — полный пользовательский оригинал; один канонический файл.
