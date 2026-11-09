@@ -167,3 +167,7 @@ The complete user-supplied original “Цена перемен: когда си�
 ### MI-26 — complete original archived (2026-11-09)
 
 The complete user-supplied Russian original now replaces the previous reconstructed record in the same canonical file: `dialogues/MI-26-family-succession-loyalty-and-boundaries.md`. It includes the full consultation dialogue, professional self-review, skill assessment, limitations, and MI-27 direction. The file is identified as the full original supplied by the user; it is not a reconstructed transcript. One canonical standalone MI-26 file is maintained. No competency-level change is claimed.
+
+### MI-27 — complete original archived (2026-11-09)
+
+The complete user-supplied Russian MI-27 lesson replaces the prior 1.8 KB reconstructed summary in the same canonical standalone path: `dialogues/MI-27-independent-judgment-family-capital-conflicts.md`. The full source includes the initial case, complete consultation dialogue, professional self-review, established facts / working hypotheses / unknowns, skill assessment, conclusion, and MI-28 direction. The case distinguishes investment disagreement, governance/accountability ambiguity, and personal/professional loyalty. The self-review explicitly records gaps in exploring Alexander's financial dependence, Maria's perspective, Dmitry's incentives and conflicts, and prior conflict history. User rating 10/10 is qualitative feedback only; no competency promotion or Competency Register change. Exactly one canonical standalone MI-27 file is maintained.
