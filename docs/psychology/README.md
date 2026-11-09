@@ -44,6 +44,7 @@ Full original lessons supplied by the user and preserved separately from the Cas
 - [MI-23 — Цена перемен: когда система сопротивляется (full user-supplied original)](dialogues/MI-23-price-of-change-when-system-resists.md) — complete consultation simulation, self-review, psychological/organizational/investment differential model, professional-role boundaries, and MI-24 next-practice brief; 10/10 qualitative user feedback; no competency-level promotion.
 - [MI-24 — Незаменимая руководительница (full user-supplied original)](dialogues/MI-24-leader-as-team-decision-bottleneck.md) — complete consultation, professional self-review, skill assessment, and conclusion; 10/10 qualitative user feedback; no competency-level promotion.
 - [MI-25 — Автономия, за которую наказывают (full user-supplied original)](dialogues/MI-25-autonomy-dissent-hidden-managerial-consequences.md) — complete consultation, professional self-review, skill assessment, and conclusion; 10/10 qualitative user feedback; no competency-level promotion.
+- [MI-26 — Наследник и хранитель капитала](dialogues/MI-26-family-succession-loyalty-and-boundaries.md) — русскоязычная архивная запись по доступному содержанию занятия; не дословная стенограмма; без повышения уровня компетенций.
 
 ## Integration practices
 
