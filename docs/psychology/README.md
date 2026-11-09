@@ -90,4 +90,6 @@ This is an independent applied training block. It is not part of Module I, Modul
 **Separate practice block**
 - [Practice 1 — Four reconstructed dialogues](dialogues/SITUATIONAL-THINKING-PRACTICE-01-FOUR-RECONSTRUCTED-DIALOGUES.md) — Sergey/Zhanna (ST-01), Kolya/Sasha (ST-02), Anna/Mikhail (ST-03), Elena/Pavel (ST-04). These are reconstructed simulations, not four additional numbered lessons. ST-02 is an additional case, not a missing lesson.
 
+## Module III — Motivational Interviewing
 
+- [MI-28 — Семейный инвестиционный офис: наследник, супруг(а), управляющий и конфликт поколений](dialogues/MI-28-family-office-heir-spouse-manager-generational-conflict.md) — полный пользовательский оригинал; один канонический файл.
