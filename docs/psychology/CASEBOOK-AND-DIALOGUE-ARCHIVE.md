@@ -248,11 +248,11 @@ The complete user-supplied original lesson was received on 2026-11-08 and is pre
 
 ## Recent Module III cases: MI-23–MI-26
 
-The following are reconstructed fictional case summaries based on the corresponding Dasha learning sessions. They are not verbatim transcript exports or real-client records.
+The following records include reconstructed fictional case summaries unless a linked full user-supplied original is explicitly identified. They are not real-client records.
 
-### MI-23 — Organizational resistance and responsibility without authority
+### MI-23 — Цена перемен: когда система сопротивляется
 
-Максим, a 46-year-old managing partner, wants to change investment-decision culture but faces informal vetoes from two influential partners who control capital and appointments. The consultation examines his limited mandate, the gap between autonomy he expects from the team and authority he actually has, and several months of poor sleep and strain. The proposed next steps are a documented map of decision rights and reversals, a mandate discussion with the CEO, and separate attention to health and recovery. The self-review identifies missing exploration of partners' economic interests, allies, sanctions for dissent, family support, and governance documents. Reconstructed teaching case; no independent competency evidence.
+[Полный оригинал пользователя, включая консультационную симуляцию и саморазбор](dialogues/MI-23-price-of-change-when-system-resists.md) — Максим, 46 лет, управляющий партнёр инвестиционной компании. Полный источник включает три уровня анализа (психологический, организационный и инвестиционный), профессиональные границы, оценку навыков и подготовку следующей практики MI-24. Ключевой вывод: не сводить системное противоречие к личной неуверенности или гиперконтролю; отделять психологическую работу от решений о полномочиях и корпоративном управлении. Предыдущая краткая реконструкция сохранена отдельно как SUPERSEDED provenance. Оценка пользователя: **10/10** — качественная обратная связь, не подтверждение компетентности. Уровни компетенций не повышены.
 
 ### MI-24 — The leader as the team's decision bottleneck
 
