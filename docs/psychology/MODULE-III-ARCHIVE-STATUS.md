@@ -40,7 +40,7 @@ MI-17 is now preserved as a complete user-supplied original lesson, including th
 | MI-23 | Complete user-supplied original received 2026-11-09; full consultation, self-review, three-level differential model, role boundaries, and MI-24 next-practice brief | Yes — `dialogues/MI-23-price-of-change-when-system-resists.md` | Full user-supplied original; 10/10 qualitative user feedback; no competency-level change |
 | MI-24 | Complete user-supplied original received 2026-11-09; full consultation, self-review, skill assessment, and professional conclusion | Yes — `dialogues/MI-24-leader-as-team-decision-bottleneck.md` | Full user-supplied original; 10/10 qualitative user feedback; no competency-level change |
 | MI-25 | Complete user-supplied original lesson received 2026-11-09; full consultation, self-review, skill assessment, and professional conclusion | Yes — `dialogues/MI-25-autonomy-dissent-hidden-managerial-consequences.md` | Full user-supplied original; 10/10 qualitative user feedback; no competency-level change |
-| MI-26 | Detailed learning-log entry and Casebook | Yes | Full reconstructed teaching dialogue and self-review |
+| MI-26 | Russian archive record created from accessible lesson content; full source wording not represented as verbatim | Yes — `dialogues/MI-26-family-succession-loyalty-and-boundaries.md` | Russian structured archive record; not a verbatim transcript; no competency-level change |
 | MI-27 | Detailed learning-log and Casebook summary | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 | MI-28 | Detailed learning-log and Casebook summary | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 | MI-29 | Detailed learning-log and Casebook summary | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
@@ -162,3 +162,8 @@ The complete user-supplied original “Когда психологический
 ### MI-23 — canonical source confirmation (2026-11-09)
 
 The complete user-supplied original “Цена перемен: когда система сопротивляется” (356 source lines; 14,014 characters in the uploaded source file) is now the canonical MI-23 lesson, preserved in `dialogues/MI-23-price-of-change-when-system-resists.md` and Library `/Dasha/Module III/MI-23-price-of-change-when-system-resists.md`. The earlier concise reconstructed standalone file has been deleted. Only the complete user-supplied original remains as the standalone MI-23 lesson source. The original includes the full consultation, self-review, psychological/organizational/investment differential model, role boundaries, skill assessment, and MI-24 next-practice brief. User evaluation: 10/10, qualitative feedback only; no competency-level promotion. No Competency Register change.
+
+
+### MI-26 — archive record (2026-11-09)
+
+A single canonical Russian-language archive record now replaces the previous standalone English reconstructed dialogue at `dialogues/MI-26-family-succession-loyalty-and-boundaries.md`. The record captures the accessible lesson content: Pavel's loyalty conflict, the founder/daughter authority transition, the intermediary role, the proposed joint meeting and professional boundary, family caregiving context, differential formulation, unresolved governance/legal questions, skill review, and MI-27 direction. It is explicitly labelled as a structured archive reconstruction from accessible lesson content, not a verbatim transcript. No additional standalone MI-26 file was created; no competency-level change is claimed.
