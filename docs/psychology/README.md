@@ -45,6 +45,7 @@ Full original lessons supplied by the user and preserved separately from the Cas
 - [MI-24 — Незаменимая руководительница (full user-supplied original)](dialogues/MI-24-leader-as-team-decision-bottleneck.md) — complete consultation, professional self-review, skill assessment, and conclusion; 10/10 qualitative user feedback; no competency-level promotion.
 - [MI-25 — Автономия, за которую наказывают (full user-supplied original)](dialogues/MI-25-autonomy-dissent-hidden-managerial-consequences.md) — complete consultation, professional self-review, skill assessment, and conclusion; 10/10 qualitative user feedback; no competency-level promotion.
 - [MI-26 — Наследник и хранитель капитала (full user-supplied original)](dialogues/MI-26-family-succession-loyalty-and-boundaries.md) — полная консультационная сессия, профессиональный саморазбор, оценка навыков и главный вывод; без повышения уровня компетенций.
+- [MI-27 — Конфликт интересов вокруг семейного капитала (full user-supplied original)](dialogues/MI-27-independent-judgment-family-capital-conflicts.md) — полная консультационная сессия, профессиональный саморазбор, факты/гипотезы/неизвестное, оценка навыков и вывод; 10/10 как качественная оценка занятия, без повышения уровня компетенций.
 
 ## Integration practices
 
