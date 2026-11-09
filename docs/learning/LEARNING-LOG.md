@@ -421,6 +421,8 @@
 
 ### 2026-11-04 — MI-23: organizational resistance and responsibility without authority
 
+> **Historical note:** This earlier Learning Log summary is superseded by the complete user-supplied original archived on 2026-11-09. It remains only as a dated learning-history entry; the duplicate standalone reconstruction file has been deleted.
+
 > **Historical record:** This earlier concise reconstruction is superseded by the complete user-supplied original archived on 2026-11-09. Retain this entry as provenance; the canonical lesson is linked below.
 
 - **Project/chat:** Dasha professional development; Module III, fictional case of Максим, 46, managing partner.
@@ -1227,3 +1229,4 @@
 - **Self-review carried forward:** Further explore partners' economic interests, possible allies, previous sanctions for dissent, family support and the impact of prolonged sleep disruption; verify the decision-rights map against formal documents.
 - **User evaluation:** 10/10, qualitative feedback only; not independent supervision, standardized MI fidelity assessment, or competency certification.
 - **Evidence level before → after:** No level change. No Competency Register change.
+- **Synchronization verification (2026-11-09):** GitHub and Library canonical files were read back and matched exactly (14,503 characters including archive metadata); the Module III Library folder contains one active standalone MI-23 file. The duplicate reconstructed standalone file has been deleted; only the full original remains as a standalone lesson source.
