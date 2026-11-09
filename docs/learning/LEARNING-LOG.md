@@ -421,6 +421,8 @@
 
 ### 2026-11-04 — MI-23: organizational resistance and responsibility without authority
 
+> **Historical record:** This earlier concise reconstruction is superseded by the complete user-supplied original archived on 2026-11-09. Retain this entry as provenance; the canonical lesson is linked below.
+
 - **Project/chat:** Dasha professional development; Module III, fictional case of Максим, 46, managing partner.
 - **Competency:** Motivational interviewing in organizational change; separating personal stress, formal mandate, informal power, and structural resistance.
 - **Case background:** Максим wants to change investment-decision culture, but two influential partners informally block changes through control of capital and appointments. He carries responsibility without corresponding authority and reports several months of poor sleep, irritability, reduced running, and night-time email checking.
@@ -1214,4 +1216,14 @@
 - **Core learning:** Distinguish stated autonomy from employees' actual freedom to disagree; examine whether a leader tests the substance of an argument or replaces that examination with interpretations of the employee's motives; account for the implicit coercive force of authority over evaluations, career opportunities, and access to resources. MI must not be used as covert persuasion toward a preselected managerial answer.
 - **Professional boundary:** Do not label the manager manipulative without evidence. Preserve competing explanations, investigate observable behavior and consequences, and treat independent employee feedback as voluntary, confidential, and bounded by clear rules for employer access. Do not psychologize structural problems or use psychological techniques to repair an organization that blocks change.
 - **User evaluation:** 10/10, qualitative feedback only; not independent supervision, MI fidelity assessment, or competency certification.
+- **Evidence level before → after:** No level change. No Competency Register change.
+
+
+### 2026-11-09 — Module III / MI-23: complete original restored and archived
+
+- **User-supplied source:** “Цена перемен: когда система сопротивляется”, uploaded 2026-11-09 (356 source lines; 14,014 characters in the original uploaded text file). The complete source includes the consultation simulation, Dasha's self-review, differential model across psychological, organizational, and investment levels, professional-role boundaries, skill assessment, and the next-practice brief for MI-24.
+- **Canonical artifact:** `docs/psychology/dialogues/MI-23-price-of-change-when-system-resists.md`; Library copy `/Dasha/Module III/MI-23-price-of-change-when-system-resists.md`.
+- **Core learning:** Do not confuse personal insecurity with actual constraints on authority. Separate the client's psychological experience from informal power structures and investment-process risks. Do not turn psychological consultation into political conflict or substitute for CEO, HR, legal, organizational, or investment decision-making.
+- **Self-review carried forward:** Further explore partners' economic interests, possible allies, previous sanctions for dissent, family support and the impact of prolonged sleep disruption; verify the decision-rights map against formal documents.
+- **User evaluation:** 10/10, qualitative feedback only; not independent supervision, standardized MI fidelity assessment, or competency certification.
 - **Evidence level before → after:** No level change. No Competency Register change.
