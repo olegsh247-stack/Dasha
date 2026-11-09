@@ -406,18 +406,15 @@
 - **Register updated:** No — qualitative user feedback and one simulation do not justify a competency-level promotion.
 
 
-### 2026-11-04 — MI-26: family succession, loyalty, and professional boundaries
+### 2026-11-09 — MI-26: Наследник и хранитель капитала
 
-- **Project/chat:** Dasha professional development; Module III, MI applied simulation, Павел, professional manager of a family investment office.
-- **Competency:** Motivational interviewing in family-capital contexts; separating family ownership, governance, operational authority, professional identity, loyalty, and personal strain.
-- **Case background:** A 72-year-old founder transfers authority to his 38-year-old daughter but continues issuing informal instructions to the 51-year-old professional manager who has served the family for 14 years. Павел has a strong personal loyalty bond with the founder, fears displacement, becomes an intermediary between conflicting authority channels, and also has caregiving responsibilities for his father after surgery.
-- **Learning focus:** The accessible lesson content describes Павел recognizing that his effort to preserve the founder's trust while proving he is not opposed to the daughter helps maintain dual authority. His self-chosen boundary is to stop acting as intermediary, request a joint meeting with a clear agenda on authority, accountability, and his role, and stop accepting informal instructions that contradict approved governance.
-- **Result/artifact:** A single Russian-language structured archive record was created at `docs/psychology/dialogues/MI-26-family-succession-loyalty-and-boundaries.md`, replacing the previous English reconstructed standalone file in place. The record is explicitly not a verbatim transcript; it preserves the case structure, differential formulation, self-review, unresolved questions, skill review, and MI-27 direction based on accessible lesson content.
-- **What was learned:** Do not frame family succession as a loyalty test or push the professional manager to choose a family faction. Separate psychological loyalty and identity from legal ownership, governance, mandate, decision rights, accountability, and conflicts of interest. Do not let the adviser become a partisan or substitute legal/organizational clarification with psychological interpretation.
-- **Limitations / unresolved questions:** The legal structure, actual decision rights, Anna's competencies, Viktor's transition expectations, their family relationship, Pavel's financial dependence, consequences of refusing informal instructions, and independent dispute mechanism remain unverified. The available source content does not support claiming a verbatim dialogue export.
-- **Evidence level before → after:** No level change.
-- **Register updated:** No — one simulation and qualitative feedback do not justify competency promotion.
-
+- **Project/chat:** Dasha professional development; Module III, Motivational Interviewing, Practice 26.
+- **Competency:** Motivational interviewing in family-capital contexts; family loyalty, succession, power, conflicts of interest, professional identity, and role boundaries.
+- **Case:** Павел, 51, professional manager of the Morozov family investment office for 14 years. Founder Виктор, 72, is formally transferring authority to daughter Анна, 38, while continuing to issue informal instructions. Павел is caught between the two authority channels and recognizes that his effort to preserve Виктор's trust while proving he is not opposed to Анна helps maintain dual governance. His stated boundary is to stop acting as intermediary, request a joint meeting about authority, accountability, and his role, and stop accepting informal instructions that contradict approved governance.
+- **Result/artifact:** The complete user-supplied Russian original — full consultation dialogue, professional self-review, skill assessment, and conclusion — replaces the previous reconstructed file in place at `docs/psychology/dialogues/MI-26-family-succession-loyalty-and-boundaries.md`. One canonical standalone file; no duplicate lesson file created.
+- **What was learned:** Succession involves more than ownership transfer: authority, family history, trust, responsibility, and identity are also transferred. The adviser must not become a partisan, conflate loyalty with professional obligation, or psychologize legal and governance questions.
+- **Limitations / unresolved questions:** Legal structure, actual rights and decision mandates, Anna's competencies, Viktor's transition concerns, family dynamics, Pavel's financial dependence, caregiving distribution, and independent dispute resolution require further inquiry.
+- **Competency assessment:** The supplied skill table records the result of this specific simulation only. It is not independent professional certification; no competency-level change is made.
 ### 2026-11-04 — MI-23: organizational resistance and responsibility without authority
 
 > **Historical note:** This earlier Learning Log summary is superseded by the complete user-supplied original archived on 2026-11-09. It remains only as a dated learning-history entry; the duplicate standalone reconstruction file has been deleted.
