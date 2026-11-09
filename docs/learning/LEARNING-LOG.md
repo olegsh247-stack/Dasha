@@ -1230,3 +1230,13 @@
 - **User evaluation:** 10/10, qualitative feedback only; not independent supervision, standardized MI fidelity assessment, or competency certification.
 - **Evidence level before → after:** No level change. No Competency Register change.
 - **Synchronization verification (2026-11-09):** GitHub and Library canonical files were read back and matched exactly (14,503 characters including archive metadata); the Module III Library folder contains one active standalone MI-23 file. The duplicate reconstructed standalone file has been deleted; only the full original remains as a standalone lesson source.
+
+
+### 2026-11-09 — Module III / MI-24: complete original restored and archived
+
+- **User-supplied source:** “MI-24. Незаменимая руководительница” (372 source lines; 15,142 characters in the uploaded text). The original includes the full consultation with Елена, the professional self-review, competing explanations, limits and uncertainties, skill assessment, and the MI-25 next-practice brief.
+- **Canonical artifact:** `docs/psychology/dialogues/MI-24-leader-as-team-decision-bottleneck.md` on branch `docs/restore-module-iii-archive-2026-11-06-current`; the previous concise reconstructed record was replaced in place. No second standalone MI-24 lesson file was created.
+- **Core learning:** A high-performing expert can become an organizational bottleneck without control being the only explanation. Check actual staff competence, decision rights, incentives, error costs, workload, health, and family context before recommending delegation. Distinguish a manager's professional identity from the objective requirements of investment-risk control.
+- **Self-review carried forward:** Explore the manager's fear of losing control and professional value more fully; verify team capability with concrete work samples; examine bonus rules, personal liability, career consequences, prior management reversals, and the client's broader personal context before moving to an experiment.
+- **User evaluation:** 10/10, qualitative feedback only; not independent supervision, standardized MI fidelity assessment, or competency certification.
+- **Evidence level before → after:** No level change. No Competency Register change.
