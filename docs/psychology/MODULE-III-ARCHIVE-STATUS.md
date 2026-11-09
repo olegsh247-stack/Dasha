@@ -43,7 +43,7 @@ MI-17 is now preserved as a complete user-supplied original lesson, including th
 | MI-26 | Complete user-supplied original received 2026-11-09; full consultation, self-review, skill assessment, and professional conclusion | Yes — `dialogues/MI-26-family-succession-loyalty-and-boundaries.md` | Full user-supplied original; no competency-level change |
 | MI-27 | Detailed learning-log and Casebook summary | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 | MI-28 | Detailed learning-log and Casebook summary | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
-| MI-29 | Detailed learning-log and Casebook summary | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
+| MI-29 | Full user-supplied original; Casebook and Learning Log | Yes — `dialogues/MI-29-inheritance-autonomy-unwanted-succession.md` | Full original consultation and self-review; 10/10 qualitative user feedback; no competency-level change |
 | MI-30 | Detailed learning-log and Casebook summary | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 | MI-31 | Completion record and detailed learning-log evidence | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
 | MI-32 | Completion record and detailed learning-log evidence | Yes — concise case summary | Concise reconstructed case summary; not a dialogue transcript |
