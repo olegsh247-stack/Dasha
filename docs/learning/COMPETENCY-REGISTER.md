@@ -1,6 +1,6 @@
 # Dasha — Competency Register
 
-**Version:** 3.0  
+**Version:** 3.1  
 **Status:** Evidence-based baseline with narrowly scoped competencies assessed through simulated practice; no independent professional qualification is implied.  
 **Purpose:** One cross-project index of Dasha's learning and demonstrated capabilities.
 
@@ -54,7 +54,7 @@ These levels describe evidence, not human credentials or professional certificat
 | Design | UX research and interaction design | E0 | — | Analyze a user flow and justify improvements with evidence |
 | Design | UI, visual hierarchy, and typography | E0 | — | Produce and critique a consistent screen or component |
 | Design | Responsive design and accessibility | E0 | — | Validate a design across breakpoints and accessibility criteria |
-| Meta | Situational thinking in non-standard human and organizational cases | E3 | Eight complete user-supplied situational-thinking lesson originals are archived (Lessons 1–8), alongside four reconstructed dialogue simulations and the Alexey/candidate-selection simulation; user-reviewed, with qualitative feedback and one substantive correction incorporated; simulated practice only, no real-case or independent validation (2026-11-04) | Repeat with materially different cases, including misleading accounts, power imbalance, public humiliation, and boundary cases; obtain independent review |
+| Meta | Situational thinking in non-standard human and organizational cases | E3 | Thirteen complete user-supplied situational-thinking lesson originals are archived (Lessons 1–13) in GitHub and Library, alongside a separate four-dialogue reconstructed practice block and the additional ST-02 case; user-reviewed, with qualitative feedback and substantive corrections incorporated; simulated practice only, no real-case or independent validation (2026-11-10) | Repeat with materially different cases, including misleading accounts, power imbalance, public humiliation, and boundary cases; obtain independent review |
 | Meta | Research planning and synthesis | E0 | — | Complete a source-backed research task with explicit uncertainty |
 | Meta | Project continuity and change control | E0 | — | Resume a project from authoritative records without repeating work |
 
@@ -74,6 +74,8 @@ These levels describe evidence, not human credentials or professional certificat
 | Deferred | UX research, UI, responsive design, accessibility, design systems | Design | Preserve the agreed future direction without displacing the current psychology focus | Revisit later | Deferred by user |
 
 ## Change history
+
+- 2026-11-10 — Updated to v3.1 after the cross-module archive and documentation audit. Corrected situational-thinking evidence from eight to thirteen full original lessons, confirmed the full Module III MI-01…MI-33 archive, and recorded archive coverage limits for Module I and investment-psychology Lessons 2–7. No competency levels were promoted.
 
 - 2026-11-07 — Updated to v3.0 after MI-05. Added narrow E2 evidence for explaining intention, goal commitment, and implementation intentions, checked against two meta-analyses and a review of 642 tests. One fictional case; no competency promotion or real-world outcome claim.
 
