@@ -1,6 +1,6 @@
 # Source inventory — Module II-A situational-thinking Lessons 1–13 and practice dialogues
 
-**Date checked:** 2026-11-05 (Europe/Riga)  
+**Date checked:** 2026-11-10 (Europe/Riga)  
 **Track:** Module II-A — Situational thinking and analysis of complex professional situations  
 **Purpose:** Preserve exact source locations, verified lesson-to-case mapping, and archive gaps without reconstructing missing material.
 
@@ -42,11 +42,11 @@ These are explicitly reconstructed teaching simulations based on case conditions
 - `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md` contains case summaries for ST-01 through ST-14. These entries do not constitute the full original lessons or the four full simulations.
 - The Module II psychodynamics Lessons 1–6, Module III MI-1…MI-33, and investment-psychology lessons are separate curricula. Matching lesson numbers must not be used to fill gaps in Module II-A.
 - The investment-psychology `LESSON-09-ENVY-RIVALRY-LEADERSHIP-COMPETITION.md` is a different Lesson 9. Module II-A Lesson 9 must use the `SITUATIONAL-THINKING-LESSON-09-` namespace.
-- The course history records 13 completed items; all 13 full originals are now archived in this branch. Training completion and archive coverage remain distinct records.ed full-original archive coverage.
+- The course history records 13 completed items; all 13 full originals are archived in this branch and mirrored as standalone files in Library. Training completion and archive coverage remain distinct records.
 
 ## Retrieval limitation and handling rule
 
-Earlier conversation-history retrieval confirmed that some original source messages existed but did not return their complete bodies in the current retrieval context. Do not treat retrieval failure as proof that the user never supplied them.
+Historical retrieval previously failed to return some original source bodies. That limitation was resolved for Module II-A: the full user-supplied originals for Lessons 1–13 have now been archived and mapped. Do not treat an old retrieval failure as evidence that the user never supplied them.
 
 Do not:
 - generate a substitute lesson or dialogue from the Casebook summary;
@@ -55,6 +55,6 @@ Do not:
 - infer lesson-to-ST mapping solely from matching topics;
 - change or overwrite the investment-psychology Lesson 9.
 
-When additional full source message bodies become accessible, export them without paraphrase, compare each file against the original, verify dialogue order and headings, then update the Casebook, Learning Log, and this inventory.
+Any future source recovery must use the supplied original without paraphrase, verify dialogue order and headings, and update the Casebook, Learning Log, and this inventory. No Module II-A lesson source remains pending recovery.
 
-**Current archive state:** Full originals for Lessons 1–12 are archived in this branch. The full original for Lesson 13 remains unverified. ST-02 is a separate practice case. Module II-A remains an independent applied block; competency level remains E3 and is limited to user-reviewed simulations.
+**Current archive state (2026-11-10):** Full originals for Lessons 1–13 are archived in GitHub and mirrored in Library. ST-02 is a separate reconstructed practice case, not a numbered lesson. Module II-A remains an independent applied block; competency level remains E3 and is limited to user-reviewed simulations.
