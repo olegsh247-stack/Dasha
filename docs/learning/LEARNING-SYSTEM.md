@@ -34,6 +34,10 @@ Project-specific chats and repositories remain authoritative for their own facts
 - Identify evidence and validation; state limitations.
 - If the outcome is not transferable, leave it in the project documentation only.
 
+### Canonical lesson archive and duplicate control
+
+For educational lesson archives, maintain one complete canonical standalone file per lesson. After a complete user-supplied original has been verified in place, delete the superseded short or reconstructed standalone lesson file; do not retain it as a second historical copy. Record the replacement in the Learning Log. Casebook entries may remain as concise navigation summaries, but they are not additional lesson files. Do not delete unique source material or historical evidence records that are not duplicate lesson artifacts.
+
 ### C. Consolidate centrally
 
 - Add accepted transferable events to the Learning Log.
