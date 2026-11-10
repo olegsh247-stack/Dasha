@@ -5,6 +5,15 @@
 
 **Reconciliation note (2026-11-05):** Version 3.5 retains the Library-only learning records and prior GitHub reconciliation, and adds the five verified 2026-11-05 Module II-A archive entries for situational-thinking Lessons 9–13. GitHub contains all 13 full original lesson files; the Library currently holds standalone full-text copies of Lessons 9, 11, and 13, while the other source files remain linked to GitHub pending file-by-file import. No competency level was changed by this consolidation.
 
+## Current archive status — cross-module audit (2026-11-10)
+
+- **Module I:** training completion is recorded for four lessons and the final control practice. The Learning Log identifies a user-supplied source file (518 lines), but no complete standalone Module I source file is present in the current GitHub or Library archive; the Casebook preserves selected fragments and summaries only.
+- **Module II:** six complete user-supplied original lesson files are present in GitHub. The six standalone files have not yet been mirrored into Library.
+- **Module II-A:** all 13 complete user-supplied original lesson files are present in GitHub and Library. The four-dialogue practice block is a separate reconstructed exercise; ST-02 is an additional case, not a numbered lesson.
+- **Module III:** all 33 complete user-supplied original lesson files are present in GitHub and Library, with one canonical standalone file per session. Superseded short/reconstructed standalone lesson copies identified in the audit have been deleted; Casebook summaries remain navigation entries only.
+- **Investment-environment psychology:** the completed learning history covers the introductory stage and Lessons 2–12, plus Integration Practice 1. Full standalone GitHub files are present for Lessons 8–12 and Integration Practice 1; Lessons 2–7 are not separately archived as full files, and the Library does not yet contain standalone copies of this track.
+- **Competencies:** no level changes resulted from this archive audit. Training completion and archive coverage do not establish independent practice, clinical qualification, or external supervision.
+
 ## Recording rules
 
 - Record only meaningful learning, not every fact mentioned or every task completed.
