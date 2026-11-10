@@ -1,11 +1,11 @@
 # Module III — Motivational Interviewing archive recovery and status
 
-**Review date:** 2026-11-08  
+**Review date:** 2026-11-10  
 **Scope:** MI-01…MI-33 only. This document tracks archive completeness; it does not reopen or renumber completed training sessions.
 
 ## Executive status
 
-The learning sequence MI-01…MI-33 is recorded as completed as a training programme. The archive is **not** complete as a dialogue collection. Completion of a simulation and preservation of its full dialogue are separate facts.
+The learning sequence MI-01…MI-33 is completed as a training programme. All 33 complete user-supplied original lesson texts are preserved as one canonical standalone file per session in GitHub and Library. The lessons contain fictional teaching simulations, not real-client transcripts. Completion and preservation are separate facts; this archive records both.
 
 MI-20, MI-21, MI-22, MI-23, MI-24, and MI-25 are preserved as complete user-supplied original lessons, including their full consultation simulations and professional self-reviews. The earlier concise MI-23 reconstruction file was deleted. The concise MI-24 reconstruction was replaced in place by the complete user-supplied original; no second standalone MI-24 file was created. MI-22, MI-23, and MI-24 Casebook/Learning Log records now point to their canonical full originals.
 
@@ -26,7 +26,7 @@ MI-17 is now preserved as a complete user-supplied original lesson, including th
 | MI-09 | Complete original lesson supplied by the user on 2026-11-08; existing Casebook summary linked; research note appended | Yes — `dialogues/MI-09-formal-agreement-internal-resistance.md` | Full user-supplied original lesson; Morrison (2023) and Oreg & Sverdlik (2026) verified; 10/10 qualitative feedback under standing instruction |
 | MI-10 | Complete user-supplied original lesson received 2026-11-08; sole canonical source | Yes — `dialogues/MI-10-original-user-supplied-lesson.md` | Original source 231 lines / 15,576 characters; research note appended; no numeric rating supplied |
 | MI-11 | Complete user-supplied original lesson received 2026-11-08; previous reconstruction superseded | Yes — `dialogues/MI-11-original-user-supplied-lesson.md` | Original source 152 lines / 11,645 characters; separate research note; 10/10 qualitative user feedback recorded separately from original |
-| MI-12 | Casebook and learning evidence | Yes | Full reconstructed teaching dialogue |
+| MI-12 | Complete user-supplied original lesson supplied 2026-11-08; full dialogue, analysis, method basis and self-check | Yes — `dialogues/MI-12-original-user-supplied-lesson.md` | Full user-supplied original; 147 source lines / 9,924 characters; previous concise reconstruction deleted |
 | MI-13 | Complete user-supplied original lesson received 2026-11-08; previous reconstruction superseded | Yes — `dialogues/MI-13-original-user-supplied-lesson.md` | Original source 103 lines / 6,535 characters; separate research note; 10/10 qualitative user feedback under standing convention |
 | MI-14 | Complete user-supplied original supplied 2026-11-08; Casebook and Learning Log | Yes — `dialogues/MI-14-salary-review-and-gratitude.md` | Full user-supplied original; separate research note; 10/10 qualitative user feedback |
 | MI-15 | Complete user-supplied original supplied 2026-11-08; Casebook and Learning Log | Yes — `dialogues/MI-15-promotion-and-readiness.md` | Full user-supplied original; separate research note; 10/10 qualitative user feedback |
@@ -49,7 +49,7 @@ MI-17 is now preserved as a complete user-supplied original lesson, including th
 | MI-32 | Complete user-supplied original lesson; full consultation, professional self-review, facts/hypotheses/unknowns and skill assessment | Yes — `dialogues/MI-32-professional-independence-under-family-and-investment-council-pressure.md` | Full original; sole canonical standalone file in GitHub and Library; obsolete short duplicate removed |
 | MI-33 | Complete user-supplied original lesson supplied 2026-11-10; full consultation simulation, self-review, conflict map, skill assessment and Module III conclusion | Yes — `dialogues/MI-33-integrated-multi-stakeholder-family-capital-conflict.md` | Full original; sole canonical standalone file in GitHub and Library |
 
-**Important distinction:** “Separate file: Yes” does not by itself establish provenance; each row above records the current source classification. MI-27, MI-28, and MI-30 are complete user-supplied originals, not concise reconstructions. MI-29 and MI-31–MI-33 are also preserved as full originals. MI-32’s obsolete short duplicate has been deleted. Casebook and Learning Log summaries are navigation/evidence records, not additional standalone lesson copies.
+**Important distinction:** “Separate file: Yes” does not by itself establish provenance; each row above records the current source classification. MI-01…MI-33 are complete user-supplied original lesson texts. All superseded concise/reconstructed standalone lesson files identified in this audit (MI-19, MI-20, MI-21, MI-22, and the earlier MI-32 short copy) have been deleted. Casebook and Learning Log summaries remain navigation/evidence records, not additional standalone lesson copies.
 
 ## Confirmed recovery findings
 
@@ -151,12 +151,12 @@ The complete user-supplied original “Когда клиент хочет изм
 
 ### MI-19 — canonical source confirmation (2026-11-08)
 
-The complete user-supplied original “Когда человек перестал верить, что что-то можно изменить” is preserved in `dialogues/MI-19-when-change-seems-impossible.md` and is the sole canonical MI-19. The earlier reconstruction `dialogues/MI-19-initiative-after-blocked-proposals.md` is marked **superseded** and retained only for historical provenance; it is not a second active lesson. The canonical original includes the case context, full consultation, professional self-review, limitations, and next-practice target MI-20. No numeric user rating was supplied and no competency-level change was made.
+The complete user-supplied original “Когда человек перестал верить, что что-то можно изменить” is preserved in `dialogues/MI-19-when-change-seems-impossible.md` and is the sole canonical MI-19. The earlier concise reconstruction `dialogues/MI-19-initiative-after-blocked-proposals.md` was deleted on 2026-11-10; no superseded standalone MI-19 copy is retained. The canonical original includes the case context, full consultation, professional self-review, limitations, and next-practice target MI-20. No numeric user rating was supplied and no competency-level change was made.
 
 
 ### MI-22 — canonical source confirmation (2026-11-08)
 
-The complete user-supplied original “Когда психологический язык становится инструментом давления” is preserved in `dialogues/MI-22-psychological-language-as-pressure.md`, including the full consultation simulation, self-review, autonomy/pseudo-autonomy model, research questions, and competency assessment. The earlier concise case record is now superseded by this canonical full source and remains represented in the Casebook only as an index/summary. The separate 10/10 user evaluation is qualitative feedback, not independent supervision or competency validation. No Competency Register change was made.
+The complete user-supplied original “Когда психологический язык становится инструментом давления” is preserved in `dialogues/MI-22-psychological-language-as-pressure.md`, including the full consultation simulation, self-review, autonomy/pseudo-autonomy model, research questions, and competency assessment. The earlier concise standalone MI-22 reconstruction was deleted on 2026-11-10. The Casebook retains only a navigation summary pointing to the full original. The separate 10/10 user evaluation is qualitative feedback, not independent supervision or competency validation. No Competency Register change was made.
 
 
 ### MI-23 — canonical source confirmation (2026-11-09)
@@ -200,4 +200,4 @@ The complete user-supplied Russian MI-28 lesson is archived as one canonical sta
 
 ### Correction — full originals already archived (2026-11-10)
 
-MI-27, MI-28, and MI-30 were already preserved as complete user-supplied originals in GitHub and the Library. Their previous “concise reconstructed case summary” classifications were stale and incorrect; the per-session table above now reflects the full originals. MI-32 likewise has a complete canonical original; its obsolete 25-line reconstructed duplicate, `MI-32-professional-independence-family-board-pressure.md`, has been deleted. MI-33 is also preserved as a complete user-supplied original. For MI-27, MI-28, MI-30, MI-32, and MI-33, only the full canonical standalone lesson file is retained in each archive.
+MI-27, MI-28, and MI-30 were already preserved as complete user-supplied originals in GitHub and the Library. Their previous “concise reconstructed case summary” classifications were stale and incorrect; the per-session table above now reflects the full originals. MI-32 likewise has a complete canonical original; its obsolete 25-line reconstructed duplicate, `MI-32-professional-independence-family-board-pressure.md`, has been deleted. MI-33 is also preserved as a complete user-supplied original. For MI-01…MI-33, only one full canonical standalone lesson file per session is retained in each archive.
