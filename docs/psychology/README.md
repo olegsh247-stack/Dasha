@@ -9,11 +9,6 @@
 - [Psychology standards and corrections](../continuity/CORRECTIONS-AND-STANDARDS.md) — mandatory user-reviewed corrections.
 
 The Casebook is a navigation and provenance index, not a second lesson archive. Full standalone originals are present in GitHub for Module II Lessons 1–6, Module II-A Lessons 1–13, and Module III MI-01…MI-33. Investment-environment psychology has standalone GitHub originals for Lessons 8–12 and Integration Practice 1; Lessons 2–7 remain recorded in the Learning Log but are not separately archived here. Module I completion is recorded, but its complete source file is not present in this repository. The separate four-dialogue situational-thinking practice block is an explicitly reconstructed teaching simulation, not a numbered lesson.
-- [Lesson 8 — Shame, guilt, and fear of status loss](lessons/LESSON-08-SHAME-GUILT-STATUS-LOSS.md) — investment-environment psychology, Streams A and B.
-- [Lesson 9 — Envy, rivalry, and competition between leaders](lessons/LESSON-09-ENVY-RIVALRY-LEADERSHIP-COMPETITION.md) — investment psychology, power dynamics, and professional relationships.
-- [Lesson 10 — Manipulation and hidden struggles for influence](lessons/LESSON-10-MANIPULATION-HIDDEN-POWER-STRUGGLES.md) — investment psychology, power, communication, and organizational behavior.
-- [Lesson 11 — Psychological pressure, coercion, and financial fraud](lessons/LESSON-11-PSYCHOLOGICAL-PRESSURE-COERCION-FINANCIAL-FRAUD.md) — pressure mechanisms, investment-fraud patterns, and protective response.
-- [Lesson 12 — Psychological resilience of leaders and investors](lessons/LESSON-12-PSYCHOLOGICAL-RESILIENCE-LEADERS-INVESTORS.md) — resilience under prolonged pressure, behavioral traps, competing hypotheses, and a four-week recovery plan.
 
 ## Module I — Active listening and professional conversation
 
