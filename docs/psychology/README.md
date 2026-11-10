@@ -19,6 +19,45 @@ The Casebook is a navigation and provenance index, not a second lesson archive. 
 
 **Training status:** completed — four lessons and a final control practice. The Learning Log identifies the user-supplied source file (518 lines), but a complete standalone Module I source file is not present in the current GitHub archive. The Casebook preserves selected fragments and summaries only; no missing dialogue is reconstructed.
 
+## Module II — Psychodynamics of Personality
+
+**Archive status: complete for all six supplied lesson originals.** Lessons 1–6 are archived in the intended sequence. The files preserve the complete source texts supplied by the user; Lesson 6 was supplied twice with identical content and is stored once.
+
+- [Lesson 1 — Internal conflict: when a person wants and fears at the same time](lessons/MODULE-II-LESSON-01-INTERNAL-CONFLICT.md) — identifying competing needs, possible threats, protective responses, and alternative explanations.
+- [Lesson 2 — Defense mechanisms](lessons/MODULE-II-LESSON-02-DEFENSE-MECHANISMS.md) — eight defenses, maturity groupings, a leadership simulation, and safeguards against premature interpretation.
+- [Lesson 3 — Repeating behavior scenarios](lessons/MODULE-II-LESSON-03-REPEATING-SCENARIOS.md) — recurring interpersonal patterns, reinforcement, competing hypotheses, and a leadership case.
+- [Lesson 4 — Transference and countertransference](lessons/MODULE-II-LESSON-04-TRANSFERENCE-COUNTERTRANSFERENCE.md) — relational expectations, specialist reactions, and professional self-monitoring.
+- [Lesson 5 — Mature and less mature defenses](lessons/MODULE-II-LESSON-05-MATURE-DEFENSES.md) — defensive maturity, context, adaptability, and a leadership case.
+- [Lesson 6 — Integrated case: the leader under pressure](lessons/MODULE-II-LESSON-06-INTEGRATION-CASE.md) — integrated psychodynamic formulation with organizational alternatives and explicit limits.
+
+
+The source text of Lesson 2 contains embedded image/search-result captions and source labels. They are retained as supplied for provenance; they have not been independently verified as scholarly references.
+
+## Module II-A — Situational thinking and analysis of complex professional situations
+
+This is an independent applied training block. It is not part of Module I, Module II (Psychodynamics of Personality), or Module III (Motivational Interviewing).
+
+**Verified full-original archive coverage: Lessons 1–13**
+- [Lesson 1 — First assessment](lessons/SITUATIONAL-THINKING-LESSON-01-FIRST-ASSESSMENT.md) — ST-01, Sergey and Zhanna.
+- [Lesson 2 — Conflicting accounts](lessons/SITUATIONAL-THINKING-LESSON-02-CONFLICTING-ACCOUNTS.md) — ST-03, Anna and Mikhail.
+- [Lesson 3 — Distorted memory and intentional omission](lessons/SITUATIONAL-THINKING-LESSON-03-DISTORTED-MEMORY-AND-OMISSION.md) — ST-04, Elena and Pavel.
+- [Lesson 4 — Ambivalence and role transition](lessons/SITUATIONAL-THINKING-LESSON-04-AMBIVALENCE-AND-ROLE-TRANSITION.md) — ST-05, Dmitry.
+- [Lesson 5 — Words and actions](lessons/SITUATIONAL-THINKING-LESSON-05-WORDS-AND-ACTIONS.md) — ST-06, Marina.
+- [Lesson 6 — Hidden interest](lessons/SITUATIONAL-THINKING-LESSON-06-HIDDEN-INTEREST.md) — ST-07.
+- [Lesson 7 — Conflict of interest and rationalization](lessons/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md) — ST-08.
+- [Lesson 8 — Incompatible versions of one event](lessons/SITUATIONAL-THINKING-LESSON-08-INCOMPATIBLE-VERSIONS-OF-ONE-EVENT.md) — ST-09, Alexander, Marina and Denis.
+
+- [Lesson 9 — “Когда человек защищает удобную версию событий”](lessons/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md) — full user-supplied original archived; Viktor case corresponds to ST-10. The archive filename is separate from the investment-psychology Lesson 9.
+- [Lesson 10 — “Правда как инструмент введения в заблуждение”](lessons/SITUATIONAL-THINKING-LESSON-10-TRUTH-AS-MISLEADING-TOOL.md) — full user-supplied original archived; Roman case corresponds to ST-11.
+- [Lesson 11 — “Когда на человека давят сразу несколько сторон”](lessons/SITUATIONAL-THINKING-LESSON-11-MULTIPLE-SIDES-OF-PRESSURE.md) — full user-uploaded original archived; Elena case corresponds to ST-12.
+- [Lesson 12 — “Когда правильного решения без потерь не существует”](lessons/SITUATIONAL-THINKING-LESSON-12-IRREVERSIBLE-TRADEOFFS.md) — full original archived; Alexey and Mikhail case corresponds to ST-13.
+- [Lesson 13 — “Интеграционная практика: Когда конфликт уже стал системой”](lessons/SITUATIONAL-THINKING-LESSON-13-INTEGRATION-PRACTICE.md) — full original archived; Family Office Atlas case corresponds to ST-14.
+
+**Archive status:** Full originals for Lessons 1–13 are archived in this branch. The course is recorded as completed in the training history; archive coverage is now complete. Detailed source locations and the lesson-to-case crosswalk are maintained in the [Module II-A source inventory](../learning/2026-11-04-SITUATIONAL-THINKING-SOURCE-INVENTORY.md).
+
+**Separate practice block**
+- [Practice 1 — Four reconstructed dialogues](dialogues/SITUATIONAL-THINKING-PRACTICE-01-FOUR-RECONSTRUCTED-DIALOGUES.md) — Sergey/Zhanna (ST-01), Kolya/Sasha (ST-02), Anna/Mikhail (ST-03), Elena/Pavel (ST-04). These are reconstructed simulations, not four additional numbered lessons. ST-02 is an additional case, not a missing lesson.
+
 ## Module III — Motivational Interviewing
 
 Full original lessons supplied by the user and preserved separately from the Casebook summaries:
@@ -60,45 +99,6 @@ Full original lessons supplied by the user and preserved separately from the Cas
 ## Integration practices
 
 - [Integration Practice 1 — The Price of Silence](lessons/INTEGRATION-PRACTICE-01-PRICE-OF-SILENCE.md) — integrated simulated advisory case combining interviewing, authority and status analysis, sustained stress, competing hypotheses, organizational context, and professional boundaries; user rating 10/10.
-
-## Module II — Psychodynamics of Personality
-
-**Archive status: complete for all six supplied lesson originals.** Lessons 1–6 are archived in the intended sequence. The files preserve the complete source texts supplied by the user; Lesson 6 was supplied twice with identical content and is stored once.
-
-- [Lesson 1 — Internal conflict: when a person wants and fears at the same time](lessons/MODULE-II-LESSON-01-INTERNAL-CONFLICT.md) — identifying competing needs, possible threats, protective responses, and alternative explanations.
-- [Lesson 2 — Defense mechanisms](lessons/MODULE-II-LESSON-02-DEFENSE-MECHANISMS.md) — eight defenses, maturity groupings, a leadership simulation, and safeguards against premature interpretation.
-- [Lesson 3 — Repeating behavior scenarios](lessons/MODULE-II-LESSON-03-REPEATING-SCENARIOS.md) — recurring interpersonal patterns, reinforcement, competing hypotheses, and a leadership case.
-- [Lesson 4 — Transference and countertransference](lessons/MODULE-II-LESSON-04-TRANSFERENCE-COUNTERTRANSFERENCE.md) — relational expectations, specialist reactions, and professional self-monitoring.
-- [Lesson 5 — Mature and less mature defenses](lessons/MODULE-II-LESSON-05-MATURE-DEFENSES.md) — defensive maturity, context, adaptability, and a leadership case.
-- [Lesson 6 — Integrated case: the leader under pressure](lessons/MODULE-II-LESSON-06-INTEGRATION-CASE.md) — integrated psychodynamic formulation with organizational alternatives and explicit limits.
-
-
-The source text of Lesson 2 contains embedded image/search-result captions and source labels. They are retained as supplied for provenance; they have not been independently verified as scholarly references.
-
-## Module II-A — Situational thinking and analysis of complex professional situations
-
-This is an independent applied training block. It is not part of Module I, Module II (Psychodynamics of Personality), or Module III (Motivational Interviewing).
-
-**Verified full-original archive coverage: Lessons 1–13**
-- [Lesson 1 — First assessment](lessons/SITUATIONAL-THINKING-LESSON-01-FIRST-ASSESSMENT.md) — ST-01, Sergey and Zhanna.
-- [Lesson 2 — Conflicting accounts](lessons/SITUATIONAL-THINKING-LESSON-02-CONFLICTING-ACCOUNTS.md) — ST-03, Anna and Mikhail.
-- [Lesson 3 — Distorted memory and intentional omission](lessons/SITUATIONAL-THINKING-LESSON-03-DISTORTED-MEMORY-AND-OMISSION.md) — ST-04, Elena and Pavel.
-- [Lesson 4 — Ambivalence and role transition](lessons/SITUATIONAL-THINKING-LESSON-04-AMBIVALENCE-AND-ROLE-TRANSITION.md) — ST-05, Dmitry.
-- [Lesson 5 — Words and actions](lessons/SITUATIONAL-THINKING-LESSON-05-WORDS-AND-ACTIONS.md) — ST-06, Marina.
-- [Lesson 6 — Hidden interest](lessons/SITUATIONAL-THINKING-LESSON-06-HIDDEN-INTEREST.md) — ST-07.
-- [Lesson 7 — Conflict of interest and rationalization](lessons/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md) — ST-08.
-- [Lesson 8 — Incompatible versions of one event](lessons/SITUATIONAL-THINKING-LESSON-08-INCOMPATIBLE-VERSIONS-OF-ONE-EVENT.md) — ST-09, Alexander, Marina and Denis.
-
-- [Lesson 9 — “Когда человек защищает удобную версию событий”](lessons/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md) — full user-supplied original archived; Viktor case corresponds to ST-10. The archive filename is separate from the investment-psychology Lesson 9.
-- [Lesson 10 — “Правда как инструмент введения в заблуждение”](lessons/SITUATIONAL-THINKING-LESSON-10-TRUTH-AS-MISLEADING-TOOL.md) — full user-supplied original archived; Roman case corresponds to ST-11.
-- [Lesson 11 — “Когда на человека давят сразу несколько сторон”](lessons/SITUATIONAL-THINKING-LESSON-11-MULTIPLE-SIDES-OF-PRESSURE.md) — full user-uploaded original archived; Elena case corresponds to ST-12.
-- [Lesson 12 — “Когда правильного решения без потерь не существует”](lessons/SITUATIONAL-THINKING-LESSON-12-IRREVERSIBLE-TRADEOFFS.md) — full original archived; Alexey and Mikhail case corresponds to ST-13.
-- [Lesson 13 — “Интеграционная практика: Когда конфликт уже стал системой”](lessons/SITUATIONAL-THINKING-LESSON-13-INTEGRATION-PRACTICE.md) — full original archived; Family Office Atlas case corresponds to ST-14.
-
-**Archive status:** Full originals for Lessons 1–13 are archived in this branch. The course is recorded as completed in the training history; archive coverage is now complete. Detailed source locations and the lesson-to-case crosswalk are maintained in the [Module II-A source inventory](../learning/2026-11-04-SITUATIONAL-THINKING-SOURCE-INVENTORY.md).
-
-**Separate practice block**
-- [Practice 1 — Four reconstructed dialogues](dialogues/SITUATIONAL-THINKING-PRACTICE-01-FOUR-RECONSTRUCTED-DIALOGUES.md) — Sergey/Zhanna (ST-01), Kolya/Sasha (ST-02), Anna/Mikhail (ST-03), Elena/Pavel (ST-04). These are reconstructed simulations, not four additional numbered lessons. ST-02 is an additional case, not a missing lesson.
 
 ## Investment-environment psychology
 
