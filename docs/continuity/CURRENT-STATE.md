@@ -44,8 +44,6 @@
 - The Learning Log identifies the user-supplied source file (518 lines), but no complete standalone Module I file is present in the current GitHub or Library archive. The Casebook contains fragments and summaries only; do not reconstruct missing turns.
 
 ### Module II — Psychodynamics of Personality
-
-### Module II — Psychodynamics of Personality
 - Module II consists of six lessons. The complete source texts supplied by the user for Lessons 1–6 are archived and indexed in [Psychology README](../psychology/README.md).
 - Lesson 6 was provided twice with identical content; only one copy is archived.
 - Lesson 2 contains embedded image/search-result captions and source labels from the supplied original. They are preserved as provenance, not treated as verified academic references.
