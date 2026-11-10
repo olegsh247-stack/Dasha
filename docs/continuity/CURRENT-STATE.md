@@ -1,8 +1,8 @@
 # Текущее состояние Даши
 
-**Срез:** 2026-11-05 (Europe/Riga).  
+**Срез:** 2026-11-10 (Europe/Riga).  
 **Источник статуса:** Learning Log и Competency Register в этой ветке.  
-**Ветка документации:** `docs/update-root-readme-landing-page`.
+**Ветка документации:** `docs/restore-module-iii-archive-2026-11-06-current`.
 
 ## Активный фокус
 
@@ -12,11 +12,11 @@
 
 ## Завершённые учебные блоки
 
-- **Модуль I — активное слушание и профессиональная беседа:** завершён. Практика симуляционная; пользовательская оценка 5/5 не является независимой аттестацией.
-- **Модуль II — психодинамика личности:** шесть занятий и интеграционный кейс; уровень E1, без клинических или независимых компетенционных заявлений.
+- **Модуль I — активное слушание и профессиональная беседа:** завершён (четыре занятия и итоговая контрольная практика). Learning Log идентифицирует пользовательский исходный файл на 518 строк, но полный самостоятельный файл пока не перенесён в GitHub/Library; в Casebook доступны только отдельные фрагменты и сводные записи. Практика симуляционная; пользовательская оценка 5/5 не является независимой аттестацией.
+- **Модуль II — психодинамика личности:** шесть занятий и интеграционный кейс; все шесть полных пользовательских оригиналов сохранены в GitHub. Самостоятельные Library-файлы пока отсутствуют. Уровень E1, без клинических или независимых компетенционных заявлений.
 - **Модуль II-А — ситуационное мышление и анализ сложных профессиональных ситуаций:** самостоятельный прикладной блок, не часть Модулей I, II или III. В учебной истории зафиксировано завершение последовательности из 13 занятий; уровень E3 ограничен пользовательски проверенными симуляциями. Архивная проверка: полные оригиналы занятий 1–12 находятся в GitHub-ветке документации; оригинал занятия 13 архивирован; соответствие ST-14 подтверждено оригиналом. Полные оригиналы всех 13 занятий находятся в GitHub-ветке документации.
-- **Модуль III — мотивационное интервьюирование:** последовательность MI-1…MI-33 завершена как учебная программа. Это не подтверждает клиническую квалификацию, валидированную MI fidelity или готовность к самостоятельной практике. Уровни компетенций не повышались только на основании завершения и оценок.
-- **Инвестиционная среда и психология инвестиционного поведения:** завершены вводный этап и занятия 2–12; последнее — Lesson 12, «Психологическая устойчивость руководителей и инвесторов». После него завершена **Интеграционная практика 1 — «Цена молчания»**, оценка пользователя 10/10. Практика не является Lesson 13 и не меняет нумерацию уроков. Lesson 8 включает два кейса. Уровень E3 ограничен симуляционными формулировками.
+- **Модуль III — мотивационное интервьюирование:** последовательность MI-1…MI-33 завершена как учебная программа; полные пользовательские оригиналы всех 33 занятий сохранены в GitHub и Library — по одному каноническому самостоятельному файлу на занятие. Все обнаруженные короткие/реконструированные самостоятельные копии удалены. Это не подтверждает клиническую квалификацию, валидированную MI fidelity или готовность к самостоятельной практике. Уровни компетенций не повышались только на основании завершения и оценок.
+- **Инвестиционная среда и психология инвестиционного поведения:** завершены вводный этап и занятия 2–12; последнее — Lesson 12, «Психологическая устойчивость руководителей и инвесторов». После него завершена **Интеграционная практика 1 — «Цена молчания»**, оценка пользователя 10/10. Практика не является Lesson 13 и не меняет нумерацию уроков. Lesson 8 включает два кейса. В GitHub как отдельные полные файлы сохранены Lessons 8–12 и Integration Practice 1; самостоятельные файлы Lessons 2–7 в архиве не обнаружены. Library-копии инвестиционных уроков пока отсутствуют. Уровень E3 ограничен симуляционными формулировками.
 
 ## Следующая учебная точка
 
@@ -37,13 +37,19 @@
 
 Уровни описывают доказательства работы модели, а не человеческую лицензию, клиническую квалификацию или независимую профессиональную практику. Пользовательские оценки — обратная связь, не независимая супервизия.
 
-## Module II and Module II-A archive status
+## Module I, Module II and Module II-A archive status
+
+### Module I — Active listening and professional conversation
+- Training completion is recorded for four lessons and the final control practice.
+- The Learning Log identifies the user-supplied source file (518 lines), but no complete standalone Module I file is present in the current GitHub or Library archive. The Casebook contains fragments and summaries only; do not reconstruct missing turns.
+
+### Module II — Psychodynamics of Personality
 
 ### Module II — Psychodynamics of Personality
 - Module II consists of six lessons. The complete source texts supplied by the user for Lessons 1–6 are archived and indexed in [Psychology README](../psychology/README.md).
 - Lesson 6 was provided twice with identical content; only one copy is archived.
 - Lesson 2 contains embedded image/search-result captions and source labels from the supplied original. They are preserved as provenance, not treated as verified academic references.
-- The module remains at E1. Archiving does not change competency evidence or establish clinical/professional qualification.
+- The module remains at E1. Archiving does not change competency evidence or establish clinical/professional qualification. The six full GitHub originals have not yet been mirrored as standalone files in Library.
 
 ### Module II-A — Situational thinking
 - This is a separate applied block, not a continuation or subpart of Module II psychodynamics and not part of Module III.
@@ -52,6 +58,10 @@
 - Lessons 10–12 map to ST-11 (Roman), ST-12 (Elena), and ST-13 (Alexey and Mikhail), respectively; each mapping is confirmed against the supplied original. The full original for Lesson 13 is archived; its mapping to ST-14 (Family Office Atlas) is confirmed by the supplied source.
 - ST-02 (Kolya/Sasha) is an additional reconstructed practice case, not a numbered lesson. Do not treat ST identifiers as lesson numbers.
 - Situational thinking remains E3, limited to user-reviewed simulations. Source archiving does not establish independent professional practice, clinical qualification, or external validation.
+
+### Investment-environment psychology archive
+- The completed learning history covers the introductory stage and Lessons 2–12, with Integration Practice 1 separately recorded after Lesson 12.
+- Full standalone GitHub files are present for Lessons 8–12 and Integration Practice 1. Lessons 2–7 are recorded in the Learning Log but are not currently present as standalone full lesson files in this repository. Library copies of Lessons 8–12 and the integration practice are not present.
 
 ## Архив и происхождение материалов
 
