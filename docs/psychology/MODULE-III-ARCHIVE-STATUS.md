@@ -49,7 +49,7 @@ MI-17 is now preserved as a complete user-supplied original lesson, including th
 | MI-32 | Complete user-supplied original lesson; full consultation, professional self-review, facts/hypotheses/unknowns and skill assessment | Yes — `dialogues/MI-32-professional-independence-under-family-and-investment-council-pressure.md` | Full original; sole canonical standalone file in GitHub and Library; obsolete short duplicate removed |
 | MI-33 | Complete user-supplied original lesson supplied 2026-11-10; full consultation simulation, self-review, conflict map, skill assessment and Module III conclusion | Yes — `dialogues/MI-33-integrated-multi-stakeholder-family-capital-conflict.md` | Full original; sole canonical standalone file in GitHub and Library |
 
-**Important distinction:** “Separate file: Yes” does not mean verbatim transcript. The existing MI-12, MI-14, MI-17…MI-19, MI-25, and MI-27…MI-33 files are reconstructed fictional teaching simulations or concise case records. MI-10, MI-11, MI-13, and MI-15…MI-25 are complete user-supplied originals. They must retain their individual provenance labels.
+**Important distinction:** “Separate file: Yes” does not by itself establish provenance; each row above records the current source classification. MI-27, MI-28, and MI-30 are complete user-supplied originals, not concise reconstructions. MI-29 and MI-31–MI-33 are also preserved as full originals. MI-32’s obsolete short duplicate has been deleted. Casebook and Learning Log summaries are navigation/evidence records, not additional standalone lesson copies.
 
 ## Confirmed recovery findings
 
@@ -98,7 +98,7 @@ The user supplied the complete original lesson “Когда сотрудник 
 
 1. MI-08, MI-09, MI-10, MI-11, and MI-12 full user-supplied originals have now been imported; verify any remaining transcript-retrieval ledger references against the new archive files.
 2. Verify MI-06 and MI-07 against source chats; do not infer missing dialogue from the Casebook summaries.
-3. MI-24 is now archived as a complete user-supplied original. Continue distinguishing the remaining MI-25 and MI-27…MI-33 summaries/reconstructions from full source lessons; do not create duplicate standalone files.
+3. MI-24 is archived as a complete user-supplied original. MI-27, MI-28, and MI-30 were already complete originals; MI-29 and MI-31–MI-33 are also preserved as full originals. Their former short/reconstruction labels are corrected, and the obsolete standalone MI-32 short duplicate is deleted. Do not create duplicate standalone files.
 4. Reconcile the Library master, GitHub Learning Log, Casebook, Archive Index, and Sync Gap Register after the content inventory is stable.
 5. Keep the Competency Register unchanged unless new evidence genuinely justifies a level change.
 
