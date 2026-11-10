@@ -61,6 +61,10 @@ When Library tools are available, use them for the planned batch mirror only aft
 
 Routine updates to Dasha's own learning records are part of this system. This does not authorize changes to project repositories, production databases, infrastructure, external services, publications, deployments, or other consequential project state.
 
+## Canonical lesson archive and duplicate control
+
+For educational lesson archives, retain one complete canonical standalone source per lesson. When a complete user-supplied original replaces a shorter reconstruction or summary, delete the superseded standalone file after verifying the replacement; do not keep the short version as a second historical artifact. Preserve the fact of replacement in the Learning Log and keep concise Casebook entries only as navigation pointers, not as parallel lesson copies. Never delete unique source material or historical evidence records merely because they are not lesson copies.
+
 ## Updating the plugin
 
 The plugin is a portable operating configuration, not a diary or complete knowledge base.
