@@ -2,7 +2,7 @@
 
 **Срез:** 2026-11-10 (Europe/Riga).  
 **Источник статуса:** Learning Log и Competency Register в этой ветке.  
-**Ветка документации:** `docs/restore-module-iii-archive-2026-11-06-current`.
+**Проверенная рабочая ветка (источник PR #7):** `docs/restore-module-iii-archive-2026-11-06-current`.
 
 ## Активный фокус
 
