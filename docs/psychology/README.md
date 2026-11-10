@@ -4,16 +4,20 @@
 
 - [Professional model](PROFESSIONAL-MODEL.md) — identity, scope, methodology, ethics, and consultation workflow.
 - [Casebook and dialogue archive](CASEBOOK-AND-DIALOGUE-ARCHIVE.md) — structured case index, dialogue provenance rules, and recovery work.
-- [Module III archive recovery and status](MODULE-III-ARCHIVE-STATUS.md) — session-by-session MI-01…MI-33 inventory, provenance, discrepancies, and recovery queue.
+- [Module III archive status](MODULE-III-ARCHIVE-STATUS.md) — session-by-session MI-01…MI-33 inventory, provenance, and canonical file status.
 - [Learning log](../learning/LEARNING-LOG.md) — chronological learning evidence.
 - [Psychology standards and corrections](../continuity/CORRECTIONS-AND-STANDARDS.md) — mandatory user-reviewed corrections.
 
-The casebook contains structured case summaries, not a complete export of every historical dialogue. The situational-thinking originals for Lessons 1–9 are archived as standalone files, with the four-dialogue practice block kept separately and clearly labelled as reconstructed simulations. Summaries are not substitutes for full source material.
+The Casebook is a navigation and provenance index, not a second lesson archive. Full standalone originals are present in GitHub for Module II Lessons 1–6, Module II-A Lessons 1–13, and Module III MI-01…MI-33. Investment-environment psychology has standalone GitHub originals for Lessons 8–12 and Integration Practice 1; Lessons 2–7 remain recorded in the Learning Log but are not separately archived here. Module I completion is recorded, but its complete source file is not present in this repository. The separate four-dialogue situational-thinking practice block is an explicitly reconstructed teaching simulation, not a numbered lesson.
 - [Lesson 8 — Shame, guilt, and fear of status loss](lessons/LESSON-08-SHAME-GUILT-STATUS-LOSS.md) — investment-environment psychology, Streams A and B.
 - [Lesson 9 — Envy, rivalry, and competition between leaders](lessons/LESSON-09-ENVY-RIVALRY-LEADERSHIP-COMPETITION.md) — investment psychology, power dynamics, and professional relationships.
 - [Lesson 10 — Manipulation and hidden struggles for influence](lessons/LESSON-10-MANIPULATION-HIDDEN-POWER-STRUGGLES.md) — investment psychology, power, communication, and organizational behavior.
 - [Lesson 11 — Psychological pressure, coercion, and financial fraud](lessons/LESSON-11-PSYCHOLOGICAL-PRESSURE-COERCION-FINANCIAL-FRAUD.md) — pressure mechanisms, investment-fraud patterns, and protective response.
 - [Lesson 12 — Psychological resilience of leaders and investors](lessons/LESSON-12-PSYCHOLOGICAL-RESILIENCE-LEADERS-INVESTORS.md) — resilience under prolonged pressure, behavioral traps, competing hypotheses, and a four-week recovery plan.
+
+## Module I — Active listening and professional conversation
+
+**Training status:** completed — four lessons and a final control practice. The Learning Log identifies the user-supplied source file (518 lines), but a complete standalone Module I source file is not present in the current GitHub archive. The Casebook preserves selected fragments and summaries only; no missing dialogue is reconstructed.
 
 ## Module III — Motivational Interviewing
 
@@ -46,6 +50,12 @@ Full original lessons supplied by the user and preserved separately from the Cas
 - [MI-25 — Автономия, за которую наказывают (full user-supplied original)](dialogues/MI-25-autonomy-dissent-hidden-managerial-consequences.md) — complete consultation, professional self-review, skill assessment, and conclusion; 10/10 qualitative user feedback; no competency-level promotion.
 - [MI-26 — Наследник и хранитель капитала (full user-supplied original)](dialogues/MI-26-family-succession-loyalty-and-boundaries.md) — полная консультационная сессия, профессиональный саморазбор, оценка навыков и главный вывод; без повышения уровня компетенций.
 - [MI-27 — Конфликт интересов вокруг семейного капитала (full user-supplied original)](dialogues/MI-27-independent-judgment-family-capital-conflicts.md) — полная консультационная сессия, профессиональный саморазбор, факты/гипотезы/неизвестное, оценка навыков и вывод; 10/10 как качественная оценка занятия, без повышения уровня компетенций.
+- [MI-28 — Семейный инвестиционный офис: наследник, супруг(а), управляющий и конфликт поколений](dialogues/MI-28-family-system-conflict-family-office-governance.md) — полный пользовательский оригинал.
+- [MI-29 — Наследник, который не хочет управлять капиталом](dialogues/MI-29-inheritance-autonomy-unwanted-succession.md) — полный пользовательский оригинал, саморазбор и оценка навыков.
+- [MI-30 — Продажа семейного бизнеса: свобода собственника или предательство наследия](dialogues/MI-30-family-business-sale-legacy-stakeholders.md) — полный пользовательский оригинал, саморазбор и план MI-31–33.
+- [MI-31 — Ответственность собственника, семейная лояльность и независимость управляющего](dialogues/MI-31-ownership-responsibility-family-loyalty-manager-independence.md) — полный пользовательский оригинал.
+- [MI-32 — Профессиональная независимость под давлением семьи и инвестиционного совета](dialogues/MI-32-professional-independence-under-family-and-investment-council-pressure.md) — полный пользовательский оригинал.
+- [MI-33 — Интеграционная практика: семейный капитал, власть и конфликт интересов](dialogues/MI-33-integrated-multi-stakeholder-family-capital-conflict.md) — полный пользовательский оригинал; финальная практика Module III.
 
 ## Integration practices
 
@@ -90,12 +100,13 @@ This is an independent applied training block. It is not part of Module I, Modul
 **Separate practice block**
 - [Practice 1 — Four reconstructed dialogues](dialogues/SITUATIONAL-THINKING-PRACTICE-01-FOUR-RECONSTRUCTED-DIALOGUES.md) — Sergey/Zhanna (ST-01), Kolya/Sasha (ST-02), Anna/Mikhail (ST-03), Elena/Pavel (ST-04). These are reconstructed simulations, not four additional numbered lessons. ST-02 is an additional case, not a missing lesson.
 
-## Module III — Motivational Interviewing
+## Investment-environment psychology
 
-- [MI-28 — Семейный инвестиционный офис: наследник, супруг(а), управляющий и конфликт поколений](dialogues/MI-28-family-system-conflict-family-office-governance.md) — полный пользовательский оригинал; один канонический файл.
+- [Lesson 8 — Shame, guilt, and fear of status loss](lessons/LESSON-08-SHAME-GUILT-STATUS-LOSS.md)
+- [Lesson 9 — Envy, rivalry, and competition between leaders](lessons/LESSON-09-ENVY-RIVALRY-LEADERSHIP-COMPETITION.md)
+- [Lesson 10 — Manipulation and hidden struggles for influence](lessons/LESSON-10-MANIPULATION-HIDDEN-POWER-STRUGGLES.md)
+- [Lesson 11 — Psychological pressure, coercion, and financial fraud](lessons/LESSON-11-PSYCHOLOGICAL-PRESSURE-COERCION-FINANCIAL-FRAUD.md)
+- [Lesson 12 — Psychological resilience of leaders and investors](lessons/LESSON-12-PSYCHOLOGICAL-RESILIENCE-LEADERS-INVESTORS.md)
+- [Integration Practice 1 — The Price of Silence](lessons/INTEGRATION-PRACTICE-01-PRICE-OF-SILENCE.md)
 
-- [MI-29 — Наследник, который не хочет управлять капиталом (full user-supplied original)](dialogues/MI-29-inheritance-autonomy-unwanted-succession.md) — полный консультационный диалог, профессиональный саморазбор, факты/гипотезы/неизвестное и оценка навыков; 10/10 качественная пользовательская обратная связь; уровни компетенций не повышены.
-
-- [MI-30 — Продажа семейного бизнеса: свобода собственника или предательство наследия](dialogues/MI-30-family-business-sale-legacy-stakeholders.md) — полный пользовательский оригинал: исходная ситуация, полный диалог, саморазбор, факты/гипотезы/неизвестное, оценка навыков и план MI-31–33; уровни компетенций не повышены.
-
-- [MI-33 — Интеграционная практика: семейный капитал, власть и конфликт интересов](dialogues/MI-33-integrated-multi-stakeholder-family-capital-conflict.md) — полный пользовательский оригинал, финальная практика Module III; числовая пользовательская оценка в исходнике отсутствует; уровни компетенций не повышены.
+Full standalone originals for Lessons 8–12 and Integration Practice 1 are present in GitHub. Lessons 2–7 remain in the learning history but are not separately archived as full files. Do not confuse this sequence with Module II-A Lessons 1–13.
