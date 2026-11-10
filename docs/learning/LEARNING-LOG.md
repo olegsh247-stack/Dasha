@@ -508,17 +508,16 @@
 - **Evidence level:** No level change. **Register updated:** No.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-30.
 
-### 2026-11-04 — MI-31: ownership responsibility, family loyalty, and manager independence
+### 2026-11-10 — MI-31: наследник, независимый управляющий и конфликт интересов
 
-- **Project/chat:** Dasha professional development; Module III, MI-31; fictional case of Артём, 36, a 30% beneficiary of a family investment group.
-- **Competency:** Motivational interviewing in a family-capital governance conflict; separating ownership responsibility, operational management, loyalty, professional accountability, conflicts of interest, and personal strain.
-- **Dasha's contribution:** Conducted the complete simulated consultation. Explored the client's wish to remain an informed owner without becoming an operator; distinguished respect for the deceased founder's trust from unquestioned acceptance of the manager's current recommendations; identified concentration of information and proposal-setting in the manager as a governance vulnerability without assuming misconduct. Explored potential conflicts requiring disclosure and independent review, family pressure, and the client's four months of sleep and concentration difficulties.
-- **Result:** The simulated client chose to discuss a non-accusatory review with his mother, request independent assessment of the investment strategy and manager relationships, seek alternative proposals, clarify committee powers, and consult a physician about persistent sleep problems. The user rated MI-31 **10/10** (qualitative feedback, not independent expert assessment).
-- **Self-review:** Identified missing checks of the governing documents, manager compensation and appointment/removal rights, committee membership and voting practice, the client's financial dependence, possible family retaliation, and fuller assessment of sleep and functional impairment.
-- **Learning:** A governance vulnerability is not proof of a conflict or misconduct. Professional independence requires transparent mandates, disclosure, alternative analysis, and accountability. A beneficiary can accept ownership responsibility without taking on daily management. Assess the safety and consequences of family conversations before recommending them.
-- **Limitations:** Fictional simulation only; legal authority, compensation, personal incentives, investment merits, family dependencies, and clinical factors remain unverified. No independent supervision, real-client outcome, standardized MI fidelity assessment, or competency promotion is claimed.
-- **Evidence level:** No level change. **Register updated:** No.
-- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-31.
+- **Канонический источник:** полный пользовательский оригинал с исходной ситуацией, полным диалогом, профессиональным саморазбором, таблицей фактов/гипотез/неизвестного, оценкой навыков и планом MI-32 сохранён в GitHub `docs/psychology/dialogues/MI-31-ownership-responsibility-family-loyalty-manager-independence.md` и Library `/Dasha/Module III/MI-31-heir-independent-manager-conflict-of-interest.md`. Краткая реконструкция GitHub заменена полным оригиналом в том же пути.
+- **Компетенция:** мотивационное интервьюирование в конфликте семейной лояльности, ответственности собственника, независимости управляющего, потенциальных конфликтов интересов и личной нагрузки.
+- **Ключевое обучение:** не приравнивать доверие основателя к доказательству качества текущих решений; не превращать профессиональные контакты управляющего в обвинение; различать риск концентрации информации и доказанное злоупотребление; проверять полномочия, вознаграждение, раскрытие связей, независимую оценку и альтернативные предложения. Собственность не обязывает к ежедневному управлению, но требует понимать реальные права и обязанности.
+- **Результат симуляции:** Артём самостоятельно сформулировал роль собственника, предложил независимую оценку стратегии, раскрытие связей управляющего, альтернативные предложения и уточнение полномочий комитета. Отдельно признал необходимость медицинской оценки длительных нарушений сна и снижения концентрации.
+- **Саморазбор:** отмечены недостающие проверки устава и инвестиционного мандата, структуры вознаграждения и полномочий по назначению/отстранению управляющего, состава и правил комитета, финансовой зависимости Артёма, возможных последствий семейного конфликта и более полной оценки состояния здоровья.
+- **Ограничения:** вымышленная учебная симуляция; юридические права, реальные стимулы и доходность сделок, личная выгода Сергея, финансовая зависимость и клинические факторы не подтверждены. Нет реального клиента, внешнего супервизора или независимой оценки MI fidelity.
+- **Обратная связь и компетенции:** исходник не содержит числовой пользовательской оценки. Числовая оценка не добавлялась; уровни компетенций и Competency Register не менялись.
+- **Следующий этап:** MI-32 — управляющий сам становится клиентом под давлением семьи, инвестиционного совета и собственных финансовых стимулов.
 
 ### 2026-11-04 — MI-32: professional independence under family and investment-board pressure
 
