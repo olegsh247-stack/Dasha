@@ -1,158 +1,82 @@
-# Dasha v2.0 — структура репозитория
+# Dasha v2.0 — целевая структура репозитория
 
-**Статус:** целевая структура утверждается в рамках PR #8; это спецификация, не выполненное перемещение файлов.  
 **Репозиторий:** `olegsh247-stack/Dasha`  
-**Модель хранения:** один репозиторий, независимые доменные пакеты внутри `docs/domains/`.
+**Модель:** один центральный репозиторий с автономными профессиональными доменами.  
+**Статус:** часть структуры создана в Draft PR #8; физическая миграция психологии и доменный реестр ещё не завершены.
 
-## 1. Принятое архитектурное решение
-
-На текущем этапе используем **монорепозиторий с изолированными доменными пакетами**.
-
-Почему не отдельные репозитории для каждого направления:
-- общие Core и Learning System должны иметь одну версию и единые правила;
-- домены пока не требуют независимых прав доступа, релизных циклов или команд;
-- единый репозиторий упрощает контроль ссылок, происхождения, совместимости и сквозные тесты;
-- отдельный доменный репозиторий можно выделить позднее, если появится реальная операционная причина. Это будет отдельная миграция с сохранением истории.
-
-Монорепозиторий не означает общую свалку знаний: каждый домен изолирован каталогом, паспортом, реестром компетенций и собственным архивом.
-
-## 2. Целевая структура
+## 1. Структура
 
 ```text
 /
-├── README.md                         # главный навигатор
-├── DASHA.md                          # минимальный bootstrap / стартовые правила
-└── docs/
-    ├── core/
-    │   ├── README.md
-    │   ├── IDENTITY-AND-PRINCIPLES.md
-    │   ├── CORE-COMPETENCIES.md
-    │   └── plugin-skills/            # общие переносимые навыки и инструкции
-    │
-    ├── learning-system/
-    │   ├── README.md
-    │   ├── LEARNING-SYSTEM.md
-    │   ├── COMPETENCY-EVIDENCE-STANDARD.md
-    │   ├── LEARNING-CAPTURE-TEMPLATE.md
-    │   └── OPERATING-PROTOCOL.md
-    │
-    ├── domains/
-    │   ├── registry.yaml              # единственный реестр доменов
-    │   └── psychology/
-    │       ├── domain.yaml            # паспорт и версия домена
-    │       ├── README.md
-    │       ├── PROFESSIONAL-MODEL.md
-    │       ├── curriculum/
-    │       │   ├── module-I/
-    │       │   ├── module-II/
-    │       │   ├── module-II-A/
-    │       │   └── module-III/
-    │       ├── lessons/               # полные оригиналы вне модульной иерархии, если такова их каноническая форма
-    │       ├── dialogues/             # MI и иные серии с отдельной нумерацией
-    │       ├── casebook/
-    │       ├── competencies/
-    │       │   └── COMPETENCY-REGISTER.md
-    │       ├── learning/
-    │       │   └── LEARNING-LOG.md
-    │       └── archive/               # только исторические/замещённые материалы с provenance
-    │
-    ├── integrations/
-    │   ├── README.md
-    │   └── PROJECT-REGISTRY.md        # только ссылки, границы и связи с проектами
-    │
-    ├── governance/
-    │   ├── README.md
-    │   ├── architecture/
-    │   ├── source-of-truth-and-sync/
-    │   ├── continuity/
-    │   └── migration/
-    │
-    └── archive/                       # центральные исторические снимки и общесистемные архивы
+├── README.md
+├── DASHA.md
+├── docs/
+│   ├── core/
+│   │   ├── README.md
+│   │   ├── IDENTITY.md
+│   │   ├── PRINCIPLES.md
+│   │   ├── CORE-COMPETENCIES.md
+│   │   ├── METHODOLOGY.md
+│   │   ├── INTELLECTUAL-DEVELOPMENT.md
+│   │   ├── QUALITY.md
+│   │   ├── ERROR-MANAGEMENT.md
+│   │   ├── COMMUNICATION.md
+│   │   ├── GOVERNANCE.md
+│   │   ├── KNOWLEDGE-MANAGEMENT.md
+│   │   └── KNOWLEDGE-EVIDENCE-GOVERNANCE.md
+│   ├── learning-system/
+│   │   ├── README.md
+│   │   ├── LEARNING-SYSTEM.md
+│   │   ├── OPERATING-PROTOCOL.md
+│   │   ├── START-PROMPT.md
+│   │   └── PROFESSION-TEMPLATE.md
+│   ├── domains/
+│   │   ├── registry.yaml
+│   │   └── <domain_id>/
+│   │       ├── domain.yaml
+│   │       ├── README.md
+│   │       ├── curriculum/
+│   │       ├── lessons/
+│   │       ├── sources/
+│   │       ├── casebook/
+│   │       ├── roles/
+│   │       ├── competencies/
+│   │       ├── learning/
+│   │       └── archive/
+│   ├── integrations/
+│   │   ├── README.md
+│   │   └── PROJECT-REGISTRY.md
+│   ├── governance/
+│   │   ├── architecture/
+│   │   ├── source-of-truth-and-sync/
+│   │   ├── continuity/
+│   │   └── migration/
+│   ├── learning/
+│   │   ├── LEARNING-LOG.md
+│   │   └── COMPETENCY-REGISTER.md
+│   ├── psychology/                 # legacy path until Gate 2/4 migration
+│   └── archive/
+│       ├── source-repositories/
+│       └── ...
 ```
 
-## 3. Границы каталогов
+## 2. Why one monorepo
 
-### `docs/core/`
+Core and Learning System require one shared version. Domains remain isolated by package, manifest, curriculum, records and evidence. Separate repositories may be considered later only if independent access, release cycles or team ownership create a real operational need.
 
-Только универсальная идентичность и правила Даши: кто она, как взаимодействует, какие общие этические и интеллектуальные принципы соблюдает. Никаких полных психологических, инвестиционных или иных профессиональных программ.
+## 3. Domain versus role
 
-### `docs/learning-system/`
+Domain is a knowledge/practice area. Role is a professional function that may depend on one or more domains. The registry lists domains; each domain owns its own role profiles or links to role profiles with explicit dependencies. A role must declare its primary domain and supporting domains.
 
-Только общий метод обучения и подтверждения компетенций. Домен может уточнять критерии конкретного навыка, но не должен создавать альтернативную общую шкалу E0–E5.
+## 4. Canonical-source rules
 
-### `docs/domains/`
+- Core documents are canonical in `docs/core/`.
+- Universal learning rules are canonical in `docs/learning-system/`.
+- Domain-specific materials are canonical inside their domain package.
+- Project facts and artifacts remain in their own project workspace.
+- Legacy paths remain in place until a complete file-by-file inventory and approved migration map exist.
+- Archive copies are historical evidence, not competing active instructions.
 
-Каждый профессиональный домен самодостаточен и изолирован. `registry.yaml` содержит только карточки доменов и указатели, а не полные описания программ.
+## 5. Status
 
-Психология получает отдельный пакет. Внутри него сохраняются разные учебные серии и их оригинальная нумерация. MI-01…MI-33 остаются в `dialogues/` и не переименовываются в уроки Module I–III. Инвестиционная среда и другие программы не сливаются с MI.
-
-### `docs/integrations/`
-
-Только метаданные о связи с внешними проектами: название, URL, назначение, основной домен (если есть), границы данных и статус интеграции. Код, данные, планы и документация Crypto, AI Besedka и иных проектов остаются в собственных репозиториях.
-
-### `docs/governance/`
-
-Правила устройства, источники истины, синхронизация, контроль изменений, актуальное состояние и протокол миграции.
-
-### `docs/archive/`
-
-Исторические версии, baseline и общесистемные архивные снимки. Архив не является активным источником инструкций. Архив домена хранится внутри самого домена, если история относится только к нему.
-
-## 4. Правила паспортов и реестров
-
-Выбирается **YAML manifest + Markdown документы**:
-- `domains/registry.yaml` — индекс всех доменов;
-- `domains/<domain_id>/domain.yaml` — машинно-читаемый паспорт;
-- `README.md` внутри пакета — человекочитаемая точка входа;
-- полные программы, кейсы и журналы — отдельные Markdown файлы.
-
-Manifest хранит стабильные идентификаторы, статус, версию, scope, границы, ссылки на канонические документы и зависимости. Он не дублирует содержание учебной программы.
-
-Допустимые статусы: `proposed`, `active`, `paused`, `archived`. Для Psychology текущий статус должен быть подтверждён по актуальному журналу перед созданием manifest. Другой домен нельзя объявить active только потому, что он упоминается в старом документе.
-
-## 5. Карта текущих путей → целевых
-
-| Текущий путь | Целевой путь | Принцип переноса |
-|---|---|---|
-| `docs/dasha-personality-development-and-competencies.md` | `docs/core/IDENTITY-AND-PRINCIPLES.md` + доменная часть в Psychology | Сначала разделить по смыслу; исходник сохранить до полной сверки |
-| `docs/learning/LEARNING-SYSTEM.md` | `docs/learning-system/LEARNING-SYSTEM.md` | Перенос без изменения содержания, затем проверка ссылок |
-| `docs/learning/LEARNING-CAPTURE-TEMPLATE.md` | `docs/learning-system/LEARNING-CAPTURE-TEMPLATE.md` | Общий шаблон |
-| `docs/learning/COMPETENCY-REGISTER.md` | Разделить на Core и доменные реестры | Не переносить все уровни в Core; доменные уровни остаются в доменах |
-| `docs/learning/LEARNING-LOG.md` | Общая хронология → Learning System; доменные записи → соответствующий домен | Только после разметки записей; без потери дат и provenance |
-| `docs/psychology/**` | `docs/domains/psychology/**` | Сохранить подструктуру, нумерацию, оригиналы и ссылки |
-| `docs/continuity/**` | `docs/governance/continuity/**` | Сохранить историческую последовательность |
-| `docs/architecture/**` | `docs/governance/architecture/**` | Сохранить документы и историю |
-| `docs/plugin-skills/**` | `docs/core/plugin-skills/**` и/или `docs/learning-system/**` | Разделить общие и учебные навыки по назначению |
-| `docs/archive/**` | `docs/archive/**` | Оставить центральный архив; доменные архивы — внутри домена |
-
-Таблица задаёт направление. Для каждого файла будет создана построчная карта до начала перемещения; широкие маски `**` не заменяют пофайловую инвентаризацию.
-
-## 6. Безопасный протокол перемещения
-
-1. Снять полный список файлов, размеров и Git blob SHA на baseline и рабочей ветке.
-2. Назначить каждому файлу ровно одно целевое место и определить, является ли он каноном, зеркалом, указателем или исторической копией.
-3. Разделение смешанного файла выполнять отдельным изменением с таблицей покрытия: каждый исходный раздел должен быть учтён в новом месте.
-4. Перемещать небольшими группами; не выполнять массовый перенос и рефакторинг текста одним коммитом.
-5. Сохранять Git history через rename/move, когда возможно; не создавать копии с неясным статусом.
-6. Обновлять ссылки и навигацию в том же PR, где меняются пути.
-7. Проверить ссылки, отсутствие потерянных файлов, содержимое, нумерацию, manifest и обратимость.
-8. Удалять старый путь только после readback нового файла и проверки всех ссылок. Если нужны совместимые указатели, оставить короткую страницу-переадресацию.
-9. Обновлять Library и plugin только после проверки канонического набора в GitHub и отдельного readback каждого зеркала.
-
-## 7. Что не переносится в этот репозиторий
-
-- Содержимое других пользовательских репозиториев.
-- Секреты, токены, личные данные и чувствительные сведения.
-- Полные дубли профессиональных материалов в plugin.
-- Данные о компетенциях без подтверждающих доказательств.
-- Неутверждённые профессиональные модули как будто они уже существуют.
-
-## 8. Контрольные условия принятия структуры
-
-Структура готова к реализации, если:
-- Core, Learning System, Domains, Integrations, Governance и Archive имеют однозначные границы;
-- домен можно подключить по manifest и README без загрузки соседних доменов;
-- один и тот же реестр компетенций не дублируется в нескольких слоях;
-- проекты представлены только ссылками и границами;
-- миграция каждого файла обратима и проверяема;
-- текущие пути не меняются до завершения пофайловой карты и утверждения Gate 2.
+The structure is a specification plus partial implementation. Directory presence does not imply that its domain package, role, curriculum or records are complete or approved.
