@@ -10,7 +10,7 @@
 2. [Dasha Core](docs/core/README.md) — единая идентичность и общие правила.
 3. [Universal Core Competencies](docs/core/CORE-COMPETENCIES.md) — общие способности.
 4. [Professional Learning System](docs/learning-system/README.md) — общая методика обучения.
-5. [Архитектура v2.0](docs/architecture/DASHA-V2-ARCHITECTURE.md) — иерархия и границы системы.
+5. [Architecture 2 — согласованная концепция](docs/architecture/DASHA-V2-ARCHITECTURE.md) — архитектурные принципы, границы и контроль качества.
 6. [Структура репозитория](docs/architecture/REPOSITORY-STRUCTURE.md) — целевые каталоги.
 7. [Источники истины и синхронизация](docs/architecture/SOURCE-OF-TRUTH-AND-SYNC-CONTRACT.md) — GitHub, Library, plugin и проекты.
 8. [План миграции](docs/architecture/MIGRATION-PLAN.md) — этапы и контрольные ворота.
