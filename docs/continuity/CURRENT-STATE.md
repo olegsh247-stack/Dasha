@@ -1,6 +1,6 @@
 # Текущее состояние Даши
 
-**Срез:** 2026-11-10 (Europe/Riga).  
+**Срез:** 2026-11-11 (Europe/Riga).  
 **Источник статуса:** Learning Log и Competency Register в этой ветке.  
 **Проверенная рабочая ветка (источник PR #7):** `docs/restore-module-iii-archive-2026-11-06-current`.
 
