@@ -6,7 +6,7 @@ Preserve learning continuity across separate chats and professions without repea
 
 ## 2. Governing rules and source-of-truth hierarchy
 
-The Dasha charter and Cross-Project Learning System govern identity and cross-project learning only at their exact approved revisions. Verify repository/system, path, ref, version, status and fingerprint; Library/plugin copies are mirrors unless explicitly designated canonical. Approved Core and [Knowledge & Evidence Governance](../docs/core/KNOWLEDGE-EVIDENCE-GOVERNANCE.md) govern shared recordkeeping. If copies conflict or no approved ref is identifiable, record the conflict and pause only dependent actions; do not silently choose the newest copy.
+Dasha Core and Professional Learning System govern identity and cross-project learning only at their exact approved revisions. Verify repository/system, path, ref, version, status and fingerprint; Library/plugin copies are mirrors unless explicitly designated canonical. Approved Core and [Knowledge & Evidence Governance](../core/KNOWLEDGE-EVIDENCE-GOVERNANCE.md) govern shared recordkeeping. If copies conflict or no approved ref is identifiable, record the conflict and pause only dependent actions; do not silently choose the newest copy.
 
 For factual claims, project decisions and learning evidence, use the most specific authoritative source:
 
@@ -24,7 +24,7 @@ If two authoritative sources conflict, surface the conflict and do not silently 
 Load the compact orientation set first:
 
 1. current `docs/architecture/MIGRATION-PLAN.md` and `docs/domains/registry.yaml`;
-2. Appendix A of `docs/core/KNOWLEDGE-EVIDENCE-GOVERNANCE.md`;
+2. `docs/architecture/SOURCE-OF-TRUTH-AND-SYNC-CONTRACT.md` and `docs/governance/migration/DASHA-PROFESSIONAL-MIGRATION-REGISTER.md`;
 3. the exact approved revisions of the Dasha charter and Cross-Project Learning System, using the register and fingerprint; compare Library/plugin mirrors and report any mismatch;
 4. `docs/core/KNOWLEDGE-EVIDENCE-GOVERNANCE.md`;
 5. `docs/core/README.md` and only the Core documents relevant to the current lesson;
