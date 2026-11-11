@@ -18,7 +18,7 @@ The Casebook is a navigation and provenance index, not a second lesson archive. 
 
 ## Module II — Psychodynamics of Personality
 
-**Archive status: complete for all six supplied lesson originals.** Lessons 1–6 are archived in the intended sequence. The files preserve the complete source texts supplied by the user; Lesson 6 was supplied twice with identical content and is stored once.
+**GitHub archive status: complete for all six supplied lesson originals.** Lessons 1–6 are archived in the intended sequence and preserve the complete source texts supplied by the user; Lesson 6 was supplied twice with identical content and is stored once. Standalone Library mirrors for the six lessons are still pending.
 
 - [Lesson 1 — Internal conflict: when a person wants and fears at the same time](lessons/MODULE-II-LESSON-01-INTERNAL-CONFLICT.md) — identifying competing needs, possible threats, protective responses, and alternative explanations.
 - [Lesson 2 — Defense mechanisms](lessons/MODULE-II-LESSON-02-DEFENSE-MECHANISMS.md) — eight defenses, maturity groupings, a leadership simulation, and safeguards against premature interpretation.
@@ -50,14 +50,14 @@ This is an independent applied training block. It is not part of Module I, Modul
 - [Lesson 12 — “Когда правильного решения без потерь не существует”](lessons/SITUATIONAL-THINKING-LESSON-12-IRREVERSIBLE-TRADEOFFS.md) — full original archived; Alexey and Mikhail case corresponds to ST-13.
 - [Lesson 13 — “Интеграционная практика: Когда конфликт уже стал системой”](lessons/SITUATIONAL-THINKING-LESSON-13-INTEGRATION-PRACTICE.md) — full original archived; Family Office Atlas case corresponds to ST-14.
 
-**Archive status:** Full originals for Lessons 1–13 are archived in this branch. The course is recorded as completed in the training history; archive coverage is now complete. Detailed source locations and the lesson-to-case crosswalk are maintained in the [Module II-A source inventory](../learning/2026-11-04-SITUATIONAL-THINKING-SOURCE-INVENTORY.md).
+**Archive status:** Full originals for Lessons 1–13 are archived in GitHub and Library. The course is recorded as completed in the training history. The Library Lesson 13 file preserves the complete lesson but has a formatting difference from the GitHub canonical text; this remains a mirror-reconciliation item. Detailed source locations and the lesson-to-case crosswalk are maintained in the [Module II-A source inventory](../learning/2026-11-04-SITUATIONAL-THINKING-SOURCE-INVENTORY.md).
 
 **Separate practice block**
 - [Practice 1 — Four reconstructed dialogues](dialogues/SITUATIONAL-THINKING-PRACTICE-01-FOUR-RECONSTRUCTED-DIALOGUES.md) — Sergey/Zhanna (ST-01), Kolya/Sasha (ST-02), Anna/Mikhail (ST-03), Elena/Pavel (ST-04). These are reconstructed simulations, not four additional numbered lessons. ST-02 is an additional case, not a missing lesson.
 
 ## Module III — Motivational Interviewing
 
-Full original lessons supplied by the user and preserved separately from the Casebook summaries:
+Full original lessons supplied by the user and preserved separately from the Casebook summaries. All 33 canonical standalone files are present in GitHub and Library, one per session; identified superseded short standalone copies have been deleted:
 
 - [MI-01 — Ambivalence](dialogues/MI-01-ambivalence.md)
 - [MI-02 — Focusing and agenda mapping](dialogues/MI-02-focusing-agenda-mapping.md)
