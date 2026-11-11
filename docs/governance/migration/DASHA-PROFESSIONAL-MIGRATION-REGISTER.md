@@ -2,7 +2,7 @@
 
 **Дата исходного снимка:** 2026-11-11  
 **Источник:** `olegsh247-stack/Dasha_Professional`, branch `main`  
-**Source commit/tree SHA:** `01e778def4e5e9ac005b8174e6b705dbb922934e`  
+**Source tree SHA:** `01e778def4e5e9ac005b8174e6b705dbb922934e`  
 **Цель:** `olegsh247-stack/Dasha`, branch `architecture/dasha-v2-foundation`  
 **Статус:** миграция основных управляющих документов выполнена на рабочей ветке; архитектурная адаптация и валидация продолжаются.
 
