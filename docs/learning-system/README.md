@@ -1,58 +1,45 @@
-# Professional Learning System
+# Professional Learning System — единая система обучения
 
-**Status:** Approved — current edition approved 2026-11-10.  
-**Initial approved baseline:** v1.0.1.  
-**Previous component version:** v1.0.2.  
-**Current component version:** v1.1.0 (approved).  
-**Current source:** `main` (see [manifest.json](../manifest.json)).
+**Статус:** перенесённая основа, адаптация под Dasha v2.0 продолжается.  
+**Источник:** `Dasha_Professional/learning-system/README.md`, исходный blob сохранён в migration archive.
 
-## Purpose
+## Назначение
 
-A reusable system for launching and conducting structured professional education in a separate chat without repeatedly collecting information already established in Core, the selected profession module or learning records.
+Общая методика запуска, проведения и оценки обучения для всех профессиональных доменов и ролей Даши.
 
-## Architecture
+Она определяет **как учиться**, но не подменяет содержание профессии или домена.
 
-1. **Core** — identity, principles, universal methodology, quality, governance and knowledge-management rules.
-2. **Professional Learning System** — universal learning behavior, startup protocol, module template and progress protocol.
-3. **Knowledge & Evidence Governance** — exact source authority, separate Learning State and E0–E5 Evidence Level, and provenance-safe migration rules.
-4. **Profession module** — profession-specific curriculum, competencies, standards, sources, cases, exercises and assessment criteria.
-5. **Records** — shared Learning Log and Competency Register, plus profession-specific evidence and detailed learning artifacts.
-6. **Independent project integrations** — reference-only links in the active [integrations registry](../integrations/README.md). Independent projects remain their own sources of truth; no live technical connections or automatic synchronization are implied.
+## Архитектурное разделение
 
-## Governing cross-project documents
+1. **Dasha Core** — кто такая Даша, как мыслит, общается и соблюдает универсальные правила.
+2. **Universal Competencies** — общие способности, применимые в разных доменах.
+3. **Professional Learning System** — как ставятся цели, организуется обучение, оцениваются результаты и фиксируется прогресс.
+4. **Professional Domain** — предметные знания, curriculum, методы, источники и доменные компетенции.
+5. **Role / Specialization** — профиль требований конкретной профессиональной роли, возможно с зависимостями от нескольких доменов.
+6. **Records** — что действительно изучено, применено, продемонстрировано и подтверждено.
 
-The Dasha charter and Cross-Project Learning System are owned by the separate Dasha project. Their exact approved repository/path/ref/version/status/fingerprint must be verified before use. Library and plugin copies are mirrors unless an explicit authority record says otherwise. A newer timestamp or a branch ahead of main is not approval.
+## Ключевые документы
 
-The 2026-11-10 audit confirmed the canonical Dasha charter on GitHub `main`, version 2, blob `d231f2e203ce512876c2f00cfa5f5526e58b0c08`. The Library copy is version 1 and is a stale mirror. The exact authority binding for the separate Cross-Project Learning System document remains unresolved; Appendix A of [Knowledge & Evidence Governance](../core/knowledge-and-evidence-governance.md) records the evidence and required owner action.
+- [Learning System](LEARNING-SYSTEM.md) — универсальный учебный процесс.
+- [Operating Protocol](OPERATING-PROTOCOL.md) — запуск, продолжение, оценка, фиксация и миграция.
+- [Start Prompt](START-PROMPT.md) — стартовый протокол нового учебного чата.
+- [Profession Template](PROFESSION-TEMPLATE.md) — шаблон проектирования новой роли/профессиональной программы.
+- [Core](../core/README.md) — общие принципы и методология.
+- [Knowledge & Evidence Governance](../core/KNOWLEDGE-EVIDENCE-GOVERNANCE.md) — источники, происхождение и доказательства.
 
-## Start a learning chat
+## Текущие пути записей
 
-Use [START-PROMPT.md](START-PROMPT.md). The prompt points to the current approved `main` version. Do not use an old feature branch unless a current project instruction explicitly designates it.
+До завершения миграции доменных записей действующие центральные документы остаются:
+- `docs/learning/LEARNING-LOG.md`;
+- `docs/learning/COMPETENCY-REGISTER.md`.
 
-The startup process has two levels:
+После создания domain registry и проверки пофайловой карты доменные записи будут размещены в пакетах соответствующих доменов. Не создавать второй реестр или журнал ради новой структуры.
 
-- **Level 1 — required orientation:** project status and manifest, exact approved cross-project sources and Appendix A of Knowledge & Evidence Governance (including a comparison of mirrors), Core index, this system's Skill and progress protocol, the selected profession's entry documents, and the relevant shared/profession records.
-- **Level 2 — on-demand context:** load individual Core documents, prior lessons, casebooks, source packs and related project artifacts only when the lesson or a conflict requires them.
+## Правила
 
-If the profession module is absent from `main`, follow only the alternative-source pointers explicitly recorded in [PROJECT-STATUS.md](../PROJECT-STATUS.md). Do not infer approval from a branch name or inspect unrelated branches.
-
-Do not confuse a shorter startup with permission to skip the profession's authoritative curriculum or current progress records.
-
-## Files
-
-- [SKILL.md](SKILL.md) — universal instructions for all profession-learning chats.
-- [Knowledge & Evidence Governance](../core/knowledge-and-evidence-governance.md) — source authority, separate Learning State / Evidence Level, provenance and migration.
-- [START-PROMPT.md](START-PROMPT.md) — compact reusable startup prompt; specify a profession once.
-- [profession-template.md](profession-template.md) — standard for creating new profession modules.
-- [progress-protocol.md](progress-protocol.md) — continuity, evidence and recordkeeping rules.
-
-## Shared records
-
-- [Learning Log](../records/learning-log.md) — chronological learning events. It contains the initial program-design decision; detailed historical lesson records have not been imported.
-- [Competency Register](../records/competency-register.md) — current competency states and evidence pointers. It is initialized but has no imported or assessed competency entries yet.
-
-The shared records do not replace profession-specific histories or authoritative records of standalone projects.
-
-## Non-automatic synchronization
-
-A GitHub repository, chat history, Library and plugins do not synchronize themselves. A new chat must actually retrieve the latest files and write updates through an available, authorized integration. If write access is unavailable, produce the complete update record in the conversation, label it **NOT SAVED**, and identify its intended destination.
+- Не выдумывать отсутствующий домен, роль, curriculum или доказательства.
+- Не считать профессию активной только потому, что она описана в предложении.
+- Learning State и Evidence Level вести отдельно.
+- Успех в одном домене не подтверждает автоматически компетентность в другом.
+- Проектные данные остаются в соответствующем Project Workspace.
+- Library и plugin обновляются только после утверждения GitHub-источника и отдельной проверки зеркала.
