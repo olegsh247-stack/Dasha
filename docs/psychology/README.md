@@ -8,9 +8,11 @@
 - [Learning log](../learning/LEARNING-LOG.md) — chronological learning evidence.
 - [Psychology standards and corrections](../continuity/CORRECTIONS-AND-STANDARDS.md) — mandatory user-reviewed corrections.
 
-The Casebook is a navigation and provenance index, not a second lesson archive. Full standalone originals are present in GitHub for Module II Lessons 1–6, Module II-A Lessons 1–13, and Module III MI-01…MI-33. Investment-environment psychology has standalone GitHub originals for Lessons 8–12 and Integration Practice 1; Lessons 2–7 remain recorded in the Learning Log but are not separately archived here. Module I completion is recorded, but its complete source file is not present in this repository. The separate four-dialogue situational-thinking practice block is an explicitly reconstructed teaching simulation, not a numbered lesson.
+The Casebook is a navigation and provenance index, not a second lesson archive. Full standalone originals are present in GitHub for Module I (one complete 518-line user-supplied source file), Module II Lessons 1–6, Module II-A Lessons 1–13, and Module III MI-01…MI-33. The Module I Library original remains at `/Даша/Вставленный текст(1).txt`; its GitHub archival copy is linked below. Investment-environment psychology has standalone GitHub originals for Lessons 8–12 and Integration Practice 1; the opening item and Lessons 2–7 are recorded in the Learning Log but are not separately archived as full source files. The separate four-dialogue situational-thinking practice block is an explicitly reconstructed teaching simulation, not a numbered lesson.
 
 ## Module I — Active listening and professional conversation
+
+- [Complete original user-supplied source (518 lines)](lessons/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt) — two titled lessons, Case 3, Lesson 4, embedded exercises, and the final control practice. This is one source file, not five separately numbered lesson files.
 
 **Training status:** completed — four lessons and a final control practice. The Learning Log identifies the user-supplied source file (518 lines), but a complete standalone Module I source file is not present in the current GitHub archive. The Casebook preserves selected fragments and summaries only; no missing dialogue is reconstructed.
 
@@ -104,4 +106,4 @@ Full original lessons supplied by the user and preserved separately from the Cas
 - [Lesson 12 — Psychological resilience of leaders and investors](lessons/LESSON-12-PSYCHOLOGICAL-RESILIENCE-LEADERS-INVESTORS.md)
 - [Integration Practice 1 — The Price of Silence](lessons/INTEGRATION-PRACTICE-01-PRICE-OF-SILENCE.md)
 
-Full standalone originals for Lessons 8–12 and Integration Practice 1 are present in GitHub. Lessons 2–7 remain in the learning history but are not separately archived as full files. Do not confuse this sequence with Module II-A Lessons 1–13.
+Full standalone originals for Lessons 8–12 and Integration Practice 1 are present in GitHub. The opening item “Этап 1. Как устроен инвестиционный мир” and Lessons 2–7 are documented in the Learning Log, but their complete original texts are not archived as standalone files. Known source titles are Lesson 2 “Формальная власть и реальное влияние в инвестиционном бизнесе”, Lesson 3 “Путь инвестиционного решения: от идеи до сделки”, Lesson 4 “Когда группа принимает решение, а отвечает один человек”, Lesson 5 “Психология денег и богатства”, Lesson 6 “Психология власти, статуса и контроля”, and Lesson 7 “Нарциссические механизмы в деловой среде”. Library mirrors for the standalone investment files are not present. Do not confuse this sequence with Module II-A Lessons 1–13.
