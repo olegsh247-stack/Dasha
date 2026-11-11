@@ -14,7 +14,7 @@ The Casebook is a navigation and provenance index, not a second lesson archive. 
 
 - [Complete original user-supplied source (518 lines)](lessons/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt) — two titled lessons, Case 3, Lesson 4, embedded exercises, and the final control practice. This is one source file, not five separately numbered lesson files.
 
-**Training status:** completed — four lessons and a final control practice. The Learning Log identifies the user-supplied source file (518 lines), but a complete standalone Module I source file is not present in the current GitHub archive. The Casebook preserves selected fragments and summaries only; no missing dialogue is reconstructed.
+**Training status:** completed — four lessons and a final control practice. The complete 518-line user-supplied source is preserved as one standalone file in GitHub (`lessons/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt`) and in Library (`/Даша/Вставленный текст(1).txt`). The GitHub text was verified identical to the full Library readback. The source contains two titled lessons, Case 3, Lesson 4, embedded exercises, and the final control practice; it is not five separately numbered lesson files.
 
 ## Module II — Psychodynamics of Personality
 
