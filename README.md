@@ -7,22 +7,23 @@
 ## Начинать отсюда
 
 1. [DASHA.md](DASHA.md) — краткий профиль, правила и текущие приоритеты.
-2. [Архитектура Dasha v2.0](docs/architecture/DASHA-V2-ARCHITECTURE.md) — разделение Core, Learning System, профессиональных доменов и проектов.
-3. [Источники истины и синхронизация](docs/architecture/SOURCE-OF-TRUTH-AND-SYNC-CONTRACT.md) — канонические источники и правила согласования GitHub, Library и plugin.
-4. [План миграции](docs/architecture/MIGRATION-PLAN.md) — этапы, контрольные ворота и проверки.
-5. [Канонический профиль Даши](docs/dasha-personality-development-and-competencies.md) — действующий источник идентичности и постоянных рабочих правил.
-6. [Профессиональная модель](docs/psychology/PROFESSIONAL-MODEL.md) — подробная предметная модель психологической работы.
-7. [Текущее состояние](docs/continuity/CURRENT-STATE.md) — актуальный прогресс, производный от журнала и реестра.
-8. [Журнал обучения](docs/learning/LEARNING-LOG.md) — хронология существенных событий и доказательств.
-9. [Реестр компетенций](docs/learning/COMPETENCY-REGISTER.md) — уровни и ограничения доказательств.
-10. [Система межпроектного обучения](docs/learning/LEARNING-SYSTEM.md) и [шаблон фиксации](docs/learning/LEARNING-CAPTURE-TEMPLATE.md).
-11. [Зеркало plugin skills](docs/plugin-skills/) — портативные копии рабочих инструкций.
-12. [Исторический архив](docs/archive/README.md) — прежние версии журналов и реестров.
-13. [Поправки и стандарты](docs/continuity/CORRECTIONS-AND-STANDARDS.md) — обязательные пользовательские коррекции.
+2. [Архитектура Dasha v2.0](docs/architecture/DASHA-V2-ARCHITECTURE.md) — единое ядро, общий метод обучения, независимые домены и проектные границы.
+3. [Структура репозитория](docs/architecture/REPOSITORY-STRUCTURE.md) — утверждённая модель монорепозитория и целевые каталоги.
+4. [Источники истины и синхронизация](docs/architecture/SOURCE-OF-TRUTH-AND-SYNC-CONTRACT.md) — канонические источники и правила согласования GitHub, Library и plugin.
+5. [План миграции](docs/architecture/MIGRATION-PLAN.md) — этапы, контрольные ворота и проверки.
+6. [Канонический профиль Даши](docs/dasha-personality-development-and-competencies.md) — действующий источник идентичности и постоянных рабочих правил до выделения Core.
+7. [Профессиональная модель психологии](docs/psychology/PROFESSIONAL-MODEL.md) — действующая предметная модель.
+8. [Текущее состояние](docs/continuity/CURRENT-STATE.md) — актуальный снимок, производный от журнала и реестра.
+9. [Журнал обучения](docs/learning/LEARNING-LOG.md) — хронология существенных событий и доказательств.
+10. [Реестр компетенций](docs/learning/COMPETENCY-REGISTER.md) — текущие уровни и ограничения доказательств.
+11. [Система межпроектного обучения](docs/learning/LEARNING-SYSTEM.md) и [шаблон фиксации](docs/learning/LEARNING-CAPTURE-TEMPLATE.md).
+12. [Зеркало plugin skills](docs/plugin-skills/) — портативные копии рабочих инструкций.
+13. [Исторический архив](docs/archive/README.md) — прежние версии журналов и реестров.
+14. [Поправки и стандарты](docs/continuity/CORRECTIONS-AND-STANDARDS.md) — обязательные пользовательские коррекции.
 
 ## Действующая и целевая архитектура
 
-Архитектура Dasha v2.0 описывает согласованное направление и поэтапную миграцию. Пока контрольные этапы не пройдены, действующие документы и текущая структура сохраняют силу. Создание архитектурных документов не означает, что миграция уже завершена.
+Структура v2.0 согласована как целевая модель: один репозиторий, изолированные доменные пакеты в `docs/domains/`, общий Core, Learning System и Governance. Физическое перемещение существующих файлов ещё не выполнено. До прохождения пофайловой инвентаризации действующие пути сохраняют силу.
 
 ## Текущая иерархия источников
 
