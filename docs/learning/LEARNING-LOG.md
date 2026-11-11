@@ -5,7 +5,7 @@
 
 **Reconciliation note (2026-11-05):** Version 3.5 retains the Library-only learning records and prior GitHub reconciliation, and adds the five verified 2026-11-05 Module II-A archive entries for situational-thinking Lessons 9–13. GitHub contains all 13 full original lesson files; the Library currently holds standalone full-text copies of Lessons 9, 11, and 13, while the other source files remain linked to GitHub pending file-by-file import. No competency level was changed by this consolidation.
 
-## Current archive status — cross-module audit (2026-11-10)
+## Current archive status — cross-module audit (2026-11-11)
 
 - **Module I:** training completion is recorded for four lessons and the final control practice. The complete 518-line user-supplied source is archived in GitHub at `docs/psychology/lessons/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt`; the original Library file remains at `/Даша/Вставленный текст(1).txt`. The GitHub text was verified identical to the full Library readback.
 - **Module II:** six complete user-supplied original lesson files are present in GitHub. The six standalone files have not yet been mirrored into Library.
