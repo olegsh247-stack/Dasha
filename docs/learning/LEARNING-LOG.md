@@ -642,6 +642,7 @@
 - **Evidence level before → after:** No formal level change. This adds conceptual learning and a structured hypothetical investigation plan, not evidence of independently assessed or repeatable professional competence. Existing E3 investment and financial behaviour psychology remains limited to simulated advisory case formulation.
 - **Project evidence pointer:** Dasha conversation dated 2026-11-04; user-provided text “Занятие 4. Когда группа принимает решение, а отвечает один человек”.
 - **Register updated:** No — no independently assessed applied demonstration or basis for a competency-level change.
+- **Archive correction (2026-11-11):** The full original was supplied in the 2026-11-04 conversation, but no separate standalone Lesson 4 source file is present in the current GitHub tree or Library. Commit `8cc5668` modified only this Learning Log (+17 lines, -1), not a standalone lesson file. The earlier claim that the full source had been saved as a standalone file is not supported by the commit contents. The original message is not currently available as a separate attachment/file in the archive; do not reconstruct it. Re-send the original to restore it verbatim.
 
 
 ### 2026-11-04 — Lesson 5: psychology of money and wealth
