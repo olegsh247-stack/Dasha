@@ -6,7 +6,7 @@ Preserve learning continuity across separate chats and professions without repea
 
 ## 2. Governing rules and source-of-truth hierarchy
 
-The Dasha charter and Cross-Project Learning System govern identity and cross-project learning only at their exact approved revisions. Verify repository/system, path, ref, version, status and fingerprint; Library/plugin copies are mirrors unless explicitly designated canonical. Approved Core and [Knowledge & Evidence Governance](../core/knowledge-and-evidence-governance.md) govern shared recordkeeping. If copies conflict or no approved ref is identifiable, record the conflict and pause only dependent actions; do not silently choose the newest copy.
+The Dasha charter and Cross-Project Learning System govern identity and cross-project learning only at their exact approved revisions. Verify repository/system, path, ref, version, status and fingerprint; Library/plugin copies are mirrors unless explicitly designated canonical. Approved Core and [Knowledge & Evidence Governance](../docs/core/KNOWLEDGE-EVIDENCE-GOVERNANCE.md) govern shared recordkeeping. If copies conflict or no approved ref is identifiable, record the conflict and pause only dependent actions; do not silently choose the newest copy.
 
 For factual claims, project decisions and learning evidence, use the most specific authoritative source:
 
@@ -23,11 +23,11 @@ If two authoritative sources conflict, surface the conflict and do not silently 
 
 Load the compact orientation set first:
 
-1. current `PROJECT-STATUS.md` and `manifest.json`;
-2. Appendix A of `core/knowledge-and-evidence-governance.md`;
+1. current `docs/architecture/MIGRATION-PLAN.md` and `docs/domains/registry.yaml`;
+2. Appendix A of `docs/core/KNOWLEDGE-EVIDENCE-GOVERNANCE.md`;
 3. the exact approved revisions of the Dasha charter and Cross-Project Learning System, using the register and fingerprint; compare Library/plugin mirrors and report any mismatch;
-4. `core/knowledge-and-evidence-governance.md`;
-5. `core/README.md` and only the Core documents relevant to the current lesson;
+4. `docs/core/KNOWLEDGE-EVIDENCE-GOVERNANCE.md`;
+5. `docs/core/README.md` and only the Core documents relevant to the current lesson;
 6. `learning-system/SKILL.md` and this protocol;
 7. the selected profession's current README, approved curriculum and profession-specific Skill;
 8. relevant profession-specific records and the latest relevant entries in the shared Learning Log and Competency Register.
@@ -91,7 +91,7 @@ The register is a current snapshot, not a second narrative journal. Every demons
 
 ## 7. Evidence rules
 
-Learning State and Evidence Level are independent dimensions. Apply the E0–E5 minimum evidence criteria in `core/knowledge-and-evidence-governance.md`. Distinguish reading, explanation, guided exercise, independent application, repeatability and external review. Keep Dasha's evidence separate from the user's. Ratings, attendance, confidence and lesson counts do not promote an E-level.
+Learning State and Evidence Level are independent dimensions. Apply the E0–E5 minimum evidence criteria in `docs/core/KNOWLEDGE-EVIDENCE-GOVERNANCE.md`. Distinguish reading, explanation, guided exercise, independent application, repeatability and external review. Keep Dasha's evidence separate from the user's. Ratings, attendance, confidence and lesson counts do not promote an E-level.
 
 ## 8. End-of-session update
 
@@ -141,4 +141,4 @@ Transfer a competency only when its meaning and evidence genuinely apply to the 
 
 No automatic synchronization is assumed between chats, GitHub, Library or plugins. Every saved update identifies exact target/source system, path, ref, version, date and fingerprint where available. Compare mirrors before claiming synchronization; preserve destination-only content.
 
-Historical imports must follow `core/knowledge-and-evidence-governance.md`: freeze source snapshots; inventory every record; preserve original IDs, event dates, authorship, participant, exact path/ref/fingerprint and artifact lineage; classify originals, supporting evidence, summaries, reconstructions, superseded items, duplicates and conflicts; map Learning State and Evidence Level independently; import only after explicit batch review; verify counts, IDs, links and source integrity. Do not rewrite source originals, silently deduplicate, or retroactively promote evidence. A missing historical record in the shared system is not evidence that the learning never occurred.
+Historical imports must follow `docs/core/KNOWLEDGE-EVIDENCE-GOVERNANCE.md`: freeze source snapshots; inventory every record; preserve original IDs, event dates, authorship, participant, exact path/ref/fingerprint and artifact lineage; classify originals, supporting evidence, summaries, reconstructions, superseded items, duplicates and conflicts; map Learning State and Evidence Level independently; import only after explicit batch review; verify counts, IDs, links and source integrity. Do not rewrite source originals, silently deduplicate, or retroactively promote evidence. A missing historical record in the shared system is not evidence that the learning never occurred.

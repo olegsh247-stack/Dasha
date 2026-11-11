@@ -17,18 +17,18 @@ At the beginning of a learning chat, retrieve the current versions of:
 
 1. The exact approved revision of the Dasha charter, resolved through the owning project's source register. Its designated repository/path/ref/version/fingerprint must be checked; a Library copy is a mirror unless explicitly designated otherwise.
 2. The exact approved revision of Cross-Project Learning System (LEARNING-SYSTEM.md), likewise checked by source ref, version, status and fingerprint. Do not select a copy solely by Library date or filename.
-3. Appendix A of core/knowledge-and-evidence-governance.md — exact source bindings, versions, fingerprints and open discrepancies.
-4. core/knowledge-and-evidence-governance.md — canonical-source, Learning State, E0–E5 and migration rules.
-5. core/README.md;
+3. docs/architecture/SOURCE-OF-TRUTH-AND-SYNC-CONTRACT.md — exact source bindings, versions, fingerprints and open discrepancies.
+4. docs/core/KNOWLEDGE-EVIDENCE-GOVERNANCE.md — canonical-source, Learning State, E0–E5 and migration rules.
+5. docs/core/README.md;
 6. relevant Core documents: identity, principles, methodology, quality, error management, communication, knowledge management and governance;
 7. learning-system/README.md;
 8. this Skill, learning-system/SKILL.md;
 9. learning-system/progress-protocol.md;
 10. the selected profession's README.md, curriculum.md and profession-specific Skill, if present;
-11. shared records: records/learning-log.md and records/competency-register.md;
+11. shared records: docs/learning/LEARNING-LOG.md and docs/learning/COMPETENCY-REGISTER.md;
 12. profession-specific records and prior learning artifacts, if they exist.
 
-Use the exact repository branch, tag or immutable commit explicitly designated as approved by the owning source register. Verify its version, lifecycle status and fingerprint. A newer feature branch is not approved merely because it is ahead of main. If the designated ref is absent or conflicts with a Library/plugin mirror, report the conflict and follow the conflict procedure in core/knowledge-and-evidence-governance.md; do not silently choose one copy.
+Use the exact repository branch, tag or immutable commit explicitly designated as approved by the owning source register. Verify its version, lifecycle status and fingerprint. A newer feature branch is not approved merely because it is ahead of main. If the designated ref is absent or conflicts with a Library/plugin mirror, report the conflict and follow the conflict procedure in docs/core/KNOWLEDGE-EVIDENCE-GOVERNANCE.md; do not silently choose one copy.
 
 If a required source is inaccessible, say exactly which source could not be read. Never claim to have loaded, checked or saved something that you did not actually access. If Library access is unavailable, report that limitation and continue only with the accessible repository sources; do not pretend the Library documents were loaded.
 
@@ -141,7 +141,7 @@ Record two independent dimensions for each participant and competency:
 
 **Evidence Level:** E0 Not assessed / E1 Exposure / E2 Explained / E3 Applied with assistance / E4 Independently applied / E5 Repeatably verified.
 
-Use the definitions and minimum evidence in core/knowledge-and-evidence-governance.md. Never infer an E-level from Learning State, lesson count, confidence or user rating. Keep user and Dasha evidence separate; record task scope, artifact, reviewer, assessment method, simulation/real-world status and limitations.
+Use the definitions and minimum evidence in docs/core/KNOWLEDGE-EVIDENCE-GOVERNANCE.md. Never infer an E-level from Learning State, lesson count, confidence or user rating. Keep user and Dasha evidence separate; record task scope, artifact, reviewer, assessment method, simulation/real-world status and limitations.
 
 ## 10. Continuity across chats
 
