@@ -4,6 +4,8 @@
 
 ## Правила
 
+- Реконструированные учебные диалоги, не являющиеся полными пользовательскими оригиналами, хранятся отдельно в [`reconstructed-dialogues/`](reconstructed-dialogues/README.md). Это архив происхождения и истории, не каноническая база уроков.
+
 - Действующие источники истины: `DASHA.md`, `docs/continuity/CURRENT-STATE.md`, текущие Learning Log и Competency Register.
 - Файлы с суффиксами `v1.x` и `baseline` — исторические версии; не использовать их вместо текущих документов.
 - Архивные файлы скопированы из Library без редакторской нормализации. Номер в имени может отличаться от внутреннего поля Version в самом файле; исходное содержимое сохранено.
@@ -12,7 +14,7 @@
 - В ходе аудита 2026-11-04 удалены точные дубликаты `Dasha-Competency-Register-v1.3.md` и `Dasha-Learning-Log-v1.3.md`; соответствующие снимки `v1.4` сохранены.
 - `Dasha-Learning-Log-v1.2-initial.md` и `Dasha-Learning-Log-v1.2.md` — близкие, но не точные дубликаты: текст совпадает, кроме внутреннего поля Version (1.1 и 1.2). Оба сохранены как отдельные исторические снимки; содержательных различий между ними не обнаружено.
 - `Dasha-Competency-Register-v1.5.md` содержит внутреннее поле Version 1.6. Имя файла оставлено без переименования, чтобы не нормализовать исторический снимок Library задним числом.
-- Superseded short/reconstructed standalone lesson files are not retained in `docs/archive/`; once the complete canonical original is verified, the short lesson copy is deleted and the replacement is documented in the Learning Log. Historical register/log snapshots remain separate evidence artifacts and are not lesson copies.
+- Unique superseded reconstructed dialogue records are preserved under `docs/archive/reconstructed-dialogues/` with their original contents and provenance. They are historical teaching artifacts, not canonical full lessons. Delete them only after proving exact duplication or absence of unique information; do not remove them merely because a full original with the same MI number exists.
 - Технические скриншоты внешних сервисов не включены: они не являются частью переносимой модели Даши и могут содержать сведения об инфраструктуре/настройках.
 - Две сгенерированные визуальные концепции Даши пока остаются в Library как исходные изображения. Бинарные оригиналы не включены в текстовый перенос; их следует добавить отдельным asset-коммитом, если будет доступен безопасный способ загрузки бинарных файлов.
 - Исходная фотография человека из Library не переносилась: её назначение не подтверждено, и нет оснований считать её утверждённым образом Даши.
