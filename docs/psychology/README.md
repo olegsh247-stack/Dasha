@@ -66,4 +66,4 @@ The files preserve the complete supplied originals, including the integration pr
 
 - [Module III index and all 33 lessons](module-iii/README.md)
 
-All 33 lesson texts were transferred from the Dasha Library. Wording is preserved; only consistent UTF-8/LF line endings, trailing-whitespace removal, and Markdown heading spacing were applied. No summaries or reconstructed substitutes are used.
+All 33 lesson texts were transferred from the Dasha Library. Wording is preserved; consistent UTF-8/LF line endings, trailing-whitespace removal, Markdown heading spacing, and valid Markdown table formatting were applied. No summaries or reconstructed substitutes are used.
