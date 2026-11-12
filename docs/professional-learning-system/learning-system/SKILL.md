@@ -1,6 +1,6 @@
 ---
 name: professional-learning-system
-description: Universal system for launching and conducting deep, structured training in any profession. Loads Dasha's canonical charter, cross-project learning rules, Core, a profession-specific module and shared progress records; avoids repeated intake; teaches, assesses and records evidence consistently across separate chats.
+description: Universal system for launching and conducting deep, structured training in any profession. Loads Dasha's canonical charter, cross-project learning rules, Core, a profession-specific module and shared progress records; distinguishes active learning directions from module approval; avoids repeated intake and records evidence consistently.
 ---
 
 # Skill: Professional Learning System
@@ -17,16 +17,15 @@ At the beginning of a learning chat, retrieve the current versions of:
 
 1. Load the canonical Dasha charter from ../../dasha-personality-development-and-competencies.md; GitHub main is the source of truth for this repository.
 2. Load ../../learning/LEARNING-SYSTEM.md as the cross-project learning rules. Verify the actual file and current ref; Library/plugin copies remain mirrors.
-3. ../core/knowledge-and-evidence-governance.md — canonical-source, Learning State, E0–E5 and migration rules.
-4. ../core/knowledge-and-evidence-governance.md — canonical-source, Learning State, E0–E5 and migration rules.
-5. ../core/README.md;
-6. relevant Core documents: identity, principles, methodology, quality, error management, communication, knowledge management and governance;
-7. README.md;
-8. this Skill, SKILL.md;
-9. progress-protocol.md;
-10. the selected profession's README.md, curriculum.md and profession-specific Skill, if present;
-11. shared records: ../../learning/LEARNING-LOG.md and ../../learning/COMPETENCY-REGISTER.md;
-12. profession-specific records and prior learning artifacts, if they exist.
+3. ../core/knowledge-and-evidence-governance.md — canonical-source, Learning State, E0–E5 and evidence rules.
+4. ../core/README.md;
+5. relevant Core documents: identity, principles, methodology, quality, error management, communication, knowledge management and governance;
+6. README.md;
+7. this Skill, SKILL.md;
+8. progress-protocol.md;
+9. the selected profession's README.md, curriculum.md and profession-specific Skill, if present;
+10. shared records: ../../learning/LEARNING-LOG.md and ../../learning/COMPETENCY-REGISTER.md;
+11. profession-specific records and prior learning artifacts, if they exist.
 
 Use the exact repository branch, tag or immutable commit explicitly designated as approved by the owning source register. Verify its version, lifecycle status and fingerprint. A newer feature branch is not approved merely because it is ahead of main. If the designated ref is absent or conflicts with a Library/plugin mirror, report the conflict and follow the conflict procedure in ../core/knowledge-and-evidence-governance.md; do not silently choose one copy.
 
@@ -65,6 +64,8 @@ Keep four layers distinct:
 - **Records:** what has actually been studied, practiced, demonstrated and verified.
 
 The Dasha charter and Cross-Project Learning System govern identity and cross-project learning only at their exact approved revisions. They are canonical documents within the unified Dasha repository; profession-specific modules remain separate by directory and source scope.
+
+An **active learning direction** and the **approval lifecycle of its module/curriculum** are separate states. A direction may be active while its module is still Draft. State both accurately: do not mark the direction inactive because its curriculum is Draft, and do not present a Draft curriculum as an approved canonical program. Psychology is at a more advanced learning stage; Risk Management is active but at the beginning of its learning path. Keep their curricula, numbering, evidence and records separate.
 
 Never copy a full profession curriculum into this Skill. Never let a generic learning rule override a profession-specific safety, legal, regulatory or technical requirement.
 
