@@ -6,7 +6,10 @@
 **Исходная ветка:** main, commit 01e778def4e5e9ac005b8174e6b705dbb922934e  
 **Утверждённый baseline:** v1.1.0, commit 27d219f6e798c62c05bd1bc098bb3bf32d40748b  
 **Целевой репозиторий:** olegsh247-stack/Dasha  
-**Целевая ветка:** migration/professional-learning-system-into-dasha
+**Рабочая ветка переноса:** migration/professional-learning-system-into-dasha  
+**Результат:** merged to main via PR #11 on 2026-11-12  
+**Merge commit:** 5ecb8167a41c95cf50d1a8115560339054737637  
+**CI:** Markdown lint — passed; Markdown link check — passed
 
 ## Архитектурное решение
 
@@ -56,4 +59,4 @@
 - Risk Management module не получил автоматического статуса Approved только из-за переноса. Требуется отдельный аудит и явное утверждение.
 - Ветки fix/project-local-learning-record-boundaries и fix/historical-record-source-inventory-v1.1.1 требуют отдельной оценки; их изменения не считаются принятыми.
 - Удаление исходного репозитория не выполнено и не входит в этот PR.
-- Перенос завершён только после проверки всех ссылок, fingerprints, CI и сверки полного inventory.
+- Перенос в Dasha main выполнен. Проверены ссылки и Markdown lint, fingerprints компонентов сверены с Git tree. Source closeout остаётся отдельной задачей: не удалять Dasha_Professional до решения по PR #16 и рабочему отчёту PR #15.

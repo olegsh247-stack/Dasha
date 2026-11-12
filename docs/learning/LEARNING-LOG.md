@@ -825,4 +825,4 @@
 - **Corrections / open questions:** the Risk Management curriculum requires a separate content audit and explicit approval before it can be treated as an approved module. Historical lesson records, if any, require separate inventory and approval; no bulk historical import was performed.
 - **Next step:** audit and approve the Risk Management module; then establish the verified learning continuation point and record subsequent learning in the shared Dasha registries.
 - **Source reference:** migration batch `MIG-2026-11-12-DASHA-PROFESSIONAL-01`; see `docs/professional-learning-system/MIGRATION-REPORT.md`.
-- **Saved / verified:** appended to the unified Learning Log on migration branch; source event and source snapshot remain unchanged.
+- **Saved / verified:** appended to the unified Learning Log and merged to main in PR #11 (2026-11-12); source event and source snapshot remain unchanged.

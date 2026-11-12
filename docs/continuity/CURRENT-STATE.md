@@ -1,8 +1,8 @@
 # Текущее состояние Даши
 
 **Срез:** 2026-11-12 (Europe/Riga).  
-**Источник статуса:** Learning Log и Competency Register в этой ветке.  
-**Ветка документации:** `migration/professional-learning-system-into-dasha` (подготовлен PR; main ещё не изменена).
+**Источник статуса:** Learning Log и Competency Register в main.  
+**Ветка документации:** `main`; миграция Professional Learning System включена PR #11 от 2026-11-12.
 
 ## Активный фокус
 
