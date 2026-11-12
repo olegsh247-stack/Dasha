@@ -32,7 +32,7 @@ Both standalone files preserve the complete lesson texts supplied by the user, i
 - [Separate four-dialogue reconstructed practice block](../psychology/dialogues/SITUATIONAL-THINKING-PRACTICE-01-FOUR-RECONSTRUCTED-DIALOGUES.md)
 - [Casebook](../psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md)
 - [Psychology README](../psychology/README.md)
-- [Source inventory](2026-11-04-SITUATIONAL-THINKING-SOURCE-INVENTORY.md)
+- [Source inventory](SITUATIONAL-THINKING-SOURCE-INVENTORY.md)
 
 ## Current archive boundary
 
