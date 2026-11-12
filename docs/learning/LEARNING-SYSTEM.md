@@ -40,11 +40,12 @@ Project-specific chats and repositories remain authoritative for their own facts
 
 For educational lesson archives, maintain one complete canonical standalone file per lesson. After a complete user-supplied original has been verified in place, delete the superseded short or reconstructed standalone lesson file; do not retain it as a second historical copy. Record the replacement in the Learning Log. Casebook entries may remain as concise navigation summaries, but they are not additional lesson files. Do not delete unique source material or historical evidence records that are not duplicate lesson artifacts.
 
-### C. Consolidate centrally
+### C. Maintain domain records and consolidate transferable learning
 
-- Add accepted transferable events to the Learning Log.
-- Reassess only the relevant rows in the Competency Register.
-- Promote levels only when the evidence scale is satisfied.
+- Record domain-specific lessons, practices, corrections, and evidence in that domain's canonical learning history.
+- Add only explicitly accepted cross-domain learning to the Cross-Domain Learning Log.
+- Reassess competencies only in the relevant domain register; never transfer levels automatically between domains.
+- Update the Cross-Domain Competency Index only when domain ownership, status, or canonical pointers change.
 - Preserve links/pointers to the source project; do not copy project internals wholesale.
 
 ### D. Update the plugin selectively
