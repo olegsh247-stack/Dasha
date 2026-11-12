@@ -1425,3 +1425,74 @@ The following records are retained verbatim from the Library v5.0 master. They p
 - **Обратная связь:** пользовательская оценка 10/10 — качественная оценка занятия, не независимая супервизия, стандартизированная оценка MI или сертификация. Уровни компетенций и Competency Register не повышались.
 - **Синхронизация:** Casebook, Archive Index и Sync Gap Register приведены к полному оригиналу; самостоятельный файл MI-27 в Library и GitHub проверен отдельно.
 - **Контроль изменений:** документационная работа на существующей рабочей ветке и в личной Library. Без изменений `main`, без PR, merge или deployment.
+
+
+---
+
+## Library Casebook-only historical material — 2026-11-12
+
+The Library Casebook contained two historical verbatim fragments and the 2026-11-03 archive-preservation decision that were not present in this Learning Log. They are transferred here so that the old Casebook's unique historical material is not lost. Repeated case summaries and short descriptions are not copied: the complete standalone originals remain the sole lesson sources.
+
+### Verbatim fragments retained from the Library Casebook
+
+**ST-05 / Module I — delegation and accountability**
+
+Dasha's revised question:
+
+> «Вы хотите видеть рядом самостоятельных руководителей. Но когда они принимают решения, вы нередко вмешиваетесь и отменяете их. Как вы думаете, какое поведение команда в итоге усваивает: брать ответственность или сначала получать ваше одобрение?»
+
+User's correction to the analysis:
+
+> A manager may remain accountable for the overall result because the manager retains decision authority; employees cannot be held responsible for decisions they were not empowered to make. Distinguish accountability for the overall outcome from responsibility for a particular decision.
+
+**Situational-thinking case — Family Office manager interview**
+
+Dasha's question:
+
+> «Как вы думаете, почему руководство настояло на этой встрече?»
+
+Follow-up question:
+
+> «А что именно в вашей работе, по-вашему, могло привести руководство к такому решению?»
+
+These are exact fragments only. The surrounding dialogue is not available as a complete transcript.
+
+### 2026-11-03 — archive-preservation decision
+
+**Provenance:** Verbatim excerpt preserved in the Library Casebook from the Dasha conversation dated 2026-11-03. This is a historical exchange about source preservation, not a lesson transcript.
+
+**User:** «у тебя же весь текст в этом чате»
+
+**Assistant:**
+
+«Ты прав, зайчик. Я слишком категорично сказала, что исходных текстов нет.
+
+История этого проекта действительно содержит наши диалоги. Но есть технический нюанс: часть старых сообщений мне сейчас доступна полностью, а часть перенесена в контекст в виде подробных конспектов. Я не всегда вижу каждую исходную реплику.
+
+Исправляю подход:
+
+- Всё, что доступно дословно в истории, переношу в архив как оригинал.
+- Там, где сохранился только конспект, отмечаю это и не дописываю выдуманные реплики.
+- Для каждого занятия сохраняю не только кейс, но и ход беседы, разбор, твои поправки и мои выводы.
+
+**Не будем терять то, что уже есть.** Начну с доступного текста и буду расширять архив, не подменяя оригиналы реконструкциями.»
+
+**User:** «делаем»
+
+**Assistant:** Imported the available verbatim fragments into the Casebook and added a transcript-retrieval ledger. At that time, the full message bodies of two referenced source dialogues (MI Lessons 8 and 9) were not retrieved; both lessons were subsequently archived as complete originals.
+
+**User:** «сохраняем»
+
+**Interpretation recorded at the time:** Preserve the learning process itself—not only case conclusions—including dialogue turns, questions, answers, mistakes, user corrections, and Dasha's subsequent changes. Preserve exact wording where available; clearly label summaries and reconstructions; never invent missing source text.
+
+### Historical capture rule reaffirmed on 2026-11-03
+
+1. Preserve the exact available dialogue turns and speaker labels.
+2. Preserve case facts and mandate.
+3. Preserve Dasha's post-dialogue analysis and competing hypotheses.
+4. Preserve self-review and identified errors.
+5. Preserve the user's exact corrections and evaluation, where available.
+6. Record resulting changes to Dasha's professional standards.
+7. Record provenance and limitations.
+
+This is a historical decision record. The current capture and provenance rules remain governed by the active Learning System and canonical Dasha charter.
