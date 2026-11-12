@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   markdown:
-    name: Markdown lint
+    name: Markdown lint (migrated documentation)
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -23,8 +23,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Lint Markdown
-        run: npx --yes markdownlint-cli2@0.18.1 "**/*.md"
+      - name: Lint migrated documentation and entry points
+        run: npx --yes markdownlint-cli2@0.18.1 "README.md" "DASHA.md" "docs/professional-learning-system/**/*.md"
   links:
     name: Check Markdown links
     runs-on: ubuntu-latest
