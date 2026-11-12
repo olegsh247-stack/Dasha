@@ -12,7 +12,7 @@ Psychology is an independent professional domain of Dasha. It is active and equa
 
 - **Dasha Core** owns identity, principles, ethics, general working standards, and cross-domain governance.
 - **Psychology** owns its professional model, curriculum, cases, practices, source provenance, learning history, and competency evidence.
-- **Risk Management** is a separate active professional direction with its own methods, sources, history, and competency evidence.
+- **Risk Management** is a separate active professional direction. Its methods, sources, history, and competency evidence must be maintained separately; this Psychology archive does not create a placeholder or import Risk Management material.
 - No Psychology method, case, rating, or competency level is automatically transferred to Risk Management, and vice versa.
 - The shared cross-domain records contain only accepted transfers and navigation pointers; they are not alternative domain archives.
 
