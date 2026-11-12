@@ -16,7 +16,7 @@ The following is the current map. Earlier sections below are retained as dated h
 | Learning Log | `docs/learning/LEARNING-LOG.md`, PR #7 branch, v5.1 | `/Dasha/Dasha-Learning-Log.md`, v5.0 | GitHub log now retains both sources; Library copy still requires a supported update and readback. |
 | Competency Register | `docs/learning/COMPETENCY-REGISTER.md`, PR #7 branch, v3.1 | `/Dasha/Dasha-Competency-Register.md`, v3.1 | Content aligned; no level changes. |
 | Learning System | `docs/learning/LEARNING-SYSTEM.md`, PR #7 branch | `/Dasha/LEARNING-SYSTEM.md` | Content matches apart from terminal newline. |
-| Personality charter | `docs/dasha-personality-development-and-competencies.md`, main | Library root; plugin core skill mirror | Version 2; plugin core skill matches. Scope alignment with the newly approved risk-management track remains pending. |
+| Personality charter | `docs/dasha-personality-development-and-competencies.md`, main | Library root contains legacy v1 | GitHub main v2 is canonical; plugin core skill matches it. The Library v1 copy is preserved as a legacy snapshot pending migration of unique general-development rules and alignment with the separately approved risk-management track. |
 | Casebook | `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md`, PR #7 branch | Library copy moved to trash 2026-11-12 | Unique verbatim fragments and the archive-preservation decision were transferred into the Learning Log; GitHub Casebook is a link-only index. |
 | Sync Gap Register | `docs/continuity/LIBRARY-SYNC-GAP-REGISTER.md`, PR #7 branch | Library copy moved to trash 2026-11-12 | Current GitHub copy is authoritative; historical differences are preserved in its dated sections. |
 | Archive Index | `docs/continuity/LIBRARY-ARCHIVE-INDEX.md`, PR #7 branch | Library copy moved to trash 2026-11-12 | Current GitHub copy is authoritative; dated historical records remain in the index. |
@@ -79,7 +79,7 @@ GitHub repository: https://github.com/olegsh247-stack/Dasha/tree/docs/update-roo
 ## Archive coverage and evidence boundaries
 
 - Situational-thinking Lessons 1–13: complete user-supplied originals are archived as standalone GitHub files and in Library. All 13 files are in `/Dasha/Module II-A/`. Lessons 9 and 11 in the target folder match the GitHub PR #7 branch files exactly. The user removed both old Project-linked attachments; neither legacy record is present in the current Library inventory. PR #7 is not merged to `main`.
-- The four-dialogue situational-thinking practice block: reconstructed simulations, kept separate from the original lesson texts.
+- The former four-dialogue situational-thinking reconstruction file was deleted on 2026-11-12. No reconstructed standalone dialogue archive is retained; historical mentions in the Learning Log are provenance only.
 - ST-10–ST-14: case summaries in the casebook; do not describe them as full original transcripts unless the source is separately verified.
 - MI-1…MI-33: completed training sequence; simulations and qualitative user feedback are not independent MI fidelity assessment or clinical qualification.
 - Module II: six supplied complete lesson originals are archived in sequence in GitHub and mirrored in `/Dasha/Module II/`.
@@ -225,7 +225,7 @@ GitHub remains the canonical repository for the full source archive. The central
 ## Update — 2026-11-08: Module III / MI-20
 
 - The complete user-supplied original MI-20 lesson, “Согласен со всем, но ничего не меняется”, is archived at `/Dasha/Module III/MI-20-cumulative-strain-and-portfolio-leadership.md` and is the sole canonical source.
-- The former concise reconstructed case record is retained in GitHub as superseded provenance; it is not a second active MI-20.
+- The former concise reconstructed MI-20 file was deleted on 2026-11-12; only the full original remains as a standalone lesson source. The Learning Log retains the historical fact of replacement.
 - The full consultation simulation and professional self-review are preserved. User feedback: 10/10, qualitative only; no Competency Register level changed.
 - GitHub canonical copy and Library copy were synchronized on branch `docs/restore-module-iii-archive-2026-11-06-current`. No PR or merge to `main`.
 
