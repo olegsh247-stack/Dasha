@@ -184,7 +184,7 @@ The central Learning Log and Competency Register synchronization is complete and
 
 - **Canonical source:** The complete user-supplied original `MI-19-when-change-seems-impossible.md` is the sole active MI-19 lesson in GitHub and `/Dasha/Module III/MI-19-when-change-seems-impossible.md` is the sole standalone MI-19 lesson in the Library Module III folder.
 - **Historical reconstruction — corrected 2026-11-11:** GitHub file `docs/psychology/dialogues/MI-19-initiative-after-blocked-proposals.md` was deleted on 2026-11-10 after the full canonical original was verified. The historical Learning Log entry records that a short reconstruction once existed; it does not indicate that a second standalone lesson file is retained.
-- **Navigation and status:** The Casebook now distinguishes MI-19 from the reconstructed MI-20–MI-22 records. The Learning Log, Archive Index, and Module III Archive Status point to the canonical original and record the superseded reconstruction. The Psychology README already links to the canonical full original.
+- **Navigation and status:** The Casebook is now a link-only index of full originals. The Learning Log retains historical training chronology, but no reconstructed standalone lesson files remain. The Psychology README already links to the canonical full original.
 - **Duplicate check:** The Library `/Dasha/Module III/` listing contains one MI-19 standalone lesson file. No second standalone MI-19 lesson copy remains in GitHub or Library. Historical log text is provenance only, not a retained lesson file.
 - **Competencies:** No Competency Register change; no numeric user rating is inferred.
 - **Change control:** Work is limited to branch `docs/restore-module-iii-archive-2026-11-06-current` and the corresponding personal Library records. No `main` update, PR, or merge.
@@ -333,7 +333,7 @@ The central Learning Log and Competency Register synchronization is complete and
 
 - GitHub current working branch: `docs/restore-module-iii-archive-2026-11-06-current`.
 - The earlier MI-19, MI-20, MI-21, and MI-22 short/reconstructed standalone lesson files were deleted after their full user-supplied originals had been verified. The MI-32 short duplicate had already been deleted. The complete originals remain the only standalone lesson files for those sessions.
-- The MI-12 status was corrected: the complete user-supplied original was received on 2026-11-08; the old short reconstruction had already been deleted. MI-12 is not classified as a reconstructed teaching dialogue.
+- The MI-12 status was corrected: the complete user-supplied original was received on 2026-11-08; the old short reconstruction was deleted. MI-12 is classified as a complete original lesson.
 - The full Module II-A archive is 13/13 in GitHub and Library. Lesson 13 was aligned to its full Library original and verified exact. Lesson 9 now has a formatted target-folder copy that matches the GitHub PR #7 branch exactly; neither old Project-linked Lesson 9 nor Lesson 11 attachment remains in the current Library inventory.
 - Remaining Library import gaps: Module II Lessons 1–6; investment-environment Lessons 8–12 and Integration Practice 1. Module I's 518-line source is identified in the Learning Log but is not yet a standalone GitHub/Library file.
 - No competency levels changed. The current canonical lesson rule is one complete standalone original per lesson; short Casebook entries remain navigation only.
