@@ -23,7 +23,7 @@ The following is the current map. Earlier sections below are retained as dated h
 
 **Repository state:** `main` remains at `c56dfd7`. PR #7 is open and unmerged. Consult the live PR metadata for its current head and diff. Do not treat PR-branch files as merged into main.
 
-**Library inventory:** 78 files under `/Dasha/`; Module I 2, Module II 6, Module II-A 13, Module III 33, archive 16. The separate Cyrillic `/Даша/` folder is absent.
+**Library inventory:** 78 files under `/Dasha/`; Module I 2, Module II 6, Module II-A 13, Module III 33, archive 16. The separate Cyrillic `/Даша/` folder is absent. A byte-identical root-level copy of `/Dasha/Photo/PHOTO_DASHA_3.png` was moved to trash on 2026-11-12; the project-folder copy remains.
 
 **Cleanup rule:** preserve all complete original lessons and unique historical records. Move obsolete summaries and service copies to trash only after verifying that their unique material is preserved in the canonical GitHub records. The remaining Module I duplicate could not be removed because the Library API classifies it as a Project attachment.
 
