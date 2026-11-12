@@ -1,6 +1,6 @@
 # Dasha — Library and Learning Archive Index
 
-**Updated:** 2026-11-12 (current reconciliation pass)  
+**Updated:** 2026-11-12 (second-pass duplicate reconciliation)  
 **Purpose:** Navigation map for the current Library records and the verified learning archive in the Dasha GitHub repository.
 
 ## Current verified archive map — 2026-11-12
@@ -54,7 +54,7 @@ GitHub repository: https://github.com/olegsh247-stack/Dasha/tree/docs/update-roo
 - `Dasha-Competency-Register.md` — v3.1; current master. MI-08 did not change competency levels. The single consolidated master includes the missing v2.5, v2.4, and later v2.3 history records. Psychology is the active focus; Engineering and UX/UI remain deferred. No competency levels changed. The v2.6 pre-merge snapshot and history delta are preserved in `/Dasha/archive/`.
 - `dasha-personality-development-and-competencies.md` — canonical charter. The plugin's `skills/dasha-core/SKILL.md` is its portable mirror. No separate duplicate charter file appears in the current `/Dasha` Library inventory. The plugin core skill is an intentional portable mirror, not a second learning archive.
 - `LEARNING-SYSTEM.md` — current operating rules for cross-project learning and synchronization.
-- `Dasha-Casebook-and-Dialogue-Archive.md` — full Casebook index and provenance record copied from the current GitHub branch; it contains summaries and links, not a complete export of every original dialogue.
+- `Dasha-Casebook-and-Dialogue-Archive.md` — obsolete Library case-summary archive moved to trash on 2026-11-12 after its unique verbatim fragments and archive-preservation decision were transferred into the GitHub Learning Log. The current GitHub Casebook is a link-only index.
 - `Module III/MI-19-when-change-seems-impossible.md` — sole canonical complete user-supplied MI-19 consultation and self-review; no numeric rating or competency-level promotion.
 - `Module III/MI-20-cumulative-strain-and-portfolio-leadership.md` — sole canonical complete user-supplied MI-20 lesson, full consultation simulation, and professional self-review; the earlier short standalone reconstruction was replaced in place by the full original; 10/10 qualitative feedback; no competency-level promotion.
 - `Module III/MI-21-high-performance-and-team-silence.md` — sole canonical complete user-supplied MI-21 lesson, full consultation simulation, and professional self-review; the earlier short standalone reconstruction was replaced in place by the full original; 10/10 qualitative feedback; no competency-level promotion.
