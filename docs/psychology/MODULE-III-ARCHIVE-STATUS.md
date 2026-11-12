@@ -121,7 +121,7 @@ The complete user-supplied original “Занятие №11. Я хочу кар�
 
 ### MI-12 — canonical source confirmation (2026-11-08)
 
-The complete user-supplied original “Я хочу высказываться, но после прошлой ошибки предпочитаю молчать” (147 lines; 9,924 characters) is the sole canonical MI-12 lesson, preserved in `dialogues/MI-12-original-user-supplied-lesson.md` with a separately appended research note. The previous shorter reconstructed dialogue is superseded and removed. The original contains no numeric rating; the separate pre-existing 10/10 user-feedback record dated 2026-11-03 is retained as qualitative metadata, not inserted into the source. No Competency Register change was made.
+The complete user-supplied original “Я хочу высказываться, но после прошлой ошибки предпочитаю молчать” (147 lines; 9,924 characters) is the sole canonical MI-12 lesson, preserved in `dialogues/MI-12-original-user-supplied-lesson.md` with a separately appended research note. The previous shorter reconstructed dialogue is superseded as a canonical lesson and preserved under `docs/archive/reconstructed-dialogues/`. The original contains no numeric rating; the separate pre-existing 10/10 user-feedback record dated 2026-11-03 is retained as qualitative metadata, not inserted into the source. No Competency Register change was made.
 
 ### MI-13 — canonical source confirmation (2026-11-08)
 
