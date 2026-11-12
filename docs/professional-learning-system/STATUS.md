@@ -2,7 +2,7 @@
 
 **Repository:** olegsh247-stack/Dasha  
 **Canonical path:** docs/professional-learning-system/  
-**Status:** architecture adopted into unified Dasha repository; content migration in progress  
+**Status:** migrated to Dasha main via PR #11; migration checks passed  
 **Source baseline:** olegsh247-stack/Dasha_Professional, main, approved release v1.1.0, commit 27d219f6e798c62c05bd1bc098bb3bf32d40748b.
 
 ## Component state
@@ -11,7 +11,7 @@
 |---|---|---|
 | Core principles, methodology, communication, intellectual development, quality, error management | Migrated | Identity is not duplicated; canonical profile remains at the Dasha root docs path. |
 | Governance and knowledge/evidence rules | Adapted | Rewritten for the unified one-repository architecture and central registries. |
-| Professional Learning System Skill and startup prompt | Migrating | Must reference canonical Dasha paths and approved profession modules. |
+| Professional Learning System Skill and startup prompt | Migrated | Canonical Dasha paths and shared registries are wired; CI passed. |
 | Shared Learning Log / Competency Register | Centralized | Use only docs/learning/; no parallel local registers. |
 | Profession modules | Not established by this migration | Each module requires its own audit and explicit approval. |
 | Historical learning records | Not imported as a bulk archive | Preserve source provenance; migrate only individually approved events/artifacts. |
@@ -33,4 +33,4 @@
 
 ## Quality and release
 
-A migration is complete only after path/link checks, manifest fingerprint verification, source/destination inventory reconciliation and readback checks. A successful file write alone is not proof of migration completion.
+Migration to main completed on 2026-11-12 via PR #11 (merge commit 5ecb8167a41c95cf50d1a8115560339054737637). Manifest fingerprints match the Git tree; Markdown lint and Markdown link checks passed. Risk Management remains Draft and source-repository closeout remains pending.
