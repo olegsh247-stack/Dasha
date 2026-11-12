@@ -38,5 +38,5 @@ Both standalone files preserve the complete lesson texts supplied by the user, i
 
 The repository contains full user-supplied originals for situational-thinking Lessons 1–13. The separate four-dialogue practice block is documented as reconstructed, but its standalone file is intentionally not retained. The Casebook also contains summaries for additional cases; a summary is not a substitute for a full original lesson or dialogue.
 
-**Branch:** `archive/psychology-originals-and-history`  
-**PR:** #18 — open and unmerged.
+**Canonical repository:** `olegsh247-stack/Dasha`, `main` — all 13 Module II-A originals are stored under `docs/psychology/lessons/situational-thinking/`.  
+**Extraction:** six unique domain records were transferred through PR #21 (merged). PR #18 was closed without merge; its duplicate lesson paths were excluded.
