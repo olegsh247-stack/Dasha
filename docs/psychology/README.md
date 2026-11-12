@@ -60,3 +60,10 @@ The source text of Lesson 2 contains embedded image/search-result captions and s
 
 The files preserve the complete supplied originals, including the integration practice in Lesson 13. No summaries or reconstructed substitutes are used.
 
+## Module III — Motivational Interviewing
+
+**Archive status: complete for all 33 full lesson originals.** The complete lessons are stored in a dedicated directory and indexed separately. This module follows Module II-A — Situational Thinking; it is not part of Module II or Module II-A.
+
+- [Module III index and all 33 lessons](module-iii/README.md)
+
+All 33 lesson texts were transferred from the Dasha Library. Wording is preserved; consistent UTF-8/LF line endings, trailing-whitespace removal, Markdown heading spacing, and valid Markdown table formatting were applied. No summaries or reconstructed substitutes are used.
