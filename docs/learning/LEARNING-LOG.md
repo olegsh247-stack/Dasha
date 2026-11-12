@@ -813,3 +813,16 @@
 - **Merge commit:** `c6351daa56621d0a0b46a23a5afb9912590f5bd8`.
 - **Post-merge verification:** Confirmed PR #6 is closed and merged; all six lesson files are present on `main`; the Psychology README indexes Lessons 1–6; CURRENT-STATE records the complete archive; the final verification entry is present in this log.
 - **Competency boundary:** Competency Register was not changed. Module II remains E1; archiving does not establish clinical qualification or independent professional competence.
+
+
+### PLS-2026-11-10-001 — 2026-11-10 — Professional Learning System / Risk Management setup (migration verified 2026-11-12)
+
+- **Participant:** user / Dasha (joint program design)
+- **Learning objective:** establish a reusable professional-learning architecture and select the first profession.
+- **Outcome:** Risk Management selected as the first profession module. The agreed learning scope includes production and operations, sales and commercial activity, investments and finance, and services. Required international coverage includes the USA, EU, UK, Russia and China, with other jurisdictions added when relevant. Psychology/MI remains a separate learning domain; its curriculum and records are not merged into Risk Management.
+- **Evidence / artifact:** source event preserved from `olegsh247-stack/Dasha_Professional`, `main`, `records/learning-log.md` (blob `e1a5e3acc1193bc661df53badbc8abe2f7e63dbc`), source snapshot commit `01e778def4e5e9ac005b8174e6b705dbb922934e`. Risk Management module files were recovered from historical branch `feat/risk-management-learning-kit` (head `7fd413af31fdfebca2774a7c2907896eea6c0885`) and migrated to `docs/professional-learning-system/professions/risk-management/` as Draft.
+- **Assessment and result:** this is a program-design decision, not evidence that either participant has completed lessons or demonstrated professional competence. No competency level is inferred.
+- **Corrections / open questions:** the Risk Management curriculum requires a separate content audit and explicit approval before it can be treated as an approved module. Historical lesson records, if any, require separate inventory and approval; no bulk historical import was performed.
+- **Next step:** audit and approve the Risk Management module; then establish the verified learning continuation point and record subsequent learning in the shared Dasha registries.
+- **Source reference:** migration batch `MIG-2026-11-12-DASHA-PROFESSIONAL-01`; see `docs/professional-learning-system/MIGRATION-REPORT.md`.
+- **Saved / verified:** appended to the unified Learning Log on migration branch; source event and source snapshot remain unchanged.

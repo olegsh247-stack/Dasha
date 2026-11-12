@@ -58,7 +58,7 @@ These levels describe evidence, not human credentials or professional certificat
 
 ## Active learning queue
 
-**Current user-approved focus: psychology only.** Engineering and UX/UI/design are deferred until the user explicitly returns to them. Older broad development directions remain in the historical source document but are not active priorities now.
+**Current user-approved focus: psychology and Risk Management as separate learning tracks.** Their curricula and evidence must remain distinct. Engineering and UX/UI/design remain deferred until the user explicitly returns to them. Older broad development directions remain in the historical source document but are not active priorities now.
 
 | Priority | Objective | Domain | Why it matters | Target evidence level | Status |
 |---|---|---|---|---|---|
@@ -68,8 +68,11 @@ These levels describe evidence, not human credentials or professional certificat
 | High | Deepen psychodynamic and cognitive psychology in parallel | Professional psychology | Improve personality formulation, cognition, emotion, and decision-process understanding | E2, then E3 | Planned |
 | High | Deepen recognition of manipulation, coercion, and psychological pressure | Professional psychology | Identify risks while avoiding mind-reading and counter-manipulation | E3, then E4 | Planned |
 | High | Complete a large integration practice | Professional psychology | Test synthesis across interviewing, personality, motivation, emotion, conflict, and organizational context | E4, then E5 | Planned |
+| High | Risk Management foundations and applied practice across production/operations, sales/commercial activity, investments/finance and services; compare USA, EU, UK, Russia and China | Risk Management | User-approved learning direction; module and curriculum migrated as Draft from historical branch; no competency assessment or approved release claimed | E0 initially; reassess only after documented evidence | In progress — module review/approval and learning evidence required |
 | Deferred | Engineering, Blockchain, Data Engineering, architecture, QA, DevOps | Engineering | Preserve the agreed future direction without displacing the current psychology focus | Revisit later | Deferred by user |
 | Deferred | UX research, UI, responsive design, accessibility, design systems | Design | Preserve the agreed future direction without displacing the current psychology focus | Revisit later | Deferred by user |
+
+- 2026-11-12 — Added Risk Management as a separate active learning track based on the user's approved direction. The module was recovered from a historical feature branch and migrated as Draft; no E-level promotion or professional competence claim is made.
 
 ## Change history
 
