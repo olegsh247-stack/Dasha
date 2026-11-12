@@ -216,7 +216,7 @@ GitHub remains the canonical repository for the full source archive. The central
 ## Update — 2026-11-08: Module III / MI-18
 
 - The complete user-supplied original MI-18 lesson, “Когда клиент хочет измениться, но не хочет терять власть”, is archived at `/Dasha/Module III/MI-18-control-status-indispensability.md` and is the sole canonical source.
-- The earlier concise reconstructed MI-18 record is superseded in place; the Casebook points to the complete original.
+- The earlier concise reconstructed MI-18 record has been deleted; only the complete original remains.
 - The original includes the full consultation, five competing hypotheses, self-review, limitations, E2–E3 qualitative self-assessment, and the user's 10/10 feedback and format-standard decision.
 - The 10/10 is qualitative feedback, not independent supervision or competency assessment. No Competency Register level was changed.
 - GitHub copy: `docs/psychology/dialogues/MI-18-control-status-indispensability.md` on branch `docs/restore-module-iii-archive-2026-11-06-current`. No PR or merge to `main`.
@@ -234,7 +234,7 @@ GitHub remains the canonical repository for the full source archive. The central
 ## Update — 2026-11-09: Module III / MI-25
 
 - The complete user-supplied original “MI-25. Автономия, за которую наказывают” is preserved at `/Dasha/Module III/MI-25-autonomy-dissent-hidden-managerial-consequences.md` and in GitHub `docs/psychology/dialogues/MI-25-autonomy-dissent-hidden-managerial-consequences.md` on branch `docs/restore-module-iii-archive-2026-11-06-current`.
-- The previous concise reconstructed MI-25 standalone file was replaced in place; there is one canonical full lesson source, not a second standalone copy.
+- The previous concise reconstructed MI-25 standalone file has been deleted; there is one canonical full lesson source.
 - The Casebook, Learning Log, Module III Archive Status, and Psychology README now point to the full original.
 - The existing 10/10 entry remains qualitative feedback only. No Competency Register level was changed. No main-branch merge or PR.
 
