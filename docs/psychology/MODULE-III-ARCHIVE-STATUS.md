@@ -157,7 +157,7 @@ The complete user-supplied original “Когда человек переста�
 
 ### MI-22 — canonical source confirmation (2026-11-08)
 
-The complete user-supplied original “Когда психологический язык становится инструментом давления” is preserved in `dialogues/MI-22-psychological-language-as-pressure.md`, including the full consultation simulation, self-review, autonomy/pseudo-autonomy model, research questions, and competency assessment. The earlier concise standalone MI-22 reconstruction was moved to `docs/archive/reconstructed-dialogues/` on 2026-11-12 and retained as a historical record. The Casebook retains only a navigation summary pointing to the full original. The separate 10/10 user evaluation is qualitative feedback, not independent supervision or competency validation. No Competency Register change was made.
+The complete user-supplied original “Когда психологический язык становится инструментом давления” is preserved in `dialogues/MI-22-psychological-language-as-pressure.md`, including the full consultation simulation, self-review, autonomy/pseudo-autonomy model, research questions, and competency assessment. The earlier concise standalone MI-22 reconstruction has been deleted; the complete original is the only standalone lesson source. The Casebook retains only a navigation summary pointing to the full original. The separate 10/10 user evaluation is qualitative feedback, not independent supervision or competency validation. No Competency Register change was made.
 
 
 ### MI-23 — canonical source confirmation (2026-11-09)
