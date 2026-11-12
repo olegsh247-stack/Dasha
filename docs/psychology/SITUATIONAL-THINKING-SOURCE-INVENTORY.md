@@ -55,6 +55,6 @@ Do not:
 - infer lesson-to-ST mapping solely from matching topics;
 - change or overwrite the investment-psychology Lesson 9.
 
-Any future source recovery must use the supplied original without paraphrase, verify dialogue order and headings, and update the Casebook, Learning Log, and this inventory. No Module II-A lesson source remains pending recovery.
+Any future source recovery must use the supplied original without paraphrase, verify dialogue order and headings, and update the Casebook, Psychology Learning History, and this inventory. No Module II-A lesson source remains pending recovery.
 
 **Current archive state (2026-11-10):** Full originals for Lessons 1–13 are archived in GitHub and mirrored in Library. ST-02 is a separate reconstructed practice case, not a numbered lesson. Module II-A remains an independent applied block; competency level remains E3 and is limited to user-reviewed simulations.
