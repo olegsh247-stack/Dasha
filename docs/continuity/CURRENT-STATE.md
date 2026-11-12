@@ -3,7 +3,7 @@
 **Срез:** 2026-11-12 (Europe/Riga).  
 **Источники Psychology (migration branch):** `docs/psychology/LEARNING-HISTORY.md` v5.2 и `docs/psychology/COMPETENCY-REGISTER.md` v3.2; cross-domain индексы в `main` — v1.0. Старые Library-записи остаются v5.0 и v3.1 и не синхронизированы.  
 **Рабочая ветка миграции:** `archive/psychology-originals-and-history`.  
-**GitHub:** `main` на `18614f3` (проверка 2026-11-12). Старая ветка PR #7 `docs/update-root-readme-landing-page` разошлась с `main`: 532 commits ahead / 19 behind, merge base `c56dfd7`. Уникальные материалы перенесены на свежую ветку `archive/psychology-originals-and-history`, созданную от текущего `main`; миграционный PR будет отдельным от PR #7.
+**GitHub:** `main` на `936b79b` (проверка 2026-11-12). Старая ветка PR #7 `docs/update-root-readme-landing-page` разошлась с `main`: 532 commits ahead / 19 behind, merge base `c56dfd7`; PR #7 закрыт без слияния. Уникальные материалы перенесены на свежую ветку `archive/psychology-originals-and-history`, созданную от текущего `main`; PR #18 открыт как единственная ветка проверки и слияния.
 
 ## Активный фокус
 
