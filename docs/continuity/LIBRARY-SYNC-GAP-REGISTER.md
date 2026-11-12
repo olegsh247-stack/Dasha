@@ -165,7 +165,7 @@ The central Learning Log and Competency Register synchronization is complete and
 
 ## 13. Module III / MI-17 — GitHub branch verification (2026-11-08)
 
-- The full canonical MI-17 source and Casebook are present on GitHub branch `docs/restore-module-iii-archive-2026-11-06-current`; both were fetched back and matched their Library copies exactly.
+- The full canonical MI-17 source and Casebook are present on GitHub branch `docs/update-root-readme-landing-page`; both were fetched back and matched their Library copies exactly.
 - The GitHub Learning Log is version 5.0 and records the complete MI-17 lesson and the user's follow-up correction: organizational conditions, psychological mechanisms, reciprocal influence, and the MI boundary against covertly steering the client.
 - The GitHub Module III Archive Status no longer describes MI-17 as reconstructed or missing its original; the Psychology README links to the full source.
 - The Library Archive Index and Sync Gap Register were updated to record this verification. No merge to `main` and no PR.
@@ -194,7 +194,7 @@ The central Learning Log and Competency Register synchronization is complete and
 
 - **Canonical source:** `/Dasha/Module III/MI-20-cumulative-strain-and-portfolio-leadership.md` contains the complete user-supplied original lesson, full consultation simulation, and professional self-review.
 - **GitHub:** `docs/psychology/dialogues/MI-20-cumulative-strain-and-portfolio-leadership.md` on branch `docs/restore-module-iii-archive-2026-11-06-current` contains the matching full original.
-- **Superseded record:** The former concise reconstructed case record is preserved at `docs/archive/MI-20-cumulative-strain-and-portfolio-leadership-reconstructed-summary-SUPERSEDED.md`; it is not an active duplicate.
+- **Superseded record:** The former concise reconstructed standalone MI-20 file was deleted from the PR #7 branch on 2026-11-12. The historical Learning Log entry records its former existence; no separate reconstructed file is retained.
 - **Indexes:** Casebook, Learning Log, Archive Index, and this register now identify the full original as canonical. Module III Archive Status is updated in GitHub.
 - **Verification:** One active standalone MI-20 lesson in the Library Module III folder; no MI-20 duplicate in `/Dasha/archive/duplicate-source-copies/` or `/Dasha/psychology/dialogues/`.
 - **Competencies:** No Competency Register change. 10/10 is qualitative user feedback only, not independent supervision or competency evidence.
@@ -205,7 +205,7 @@ The central Learning Log and Competency Register synchronization is complete and
 
 - **Canonical source:** `/Dasha/Module III/MI-21-high-performance-and-team-silence.md` contains the complete user-supplied original lesson, full consultation simulation, and professional self-review.
 - **GitHub:** `docs/psychology/dialogues/MI-21-high-performance-and-team-silence.md` on branch `docs/restore-module-iii-archive-2026-11-06-current` contains the matching full original.
-- **Superseded record:** The former concise reconstructed case record is preserved at `docs/archive/MI-21-high-performance-and-team-silence-reconstructed-summary-SUPERSEDED.md`; it is not an active duplicate.
+- **Superseded record:** The former concise reconstructed standalone MI-21 file was deleted from the PR #7 branch on 2026-11-12. The historical Learning Log entry records its former existence; no separate reconstructed file is retained.
 - **Indexes:** Casebook, Learning Log, Archive Index, and this register identify the full original as canonical. Module III Archive Status and Psychology README are updated in GitHub.
 - **Verification:** One active standalone MI-21 lesson in the Library Module III folder; no MI-21 duplicate in `/Dasha/archive/duplicate-source-copies/` or `/Dasha/psychology/dialogues/`.
 - **Competencies:** No Competency Register change. 10/10 is qualitative user feedback only, not independent supervision or competency evidence.
