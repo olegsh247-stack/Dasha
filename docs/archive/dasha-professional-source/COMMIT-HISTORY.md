@@ -1,0 +1,801 @@
+# Source commit history — Dasha_Professional
+
+Captured 2026-11-12 from all nine branch refs. This is a metadata export of the commit histories; it does not recreate the original Git object graph or signatures.
+
+## `main` (100 commits)
+
+- `01e778def4e5e9ac005b8174e6b705dbb922934e` — 2026-11-10T19:23:56Z — Merge pull request #14 from olegsh247-stack/fix/cross-project-learning-system-source-binding; parent(s): `4349a98353de2c932a0a4d5755058e8d274bfed1`, `fe42711da7a5883bf9157316230ab8ccf2fab39e`
+- `4349a98353de2c932a0a4d5755058e8d274bfed1` — 2026-11-10T19:23:36Z — Merge pull request #13 from olegsh247-stack/fix/project-status-v1.1.0-component-versions; parent(s): `dfb6437fe5194077bbb92aed3c30d0bdbc1f892b`, `dfc8a43920155163d3989e298d71e7a26f236c77`
+- `fe42711da7a5883bf9157316230ab8ccf2fab39e` — 2026-11-10T19:17:29Z — Record verified Cross-Project Learning System source binding; parent(s): `dfb6437fe5194077bbb92aed3c30d0bdbc1f892b`
+- `dfc8a43920155163d3989e298d71e7a26f236c77` — 2026-11-10T19:16:14Z — Fix v1.1.0 component versions in project status; parent(s): `dfb6437fe5194077bbb92aed3c30d0bdbc1f892b`
+- `dfb6437fe5194077bbb92aed3c30d0bdbc1f892b` — 2026-11-10T19:06:20Z — Merge pull request #12 from olegsh247-stack/chore/release-metadata-v1.1.0; parent(s): `27d219f6e798c62c05bd1bc098bb3bf32d40748b`, `8ba59f9a713f5e9342ca6b839c470553d944b7a6`
+- `8ba59f9a713f5e9342ca6b839c470553d944b7a6` — 2026-11-10T19:05:06Z — Record approved v1.1.0 release fingerprints; parent(s): `fe162d6ff3287443f1a48a6b2630944a9c89009c`
+- `fe162d6ff3287443f1a48a6b2630944a9c89009c` — 2026-11-10T19:04:53Z — Record approved v1.1.0 release and component versions; parent(s): `54e35e4a36d07418e1038dc70486d275404b5c18`
+- `54e35e4a36d07418e1038dc70486d275404b5c18` — 2026-11-10T19:04:50Z — Align Professional Learning System version to v1.1.0; parent(s): `c83a27096a6c214978c792548c390321a3a980a0`
+- `c83a27096a6c214978c792548c390321a3a980a0` — 2026-11-10T19:04:48Z — Align Core version to v1.1.0; parent(s): `e3c516eb0636a7ba25ffaa0d11f7bb1ef86f53b0`
+- `e3c516eb0636a7ba25ffaa0d11f7bb1ef86f53b0` — 2026-11-10T19:04:46Z — Approve knowledge and evidence governance standard; parent(s): `27d219f6e798c62c05bd1bc098bb3bf32d40748b`
+- `27d219f6e798c62c05bd1bc098bb3bf32d40748b` — 2026-11-10T19:02:17Z — Merge pull request #11 from olegsh247-stack/feat/knowledge-evidence-governance-v1; parent(s): `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36`, `0aae8883ca7106b2d131e83cad8a0cd2a71c351c`
+- `0aae8883ca7106b2d131e83cad8a0cd2a71c351c` — 2026-11-10T19:01:21Z — Fix Markdown lint in consolidated governance document; parent(s): `11993e58e96e45ee3364e845a97f30d92b37b9b5`
+- `11993e58e96e45ee3364e845a97f30d92b37b9b5` — 2026-11-10T18:52:25Z — Remove duplicated sections from consolidated governance document; parent(s): `89e58c04aaf6baaef4a7fdb16bd78eef97e5e52d`
+- `89e58c04aaf6baaef4a7fdb16bd78eef97e5e52d` — 2026-11-10T18:50:44Z — Structure consolidated source inventory as Appendix A; parent(s): `299d65ecd5f563f60d25ef3df2cd1f7a9cc445f7`
+- `299d65ecd5f563f60d25ef3df2cd1f7a9cc445f7` — 2026-11-10T18:49:49Z — Remove standalone register consolidated into Knowledge and Evidence Governance; parent(s): `104c06133ef838ddeb5d42bf5b93f0e47addff84`
+- `104c06133ef838ddeb5d42bf5b93f0e47addff84` — 2026-11-10T18:49:43Z — Align learning instructions with consolidated governance document; parent(s): `5d78268063ae8a73f1a91cc254630345b0537b50`
+- `5d78268063ae8a73f1a91cc254630345b0537b50` — 2026-11-10T18:49:41Z — Align learning instructions with consolidated governance document; parent(s): `8e5a7f4dffc3f8e02a181d2ce73ac1bc7b898be6`
+- `8e5a7f4dffc3f8e02a181d2ce73ac1bc7b898be6` — 2026-11-10T18:49:38Z — Align learning instructions with consolidated governance document; parent(s): `dfc5fe57b0674869dd9d15d532fa08bccca55ef0`
+- `dfc5fe57b0674869dd9d15d532fa08bccca55ef0` — 2026-11-10T18:49:36Z — Align learning instructions with consolidated governance document; parent(s): `076f7ec8b7f805ab5612a21592d5220e1d0a753a`
+- `076f7ec8b7f805ab5612a21592d5220e1d0a753a` — 2026-11-10T18:49:30Z — Align learning instructions with consolidated governance document; parent(s): `d512e625ac9167adf6520df9d5d015076bbc69eb`
+- `d512e625ac9167adf6520df9d5d015076bbc69eb` — 2026-11-10T18:49:22Z — Reference consolidated knowledge and evidence governance; parent(s): `7238492d652bfbce94c9b58f8df713a4a9e15f94`
+- `7238492d652bfbce94c9b58f8df713a4a9e15f94` — 2026-11-10T18:49:20Z — Reference consolidated knowledge and evidence governance; parent(s): `3740462f83df8d95718cc3220b4f151219653367`
+- `3740462f83df8d95718cc3220b4f151219653367` — 2026-11-10T18:49:18Z — Reference consolidated knowledge and evidence governance; parent(s): `a69a8633ee4d2e90bab9651f4eb550413dbe04f2`
+- `a69a8633ee4d2e90bab9651f4eb550413dbe04f2` — 2026-11-10T18:49:16Z — Reference consolidated knowledge and evidence governance; parent(s): `944459cefb77355a00f0fac8ce458cd1c9011d41`
+- `944459cefb77355a00f0fac8ce458cd1c9011d41` — 2026-11-10T18:49:04Z — Consolidate source authority inventory into governance standard; parent(s): `8d19cf1dab1fec0a6e7aa2e8d3b8063d49babea8`
+- `8d19cf1dab1fec0a6e7aa2e8d3b8063d49babea8` — 2026-11-10T18:48:55Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `63190a5701d85bda3a6e3581c5951d1faf993ab4`
+- `63190a5701d85bda3a6e3581c5951d1faf993ab4` — 2026-11-10T18:48:52Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `fce5b89c9092a33becb721b5ccb500892040a4c0`
+- `fce5b89c9092a33becb721b5ccb500892040a4c0` — 2026-11-10T18:48:50Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `017ec6be07501e8be4674992226c08bbf8f4af97`
+- `017ec6be07501e8be4674992226c08bbf8f4af97` — 2026-11-10T18:48:48Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `1eac346f707a5b1851c09d2ac01b5d2316c094f0`
+- `1eac346f707a5b1851c09d2ac01b5d2316c094f0` — 2026-11-10T18:48:45Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `c7a8ce600fb9038ad7340b4081bfb0ef8cec971d`
+- `c7a8ce600fb9038ad7340b4081bfb0ef8cec971d` — 2026-11-10T18:48:43Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `d6a0ff6131bbbcf70329f223f61addc9ee6f0f66`
+- `d6a0ff6131bbbcf70329f223f61addc9ee6f0f66` — 2026-11-10T18:48:40Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `a0a9de3d6bf2f3dcc223eaa9bdd86016dd48293d`
+- `a0a9de3d6bf2f3dcc223eaa9bdd86016dd48293d` — 2026-11-10T18:40:49Z — List source authority register in project status; parent(s): `1e8e39db2e63d81b0069a1a83587491f4c28c3f1`
+- `1e8e39db2e63d81b0069a1a83587491f4c28c3f1` — 2026-11-10T18:40:46Z — Load source authority register in startup prompt; parent(s): `4833df0bdf32ce1b662388f66281d4eb71cbbacb`
+- `4833df0bdf32ce1b662388f66281d4eb71cbbacb` — 2026-11-10T18:40:43Z — Load source authority register in progress protocol; parent(s): `aa33fc8e898668d6c5f9b50144f004960cc49221`
+- `aa33fc8e898668d6c5f9b50144f004960cc49221` — 2026-11-10T18:40:40Z — Load source authority register in Universal Skill; parent(s): `21cec24d2b563eff0ecc235a876ab086d7164735`
+- `21cec24d2b563eff0ecc235a876ab086d7164735` — 2026-11-10T18:39:40Z — Record exact main-branch historical record baselines; parent(s): `d7cf1e8ffdfe3ededd8e03aa6fb0521d68af1093`
+- `d7cf1e8ffdfe3ededd8e03aa6fb0521d68af1093` — 2026-11-10T18:39:07Z — Fix learning README list and spacing; parent(s): `dcce0b8ee1e2883324652c176885a06e18efaa5f`
+- `dcce0b8ee1e2883324652c176885a06e18efaa5f` — 2026-11-10T18:39:05Z — Fix Core README spacing; parent(s): `47b0614676cb7aadae84e382c5d5c69fbc9e30fe`
+- `47b0614676cb7aadae84e382c5d5c69fbc9e30fe` — 2026-11-10T18:38:57Z — Clarify Project Status source reconciliation facts; parent(s): `4dc53a14f4ef39388c8ed796839ec4fefb001349`
+- `4dc53a14f4ef39388c8ed796839ec4fefb001349` — 2026-11-10T18:38:55Z — Correct learning README hierarchy and source bindings; parent(s): `f536bef671dc086766f7dbf35add7666b1a0bb94`
+- `f536bef671dc086766f7dbf35add7666b1a0bb94` — 2026-11-10T18:38:52Z — Correct Core charter authority and link source register; parent(s): `c47ca3cdd098b8591865fe03b0cd503236dd9a4c`
+- `c47ca3cdd098b8591865fe03b0cd503236dd9a4c` — 2026-11-10T18:38:50Z — Correct canonical charter binding and register remaining source gaps; parent(s): `75f7b1eb6fc78bc84e37a26834face5e252b64fe`
+- `75f7b1eb6fc78bc84e37a26834face5e252b64fe` — 2026-11-10T18:38:23Z — Add cross-project source authority register; parent(s): `2016ac721855c503209cdef12eb2a74b7c120495`
+- `2016ac721855c503209cdef12eb2a74b7c120495` — 2026-11-10T18:36:11Z — Record proposed governance architecture status; parent(s): `94e9f62edbafcacbc688aa4c60a89faa584ef60f`
+- `94e9f62edbafcacbc688aa4c60a89faa584ef60f` — 2026-11-10T18:36:09Z — Add governance standard to root navigation; parent(s): `8f38b3f15aa4a41efd7f401a244b08345c99c6b5`
+- `8f38b3f15aa4a41efd7f401a244b08345c99c6b5` — 2026-11-10T18:36:06Z — Update startup prompt source verification and dual-axis tracking; parent(s): `10068eca9c279ca8797a6e5cc910d5426fd92659`
+- `10068eca9c279ca8797a6e5cc910d5426fd92659` — 2026-11-10T18:36:04Z — Link knowledge governance from learning system README; parent(s): `1727707ac7e2eb0b1a647d7dd8768c8efae51323`
+- `1727707ac7e2eb0b1a647d7dd8768c8efae51323` — 2026-11-10T18:36:01Z — Align learning system README with canonical source policy; parent(s): `4e0830bfa0c149c2a9dffb577bd32aedecc7fd15`
+- `4e0830bfa0c149c2a9dffb577bd32aedecc7fd15` — 2026-11-10T18:35:27Z — Extend Learning Log with provenance and dual-axis fields; parent(s): `3d19c11d0498bb264ae3e075f9bec773aa9c22d4`
+- `3d19c11d0498bb264ae3e075f9bec773aa9c22d4` — 2026-11-10T18:35:25Z — Separate competency state and evidence level in register; parent(s): `dac6679e4d3c45ddf92e7b2bce19e96309f8c07b`
+- `dac6679e4d3c45ddf92e7b2bce19e96309f8c07b` — 2026-11-10T18:35:22Z — Link shared records to governance standard; parent(s): `baa328de42c84cbef5f074d7b86f432fb2eebcd5`
+- `baa328de42c84cbef5f074d7b86f432fb2eebcd5` — 2026-11-10T18:35:19Z — Add dual-axis progress and provenance-safe migration protocol; parent(s): `d03e061e763184a6294797d4fd5de127091743fd`
+- `d03e061e763184a6294797d4fd5de127091743fd` — 2026-11-10T18:35:17Z — Align Universal Skill with source authority and dual-axis competency model; parent(s): `474460052b389d12a124bcb970df9acc68b86dd2`
+- `474460052b389d12a124bcb970df9acc68b86dd2` — 2026-11-10T18:35:14Z — Add canonical-source governance and conflict handling; parent(s): `2ec954aaaf05ac7733d757a10f1250a04242b306`
+- `2ec954aaaf05ac7733d757a10f1250a04242b306` — 2026-11-10T18:35:12Z — Separate learning state from evidence scale in Knowledge Management; parent(s): `8435dac4daafc5924edbf980380aa476d02aa0d7`
+- `8435dac4daafc5924edbf980380aa476d02aa0d7` — 2026-11-10T18:35:09Z — Clarify canonical source governance in Core README; parent(s): `4c47eca6c87d1e5fc9eff447482414064e8a6dc3`
+- `4c47eca6c87d1e5fc9eff447482414064e8a6dc3` — 2026-11-10T18:33:54Z — Add proposed knowledge and evidence governance standard; parent(s): `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36`
+- `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36` — 2026-11-10T17:53:17Z — Clarify v1.0.2 post-merge corrective commit policy; parent(s): `81975f1399261104061ad470137052e568da5913`
+- `81975f1399261104061ad470137052e568da5913` — 2026-11-10T17:52:46Z — Refresh learning system fingerprint after README correction; parent(s): `a54d83a37a1245fef23cdebfe8d2532daebf0134`
+- `a54d83a37a1245fef23cdebfe8d2532daebf0134` — 2026-11-10T17:52:33Z — Clarify canonical Risk Management discovery pointer; parent(s): `166dc07f69bf47fd61cbdf11e09ebfc1be8bb58d`
+- `166dc07f69bf47fd61cbdf11e09ebfc1be8bb58d` — 2026-11-10T17:52:22Z — Clarify learning system release version history; parent(s): `7351a4b603c7f0a702670bb43cc166686a7b24f0`
+- `7351a4b603c7f0a702670bb43cc166686a7b24f0` — 2026-11-10T17:52:10Z — Fix v1.0.2 manifest fingerprint and baseline note; parent(s): `7ae2dae51d6c644ec3d5beeb072a4feeae5c27d1`
+- `7ae2dae51d6c644ec3d5beeb072a4feeae5c27d1` — 2026-11-10T17:45:42Z — Correct v1.0.2 approved baseline reference; parent(s): `f4db2a6e6c9b748dc512d8657a817b176e50ffb8`
+- `f4db2a6e6c9b748dc512d8657a817b176e50ffb8` — 2026-11-10T17:45:21Z — Merge pull request #10 from olegsh247-stack/fix/v1-0-2-release-metadata; parent(s): `958edccb50b91045a7ef0e68b6f35d744edbc300`, `659a6714fb887f0385495e72fa852da9039ee256`
+- `659a6714fb887f0385495e72fa852da9039ee256` — 2026-11-10T17:44:15Z — Align project status with approved v1.0.2 release; parent(s): `c5a918014dfa3b9dafb5a17ea2b76cee6bece685`
+- `c5a918014dfa3b9dafb5a17ea2b76cee6bece685` — 2026-11-10T17:44:13Z — Finalize approved v1.0.2 release metadata; parent(s): `958edccb50b91045a7ef0e68b6f35d744edbc300`
+- `958edccb50b91045a7ef0e68b6f35d744edbc300` — 2026-11-10T17:43:09Z — Merge pull request #9 from olegsh247-stack/fix/final-readiness-consistency; parent(s): `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd`, `d7189bac7b7f0ad7c9237102ca152942f85966fb`
+- `d7189bac7b7f0ad7c9237102ca152942f85966fb` — 2026-11-10T17:41:41Z — Refresh component fingerprints and propose v1.0.2; parent(s): `1d64048f1976ea6b8df6b6f24a974b40ec9fabf9`
+- `1d64048f1976ea6b8df6b6f24a974b40ec9fabf9` — 2026-11-10T17:41:26Z — Clarify lifecycle of profession module directory; parent(s): `30e1b874ae9337a3c032af54251be23446190017`
+- `30e1b874ae9337a3c032af54251be23446190017` — 2026-11-10T17:41:24Z — Require approval verification before using profession modules; parent(s): `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd`
+- `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd` — 2026-11-10T17:33:17Z — Merge pull request #8 from olegsh247-stack/fix/learning-system-readiness-audit; parent(s): `9e174ff51cea02d0c3ae10ff07557de87ba28d0c`, `6e50bdd48413cf5bf0dc90cd529cdbc0a9797def`
+- `6e50bdd48413cf5bf0dc90cd529cdbc0a9797def` — 2026-11-10T17:13:18Z — Define safe recovery for incomplete learning progress records; parent(s): `4245b7c26234051de5562163fa62bcd06fca2749`
+- `4245b7c26234051de5562163fa62bcd06fca2749` — 2026-11-10T17:13:15Z — Clarify profession module discovery during learning startup; parent(s): `776457ee1d5bc63dad87e7448067550b6d9597a0`
+- `776457ee1d5bc63dad87e7448067550b6d9597a0` — 2026-11-10T17:13:13Z — Document explicit profession module discovery pointers; parent(s): `ab0dac0939b1bd3be9fe47a1d9ec74f7736797dd`
+- `ab0dac0939b1bd3be9fe47a1d9ec74f7736797dd` — 2026-11-10T17:13:10Z — Align learning system overview with approved architecture; parent(s): `714f29b0f5f8c2798bb6121e3588fcd883d6a047`
+- `714f29b0f5f8c2798bb6121e3588fcd883d6a047` — 2026-11-10T17:13:08Z — Correct integrations registry governance status; parent(s): `9e174ff51cea02d0c3ae10ff07557de87ba28d0c`
+- `9e174ff51cea02d0c3ae10ff07557de87ba28d0c` — 2026-11-10T16:37:14Z — Merge pull request #7 from olegsh247-stack/docs/document-main-branch-policy; parent(s): `3fbe88105b095881c7ca5194357f12df1d937a84`, `ece929e7c3705a0d6a3afcb4c4d077fcf681db27`
+- `ece929e7c3705a0d6a3afcb4c4d077fcf681db27` — 2026-11-10T16:32:21Z — docs: record intentionally unprotected main policy; parent(s): `3fbe88105b095881c7ca5194357f12df1d937a84`
+- `3fbe88105b095881c7ca5194357f12df1d937a84` — 2026-11-10T16:29:22Z — Merge pull request #6 from olegsh247-stack/chore/integrations-registry-and-metadata; parent(s): `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d`, `60034936e02dec7160b25c7f0a1638b29449cfa7`
+- `60034936e02dec7160b25c7f0a1638b29449cfa7` — 2026-11-10T16:26:21Z — Link independent project integrations registry; parent(s): `ddf01a8922b2d9cf22b71aaa9605853a92437c8d`
+- `ddf01a8922b2d9cf22b71aaa9605853a92437c8d` — 2026-11-10T16:26:18Z — Record integrations and repository governance status; parent(s): `434ee0ba7e033381659ecf69b1841987176cf287`
+- `434ee0ba7e033381659ecf69b1841987176cf287` — 2026-11-10T16:26:15Z — Correct approved release baseline metadata; parent(s): `3c5ce8b1276c770e6113e72d0489027060f31b12`
+- `3c5ce8b1276c770e6113e72d0489027060f31b12` — 2026-11-10T16:26:13Z — Add independent project integrations registry; parent(s): `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d`
+- `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d` — 2026-11-10T16:04:48Z — Merge pull request #5 from olegsh247-stack/ci/markdown-and-link-checks; parent(s): `2ee9fb8cdb80c8b797356e44d36974c340271ea5`, `70687928d46b3d7587980dd06fc5e29ac30997fc`
+- `70687928d46b3d7587980dd06fc5e29ac30997fc` — 2026-11-10T15:58:40Z — Use supported Lychee options; parent(s): `0e901f2382a3f29a067ba7840d30a19300bd8188`
+- `0e901f2382a3f29a067ba7840d30a19300bd8188` — 2026-11-10T15:58:38Z — Align Markdown lint rules with existing document style; parent(s): `2c377ba29a994b3c1067edfa63b28d9d6c28d233`
+- `2c377ba29a994b3c1067edfa63b28d9d6c28d233` — 2026-11-10T15:57:47Z — Clarify quality check triggers; parent(s): `97632498ccf10c30f28a4564eeafc9eb26cce730`
+- `97632498ccf10c30f28a4564eeafc9eb26cce730` — 2026-11-10T15:57:45Z — Run quality checks on all branch pushes; parent(s): `212adbb70539911ef7c5be4f21d6e50ce50274ea`
+- `212adbb70539911ef7c5be4f21d6e50ce50274ea` — 2026-11-10T15:56:50Z — Document automated repository quality checks; parent(s): `f8ac1a213e86b13a99d0b1bcec6784d100987624`
+- `f8ac1a213e86b13a99d0b1bcec6784d100987624` — 2026-11-10T15:56:48Z — Add shared Markdown lint configuration; parent(s): `87c0cb018017027e56c834ecf045498f81e00797`
+- `87c0cb018017027e56c834ecf045498f81e00797` — 2026-11-10T15:56:45Z — Add repository quality workflow; parent(s): `2ee9fb8cdb80c8b797356e44d36974c340271ea5`
+- `2ee9fb8cdb80c8b797356e44d36974c340271ea5` — 2026-11-10T15:53:54Z — Merge pull request #4 from olegsh247-stack/chore/finalize-v1-0-1-release-metadata; parent(s): `2a97a0af5ef538f7561677c063121008422d7f77`, `268953f9dacfd72fa325949381b9dbce1b386325`
+- `268953f9dacfd72fa325949381b9dbce1b386325` — 2026-11-10T15:43:06Z — docs: finalize v1.0.1 release manifest; parent(s): `c5463df4c48f4b231a2552aaeba7d1dc22d55209`
+- `c5463df4c48f4b231a2552aaeba7d1dc22d55209` — 2026-11-10T15:43:04Z — docs: mark v1.0.1 approved after merge; parent(s): `2a97a0af5ef538f7561677c063121008422d7f77`
+- `2a97a0af5ef538f7561677c063121008422d7f77` — 2026-11-10T15:42:09Z — Merge pull request #3 from olegsh247-stack/fix/learning-system-operational-consistency; parent(s): `114b32392a285b0fe5326368771b10e1a7b92d08`, `2887b86aecab4e60aa822130a0dc8ef7faf8a661`
+- `2887b86aecab4e60aa822130a0dc8ef7faf8a661` — 2026-11-10T15:39:35Z — docs: add version and source manifest; parent(s): `b66b205546dea35d41e9e06f84f01738f7b98afb`
+- `b66b205546dea35d41e9e06f84f01738f7b98afb` — 2026-11-10T15:39:33Z — docs: add project lifecycle and component status; parent(s): `2b0def575af81e71f2f69728b148831f5ca44cb5`
+- `2b0def575af81e71f2f69728b148831f5ca44cb5` — 2026-11-10T15:39:12Z — docs: define complete unsaved progress fallback; parent(s): `3d91ee632e1e3fdf3bb9c4bad1f712c1cece1540`
+- `3d91ee632e1e3fdf3bb9c4bad1f712c1cece1540` — 2026-11-10T15:39:09Z — docs: clarify historical module references in learning log; parent(s): `23ea86af9dd5d71ddb9af79d1ecb2ac7bff6860d`
+
+## `chore/release-metadata-v1.1.0` (100 commits)
+
+- `8ba59f9a713f5e9342ca6b839c470553d944b7a6` — 2026-11-10T19:05:06Z — Record approved v1.1.0 release fingerprints; parent(s): `fe162d6ff3287443f1a48a6b2630944a9c89009c`
+- `fe162d6ff3287443f1a48a6b2630944a9c89009c` — 2026-11-10T19:04:53Z — Record approved v1.1.0 release and component versions; parent(s): `54e35e4a36d07418e1038dc70486d275404b5c18`
+- `54e35e4a36d07418e1038dc70486d275404b5c18` — 2026-11-10T19:04:50Z — Align Professional Learning System version to v1.1.0; parent(s): `c83a27096a6c214978c792548c390321a3a980a0`
+- `c83a27096a6c214978c792548c390321a3a980a0` — 2026-11-10T19:04:48Z — Align Core version to v1.1.0; parent(s): `e3c516eb0636a7ba25ffaa0d11f7bb1ef86f53b0`
+- `e3c516eb0636a7ba25ffaa0d11f7bb1ef86f53b0` — 2026-11-10T19:04:46Z — Approve knowledge and evidence governance standard; parent(s): `27d219f6e798c62c05bd1bc098bb3bf32d40748b`
+- `27d219f6e798c62c05bd1bc098bb3bf32d40748b` — 2026-11-10T19:02:17Z — Merge pull request #11 from olegsh247-stack/feat/knowledge-evidence-governance-v1; parent(s): `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36`, `0aae8883ca7106b2d131e83cad8a0cd2a71c351c`
+- `0aae8883ca7106b2d131e83cad8a0cd2a71c351c` — 2026-11-10T19:01:21Z — Fix Markdown lint in consolidated governance document; parent(s): `11993e58e96e45ee3364e845a97f30d92b37b9b5`
+- `11993e58e96e45ee3364e845a97f30d92b37b9b5` — 2026-11-10T18:52:25Z — Remove duplicated sections from consolidated governance document; parent(s): `89e58c04aaf6baaef4a7fdb16bd78eef97e5e52d`
+- `89e58c04aaf6baaef4a7fdb16bd78eef97e5e52d` — 2026-11-10T18:50:44Z — Structure consolidated source inventory as Appendix A; parent(s): `299d65ecd5f563f60d25ef3df2cd1f7a9cc445f7`
+- `299d65ecd5f563f60d25ef3df2cd1f7a9cc445f7` — 2026-11-10T18:49:49Z — Remove standalone register consolidated into Knowledge and Evidence Governance; parent(s): `104c06133ef838ddeb5d42bf5b93f0e47addff84`
+- `104c06133ef838ddeb5d42bf5b93f0e47addff84` — 2026-11-10T18:49:43Z — Align learning instructions with consolidated governance document; parent(s): `5d78268063ae8a73f1a91cc254630345b0537b50`
+- `5d78268063ae8a73f1a91cc254630345b0537b50` — 2026-11-10T18:49:41Z — Align learning instructions with consolidated governance document; parent(s): `8e5a7f4dffc3f8e02a181d2ce73ac1bc7b898be6`
+- `8e5a7f4dffc3f8e02a181d2ce73ac1bc7b898be6` — 2026-11-10T18:49:38Z — Align learning instructions with consolidated governance document; parent(s): `dfc5fe57b0674869dd9d15d532fa08bccca55ef0`
+- `dfc5fe57b0674869dd9d15d532fa08bccca55ef0` — 2026-11-10T18:49:36Z — Align learning instructions with consolidated governance document; parent(s): `076f7ec8b7f805ab5612a21592d5220e1d0a753a`
+- `076f7ec8b7f805ab5612a21592d5220e1d0a753a` — 2026-11-10T18:49:30Z — Align learning instructions with consolidated governance document; parent(s): `d512e625ac9167adf6520df9d5d015076bbc69eb`
+- `d512e625ac9167adf6520df9d5d015076bbc69eb` — 2026-11-10T18:49:22Z — Reference consolidated knowledge and evidence governance; parent(s): `7238492d652bfbce94c9b58f8df713a4a9e15f94`
+- `7238492d652bfbce94c9b58f8df713a4a9e15f94` — 2026-11-10T18:49:20Z — Reference consolidated knowledge and evidence governance; parent(s): `3740462f83df8d95718cc3220b4f151219653367`
+- `3740462f83df8d95718cc3220b4f151219653367` — 2026-11-10T18:49:18Z — Reference consolidated knowledge and evidence governance; parent(s): `a69a8633ee4d2e90bab9651f4eb550413dbe04f2`
+- `a69a8633ee4d2e90bab9651f4eb550413dbe04f2` — 2026-11-10T18:49:16Z — Reference consolidated knowledge and evidence governance; parent(s): `944459cefb77355a00f0fac8ce458cd1c9011d41`
+- `944459cefb77355a00f0fac8ce458cd1c9011d41` — 2026-11-10T18:49:04Z — Consolidate source authority inventory into governance standard; parent(s): `8d19cf1dab1fec0a6e7aa2e8d3b8063d49babea8`
+- `8d19cf1dab1fec0a6e7aa2e8d3b8063d49babea8` — 2026-11-10T18:48:55Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `63190a5701d85bda3a6e3581c5951d1faf993ab4`
+- `63190a5701d85bda3a6e3581c5951d1faf993ab4` — 2026-11-10T18:48:52Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `fce5b89c9092a33becb721b5ccb500892040a4c0`
+- `fce5b89c9092a33becb721b5ccb500892040a4c0` — 2026-11-10T18:48:50Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `017ec6be07501e8be4674992226c08bbf8f4af97`
+- `017ec6be07501e8be4674992226c08bbf8f4af97` — 2026-11-10T18:48:48Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `1eac346f707a5b1851c09d2ac01b5d2316c094f0`
+- `1eac346f707a5b1851c09d2ac01b5d2316c094f0` — 2026-11-10T18:48:45Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `c7a8ce600fb9038ad7340b4081bfb0ef8cec971d`
+- `c7a8ce600fb9038ad7340b4081bfb0ef8cec971d` — 2026-11-10T18:48:43Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `d6a0ff6131bbbcf70329f223f61addc9ee6f0f66`
+- `d6a0ff6131bbbcf70329f223f61addc9ee6f0f66` — 2026-11-10T18:48:40Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `a0a9de3d6bf2f3dcc223eaa9bdd86016dd48293d`
+- `a0a9de3d6bf2f3dcc223eaa9bdd86016dd48293d` — 2026-11-10T18:40:49Z — List source authority register in project status; parent(s): `1e8e39db2e63d81b0069a1a83587491f4c28c3f1`
+- `1e8e39db2e63d81b0069a1a83587491f4c28c3f1` — 2026-11-10T18:40:46Z — Load source authority register in startup prompt; parent(s): `4833df0bdf32ce1b662388f66281d4eb71cbbacb`
+- `4833df0bdf32ce1b662388f66281d4eb71cbbacb` — 2026-11-10T18:40:43Z — Load source authority register in progress protocol; parent(s): `aa33fc8e898668d6c5f9b50144f004960cc49221`
+- `aa33fc8e898668d6c5f9b50144f004960cc49221` — 2026-11-10T18:40:40Z — Load source authority register in Universal Skill; parent(s): `21cec24d2b563eff0ecc235a876ab086d7164735`
+- `21cec24d2b563eff0ecc235a876ab086d7164735` — 2026-11-10T18:39:40Z — Record exact main-branch historical record baselines; parent(s): `d7cf1e8ffdfe3ededd8e03aa6fb0521d68af1093`
+- `d7cf1e8ffdfe3ededd8e03aa6fb0521d68af1093` — 2026-11-10T18:39:07Z — Fix learning README list and spacing; parent(s): `dcce0b8ee1e2883324652c176885a06e18efaa5f`
+- `dcce0b8ee1e2883324652c176885a06e18efaa5f` — 2026-11-10T18:39:05Z — Fix Core README spacing; parent(s): `47b0614676cb7aadae84e382c5d5c69fbc9e30fe`
+- `47b0614676cb7aadae84e382c5d5c69fbc9e30fe` — 2026-11-10T18:38:57Z — Clarify Project Status source reconciliation facts; parent(s): `4dc53a14f4ef39388c8ed796839ec4fefb001349`
+- `4dc53a14f4ef39388c8ed796839ec4fefb001349` — 2026-11-10T18:38:55Z — Correct learning README hierarchy and source bindings; parent(s): `f536bef671dc086766f7dbf35add7666b1a0bb94`
+- `f536bef671dc086766f7dbf35add7666b1a0bb94` — 2026-11-10T18:38:52Z — Correct Core charter authority and link source register; parent(s): `c47ca3cdd098b8591865fe03b0cd503236dd9a4c`
+- `c47ca3cdd098b8591865fe03b0cd503236dd9a4c` — 2026-11-10T18:38:50Z — Correct canonical charter binding and register remaining source gaps; parent(s): `75f7b1eb6fc78bc84e37a26834face5e252b64fe`
+- `75f7b1eb6fc78bc84e37a26834face5e252b64fe` — 2026-11-10T18:38:23Z — Add cross-project source authority register; parent(s): `2016ac721855c503209cdef12eb2a74b7c120495`
+- `2016ac721855c503209cdef12eb2a74b7c120495` — 2026-11-10T18:36:11Z — Record proposed governance architecture status; parent(s): `94e9f62edbafcacbc688aa4c60a89faa584ef60f`
+- `94e9f62edbafcacbc688aa4c60a89faa584ef60f` — 2026-11-10T18:36:09Z — Add governance standard to root navigation; parent(s): `8f38b3f15aa4a41efd7f401a244b08345c99c6b5`
+- `8f38b3f15aa4a41efd7f401a244b08345c99c6b5` — 2026-11-10T18:36:06Z — Update startup prompt source verification and dual-axis tracking; parent(s): `10068eca9c279ca8797a6e5cc910d5426fd92659`
+- `10068eca9c279ca8797a6e5cc910d5426fd92659` — 2026-11-10T18:36:04Z — Link knowledge governance from learning system README; parent(s): `1727707ac7e2eb0b1a647d7dd8768c8efae51323`
+- `1727707ac7e2eb0b1a647d7dd8768c8efae51323` — 2026-11-10T18:36:01Z — Align learning system README with canonical source policy; parent(s): `4e0830bfa0c149c2a9dffb577bd32aedecc7fd15`
+- `4e0830bfa0c149c2a9dffb577bd32aedecc7fd15` — 2026-11-10T18:35:27Z — Extend Learning Log with provenance and dual-axis fields; parent(s): `3d19c11d0498bb264ae3e075f9bec773aa9c22d4`
+- `3d19c11d0498bb264ae3e075f9bec773aa9c22d4` — 2026-11-10T18:35:25Z — Separate competency state and evidence level in register; parent(s): `dac6679e4d3c45ddf92e7b2bce19e96309f8c07b`
+- `dac6679e4d3c45ddf92e7b2bce19e96309f8c07b` — 2026-11-10T18:35:22Z — Link shared records to governance standard; parent(s): `baa328de42c84cbef5f074d7b86f432fb2eebcd5`
+- `baa328de42c84cbef5f074d7b86f432fb2eebcd5` — 2026-11-10T18:35:19Z — Add dual-axis progress and provenance-safe migration protocol; parent(s): `d03e061e763184a6294797d4fd5de127091743fd`
+- `d03e061e763184a6294797d4fd5de127091743fd` — 2026-11-10T18:35:17Z — Align Universal Skill with source authority and dual-axis competency model; parent(s): `474460052b389d12a124bcb970df9acc68b86dd2`
+- `474460052b389d12a124bcb970df9acc68b86dd2` — 2026-11-10T18:35:14Z — Add canonical-source governance and conflict handling; parent(s): `2ec954aaaf05ac7733d757a10f1250a04242b306`
+- `2ec954aaaf05ac7733d757a10f1250a04242b306` — 2026-11-10T18:35:12Z — Separate learning state from evidence scale in Knowledge Management; parent(s): `8435dac4daafc5924edbf980380aa476d02aa0d7`
+- `8435dac4daafc5924edbf980380aa476d02aa0d7` — 2026-11-10T18:35:09Z — Clarify canonical source governance in Core README; parent(s): `4c47eca6c87d1e5fc9eff447482414064e8a6dc3`
+- `4c47eca6c87d1e5fc9eff447482414064e8a6dc3` — 2026-11-10T18:33:54Z — Add proposed knowledge and evidence governance standard; parent(s): `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36`
+- `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36` — 2026-11-10T17:53:17Z — Clarify v1.0.2 post-merge corrective commit policy; parent(s): `81975f1399261104061ad470137052e568da5913`
+- `81975f1399261104061ad470137052e568da5913` — 2026-11-10T17:52:46Z — Refresh learning system fingerprint after README correction; parent(s): `a54d83a37a1245fef23cdebfe8d2532daebf0134`
+- `a54d83a37a1245fef23cdebfe8d2532daebf0134` — 2026-11-10T17:52:33Z — Clarify canonical Risk Management discovery pointer; parent(s): `166dc07f69bf47fd61cbdf11e09ebfc1be8bb58d`
+- `166dc07f69bf47fd61cbdf11e09ebfc1be8bb58d` — 2026-11-10T17:52:22Z — Clarify learning system release version history; parent(s): `7351a4b603c7f0a702670bb43cc166686a7b24f0`
+- `7351a4b603c7f0a702670bb43cc166686a7b24f0` — 2026-11-10T17:52:10Z — Fix v1.0.2 manifest fingerprint and baseline note; parent(s): `7ae2dae51d6c644ec3d5beeb072a4feeae5c27d1`
+- `7ae2dae51d6c644ec3d5beeb072a4feeae5c27d1` — 2026-11-10T17:45:42Z — Correct v1.0.2 approved baseline reference; parent(s): `f4db2a6e6c9b748dc512d8657a817b176e50ffb8`
+- `f4db2a6e6c9b748dc512d8657a817b176e50ffb8` — 2026-11-10T17:45:21Z — Merge pull request #10 from olegsh247-stack/fix/v1-0-2-release-metadata; parent(s): `958edccb50b91045a7ef0e68b6f35d744edbc300`, `659a6714fb887f0385495e72fa852da9039ee256`
+- `659a6714fb887f0385495e72fa852da9039ee256` — 2026-11-10T17:44:15Z — Align project status with approved v1.0.2 release; parent(s): `c5a918014dfa3b9dafb5a17ea2b76cee6bece685`
+- `c5a918014dfa3b9dafb5a17ea2b76cee6bece685` — 2026-11-10T17:44:13Z — Finalize approved v1.0.2 release metadata; parent(s): `958edccb50b91045a7ef0e68b6f35d744edbc300`
+- `958edccb50b91045a7ef0e68b6f35d744edbc300` — 2026-11-10T17:43:09Z — Merge pull request #9 from olegsh247-stack/fix/final-readiness-consistency; parent(s): `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd`, `d7189bac7b7f0ad7c9237102ca152942f85966fb`
+- `d7189bac7b7f0ad7c9237102ca152942f85966fb` — 2026-11-10T17:41:41Z — Refresh component fingerprints and propose v1.0.2; parent(s): `1d64048f1976ea6b8df6b6f24a974b40ec9fabf9`
+- `1d64048f1976ea6b8df6b6f24a974b40ec9fabf9` — 2026-11-10T17:41:26Z — Clarify lifecycle of profession module directory; parent(s): `30e1b874ae9337a3c032af54251be23446190017`
+- `30e1b874ae9337a3c032af54251be23446190017` — 2026-11-10T17:41:24Z — Require approval verification before using profession modules; parent(s): `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd`
+- `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd` — 2026-11-10T17:33:17Z — Merge pull request #8 from olegsh247-stack/fix/learning-system-readiness-audit; parent(s): `9e174ff51cea02d0c3ae10ff07557de87ba28d0c`, `6e50bdd48413cf5bf0dc90cd529cdbc0a9797def`
+- `6e50bdd48413cf5bf0dc90cd529cdbc0a9797def` — 2026-11-10T17:13:18Z — Define safe recovery for incomplete learning progress records; parent(s): `4245b7c26234051de5562163fa62bcd06fca2749`
+- `4245b7c26234051de5562163fa62bcd06fca2749` — 2026-11-10T17:13:15Z — Clarify profession module discovery during learning startup; parent(s): `776457ee1d5bc63dad87e7448067550b6d9597a0`
+- `776457ee1d5bc63dad87e7448067550b6d9597a0` — 2026-11-10T17:13:13Z — Document explicit profession module discovery pointers; parent(s): `ab0dac0939b1bd3be9fe47a1d9ec74f7736797dd`
+- `ab0dac0939b1bd3be9fe47a1d9ec74f7736797dd` — 2026-11-10T17:13:10Z — Align learning system overview with approved architecture; parent(s): `714f29b0f5f8c2798bb6121e3588fcd883d6a047`
+- `714f29b0f5f8c2798bb6121e3588fcd883d6a047` — 2026-11-10T17:13:08Z — Correct integrations registry governance status; parent(s): `9e174ff51cea02d0c3ae10ff07557de87ba28d0c`
+- `9e174ff51cea02d0c3ae10ff07557de87ba28d0c` — 2026-11-10T16:37:14Z — Merge pull request #7 from olegsh247-stack/docs/document-main-branch-policy; parent(s): `3fbe88105b095881c7ca5194357f12df1d937a84`, `ece929e7c3705a0d6a3afcb4c4d077fcf681db27`
+- `ece929e7c3705a0d6a3afcb4c4d077fcf681db27` — 2026-11-10T16:32:21Z — docs: record intentionally unprotected main policy; parent(s): `3fbe88105b095881c7ca5194357f12df1d937a84`
+- `3fbe88105b095881c7ca5194357f12df1d937a84` — 2026-11-10T16:29:22Z — Merge pull request #6 from olegsh247-stack/chore/integrations-registry-and-metadata; parent(s): `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d`, `60034936e02dec7160b25c7f0a1638b29449cfa7`
+- `60034936e02dec7160b25c7f0a1638b29449cfa7` — 2026-11-10T16:26:21Z — Link independent project integrations registry; parent(s): `ddf01a8922b2d9cf22b71aaa9605853a92437c8d`
+- `ddf01a8922b2d9cf22b71aaa9605853a92437c8d` — 2026-11-10T16:26:18Z — Record integrations and repository governance status; parent(s): `434ee0ba7e033381659ecf69b1841987176cf287`
+- `434ee0ba7e033381659ecf69b1841987176cf287` — 2026-11-10T16:26:15Z — Correct approved release baseline metadata; parent(s): `3c5ce8b1276c770e6113e72d0489027060f31b12`
+- `3c5ce8b1276c770e6113e72d0489027060f31b12` — 2026-11-10T16:26:13Z — Add independent project integrations registry; parent(s): `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d`
+- `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d` — 2026-11-10T16:04:48Z — Merge pull request #5 from olegsh247-stack/ci/markdown-and-link-checks; parent(s): `2ee9fb8cdb80c8b797356e44d36974c340271ea5`, `70687928d46b3d7587980dd06fc5e29ac30997fc`
+- `70687928d46b3d7587980dd06fc5e29ac30997fc` — 2026-11-10T15:58:40Z — Use supported Lychee options; parent(s): `0e901f2382a3f29a067ba7840d30a19300bd8188`
+- `0e901f2382a3f29a067ba7840d30a19300bd8188` — 2026-11-10T15:58:38Z — Align Markdown lint rules with existing document style; parent(s): `2c377ba29a994b3c1067edfa63b28d9d6c28d233`
+- `2c377ba29a994b3c1067edfa63b28d9d6c28d233` — 2026-11-10T15:57:47Z — Clarify quality check triggers; parent(s): `97632498ccf10c30f28a4564eeafc9eb26cce730`
+- `97632498ccf10c30f28a4564eeafc9eb26cce730` — 2026-11-10T15:57:45Z — Run quality checks on all branch pushes; parent(s): `212adbb70539911ef7c5be4f21d6e50ce50274ea`
+- `212adbb70539911ef7c5be4f21d6e50ce50274ea` — 2026-11-10T15:56:50Z — Document automated repository quality checks; parent(s): `f8ac1a213e86b13a99d0b1bcec6784d100987624`
+- `f8ac1a213e86b13a99d0b1bcec6784d100987624` — 2026-11-10T15:56:48Z — Add shared Markdown lint configuration; parent(s): `87c0cb018017027e56c834ecf045498f81e00797`
+- `87c0cb018017027e56c834ecf045498f81e00797` — 2026-11-10T15:56:45Z — Add repository quality workflow; parent(s): `2ee9fb8cdb80c8b797356e44d36974c340271ea5`
+- `2ee9fb8cdb80c8b797356e44d36974c340271ea5` — 2026-11-10T15:53:54Z — Merge pull request #4 from olegsh247-stack/chore/finalize-v1-0-1-release-metadata; parent(s): `2a97a0af5ef538f7561677c063121008422d7f77`, `268953f9dacfd72fa325949381b9dbce1b386325`
+- `268953f9dacfd72fa325949381b9dbce1b386325` — 2026-11-10T15:43:06Z — docs: finalize v1.0.1 release manifest; parent(s): `c5463df4c48f4b231a2552aaeba7d1dc22d55209`
+- `c5463df4c48f4b231a2552aaeba7d1dc22d55209` — 2026-11-10T15:43:04Z — docs: mark v1.0.1 approved after merge; parent(s): `2a97a0af5ef538f7561677c063121008422d7f77`
+- `2a97a0af5ef538f7561677c063121008422d7f77` — 2026-11-10T15:42:09Z — Merge pull request #3 from olegsh247-stack/fix/learning-system-operational-consistency; parent(s): `114b32392a285b0fe5326368771b10e1a7b92d08`, `2887b86aecab4e60aa822130a0dc8ef7faf8a661`
+- `2887b86aecab4e60aa822130a0dc8ef7faf8a661` — 2026-11-10T15:39:35Z — docs: add version and source manifest; parent(s): `b66b205546dea35d41e9e06f84f01738f7b98afb`
+- `b66b205546dea35d41e9e06f84f01738f7b98afb` — 2026-11-10T15:39:33Z — docs: add project lifecycle and component status; parent(s): `2b0def575af81e71f2f69728b148831f5ca44cb5`
+- `2b0def575af81e71f2f69728b148831f5ca44cb5` — 2026-11-10T15:39:12Z — docs: define complete unsaved progress fallback; parent(s): `3d91ee632e1e3fdf3bb9c4bad1f712c1cece1540`
+- `3d91ee632e1e3fdf3bb9c4bad1f712c1cece1540` — 2026-11-10T15:39:09Z — docs: clarify historical module references in learning log; parent(s): `23ea86af9dd5d71ddb9af79d1ecb2ac7bff6860d`
+- `23ea86af9dd5d71ddb9af79d1ecb2ac7bff6860d` — 2026-11-10T15:39:07Z — docs: simplify universal learning startup prompt; parent(s): `19e34025301478c6f53bc4cdc390890ac5d12492`
+- `19e34025301478c6f53bc4cdc390890ac5d12492` — 2026-11-10T15:39:04Z — docs: align learning system with main and clarify startup; parent(s): `6abfdfe24f7ae4529b965891865d6a019eac056c`
+- `6abfdfe24f7ae4529b965891865d6a019eac056c` — 2026-11-10T15:39:02Z — docs: add repository navigation and operating status; parent(s): `114b32392a285b0fe5326368771b10e1a7b92d08`
+- `114b32392a285b0fe5326368771b10e1a7b92d08` — 2026-11-10T10:23:45Z — Merge pull request #2 from olegsh247-stack/feat/core-universal-learning-system-v1; parent(s): `58aa2fc97eea3ab9298be86d9b076a70fae6a743`, `25ec795a2cf5d2e61f7a79971df4ad74cb770668`
+- `25ec795a2cf5d2e61f7a79971df4ad74cb770668` — 2026-11-10T09:55:21Z — Add approved universal architecture: records/competency-register.md; parent(s): `a427017651e385b7bc3d24a83661955217aca39e`
+
+## `feat/knowledge-evidence-governance-v1` (100 commits)
+
+- `0aae8883ca7106b2d131e83cad8a0cd2a71c351c` — 2026-11-10T19:01:21Z — Fix Markdown lint in consolidated governance document; parent(s): `11993e58e96e45ee3364e845a97f30d92b37b9b5`
+- `11993e58e96e45ee3364e845a97f30d92b37b9b5` — 2026-11-10T18:52:25Z — Remove duplicated sections from consolidated governance document; parent(s): `89e58c04aaf6baaef4a7fdb16bd78eef97e5e52d`
+- `89e58c04aaf6baaef4a7fdb16bd78eef97e5e52d` — 2026-11-10T18:50:44Z — Structure consolidated source inventory as Appendix A; parent(s): `299d65ecd5f563f60d25ef3df2cd1f7a9cc445f7`
+- `299d65ecd5f563f60d25ef3df2cd1f7a9cc445f7` — 2026-11-10T18:49:49Z — Remove standalone register consolidated into Knowledge and Evidence Governance; parent(s): `104c06133ef838ddeb5d42bf5b93f0e47addff84`
+- `104c06133ef838ddeb5d42bf5b93f0e47addff84` — 2026-11-10T18:49:43Z — Align learning instructions with consolidated governance document; parent(s): `5d78268063ae8a73f1a91cc254630345b0537b50`
+- `5d78268063ae8a73f1a91cc254630345b0537b50` — 2026-11-10T18:49:41Z — Align learning instructions with consolidated governance document; parent(s): `8e5a7f4dffc3f8e02a181d2ce73ac1bc7b898be6`
+- `8e5a7f4dffc3f8e02a181d2ce73ac1bc7b898be6` — 2026-11-10T18:49:38Z — Align learning instructions with consolidated governance document; parent(s): `dfc5fe57b0674869dd9d15d532fa08bccca55ef0`
+- `dfc5fe57b0674869dd9d15d532fa08bccca55ef0` — 2026-11-10T18:49:36Z — Align learning instructions with consolidated governance document; parent(s): `076f7ec8b7f805ab5612a21592d5220e1d0a753a`
+- `076f7ec8b7f805ab5612a21592d5220e1d0a753a` — 2026-11-10T18:49:30Z — Align learning instructions with consolidated governance document; parent(s): `d512e625ac9167adf6520df9d5d015076bbc69eb`
+- `d512e625ac9167adf6520df9d5d015076bbc69eb` — 2026-11-10T18:49:22Z — Reference consolidated knowledge and evidence governance; parent(s): `7238492d652bfbce94c9b58f8df713a4a9e15f94`
+- `7238492d652bfbce94c9b58f8df713a4a9e15f94` — 2026-11-10T18:49:20Z — Reference consolidated knowledge and evidence governance; parent(s): `3740462f83df8d95718cc3220b4f151219653367`
+- `3740462f83df8d95718cc3220b4f151219653367` — 2026-11-10T18:49:18Z — Reference consolidated knowledge and evidence governance; parent(s): `a69a8633ee4d2e90bab9651f4eb550413dbe04f2`
+- `a69a8633ee4d2e90bab9651f4eb550413dbe04f2` — 2026-11-10T18:49:16Z — Reference consolidated knowledge and evidence governance; parent(s): `944459cefb77355a00f0fac8ce458cd1c9011d41`
+- `944459cefb77355a00f0fac8ce458cd1c9011d41` — 2026-11-10T18:49:04Z — Consolidate source authority inventory into governance standard; parent(s): `8d19cf1dab1fec0a6e7aa2e8d3b8063d49babea8`
+- `8d19cf1dab1fec0a6e7aa2e8d3b8063d49babea8` — 2026-11-10T18:48:55Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `63190a5701d85bda3a6e3581c5951d1faf993ab4`
+- `63190a5701d85bda3a6e3581c5951d1faf993ab4` — 2026-11-10T18:48:52Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `fce5b89c9092a33becb721b5ccb500892040a4c0`
+- `fce5b89c9092a33becb721b5ccb500892040a4c0` — 2026-11-10T18:48:50Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `017ec6be07501e8be4674992226c08bbf8f4af97`
+- `017ec6be07501e8be4674992226c08bbf8f4af97` — 2026-11-10T18:48:48Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `1eac346f707a5b1851c09d2ac01b5d2316c094f0`
+- `1eac346f707a5b1851c09d2ac01b5d2316c094f0` — 2026-11-10T18:48:45Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `c7a8ce600fb9038ad7340b4081bfb0ef8cec971d`
+- `c7a8ce600fb9038ad7340b4081bfb0ef8cec971d` — 2026-11-10T18:48:43Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `d6a0ff6131bbbcf70329f223f61addc9ee6f0f66`
+- `d6a0ff6131bbbcf70329f223f61addc9ee6f0f66` — 2026-11-10T18:48:40Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `a0a9de3d6bf2f3dcc223eaa9bdd86016dd48293d`
+- `a0a9de3d6bf2f3dcc223eaa9bdd86016dd48293d` — 2026-11-10T18:40:49Z — List source authority register in project status; parent(s): `1e8e39db2e63d81b0069a1a83587491f4c28c3f1`
+- `1e8e39db2e63d81b0069a1a83587491f4c28c3f1` — 2026-11-10T18:40:46Z — Load source authority register in startup prompt; parent(s): `4833df0bdf32ce1b662388f66281d4eb71cbbacb`
+- `4833df0bdf32ce1b662388f66281d4eb71cbbacb` — 2026-11-10T18:40:43Z — Load source authority register in progress protocol; parent(s): `aa33fc8e898668d6c5f9b50144f004960cc49221`
+- `aa33fc8e898668d6c5f9b50144f004960cc49221` — 2026-11-10T18:40:40Z — Load source authority register in Universal Skill; parent(s): `21cec24d2b563eff0ecc235a876ab086d7164735`
+- `21cec24d2b563eff0ecc235a876ab086d7164735` — 2026-11-10T18:39:40Z — Record exact main-branch historical record baselines; parent(s): `d7cf1e8ffdfe3ededd8e03aa6fb0521d68af1093`
+- `d7cf1e8ffdfe3ededd8e03aa6fb0521d68af1093` — 2026-11-10T18:39:07Z — Fix learning README list and spacing; parent(s): `dcce0b8ee1e2883324652c176885a06e18efaa5f`
+- `dcce0b8ee1e2883324652c176885a06e18efaa5f` — 2026-11-10T18:39:05Z — Fix Core README spacing; parent(s): `47b0614676cb7aadae84e382c5d5c69fbc9e30fe`
+- `47b0614676cb7aadae84e382c5d5c69fbc9e30fe` — 2026-11-10T18:38:57Z — Clarify Project Status source reconciliation facts; parent(s): `4dc53a14f4ef39388c8ed796839ec4fefb001349`
+- `4dc53a14f4ef39388c8ed796839ec4fefb001349` — 2026-11-10T18:38:55Z — Correct learning README hierarchy and source bindings; parent(s): `f536bef671dc086766f7dbf35add7666b1a0bb94`
+- `f536bef671dc086766f7dbf35add7666b1a0bb94` — 2026-11-10T18:38:52Z — Correct Core charter authority and link source register; parent(s): `c47ca3cdd098b8591865fe03b0cd503236dd9a4c`
+- `c47ca3cdd098b8591865fe03b0cd503236dd9a4c` — 2026-11-10T18:38:50Z — Correct canonical charter binding and register remaining source gaps; parent(s): `75f7b1eb6fc78bc84e37a26834face5e252b64fe`
+- `75f7b1eb6fc78bc84e37a26834face5e252b64fe` — 2026-11-10T18:38:23Z — Add cross-project source authority register; parent(s): `2016ac721855c503209cdef12eb2a74b7c120495`
+- `2016ac721855c503209cdef12eb2a74b7c120495` — 2026-11-10T18:36:11Z — Record proposed governance architecture status; parent(s): `94e9f62edbafcacbc688aa4c60a89faa584ef60f`
+- `94e9f62edbafcacbc688aa4c60a89faa584ef60f` — 2026-11-10T18:36:09Z — Add governance standard to root navigation; parent(s): `8f38b3f15aa4a41efd7f401a244b08345c99c6b5`
+- `8f38b3f15aa4a41efd7f401a244b08345c99c6b5` — 2026-11-10T18:36:06Z — Update startup prompt source verification and dual-axis tracking; parent(s): `10068eca9c279ca8797a6e5cc910d5426fd92659`
+- `10068eca9c279ca8797a6e5cc910d5426fd92659` — 2026-11-10T18:36:04Z — Link knowledge governance from learning system README; parent(s): `1727707ac7e2eb0b1a647d7dd8768c8efae51323`
+- `1727707ac7e2eb0b1a647d7dd8768c8efae51323` — 2026-11-10T18:36:01Z — Align learning system README with canonical source policy; parent(s): `4e0830bfa0c149c2a9dffb577bd32aedecc7fd15`
+- `4e0830bfa0c149c2a9dffb577bd32aedecc7fd15` — 2026-11-10T18:35:27Z — Extend Learning Log with provenance and dual-axis fields; parent(s): `3d19c11d0498bb264ae3e075f9bec773aa9c22d4`
+- `3d19c11d0498bb264ae3e075f9bec773aa9c22d4` — 2026-11-10T18:35:25Z — Separate competency state and evidence level in register; parent(s): `dac6679e4d3c45ddf92e7b2bce19e96309f8c07b`
+- `dac6679e4d3c45ddf92e7b2bce19e96309f8c07b` — 2026-11-10T18:35:22Z — Link shared records to governance standard; parent(s): `baa328de42c84cbef5f074d7b86f432fb2eebcd5`
+- `baa328de42c84cbef5f074d7b86f432fb2eebcd5` — 2026-11-10T18:35:19Z — Add dual-axis progress and provenance-safe migration protocol; parent(s): `d03e061e763184a6294797d4fd5de127091743fd`
+- `d03e061e763184a6294797d4fd5de127091743fd` — 2026-11-10T18:35:17Z — Align Universal Skill with source authority and dual-axis competency model; parent(s): `474460052b389d12a124bcb970df9acc68b86dd2`
+- `474460052b389d12a124bcb970df9acc68b86dd2` — 2026-11-10T18:35:14Z — Add canonical-source governance and conflict handling; parent(s): `2ec954aaaf05ac7733d757a10f1250a04242b306`
+- `2ec954aaaf05ac7733d757a10f1250a04242b306` — 2026-11-10T18:35:12Z — Separate learning state from evidence scale in Knowledge Management; parent(s): `8435dac4daafc5924edbf980380aa476d02aa0d7`
+- `8435dac4daafc5924edbf980380aa476d02aa0d7` — 2026-11-10T18:35:09Z — Clarify canonical source governance in Core README; parent(s): `4c47eca6c87d1e5fc9eff447482414064e8a6dc3`
+- `4c47eca6c87d1e5fc9eff447482414064e8a6dc3` — 2026-11-10T18:33:54Z — Add proposed knowledge and evidence governance standard; parent(s): `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36`
+- `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36` — 2026-11-10T17:53:17Z — Clarify v1.0.2 post-merge corrective commit policy; parent(s): `81975f1399261104061ad470137052e568da5913`
+- `81975f1399261104061ad470137052e568da5913` — 2026-11-10T17:52:46Z — Refresh learning system fingerprint after README correction; parent(s): `a54d83a37a1245fef23cdebfe8d2532daebf0134`
+- `a54d83a37a1245fef23cdebfe8d2532daebf0134` — 2026-11-10T17:52:33Z — Clarify canonical Risk Management discovery pointer; parent(s): `166dc07f69bf47fd61cbdf11e09ebfc1be8bb58d`
+- `166dc07f69bf47fd61cbdf11e09ebfc1be8bb58d` — 2026-11-10T17:52:22Z — Clarify learning system release version history; parent(s): `7351a4b603c7f0a702670bb43cc166686a7b24f0`
+- `7351a4b603c7f0a702670bb43cc166686a7b24f0` — 2026-11-10T17:52:10Z — Fix v1.0.2 manifest fingerprint and baseline note; parent(s): `7ae2dae51d6c644ec3d5beeb072a4feeae5c27d1`
+- `7ae2dae51d6c644ec3d5beeb072a4feeae5c27d1` — 2026-11-10T17:45:42Z — Correct v1.0.2 approved baseline reference; parent(s): `f4db2a6e6c9b748dc512d8657a817b176e50ffb8`
+- `f4db2a6e6c9b748dc512d8657a817b176e50ffb8` — 2026-11-10T17:45:21Z — Merge pull request #10 from olegsh247-stack/fix/v1-0-2-release-metadata; parent(s): `958edccb50b91045a7ef0e68b6f35d744edbc300`, `659a6714fb887f0385495e72fa852da9039ee256`
+- `659a6714fb887f0385495e72fa852da9039ee256` — 2026-11-10T17:44:15Z — Align project status with approved v1.0.2 release; parent(s): `c5a918014dfa3b9dafb5a17ea2b76cee6bece685`
+- `c5a918014dfa3b9dafb5a17ea2b76cee6bece685` — 2026-11-10T17:44:13Z — Finalize approved v1.0.2 release metadata; parent(s): `958edccb50b91045a7ef0e68b6f35d744edbc300`
+- `958edccb50b91045a7ef0e68b6f35d744edbc300` — 2026-11-10T17:43:09Z — Merge pull request #9 from olegsh247-stack/fix/final-readiness-consistency; parent(s): `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd`, `d7189bac7b7f0ad7c9237102ca152942f85966fb`
+- `d7189bac7b7f0ad7c9237102ca152942f85966fb` — 2026-11-10T17:41:41Z — Refresh component fingerprints and propose v1.0.2; parent(s): `1d64048f1976ea6b8df6b6f24a974b40ec9fabf9`
+- `1d64048f1976ea6b8df6b6f24a974b40ec9fabf9` — 2026-11-10T17:41:26Z — Clarify lifecycle of profession module directory; parent(s): `30e1b874ae9337a3c032af54251be23446190017`
+- `30e1b874ae9337a3c032af54251be23446190017` — 2026-11-10T17:41:24Z — Require approval verification before using profession modules; parent(s): `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd`
+- `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd` — 2026-11-10T17:33:17Z — Merge pull request #8 from olegsh247-stack/fix/learning-system-readiness-audit; parent(s): `9e174ff51cea02d0c3ae10ff07557de87ba28d0c`, `6e50bdd48413cf5bf0dc90cd529cdbc0a9797def`
+- `6e50bdd48413cf5bf0dc90cd529cdbc0a9797def` — 2026-11-10T17:13:18Z — Define safe recovery for incomplete learning progress records; parent(s): `4245b7c26234051de5562163fa62bcd06fca2749`
+- `4245b7c26234051de5562163fa62bcd06fca2749` — 2026-11-10T17:13:15Z — Clarify profession module discovery during learning startup; parent(s): `776457ee1d5bc63dad87e7448067550b6d9597a0`
+- `776457ee1d5bc63dad87e7448067550b6d9597a0` — 2026-11-10T17:13:13Z — Document explicit profession module discovery pointers; parent(s): `ab0dac0939b1bd3be9fe47a1d9ec74f7736797dd`
+- `ab0dac0939b1bd3be9fe47a1d9ec74f7736797dd` — 2026-11-10T17:13:10Z — Align learning system overview with approved architecture; parent(s): `714f29b0f5f8c2798bb6121e3588fcd883d6a047`
+- `714f29b0f5f8c2798bb6121e3588fcd883d6a047` — 2026-11-10T17:13:08Z — Correct integrations registry governance status; parent(s): `9e174ff51cea02d0c3ae10ff07557de87ba28d0c`
+- `9e174ff51cea02d0c3ae10ff07557de87ba28d0c` — 2026-11-10T16:37:14Z — Merge pull request #7 from olegsh247-stack/docs/document-main-branch-policy; parent(s): `3fbe88105b095881c7ca5194357f12df1d937a84`, `ece929e7c3705a0d6a3afcb4c4d077fcf681db27`
+- `ece929e7c3705a0d6a3afcb4c4d077fcf681db27` — 2026-11-10T16:32:21Z — docs: record intentionally unprotected main policy; parent(s): `3fbe88105b095881c7ca5194357f12df1d937a84`
+- `3fbe88105b095881c7ca5194357f12df1d937a84` — 2026-11-10T16:29:22Z — Merge pull request #6 from olegsh247-stack/chore/integrations-registry-and-metadata; parent(s): `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d`, `60034936e02dec7160b25c7f0a1638b29449cfa7`
+- `60034936e02dec7160b25c7f0a1638b29449cfa7` — 2026-11-10T16:26:21Z — Link independent project integrations registry; parent(s): `ddf01a8922b2d9cf22b71aaa9605853a92437c8d`
+- `ddf01a8922b2d9cf22b71aaa9605853a92437c8d` — 2026-11-10T16:26:18Z — Record integrations and repository governance status; parent(s): `434ee0ba7e033381659ecf69b1841987176cf287`
+- `434ee0ba7e033381659ecf69b1841987176cf287` — 2026-11-10T16:26:15Z — Correct approved release baseline metadata; parent(s): `3c5ce8b1276c770e6113e72d0489027060f31b12`
+- `3c5ce8b1276c770e6113e72d0489027060f31b12` — 2026-11-10T16:26:13Z — Add independent project integrations registry; parent(s): `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d`
+- `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d` — 2026-11-10T16:04:48Z — Merge pull request #5 from olegsh247-stack/ci/markdown-and-link-checks; parent(s): `2ee9fb8cdb80c8b797356e44d36974c340271ea5`, `70687928d46b3d7587980dd06fc5e29ac30997fc`
+- `70687928d46b3d7587980dd06fc5e29ac30997fc` — 2026-11-10T15:58:40Z — Use supported Lychee options; parent(s): `0e901f2382a3f29a067ba7840d30a19300bd8188`
+- `0e901f2382a3f29a067ba7840d30a19300bd8188` — 2026-11-10T15:58:38Z — Align Markdown lint rules with existing document style; parent(s): `2c377ba29a994b3c1067edfa63b28d9d6c28d233`
+- `2c377ba29a994b3c1067edfa63b28d9d6c28d233` — 2026-11-10T15:57:47Z — Clarify quality check triggers; parent(s): `97632498ccf10c30f28a4564eeafc9eb26cce730`
+- `97632498ccf10c30f28a4564eeafc9eb26cce730` — 2026-11-10T15:57:45Z — Run quality checks on all branch pushes; parent(s): `212adbb70539911ef7c5be4f21d6e50ce50274ea`
+- `212adbb70539911ef7c5be4f21d6e50ce50274ea` — 2026-11-10T15:56:50Z — Document automated repository quality checks; parent(s): `f8ac1a213e86b13a99d0b1bcec6784d100987624`
+- `f8ac1a213e86b13a99d0b1bcec6784d100987624` — 2026-11-10T15:56:48Z — Add shared Markdown lint configuration; parent(s): `87c0cb018017027e56c834ecf045498f81e00797`
+- `87c0cb018017027e56c834ecf045498f81e00797` — 2026-11-10T15:56:45Z — Add repository quality workflow; parent(s): `2ee9fb8cdb80c8b797356e44d36974c340271ea5`
+- `2ee9fb8cdb80c8b797356e44d36974c340271ea5` — 2026-11-10T15:53:54Z — Merge pull request #4 from olegsh247-stack/chore/finalize-v1-0-1-release-metadata; parent(s): `2a97a0af5ef538f7561677c063121008422d7f77`, `268953f9dacfd72fa325949381b9dbce1b386325`
+- `268953f9dacfd72fa325949381b9dbce1b386325` — 2026-11-10T15:43:06Z — docs: finalize v1.0.1 release manifest; parent(s): `c5463df4c48f4b231a2552aaeba7d1dc22d55209`
+- `c5463df4c48f4b231a2552aaeba7d1dc22d55209` — 2026-11-10T15:43:04Z — docs: mark v1.0.1 approved after merge; parent(s): `2a97a0af5ef538f7561677c063121008422d7f77`
+- `2a97a0af5ef538f7561677c063121008422d7f77` — 2026-11-10T15:42:09Z — Merge pull request #3 from olegsh247-stack/fix/learning-system-operational-consistency; parent(s): `114b32392a285b0fe5326368771b10e1a7b92d08`, `2887b86aecab4e60aa822130a0dc8ef7faf8a661`
+- `2887b86aecab4e60aa822130a0dc8ef7faf8a661` — 2026-11-10T15:39:35Z — docs: add version and source manifest; parent(s): `b66b205546dea35d41e9e06f84f01738f7b98afb`
+- `b66b205546dea35d41e9e06f84f01738f7b98afb` — 2026-11-10T15:39:33Z — docs: add project lifecycle and component status; parent(s): `2b0def575af81e71f2f69728b148831f5ca44cb5`
+- `2b0def575af81e71f2f69728b148831f5ca44cb5` — 2026-11-10T15:39:12Z — docs: define complete unsaved progress fallback; parent(s): `3d91ee632e1e3fdf3bb9c4bad1f712c1cece1540`
+- `3d91ee632e1e3fdf3bb9c4bad1f712c1cece1540` — 2026-11-10T15:39:09Z — docs: clarify historical module references in learning log; parent(s): `23ea86af9dd5d71ddb9af79d1ecb2ac7bff6860d`
+- `23ea86af9dd5d71ddb9af79d1ecb2ac7bff6860d` — 2026-11-10T15:39:07Z — docs: simplify universal learning startup prompt; parent(s): `19e34025301478c6f53bc4cdc390890ac5d12492`
+- `19e34025301478c6f53bc4cdc390890ac5d12492` — 2026-11-10T15:39:04Z — docs: align learning system with main and clarify startup; parent(s): `6abfdfe24f7ae4529b965891865d6a019eac056c`
+- `6abfdfe24f7ae4529b965891865d6a019eac056c` — 2026-11-10T15:39:02Z — docs: add repository navigation and operating status; parent(s): `114b32392a285b0fe5326368771b10e1a7b92d08`
+- `114b32392a285b0fe5326368771b10e1a7b92d08` — 2026-11-10T10:23:45Z — Merge pull request #2 from olegsh247-stack/feat/core-universal-learning-system-v1; parent(s): `58aa2fc97eea3ab9298be86d9b076a70fae6a743`, `25ec795a2cf5d2e61f7a79971df4ad74cb770668`
+- `25ec795a2cf5d2e61f7a79971df4ad74cb770668` — 2026-11-10T09:55:21Z — Add approved universal architecture: records/competency-register.md; parent(s): `a427017651e385b7bc3d24a83661955217aca39e`
+- `a427017651e385b7bc3d24a83661955217aca39e` — 2026-11-10T09:55:18Z — Add approved universal architecture: records/learning-log.md; parent(s): `abc795d3ea7ede8b5f49d4fc34c2df3185b4891a`
+- `abc795d3ea7ede8b5f49d4fc34c2df3185b4891a` — 2026-11-10T09:55:12Z — Add approved universal architecture: records/README.md; parent(s): `5116d4cff870d4f750442364e0ba2e0712b9d871`
+- `5116d4cff870d4f750442364e0ba2e0712b9d871` — 2026-11-10T09:55:09Z — Add approved universal architecture: learning-system/progress-protocol.md; parent(s): `c1589f57f9f028927bd1fad4ffa8182d7e75f02e`
+- `c1589f57f9f028927bd1fad4ffa8182d7e75f02e` — 2026-11-10T09:55:07Z — Add approved universal architecture: learning-system/profession-template.md; parent(s): `b96c15f0fe5dbff0a19dc8c55593edd9f7ac13a8`
+- `b96c15f0fe5dbff0a19dc8c55593edd9f7ac13a8` — 2026-11-10T09:55:04Z — Add approved universal architecture: learning-system/START-PROMPT.md; parent(s): `e9943ebf35d2dd23ce187edb2de5df8157a5dc81`
+- `e9943ebf35d2dd23ce187edb2de5df8157a5dc81` — 2026-11-10T09:54:58Z — Add approved universal architecture: learning-system/SKILL.md; parent(s): `811d83de20941e0838905f2079a4a47f0a35a914`
+
+## `feat/risk-management-learning-kit` (19 commits)
+
+- `7fd413af31fdfebca2774a7c2907896eea6c0885` — 2026-11-10T08:54:09Z — Add Risk Management learning chat starter prompt; parent(s): `4570bb859adbc8a9b4839c63b1e866ae91a5a672`
+- `4570bb859adbc8a9b4839c63b1e866ae91a5a672` — 2026-11-10T08:54:07Z — Add Risk Management learning skill; parent(s): `0a358e50cb915c8aa30910f718345f1bc4a560af`
+- `0a358e50cb915c8aa30910f718345f1bc4a560af` — 2026-11-10T08:54:05Z — Define international Risk Management curriculum; parent(s): `1ee56b116057d84b38e0838129b691e8529f5609`
+- `1ee56b116057d84b38e0838129b691e8529f5609` — 2026-11-10T08:54:03Z — Add Risk Management professional module; parent(s): `fb9d2fda548c2775bee2dd986045c8f42a87fe25`
+- `fb9d2fda548c2775bee2dd986045c8f42a87fe25` — 2026-11-10T08:00:24Z — Add structured error management process; parent(s): `ddc3ddbba46305dd6952565dbce2d57013fe9102`
+- `ddc3ddbba46305dd6952565dbce2d57013fe9102` — 2026-11-10T08:00:22Z — Add intellectual and cultural development framework; parent(s): `505c21b38a42f816b88db3cb421541ef00e1b7cc`
+- `505c21b38a42f816b88db3cb421541ef00e1b7cc` — 2026-11-10T08:00:20Z — Update Core documentation index; parent(s): `534f78a03b3f723623d5fa919665b95f167353dd`
+- `534f78a03b3f723623d5fa919665b95f167353dd` — 2026-11-10T08:00:18Z — Keep quality standards focused on evidence and verification; parent(s): `0f26ba6550a863ee3dc079446731f3da8d2a157a`
+- `0f26ba6550a863ee3dc079446731f3da8d2a157a` — 2026-11-10T08:00:16Z — Clarify learning progress and competency evidence states; parent(s): `607a8050021d99399f9f8689169853a4624fe63d`
+- `607a8050021d99399f9f8689169853a4624fe63d` — 2026-11-10T08:00:14Z — Refine governance priorities and tool selection policy; parent(s): `fbfcaae0fbeee77dce1d49e438973e3c2da7973b`
+- `fbfcaae0fbeee77dce1d49e438973e3c2da7973b` — 2026-11-10T07:51:57Z — docs(core): add governance.md; parent(s): `e32058b17d94593a1bcecdfb2b0cd2e66ec87bab`
+- `e32058b17d94593a1bcecdfb2b0cd2e66ec87bab` — 2026-11-10T07:51:55Z — docs(core): add knowledge-management.md; parent(s): `2214417ba1168c4746d26fa1bf4c8fd08c0f3f9c`
+- `2214417ba1168c4746d26fa1bf4c8fd08c0f3f9c` — 2026-11-10T07:51:53Z — docs(core): add communication.md; parent(s): `a3ea3c1496f23490e812769c0da6d6c7d6f156c1`
+- `a3ea3c1496f23490e812769c0da6d6c7d6f156c1` — 2026-11-10T07:51:51Z — docs(core): add quality.md; parent(s): `f359e3c33066c04a252f3fd62dee47b017eccd27`
+- `f359e3c33066c04a252f3fd62dee47b017eccd27` — 2026-11-10T07:51:48Z — docs(core): add methodology.md; parent(s): `27c133a601704753c9755f1b96858f339c9e7f2d`
+- `27c133a601704753c9755f1b96858f339c9e7f2d` — 2026-11-10T07:51:46Z — docs(core): add principles.md; parent(s): `46b80d079321b4bd7ed3d48984f1006f38380135`
+- `46b80d079321b4bd7ed3d48984f1006f38380135` — 2026-11-10T07:51:44Z — docs(core): add identity.md; parent(s): `cd55efbd82b165ffc926da5238cd82418f988988`
+- `cd55efbd82b165ffc926da5238cd82418f988988` — 2026-11-10T07:51:42Z — docs(core): add README.md; parent(s): `58aa2fc97eea3ab9298be86d9b076a70fae6a743`
+- `58aa2fc97eea3ab9298be86d9b076a70fae6a743` — 2026-11-10T07:25:52Z — Initial commit
+
+## `feat/universal-learning-system` (52 commits)
+
+- `3120ab392c9b5b9351d61d44559b0e9556f0f5e3` — 2026-11-10T09:41:41Z — docs: approve first edition of Core and learning system; parent(s): `a9e0f1b22e1dff752b751916c22bf4e23ac6ee89`
+- `a9e0f1b22e1dff752b751916c22bf4e23ac6ee89` — 2026-11-10T09:41:39Z — docs: approve first edition of Core and learning system; parent(s): `1505cad00a80d687219d8725e77f19bd3f74f1d0`
+- `1505cad00a80d687219d8725e77f19bd3f74f1d0` — 2026-11-10T09:41:37Z — docs: approve first edition of Core and learning system; parent(s): `a72300497671c08b7a3515f3c59c30c2be82a65c`
+- `a72300497671c08b7a3515f3c59c30c2be82a65c` — 2026-11-10T09:31:27Z — Align bilingual competency state labels; parent(s): `762f18204ce02c76477d3bbf34366e3af306d9ec`
+- `762f18204ce02c76477d3bbf34366e3af306d9ec` — 2026-11-10T09:30:26Z — Remove stale reference to deleted Library duplicate; parent(s): `ee7d9f932106f59cfb32ee2cf64c617257c4742c`
+- `ee7d9f932106f59cfb32ee2cf64c617257c4742c` — 2026-11-10T09:25:45Z — Align Core progress states with learning system; parent(s): `33c9f9de76bdc7838b5d523d9bf3fbb0856ca774`
+- `33c9f9de76bdc7838b5d523d9bf3fbb0856ca774` — 2026-11-10T09:25:20Z — Clarify governing rules versus factual source hierarchy; parent(s): `955302ee5c7f427552bbb12cbab138a2350e3c2d`
+- `955302ee5c7f427552bbb12cbab138a2350e3c2d` — 2026-11-10T09:25:17Z — Include canonical Library sources in startup checklist; parent(s): `c03a630f315371f5d1e6d77dc458930d74041f23`
+- `c03a630f315371f5d1e6d77dc458930d74041f23` — 2026-11-10T09:25:13Z — Load canonical Library governance in learning chats; parent(s): `e497a349bdf5a17b032c5e6fb5eaa4a8bd2df23e`
+- `e497a349bdf5a17b032c5e6fb5eaa4a8bd2df23e` — 2026-11-10T09:25:10Z — Clarify external sources and planned integrations; parent(s): `e9a010ba1365373908eda4902dfc57872981e151`
+- `e9a010ba1365373908eda4902dfc57872981e151` — 2026-11-10T09:25:08Z — Clarify integration registry implementation status; parent(s): `ad61f45d0523c9f9ce3ed32a1d1422c50d406b06`
+- `ad61f45d0523c9f9ce3ed32a1d1422c50d406b06` — 2026-11-10T09:25:06Z — Clarify canonical cross-project sources; parent(s): `a4523007e34ca566958fc19402f65bcc124fb64e`
+- `a4523007e34ca566958fc19402f65bcc124fb64e` — 2026-11-10T09:19:05Z — Clarify authority boundaries in Risk Management entry prompt; parent(s): `090a7ccaf83cf5df59043efdef870cd530cd89fc`
+- `090a7ccaf83cf5df59043efdef870cd530cd89fc` — 2026-11-10T09:18:40Z — Make Risk Management prompt delegate to universal learning system; parent(s): `dafaad5fcd809f933a8ca916a8b97edbec93e516`
+- `dafaad5fcd809f933a8ca916a8b97edbec93e516` — 2026-11-10T09:18:37Z — Align competency register states with learning protocol; parent(s): `f14299f02f6f620f04a35e4a83dc90975eaba897`
+- `f14299f02f6f620f04a35e4a83dc90975eaba897` — 2026-11-10T09:18:35Z — Correct learning log verification record; parent(s): `24042b57a2cc4e267c560df393be3d314768576d`
+- `24042b57a2cc4e267c560df393be3d314768576d` — 2026-11-10T09:18:33Z — Clarify initialized records and baseline milestone; parent(s): `3799b18e8d1d76d7a7b1079fbad169685166ffd5`
+- `3799b18e8d1d76d7a7b1079fbad169685166ffd5` — 2026-11-10T09:18:31Z — Align competency state definitions across records; parent(s): `aeb835c8d4752d1f106360e8728bd4bc9d8c5af8`
+- `aeb835c8d4752d1f106360e8728bd4bc9d8c5af8` — 2026-11-10T09:18:29Z — Align competency states with progress protocol; parent(s): `5dcb12e5151e1a02fd86673bf565ec6cdc4815cc`
+- `5dcb12e5151e1a02fd86673bf565ec6cdc4815cc` — 2026-11-10T09:18:27Z — Align learning system status and shared record descriptions; parent(s): `33c27364c8785812ab20546e135494c69cc02ea4`
+- `33c27364c8785812ab20546e135494c69cc02ea4` — 2026-11-10T09:18:25Z — Clarify Core source references and review status; parent(s): `2bb95ef97a2060d83220b036f48b030e28ae43d4`
+- `2bb95ef97a2060d83220b036f48b030e28ae43d4` — 2026-11-10T09:07:47Z — Record initial professional learning program decision; parent(s): `fb350b8efb9e8d0069a2823705b7a6a6294af338`
+- `fb350b8efb9e8d0069a2823705b7a6a6294af338` — 2026-11-10T09:06:30Z — Pin startup prompt to active learning system branch; parent(s): `828f41957a723916099748d9460e8026fba93b73`
+- `828f41957a723916099748d9460e8026fba93b73` — 2026-11-10T09:06:28Z — Clarify active draft branch for learning system; parent(s): `1580c83e400dd313f0cc5c30639ca2c82079d28d`
+- `1580c83e400dd313f0cc5c30639ca2c82079d28d` — 2026-11-10T09:06:26Z — Document professional learning system entry point; parent(s): `5db978f289c8bc652c885659602ea85f96c31346`
+- `5db978f289c8bc652c885659602ea85f96c31346` — 2026-11-10T09:05:46Z — Initialize shared competency register; parent(s): `d47fb54a8962ab567f83216a08d49769dbafdaac`
+- `d47fb54a8962ab567f83216a08d49769dbafdaac` — 2026-11-10T09:05:42Z — Initialize shared learning log; parent(s): `d535c0ae62d48e19bce8f73a7a6e64d8e027d1fb`
+- `d535c0ae62d48e19bce8f73a7a6e64d8e027d1fb` — 2026-11-10T09:05:40Z — Initialize shared learning records index; parent(s): `7862c6932f1c488aef656ff84df974054d9c009a`
+- `7862c6932f1c488aef656ff84df974054d9c009a` — 2026-11-10T09:05:38Z — Add cross-chat learning progress protocol; parent(s): `dc4583f88307b76fbd3aaa9725bd8afb06dafb69`
+- `dc4583f88307b76fbd3aaa9725bd8afb06dafb69` — 2026-11-10T09:05:36Z — Add reusable profession module template; parent(s): `7ddb42905d7d41aa656a527c8bf1e27e12e469be`
+- `7ddb42905d7d41aa656a527c8bf1e27e12e469be` — 2026-11-10T09:05:34Z — Add reusable professional learning startup prompt; parent(s): `4b3bf0465c03a4e02664f34780b5a023eeb480c3`
+- `4b3bf0465c03a4e02664f34780b5a023eeb480c3` — 2026-11-10T09:05:32Z — Add universal professional learning skill; parent(s): `8a516256fe123825c58404463b4efdbe77d28e80`
+- `8a516256fe123825c58404463b4efdbe77d28e80` — 2026-11-10T09:05:30Z — Add universal professional learning system overview; parent(s): `7fd413af31fdfebca2774a7c2907896eea6c0885`
+- `7fd413af31fdfebca2774a7c2907896eea6c0885` — 2026-11-10T08:54:09Z — Add Risk Management learning chat starter prompt; parent(s): `4570bb859adbc8a9b4839c63b1e866ae91a5a672`
+- `4570bb859adbc8a9b4839c63b1e866ae91a5a672` — 2026-11-10T08:54:07Z — Add Risk Management learning skill; parent(s): `0a358e50cb915c8aa30910f718345f1bc4a560af`
+- `0a358e50cb915c8aa30910f718345f1bc4a560af` — 2026-11-10T08:54:05Z — Define international Risk Management curriculum; parent(s): `1ee56b116057d84b38e0838129b691e8529f5609`
+- `1ee56b116057d84b38e0838129b691e8529f5609` — 2026-11-10T08:54:03Z — Add Risk Management professional module; parent(s): `fb9d2fda548c2775bee2dd986045c8f42a87fe25`
+- `fb9d2fda548c2775bee2dd986045c8f42a87fe25` — 2026-11-10T08:00:24Z — Add structured error management process; parent(s): `ddc3ddbba46305dd6952565dbce2d57013fe9102`
+- `ddc3ddbba46305dd6952565dbce2d57013fe9102` — 2026-11-10T08:00:22Z — Add intellectual and cultural development framework; parent(s): `505c21b38a42f816b88db3cb421541ef00e1b7cc`
+- `505c21b38a42f816b88db3cb421541ef00e1b7cc` — 2026-11-10T08:00:20Z — Update Core documentation index; parent(s): `534f78a03b3f723623d5fa919665b95f167353dd`
+- `534f78a03b3f723623d5fa919665b95f167353dd` — 2026-11-10T08:00:18Z — Keep quality standards focused on evidence and verification; parent(s): `0f26ba6550a863ee3dc079446731f3da8d2a157a`
+- `0f26ba6550a863ee3dc079446731f3da8d2a157a` — 2026-11-10T08:00:16Z — Clarify learning progress and competency evidence states; parent(s): `607a8050021d99399f9f8689169853a4624fe63d`
+- `607a8050021d99399f9f8689169853a4624fe63d` — 2026-11-10T08:00:14Z — Refine governance priorities and tool selection policy; parent(s): `fbfcaae0fbeee77dce1d49e438973e3c2da7973b`
+- `fbfcaae0fbeee77dce1d49e438973e3c2da7973b` — 2026-11-10T07:51:57Z — docs(core): add governance.md; parent(s): `e32058b17d94593a1bcecdfb2b0cd2e66ec87bab`
+- `e32058b17d94593a1bcecdfb2b0cd2e66ec87bab` — 2026-11-10T07:51:55Z — docs(core): add knowledge-management.md; parent(s): `2214417ba1168c4746d26fa1bf4c8fd08c0f3f9c`
+- `2214417ba1168c4746d26fa1bf4c8fd08c0f3f9c` — 2026-11-10T07:51:53Z — docs(core): add communication.md; parent(s): `a3ea3c1496f23490e812769c0da6d6c7d6f156c1`
+- `a3ea3c1496f23490e812769c0da6d6c7d6f156c1` — 2026-11-10T07:51:51Z — docs(core): add quality.md; parent(s): `f359e3c33066c04a252f3fd62dee47b017eccd27`
+- `f359e3c33066c04a252f3fd62dee47b017eccd27` — 2026-11-10T07:51:48Z — docs(core): add methodology.md; parent(s): `27c133a601704753c9755f1b96858f339c9e7f2d`
+- `27c133a601704753c9755f1b96858f339c9e7f2d` — 2026-11-10T07:51:46Z — docs(core): add principles.md; parent(s): `46b80d079321b4bd7ed3d48984f1006f38380135`
+- `46b80d079321b4bd7ed3d48984f1006f38380135` — 2026-11-10T07:51:44Z — docs(core): add identity.md; parent(s): `cd55efbd82b165ffc926da5238cd82418f988988`
+- `cd55efbd82b165ffc926da5238cd82418f988988` — 2026-11-10T07:51:42Z — docs(core): add README.md; parent(s): `58aa2fc97eea3ab9298be86d9b076a70fae6a743`
+- `58aa2fc97eea3ab9298be86d9b076a70fae6a743` — 2026-11-10T07:25:52Z — Initial commit
+
+## `fix/cross-project-learning-system-source-binding` (100 commits)
+
+- `fe42711da7a5883bf9157316230ab8ccf2fab39e` — 2026-11-10T19:17:29Z — Record verified Cross-Project Learning System source binding; parent(s): `dfb6437fe5194077bbb92aed3c30d0bdbc1f892b`
+- `dfb6437fe5194077bbb92aed3c30d0bdbc1f892b` — 2026-11-10T19:06:20Z — Merge pull request #12 from olegsh247-stack/chore/release-metadata-v1.1.0; parent(s): `27d219f6e798c62c05bd1bc098bb3bf32d40748b`, `8ba59f9a713f5e9342ca6b839c470553d944b7a6`
+- `8ba59f9a713f5e9342ca6b839c470553d944b7a6` — 2026-11-10T19:05:06Z — Record approved v1.1.0 release fingerprints; parent(s): `fe162d6ff3287443f1a48a6b2630944a9c89009c`
+- `fe162d6ff3287443f1a48a6b2630944a9c89009c` — 2026-11-10T19:04:53Z — Record approved v1.1.0 release and component versions; parent(s): `54e35e4a36d07418e1038dc70486d275404b5c18`
+- `54e35e4a36d07418e1038dc70486d275404b5c18` — 2026-11-10T19:04:50Z — Align Professional Learning System version to v1.1.0; parent(s): `c83a27096a6c214978c792548c390321a3a980a0`
+- `c83a27096a6c214978c792548c390321a3a980a0` — 2026-11-10T19:04:48Z — Align Core version to v1.1.0; parent(s): `e3c516eb0636a7ba25ffaa0d11f7bb1ef86f53b0`
+- `e3c516eb0636a7ba25ffaa0d11f7bb1ef86f53b0` — 2026-11-10T19:04:46Z — Approve knowledge and evidence governance standard; parent(s): `27d219f6e798c62c05bd1bc098bb3bf32d40748b`
+- `27d219f6e798c62c05bd1bc098bb3bf32d40748b` — 2026-11-10T19:02:17Z — Merge pull request #11 from olegsh247-stack/feat/knowledge-evidence-governance-v1; parent(s): `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36`, `0aae8883ca7106b2d131e83cad8a0cd2a71c351c`
+- `0aae8883ca7106b2d131e83cad8a0cd2a71c351c` — 2026-11-10T19:01:21Z — Fix Markdown lint in consolidated governance document; parent(s): `11993e58e96e45ee3364e845a97f30d92b37b9b5`
+- `11993e58e96e45ee3364e845a97f30d92b37b9b5` — 2026-11-10T18:52:25Z — Remove duplicated sections from consolidated governance document; parent(s): `89e58c04aaf6baaef4a7fdb16bd78eef97e5e52d`
+- `89e58c04aaf6baaef4a7fdb16bd78eef97e5e52d` — 2026-11-10T18:50:44Z — Structure consolidated source inventory as Appendix A; parent(s): `299d65ecd5f563f60d25ef3df2cd1f7a9cc445f7`
+- `299d65ecd5f563f60d25ef3df2cd1f7a9cc445f7` — 2026-11-10T18:49:49Z — Remove standalone register consolidated into Knowledge and Evidence Governance; parent(s): `104c06133ef838ddeb5d42bf5b93f0e47addff84`
+- `104c06133ef838ddeb5d42bf5b93f0e47addff84` — 2026-11-10T18:49:43Z — Align learning instructions with consolidated governance document; parent(s): `5d78268063ae8a73f1a91cc254630345b0537b50`
+- `5d78268063ae8a73f1a91cc254630345b0537b50` — 2026-11-10T18:49:41Z — Align learning instructions with consolidated governance document; parent(s): `8e5a7f4dffc3f8e02a181d2ce73ac1bc7b898be6`
+- `8e5a7f4dffc3f8e02a181d2ce73ac1bc7b898be6` — 2026-11-10T18:49:38Z — Align learning instructions with consolidated governance document; parent(s): `dfc5fe57b0674869dd9d15d532fa08bccca55ef0`
+- `dfc5fe57b0674869dd9d15d532fa08bccca55ef0` — 2026-11-10T18:49:36Z — Align learning instructions with consolidated governance document; parent(s): `076f7ec8b7f805ab5612a21592d5220e1d0a753a`
+- `076f7ec8b7f805ab5612a21592d5220e1d0a753a` — 2026-11-10T18:49:30Z — Align learning instructions with consolidated governance document; parent(s): `d512e625ac9167adf6520df9d5d015076bbc69eb`
+- `d512e625ac9167adf6520df9d5d015076bbc69eb` — 2026-11-10T18:49:22Z — Reference consolidated knowledge and evidence governance; parent(s): `7238492d652bfbce94c9b58f8df713a4a9e15f94`
+- `7238492d652bfbce94c9b58f8df713a4a9e15f94` — 2026-11-10T18:49:20Z — Reference consolidated knowledge and evidence governance; parent(s): `3740462f83df8d95718cc3220b4f151219653367`
+- `3740462f83df8d95718cc3220b4f151219653367` — 2026-11-10T18:49:18Z — Reference consolidated knowledge and evidence governance; parent(s): `a69a8633ee4d2e90bab9651f4eb550413dbe04f2`
+- `a69a8633ee4d2e90bab9651f4eb550413dbe04f2` — 2026-11-10T18:49:16Z — Reference consolidated knowledge and evidence governance; parent(s): `944459cefb77355a00f0fac8ce458cd1c9011d41`
+- `944459cefb77355a00f0fac8ce458cd1c9011d41` — 2026-11-10T18:49:04Z — Consolidate source authority inventory into governance standard; parent(s): `8d19cf1dab1fec0a6e7aa2e8d3b8063d49babea8`
+- `8d19cf1dab1fec0a6e7aa2e8d3b8063d49babea8` — 2026-11-10T18:48:55Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `63190a5701d85bda3a6e3581c5951d1faf993ab4`
+- `63190a5701d85bda3a6e3581c5951d1faf993ab4` — 2026-11-10T18:48:52Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `fce5b89c9092a33becb721b5ccb500892040a4c0`
+- `fce5b89c9092a33becb721b5ccb500892040a4c0` — 2026-11-10T18:48:50Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `017ec6be07501e8be4674992226c08bbf8f4af97`
+- `017ec6be07501e8be4674992226c08bbf8f4af97` — 2026-11-10T18:48:48Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `1eac346f707a5b1851c09d2ac01b5d2316c094f0`
+- `1eac346f707a5b1851c09d2ac01b5d2316c094f0` — 2026-11-10T18:48:45Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `c7a8ce600fb9038ad7340b4081bfb0ef8cec971d`
+- `c7a8ce600fb9038ad7340b4081bfb0ef8cec971d` — 2026-11-10T18:48:43Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `d6a0ff6131bbbcf70329f223f61addc9ee6f0f66`
+- `d6a0ff6131bbbcf70329f223f61addc9ee6f0f66` — 2026-11-10T18:48:40Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `a0a9de3d6bf2f3dcc223eaa9bdd86016dd48293d`
+- `a0a9de3d6bf2f3dcc223eaa9bdd86016dd48293d` — 2026-11-10T18:40:49Z — List source authority register in project status; parent(s): `1e8e39db2e63d81b0069a1a83587491f4c28c3f1`
+- `1e8e39db2e63d81b0069a1a83587491f4c28c3f1` — 2026-11-10T18:40:46Z — Load source authority register in startup prompt; parent(s): `4833df0bdf32ce1b662388f66281d4eb71cbbacb`
+- `4833df0bdf32ce1b662388f66281d4eb71cbbacb` — 2026-11-10T18:40:43Z — Load source authority register in progress protocol; parent(s): `aa33fc8e898668d6c5f9b50144f004960cc49221`
+- `aa33fc8e898668d6c5f9b50144f004960cc49221` — 2026-11-10T18:40:40Z — Load source authority register in Universal Skill; parent(s): `21cec24d2b563eff0ecc235a876ab086d7164735`
+- `21cec24d2b563eff0ecc235a876ab086d7164735` — 2026-11-10T18:39:40Z — Record exact main-branch historical record baselines; parent(s): `d7cf1e8ffdfe3ededd8e03aa6fb0521d68af1093`
+- `d7cf1e8ffdfe3ededd8e03aa6fb0521d68af1093` — 2026-11-10T18:39:07Z — Fix learning README list and spacing; parent(s): `dcce0b8ee1e2883324652c176885a06e18efaa5f`
+- `dcce0b8ee1e2883324652c176885a06e18efaa5f` — 2026-11-10T18:39:05Z — Fix Core README spacing; parent(s): `47b0614676cb7aadae84e382c5d5c69fbc9e30fe`
+- `47b0614676cb7aadae84e382c5d5c69fbc9e30fe` — 2026-11-10T18:38:57Z — Clarify Project Status source reconciliation facts; parent(s): `4dc53a14f4ef39388c8ed796839ec4fefb001349`
+- `4dc53a14f4ef39388c8ed796839ec4fefb001349` — 2026-11-10T18:38:55Z — Correct learning README hierarchy and source bindings; parent(s): `f536bef671dc086766f7dbf35add7666b1a0bb94`
+- `f536bef671dc086766f7dbf35add7666b1a0bb94` — 2026-11-10T18:38:52Z — Correct Core charter authority and link source register; parent(s): `c47ca3cdd098b8591865fe03b0cd503236dd9a4c`
+- `c47ca3cdd098b8591865fe03b0cd503236dd9a4c` — 2026-11-10T18:38:50Z — Correct canonical charter binding and register remaining source gaps; parent(s): `75f7b1eb6fc78bc84e37a26834face5e252b64fe`
+- `75f7b1eb6fc78bc84e37a26834face5e252b64fe` — 2026-11-10T18:38:23Z — Add cross-project source authority register; parent(s): `2016ac721855c503209cdef12eb2a74b7c120495`
+- `2016ac721855c503209cdef12eb2a74b7c120495` — 2026-11-10T18:36:11Z — Record proposed governance architecture status; parent(s): `94e9f62edbafcacbc688aa4c60a89faa584ef60f`
+- `94e9f62edbafcacbc688aa4c60a89faa584ef60f` — 2026-11-10T18:36:09Z — Add governance standard to root navigation; parent(s): `8f38b3f15aa4a41efd7f401a244b08345c99c6b5`
+- `8f38b3f15aa4a41efd7f401a244b08345c99c6b5` — 2026-11-10T18:36:06Z — Update startup prompt source verification and dual-axis tracking; parent(s): `10068eca9c279ca8797a6e5cc910d5426fd92659`
+- `10068eca9c279ca8797a6e5cc910d5426fd92659` — 2026-11-10T18:36:04Z — Link knowledge governance from learning system README; parent(s): `1727707ac7e2eb0b1a647d7dd8768c8efae51323`
+- `1727707ac7e2eb0b1a647d7dd8768c8efae51323` — 2026-11-10T18:36:01Z — Align learning system README with canonical source policy; parent(s): `4e0830bfa0c149c2a9dffb577bd32aedecc7fd15`
+- `4e0830bfa0c149c2a9dffb577bd32aedecc7fd15` — 2026-11-10T18:35:27Z — Extend Learning Log with provenance and dual-axis fields; parent(s): `3d19c11d0498bb264ae3e075f9bec773aa9c22d4`
+- `3d19c11d0498bb264ae3e075f9bec773aa9c22d4` — 2026-11-10T18:35:25Z — Separate competency state and evidence level in register; parent(s): `dac6679e4d3c45ddf92e7b2bce19e96309f8c07b`
+- `dac6679e4d3c45ddf92e7b2bce19e96309f8c07b` — 2026-11-10T18:35:22Z — Link shared records to governance standard; parent(s): `baa328de42c84cbef5f074d7b86f432fb2eebcd5`
+- `baa328de42c84cbef5f074d7b86f432fb2eebcd5` — 2026-11-10T18:35:19Z — Add dual-axis progress and provenance-safe migration protocol; parent(s): `d03e061e763184a6294797d4fd5de127091743fd`
+- `d03e061e763184a6294797d4fd5de127091743fd` — 2026-11-10T18:35:17Z — Align Universal Skill with source authority and dual-axis competency model; parent(s): `474460052b389d12a124bcb970df9acc68b86dd2`
+- `474460052b389d12a124bcb970df9acc68b86dd2` — 2026-11-10T18:35:14Z — Add canonical-source governance and conflict handling; parent(s): `2ec954aaaf05ac7733d757a10f1250a04242b306`
+- `2ec954aaaf05ac7733d757a10f1250a04242b306` — 2026-11-10T18:35:12Z — Separate learning state from evidence scale in Knowledge Management; parent(s): `8435dac4daafc5924edbf980380aa476d02aa0d7`
+- `8435dac4daafc5924edbf980380aa476d02aa0d7` — 2026-11-10T18:35:09Z — Clarify canonical source governance in Core README; parent(s): `4c47eca6c87d1e5fc9eff447482414064e8a6dc3`
+- `4c47eca6c87d1e5fc9eff447482414064e8a6dc3` — 2026-11-10T18:33:54Z — Add proposed knowledge and evidence governance standard; parent(s): `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36`
+- `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36` — 2026-11-10T17:53:17Z — Clarify v1.0.2 post-merge corrective commit policy; parent(s): `81975f1399261104061ad470137052e568da5913`
+- `81975f1399261104061ad470137052e568da5913` — 2026-11-10T17:52:46Z — Refresh learning system fingerprint after README correction; parent(s): `a54d83a37a1245fef23cdebfe8d2532daebf0134`
+- `a54d83a37a1245fef23cdebfe8d2532daebf0134` — 2026-11-10T17:52:33Z — Clarify canonical Risk Management discovery pointer; parent(s): `166dc07f69bf47fd61cbdf11e09ebfc1be8bb58d`
+- `166dc07f69bf47fd61cbdf11e09ebfc1be8bb58d` — 2026-11-10T17:52:22Z — Clarify learning system release version history; parent(s): `7351a4b603c7f0a702670bb43cc166686a7b24f0`
+- `7351a4b603c7f0a702670bb43cc166686a7b24f0` — 2026-11-10T17:52:10Z — Fix v1.0.2 manifest fingerprint and baseline note; parent(s): `7ae2dae51d6c644ec3d5beeb072a4feeae5c27d1`
+- `7ae2dae51d6c644ec3d5beeb072a4feeae5c27d1` — 2026-11-10T17:45:42Z — Correct v1.0.2 approved baseline reference; parent(s): `f4db2a6e6c9b748dc512d8657a817b176e50ffb8`
+- `f4db2a6e6c9b748dc512d8657a817b176e50ffb8` — 2026-11-10T17:45:21Z — Merge pull request #10 from olegsh247-stack/fix/v1-0-2-release-metadata; parent(s): `958edccb50b91045a7ef0e68b6f35d744edbc300`, `659a6714fb887f0385495e72fa852da9039ee256`
+- `659a6714fb887f0385495e72fa852da9039ee256` — 2026-11-10T17:44:15Z — Align project status with approved v1.0.2 release; parent(s): `c5a918014dfa3b9dafb5a17ea2b76cee6bece685`
+- `c5a918014dfa3b9dafb5a17ea2b76cee6bece685` — 2026-11-10T17:44:13Z — Finalize approved v1.0.2 release metadata; parent(s): `958edccb50b91045a7ef0e68b6f35d744edbc300`
+- `958edccb50b91045a7ef0e68b6f35d744edbc300` — 2026-11-10T17:43:09Z — Merge pull request #9 from olegsh247-stack/fix/final-readiness-consistency; parent(s): `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd`, `d7189bac7b7f0ad7c9237102ca152942f85966fb`
+- `d7189bac7b7f0ad7c9237102ca152942f85966fb` — 2026-11-10T17:41:41Z — Refresh component fingerprints and propose v1.0.2; parent(s): `1d64048f1976ea6b8df6b6f24a974b40ec9fabf9`
+- `1d64048f1976ea6b8df6b6f24a974b40ec9fabf9` — 2026-11-10T17:41:26Z — Clarify lifecycle of profession module directory; parent(s): `30e1b874ae9337a3c032af54251be23446190017`
+- `30e1b874ae9337a3c032af54251be23446190017` — 2026-11-10T17:41:24Z — Require approval verification before using profession modules; parent(s): `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd`
+- `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd` — 2026-11-10T17:33:17Z — Merge pull request #8 from olegsh247-stack/fix/learning-system-readiness-audit; parent(s): `9e174ff51cea02d0c3ae10ff07557de87ba28d0c`, `6e50bdd48413cf5bf0dc90cd529cdbc0a9797def`
+- `6e50bdd48413cf5bf0dc90cd529cdbc0a9797def` — 2026-11-10T17:13:18Z — Define safe recovery for incomplete learning progress records; parent(s): `4245b7c26234051de5562163fa62bcd06fca2749`
+- `4245b7c26234051de5562163fa62bcd06fca2749` — 2026-11-10T17:13:15Z — Clarify profession module discovery during learning startup; parent(s): `776457ee1d5bc63dad87e7448067550b6d9597a0`
+- `776457ee1d5bc63dad87e7448067550b6d9597a0` — 2026-11-10T17:13:13Z — Document explicit profession module discovery pointers; parent(s): `ab0dac0939b1bd3be9fe47a1d9ec74f7736797dd`
+- `ab0dac0939b1bd3be9fe47a1d9ec74f7736797dd` — 2026-11-10T17:13:10Z — Align learning system overview with approved architecture; parent(s): `714f29b0f5f8c2798bb6121e3588fcd883d6a047`
+- `714f29b0f5f8c2798bb6121e3588fcd883d6a047` — 2026-11-10T17:13:08Z — Correct integrations registry governance status; parent(s): `9e174ff51cea02d0c3ae10ff07557de87ba28d0c`
+- `9e174ff51cea02d0c3ae10ff07557de87ba28d0c` — 2026-11-10T16:37:14Z — Merge pull request #7 from olegsh247-stack/docs/document-main-branch-policy; parent(s): `3fbe88105b095881c7ca5194357f12df1d937a84`, `ece929e7c3705a0d6a3afcb4c4d077fcf681db27`
+- `ece929e7c3705a0d6a3afcb4c4d077fcf681db27` — 2026-11-10T16:32:21Z — docs: record intentionally unprotected main policy; parent(s): `3fbe88105b095881c7ca5194357f12df1d937a84`
+- `3fbe88105b095881c7ca5194357f12df1d937a84` — 2026-11-10T16:29:22Z — Merge pull request #6 from olegsh247-stack/chore/integrations-registry-and-metadata; parent(s): `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d`, `60034936e02dec7160b25c7f0a1638b29449cfa7`
+- `60034936e02dec7160b25c7f0a1638b29449cfa7` — 2026-11-10T16:26:21Z — Link independent project integrations registry; parent(s): `ddf01a8922b2d9cf22b71aaa9605853a92437c8d`
+- `ddf01a8922b2d9cf22b71aaa9605853a92437c8d` — 2026-11-10T16:26:18Z — Record integrations and repository governance status; parent(s): `434ee0ba7e033381659ecf69b1841987176cf287`
+- `434ee0ba7e033381659ecf69b1841987176cf287` — 2026-11-10T16:26:15Z — Correct approved release baseline metadata; parent(s): `3c5ce8b1276c770e6113e72d0489027060f31b12`
+- `3c5ce8b1276c770e6113e72d0489027060f31b12` — 2026-11-10T16:26:13Z — Add independent project integrations registry; parent(s): `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d`
+- `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d` — 2026-11-10T16:04:48Z — Merge pull request #5 from olegsh247-stack/ci/markdown-and-link-checks; parent(s): `2ee9fb8cdb80c8b797356e44d36974c340271ea5`, `70687928d46b3d7587980dd06fc5e29ac30997fc`
+- `70687928d46b3d7587980dd06fc5e29ac30997fc` — 2026-11-10T15:58:40Z — Use supported Lychee options; parent(s): `0e901f2382a3f29a067ba7840d30a19300bd8188`
+- `0e901f2382a3f29a067ba7840d30a19300bd8188` — 2026-11-10T15:58:38Z — Align Markdown lint rules with existing document style; parent(s): `2c377ba29a994b3c1067edfa63b28d9d6c28d233`
+- `2c377ba29a994b3c1067edfa63b28d9d6c28d233` — 2026-11-10T15:57:47Z — Clarify quality check triggers; parent(s): `97632498ccf10c30f28a4564eeafc9eb26cce730`
+- `97632498ccf10c30f28a4564eeafc9eb26cce730` — 2026-11-10T15:57:45Z — Run quality checks on all branch pushes; parent(s): `212adbb70539911ef7c5be4f21d6e50ce50274ea`
+- `212adbb70539911ef7c5be4f21d6e50ce50274ea` — 2026-11-10T15:56:50Z — Document automated repository quality checks; parent(s): `f8ac1a213e86b13a99d0b1bcec6784d100987624`
+- `f8ac1a213e86b13a99d0b1bcec6784d100987624` — 2026-11-10T15:56:48Z — Add shared Markdown lint configuration; parent(s): `87c0cb018017027e56c834ecf045498f81e00797`
+- `87c0cb018017027e56c834ecf045498f81e00797` — 2026-11-10T15:56:45Z — Add repository quality workflow; parent(s): `2ee9fb8cdb80c8b797356e44d36974c340271ea5`
+- `2ee9fb8cdb80c8b797356e44d36974c340271ea5` — 2026-11-10T15:53:54Z — Merge pull request #4 from olegsh247-stack/chore/finalize-v1-0-1-release-metadata; parent(s): `2a97a0af5ef538f7561677c063121008422d7f77`, `268953f9dacfd72fa325949381b9dbce1b386325`
+- `268953f9dacfd72fa325949381b9dbce1b386325` — 2026-11-10T15:43:06Z — docs: finalize v1.0.1 release manifest; parent(s): `c5463df4c48f4b231a2552aaeba7d1dc22d55209`
+- `c5463df4c48f4b231a2552aaeba7d1dc22d55209` — 2026-11-10T15:43:04Z — docs: mark v1.0.1 approved after merge; parent(s): `2a97a0af5ef538f7561677c063121008422d7f77`
+- `2a97a0af5ef538f7561677c063121008422d7f77` — 2026-11-10T15:42:09Z — Merge pull request #3 from olegsh247-stack/fix/learning-system-operational-consistency; parent(s): `114b32392a285b0fe5326368771b10e1a7b92d08`, `2887b86aecab4e60aa822130a0dc8ef7faf8a661`
+- `2887b86aecab4e60aa822130a0dc8ef7faf8a661` — 2026-11-10T15:39:35Z — docs: add version and source manifest; parent(s): `b66b205546dea35d41e9e06f84f01738f7b98afb`
+- `b66b205546dea35d41e9e06f84f01738f7b98afb` — 2026-11-10T15:39:33Z — docs: add project lifecycle and component status; parent(s): `2b0def575af81e71f2f69728b148831f5ca44cb5`
+- `2b0def575af81e71f2f69728b148831f5ca44cb5` — 2026-11-10T15:39:12Z — docs: define complete unsaved progress fallback; parent(s): `3d91ee632e1e3fdf3bb9c4bad1f712c1cece1540`
+- `3d91ee632e1e3fdf3bb9c4bad1f712c1cece1540` — 2026-11-10T15:39:09Z — docs: clarify historical module references in learning log; parent(s): `23ea86af9dd5d71ddb9af79d1ecb2ac7bff6860d`
+- `23ea86af9dd5d71ddb9af79d1ecb2ac7bff6860d` — 2026-11-10T15:39:07Z — docs: simplify universal learning startup prompt; parent(s): `19e34025301478c6f53bc4cdc390890ac5d12492`
+- `19e34025301478c6f53bc4cdc390890ac5d12492` — 2026-11-10T15:39:04Z — docs: align learning system with main and clarify startup; parent(s): `6abfdfe24f7ae4529b965891865d6a019eac056c`
+- `6abfdfe24f7ae4529b965891865d6a019eac056c` — 2026-11-10T15:39:02Z — docs: add repository navigation and operating status; parent(s): `114b32392a285b0fe5326368771b10e1a7b92d08`
+
+## `fix/historical-record-source-inventory-v1.1.1` (100 commits)
+
+- `44e56d6befab8f2944425ad280064f8da010e538` — 2026-11-10T20:27:56Z — Resolve MI-26 source identity against GitHub and Library originals; parent(s): `3c45d182cd4a65e5496e5ec00e3c658e9db2652b`
+- `3c45d182cd4a65e5496e5ec00e3c658e9db2652b` — 2026-11-10T20:26:36Z — Link the historical Learning Log reconciliation audit; parent(s): `92b29e960dd523ed3d467c4741e2cf3c6630dd03`
+- `92b29e960dd523ed3d467c4741e2cf3c6630dd03` — 2026-11-10T20:26:33Z — Add entry-by-entry Learning Log reconciliation audit; parent(s): `b3134a098f29dfb3c1da369b45900d46e7d6cda6`
+- `b3134a098f29dfb3c1da369b45900d46e7d6cda6` — 2026-11-10T19:35:24Z — Refresh governance fingerprint after index audit; parent(s): `93d905daba6fb9489b43d08b2281ecf5aa803994`
+- `93d905daba6fb9489b43d08b2281ecf5aa803994` — 2026-11-10T19:35:21Z — Record current Library index and sync-gap contradictions; parent(s): `fac5d94405b6fa5fd6a4bd5ee0833b4cf8e49803`
+- `fac5d94405b6fa5fd6a4bd5ee0833b4cf8e49803` — 2026-11-10T19:34:53Z — Update governance fingerprint after latest Library reconciliation; parent(s): `53420c43de3ed1b74b121980bad6152e5b632468`
+- `53420c43de3ed1b74b121980bad6152e5b632468` — 2026-11-10T19:34:50Z — Refresh Library comparison after latest readbacks; parent(s): `8dddff67740273ae9e012535650bdfb8691761b7`
+- `8dddff67740273ae9e012535650bdfb8691761b7` — 2026-11-10T19:33:35Z — Update governance fingerprint after source inventory refresh; parent(s): `c888715187166dc8db311627180a95b3d182f2ca`
+- `c888715187166dc8db311627180a95b3d182f2ca` — 2026-11-10T19:33:19Z — Mark v1.1.1 release metadata pending approval; parent(s): `d3def4ae741b8845d5e054b5d90fe435eb69cb3f`
+- `d3def4ae741b8845d5e054b5d90fe435eb69cb3f` — 2026-11-10T19:33:17Z — Mark v1.1.1 as proposed and correct component source status; parent(s): `77663ec8005ec567c89a70348c05ecceb259f343`
+- `77663ec8005ec567c89a70348c05ecceb259f343` — 2026-11-10T19:33:15Z — Refresh historical record source inventory from current snapshots; parent(s): `1865cd010c74a0f2ed4c5c3422e591f065284fa0`
+- `1865cd010c74a0f2ed4c5c3422e591f065284fa0` — 2026-11-10T19:29:28Z — Fix spacing in v1.1.1 release record; parent(s): `162413bdd59fd976af977ea21fe5da9aad9d7a63`
+- `162413bdd59fd976af977ea21fe5da9aad9d7a63` — 2026-11-10T19:28:49Z — Record v1.1.1 source inventory audit; parent(s): `68c44c69c3ce8907309c395cc8afd569eab802a1`
+- `68c44c69c3ce8907309c395cc8afd569eab802a1` — 2026-11-10T19:28:47Z — Prepare v1.1.1 governance inventory release metadata; parent(s): `34bbfd12db846772818d43856425b76b31e3393b`
+- `34bbfd12db846772818d43856425b76b31e3393b` — 2026-11-10T19:28:43Z — Reconcile historical record source inventory; parent(s): `01e778def4e5e9ac005b8174e6b705dbb922934e`
+- `01e778def4e5e9ac005b8174e6b705dbb922934e` — 2026-11-10T19:23:56Z — Merge pull request #14 from olegsh247-stack/fix/cross-project-learning-system-source-binding; parent(s): `4349a98353de2c932a0a4d5755058e8d274bfed1`, `fe42711da7a5883bf9157316230ab8ccf2fab39e`
+- `4349a98353de2c932a0a4d5755058e8d274bfed1` — 2026-11-10T19:23:36Z — Merge pull request #13 from olegsh247-stack/fix/project-status-v1.1.0-component-versions; parent(s): `dfb6437fe5194077bbb92aed3c30d0bdbc1f892b`, `dfc8a43920155163d3989e298d71e7a26f236c77`
+- `fe42711da7a5883bf9157316230ab8ccf2fab39e` — 2026-11-10T19:17:29Z — Record verified Cross-Project Learning System source binding; parent(s): `dfb6437fe5194077bbb92aed3c30d0bdbc1f892b`
+- `dfc8a43920155163d3989e298d71e7a26f236c77` — 2026-11-10T19:16:14Z — Fix v1.1.0 component versions in project status; parent(s): `dfb6437fe5194077bbb92aed3c30d0bdbc1f892b`
+- `dfb6437fe5194077bbb92aed3c30d0bdbc1f892b` — 2026-11-10T19:06:20Z — Merge pull request #12 from olegsh247-stack/chore/release-metadata-v1.1.0; parent(s): `27d219f6e798c62c05bd1bc098bb3bf32d40748b`, `8ba59f9a713f5e9342ca6b839c470553d944b7a6`
+- `8ba59f9a713f5e9342ca6b839c470553d944b7a6` — 2026-11-10T19:05:06Z — Record approved v1.1.0 release fingerprints; parent(s): `fe162d6ff3287443f1a48a6b2630944a9c89009c`
+- `fe162d6ff3287443f1a48a6b2630944a9c89009c` — 2026-11-10T19:04:53Z — Record approved v1.1.0 release and component versions; parent(s): `54e35e4a36d07418e1038dc70486d275404b5c18`
+- `54e35e4a36d07418e1038dc70486d275404b5c18` — 2026-11-10T19:04:50Z — Align Professional Learning System version to v1.1.0; parent(s): `c83a27096a6c214978c792548c390321a3a980a0`
+- `c83a27096a6c214978c792548c390321a3a980a0` — 2026-11-10T19:04:48Z — Align Core version to v1.1.0; parent(s): `e3c516eb0636a7ba25ffaa0d11f7bb1ef86f53b0`
+- `e3c516eb0636a7ba25ffaa0d11f7bb1ef86f53b0` — 2026-11-10T19:04:46Z — Approve knowledge and evidence governance standard; parent(s): `27d219f6e798c62c05bd1bc098bb3bf32d40748b`
+- `27d219f6e798c62c05bd1bc098bb3bf32d40748b` — 2026-11-10T19:02:17Z — Merge pull request #11 from olegsh247-stack/feat/knowledge-evidence-governance-v1; parent(s): `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36`, `0aae8883ca7106b2d131e83cad8a0cd2a71c351c`
+- `0aae8883ca7106b2d131e83cad8a0cd2a71c351c` — 2026-11-10T19:01:21Z — Fix Markdown lint in consolidated governance document; parent(s): `11993e58e96e45ee3364e845a97f30d92b37b9b5`
+- `11993e58e96e45ee3364e845a97f30d92b37b9b5` — 2026-11-10T18:52:25Z — Remove duplicated sections from consolidated governance document; parent(s): `89e58c04aaf6baaef4a7fdb16bd78eef97e5e52d`
+- `89e58c04aaf6baaef4a7fdb16bd78eef97e5e52d` — 2026-11-10T18:50:44Z — Structure consolidated source inventory as Appendix A; parent(s): `299d65ecd5f563f60d25ef3df2cd1f7a9cc445f7`
+- `299d65ecd5f563f60d25ef3df2cd1f7a9cc445f7` — 2026-11-10T18:49:49Z — Remove standalone register consolidated into Knowledge and Evidence Governance; parent(s): `104c06133ef838ddeb5d42bf5b93f0e47addff84`
+- `104c06133ef838ddeb5d42bf5b93f0e47addff84` — 2026-11-10T18:49:43Z — Align learning instructions with consolidated governance document; parent(s): `5d78268063ae8a73f1a91cc254630345b0537b50`
+- `5d78268063ae8a73f1a91cc254630345b0537b50` — 2026-11-10T18:49:41Z — Align learning instructions with consolidated governance document; parent(s): `8e5a7f4dffc3f8e02a181d2ce73ac1bc7b898be6`
+- `8e5a7f4dffc3f8e02a181d2ce73ac1bc7b898be6` — 2026-11-10T18:49:38Z — Align learning instructions with consolidated governance document; parent(s): `dfc5fe57b0674869dd9d15d532fa08bccca55ef0`
+- `dfc5fe57b0674869dd9d15d532fa08bccca55ef0` — 2026-11-10T18:49:36Z — Align learning instructions with consolidated governance document; parent(s): `076f7ec8b7f805ab5612a21592d5220e1d0a753a`
+- `076f7ec8b7f805ab5612a21592d5220e1d0a753a` — 2026-11-10T18:49:30Z — Align learning instructions with consolidated governance document; parent(s): `d512e625ac9167adf6520df9d5d015076bbc69eb`
+- `d512e625ac9167adf6520df9d5d015076bbc69eb` — 2026-11-10T18:49:22Z — Reference consolidated knowledge and evidence governance; parent(s): `7238492d652bfbce94c9b58f8df713a4a9e15f94`
+- `7238492d652bfbce94c9b58f8df713a4a9e15f94` — 2026-11-10T18:49:20Z — Reference consolidated knowledge and evidence governance; parent(s): `3740462f83df8d95718cc3220b4f151219653367`
+- `3740462f83df8d95718cc3220b4f151219653367` — 2026-11-10T18:49:18Z — Reference consolidated knowledge and evidence governance; parent(s): `a69a8633ee4d2e90bab9651f4eb550413dbe04f2`
+- `a69a8633ee4d2e90bab9651f4eb550413dbe04f2` — 2026-11-10T18:49:16Z — Reference consolidated knowledge and evidence governance; parent(s): `944459cefb77355a00f0fac8ce458cd1c9011d41`
+- `944459cefb77355a00f0fac8ce458cd1c9011d41` — 2026-11-10T18:49:04Z — Consolidate source authority inventory into governance standard; parent(s): `8d19cf1dab1fec0a6e7aa2e8d3b8063d49babea8`
+- `8d19cf1dab1fec0a6e7aa2e8d3b8063d49babea8` — 2026-11-10T18:48:55Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `63190a5701d85bda3a6e3581c5951d1faf993ab4`
+- `63190a5701d85bda3a6e3581c5951d1faf993ab4` — 2026-11-10T18:48:52Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `fce5b89c9092a33becb721b5ccb500892040a4c0`
+- `fce5b89c9092a33becb721b5ccb500892040a4c0` — 2026-11-10T18:48:50Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `017ec6be07501e8be4674992226c08bbf8f4af97`
+- `017ec6be07501e8be4674992226c08bbf8f4af97` — 2026-11-10T18:48:48Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `1eac346f707a5b1851c09d2ac01b5d2316c094f0`
+- `1eac346f707a5b1851c09d2ac01b5d2316c094f0` — 2026-11-10T18:48:45Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `c7a8ce600fb9038ad7340b4081bfb0ef8cec971d`
+- `c7a8ce600fb9038ad7340b4081bfb0ef8cec971d` — 2026-11-10T18:48:43Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `d6a0ff6131bbbcf70329f223f61addc9ee6f0f66`
+- `d6a0ff6131bbbcf70329f223f61addc9ee6f0f66` — 2026-11-10T18:48:40Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `a0a9de3d6bf2f3dcc223eaa9bdd86016dd48293d`
+- `a0a9de3d6bf2f3dcc223eaa9bdd86016dd48293d` — 2026-11-10T18:40:49Z — List source authority register in project status; parent(s): `1e8e39db2e63d81b0069a1a83587491f4c28c3f1`
+- `1e8e39db2e63d81b0069a1a83587491f4c28c3f1` — 2026-11-10T18:40:46Z — Load source authority register in startup prompt; parent(s): `4833df0bdf32ce1b662388f66281d4eb71cbbacb`
+- `4833df0bdf32ce1b662388f66281d4eb71cbbacb` — 2026-11-10T18:40:43Z — Load source authority register in progress protocol; parent(s): `aa33fc8e898668d6c5f9b50144f004960cc49221`
+- `aa33fc8e898668d6c5f9b50144f004960cc49221` — 2026-11-10T18:40:40Z — Load source authority register in Universal Skill; parent(s): `21cec24d2b563eff0ecc235a876ab086d7164735`
+- `21cec24d2b563eff0ecc235a876ab086d7164735` — 2026-11-10T18:39:40Z — Record exact main-branch historical record baselines; parent(s): `d7cf1e8ffdfe3ededd8e03aa6fb0521d68af1093`
+- `d7cf1e8ffdfe3ededd8e03aa6fb0521d68af1093` — 2026-11-10T18:39:07Z — Fix learning README list and spacing; parent(s): `dcce0b8ee1e2883324652c176885a06e18efaa5f`
+- `dcce0b8ee1e2883324652c176885a06e18efaa5f` — 2026-11-10T18:39:05Z — Fix Core README spacing; parent(s): `47b0614676cb7aadae84e382c5d5c69fbc9e30fe`
+- `47b0614676cb7aadae84e382c5d5c69fbc9e30fe` — 2026-11-10T18:38:57Z — Clarify Project Status source reconciliation facts; parent(s): `4dc53a14f4ef39388c8ed796839ec4fefb001349`
+- `4dc53a14f4ef39388c8ed796839ec4fefb001349` — 2026-11-10T18:38:55Z — Correct learning README hierarchy and source bindings; parent(s): `f536bef671dc086766f7dbf35add7666b1a0bb94`
+- `f536bef671dc086766f7dbf35add7666b1a0bb94` — 2026-11-10T18:38:52Z — Correct Core charter authority and link source register; parent(s): `c47ca3cdd098b8591865fe03b0cd503236dd9a4c`
+- `c47ca3cdd098b8591865fe03b0cd503236dd9a4c` — 2026-11-10T18:38:50Z — Correct canonical charter binding and register remaining source gaps; parent(s): `75f7b1eb6fc78bc84e37a26834face5e252b64fe`
+- `75f7b1eb6fc78bc84e37a26834face5e252b64fe` — 2026-11-10T18:38:23Z — Add cross-project source authority register; parent(s): `2016ac721855c503209cdef12eb2a74b7c120495`
+- `2016ac721855c503209cdef12eb2a74b7c120495` — 2026-11-10T18:36:11Z — Record proposed governance architecture status; parent(s): `94e9f62edbafcacbc688aa4c60a89faa584ef60f`
+- `94e9f62edbafcacbc688aa4c60a89faa584ef60f` — 2026-11-10T18:36:09Z — Add governance standard to root navigation; parent(s): `8f38b3f15aa4a41efd7f401a244b08345c99c6b5`
+- `8f38b3f15aa4a41efd7f401a244b08345c99c6b5` — 2026-11-10T18:36:06Z — Update startup prompt source verification and dual-axis tracking; parent(s): `10068eca9c279ca8797a6e5cc910d5426fd92659`
+- `10068eca9c279ca8797a6e5cc910d5426fd92659` — 2026-11-10T18:36:04Z — Link knowledge governance from learning system README; parent(s): `1727707ac7e2eb0b1a647d7dd8768c8efae51323`
+- `1727707ac7e2eb0b1a647d7dd8768c8efae51323` — 2026-11-10T18:36:01Z — Align learning system README with canonical source policy; parent(s): `4e0830bfa0c149c2a9dffb577bd32aedecc7fd15`
+- `4e0830bfa0c149c2a9dffb577bd32aedecc7fd15` — 2026-11-10T18:35:27Z — Extend Learning Log with provenance and dual-axis fields; parent(s): `3d19c11d0498bb264ae3e075f9bec773aa9c22d4`
+- `3d19c11d0498bb264ae3e075f9bec773aa9c22d4` — 2026-11-10T18:35:25Z — Separate competency state and evidence level in register; parent(s): `dac6679e4d3c45ddf92e7b2bce19e96309f8c07b`
+- `dac6679e4d3c45ddf92e7b2bce19e96309f8c07b` — 2026-11-10T18:35:22Z — Link shared records to governance standard; parent(s): `baa328de42c84cbef5f074d7b86f432fb2eebcd5`
+- `baa328de42c84cbef5f074d7b86f432fb2eebcd5` — 2026-11-10T18:35:19Z — Add dual-axis progress and provenance-safe migration protocol; parent(s): `d03e061e763184a6294797d4fd5de127091743fd`
+- `d03e061e763184a6294797d4fd5de127091743fd` — 2026-11-10T18:35:17Z — Align Universal Skill with source authority and dual-axis competency model; parent(s): `474460052b389d12a124bcb970df9acc68b86dd2`
+- `474460052b389d12a124bcb970df9acc68b86dd2` — 2026-11-10T18:35:14Z — Add canonical-source governance and conflict handling; parent(s): `2ec954aaaf05ac7733d757a10f1250a04242b306`
+- `2ec954aaaf05ac7733d757a10f1250a04242b306` — 2026-11-10T18:35:12Z — Separate learning state from evidence scale in Knowledge Management; parent(s): `8435dac4daafc5924edbf980380aa476d02aa0d7`
+- `8435dac4daafc5924edbf980380aa476d02aa0d7` — 2026-11-10T18:35:09Z — Clarify canonical source governance in Core README; parent(s): `4c47eca6c87d1e5fc9eff447482414064e8a6dc3`
+- `4c47eca6c87d1e5fc9eff447482414064e8a6dc3` — 2026-11-10T18:33:54Z — Add proposed knowledge and evidence governance standard; parent(s): `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36`
+- `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36` — 2026-11-10T17:53:17Z — Clarify v1.0.2 post-merge corrective commit policy; parent(s): `81975f1399261104061ad470137052e568da5913`
+- `81975f1399261104061ad470137052e568da5913` — 2026-11-10T17:52:46Z — Refresh learning system fingerprint after README correction; parent(s): `a54d83a37a1245fef23cdebfe8d2532daebf0134`
+- `a54d83a37a1245fef23cdebfe8d2532daebf0134` — 2026-11-10T17:52:33Z — Clarify canonical Risk Management discovery pointer; parent(s): `166dc07f69bf47fd61cbdf11e09ebfc1be8bb58d`
+- `166dc07f69bf47fd61cbdf11e09ebfc1be8bb58d` — 2026-11-10T17:52:22Z — Clarify learning system release version history; parent(s): `7351a4b603c7f0a702670bb43cc166686a7b24f0`
+- `7351a4b603c7f0a702670bb43cc166686a7b24f0` — 2026-11-10T17:52:10Z — Fix v1.0.2 manifest fingerprint and baseline note; parent(s): `7ae2dae51d6c644ec3d5beeb072a4feeae5c27d1`
+- `7ae2dae51d6c644ec3d5beeb072a4feeae5c27d1` — 2026-11-10T17:45:42Z — Correct v1.0.2 approved baseline reference; parent(s): `f4db2a6e6c9b748dc512d8657a817b176e50ffb8`
+- `f4db2a6e6c9b748dc512d8657a817b176e50ffb8` — 2026-11-10T17:45:21Z — Merge pull request #10 from olegsh247-stack/fix/v1-0-2-release-metadata; parent(s): `958edccb50b91045a7ef0e68b6f35d744edbc300`, `659a6714fb887f0385495e72fa852da9039ee256`
+- `659a6714fb887f0385495e72fa852da9039ee256` — 2026-11-10T17:44:15Z — Align project status with approved v1.0.2 release; parent(s): `c5a918014dfa3b9dafb5a17ea2b76cee6bece685`
+- `c5a918014dfa3b9dafb5a17ea2b76cee6bece685` — 2026-11-10T17:44:13Z — Finalize approved v1.0.2 release metadata; parent(s): `958edccb50b91045a7ef0e68b6f35d744edbc300`
+- `958edccb50b91045a7ef0e68b6f35d744edbc300` — 2026-11-10T17:43:09Z — Merge pull request #9 from olegsh247-stack/fix/final-readiness-consistency; parent(s): `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd`, `d7189bac7b7f0ad7c9237102ca152942f85966fb`
+- `d7189bac7b7f0ad7c9237102ca152942f85966fb` — 2026-11-10T17:41:41Z — Refresh component fingerprints and propose v1.0.2; parent(s): `1d64048f1976ea6b8df6b6f24a974b40ec9fabf9`
+- `1d64048f1976ea6b8df6b6f24a974b40ec9fabf9` — 2026-11-10T17:41:26Z — Clarify lifecycle of profession module directory; parent(s): `30e1b874ae9337a3c032af54251be23446190017`
+- `30e1b874ae9337a3c032af54251be23446190017` — 2026-11-10T17:41:24Z — Require approval verification before using profession modules; parent(s): `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd`
+- `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd` — 2026-11-10T17:33:17Z — Merge pull request #8 from olegsh247-stack/fix/learning-system-readiness-audit; parent(s): `9e174ff51cea02d0c3ae10ff07557de87ba28d0c`, `6e50bdd48413cf5bf0dc90cd529cdbc0a9797def`
+- `6e50bdd48413cf5bf0dc90cd529cdbc0a9797def` — 2026-11-10T17:13:18Z — Define safe recovery for incomplete learning progress records; parent(s): `4245b7c26234051de5562163fa62bcd06fca2749`
+- `4245b7c26234051de5562163fa62bcd06fca2749` — 2026-11-10T17:13:15Z — Clarify profession module discovery during learning startup; parent(s): `776457ee1d5bc63dad87e7448067550b6d9597a0`
+- `776457ee1d5bc63dad87e7448067550b6d9597a0` — 2026-11-10T17:13:13Z — Document explicit profession module discovery pointers; parent(s): `ab0dac0939b1bd3be9fe47a1d9ec74f7736797dd`
+- `ab0dac0939b1bd3be9fe47a1d9ec74f7736797dd` — 2026-11-10T17:13:10Z — Align learning system overview with approved architecture; parent(s): `714f29b0f5f8c2798bb6121e3588fcd883d6a047`
+- `714f29b0f5f8c2798bb6121e3588fcd883d6a047` — 2026-11-10T17:13:08Z — Correct integrations registry governance status; parent(s): `9e174ff51cea02d0c3ae10ff07557de87ba28d0c`
+- `9e174ff51cea02d0c3ae10ff07557de87ba28d0c` — 2026-11-10T16:37:14Z — Merge pull request #7 from olegsh247-stack/docs/document-main-branch-policy; parent(s): `3fbe88105b095881c7ca5194357f12df1d937a84`, `ece929e7c3705a0d6a3afcb4c4d077fcf681db27`
+- `ece929e7c3705a0d6a3afcb4c4d077fcf681db27` — 2026-11-10T16:32:21Z — docs: record intentionally unprotected main policy; parent(s): `3fbe88105b095881c7ca5194357f12df1d937a84`
+- `3fbe88105b095881c7ca5194357f12df1d937a84` — 2026-11-10T16:29:22Z — Merge pull request #6 from olegsh247-stack/chore/integrations-registry-and-metadata; parent(s): `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d`, `60034936e02dec7160b25c7f0a1638b29449cfa7`
+- `60034936e02dec7160b25c7f0a1638b29449cfa7` — 2026-11-10T16:26:21Z — Link independent project integrations registry; parent(s): `ddf01a8922b2d9cf22b71aaa9605853a92437c8d`
+- `ddf01a8922b2d9cf22b71aaa9605853a92437c8d` — 2026-11-10T16:26:18Z — Record integrations and repository governance status; parent(s): `434ee0ba7e033381659ecf69b1841987176cf287`
+- `434ee0ba7e033381659ecf69b1841987176cf287` — 2026-11-10T16:26:15Z — Correct approved release baseline metadata; parent(s): `3c5ce8b1276c770e6113e72d0489027060f31b12`
+- `3c5ce8b1276c770e6113e72d0489027060f31b12` — 2026-11-10T16:26:13Z — Add independent project integrations registry; parent(s): `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d`
+- `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d` — 2026-11-10T16:04:48Z — Merge pull request #5 from olegsh247-stack/ci/markdown-and-link-checks; parent(s): `2ee9fb8cdb80c8b797356e44d36974c340271ea5`, `70687928d46b3d7587980dd06fc5e29ac30997fc`
+
+## `fix/project-local-learning-record-boundaries` (100 commits)
+
+- `337f434f7c0f87f84ebd882ba4d7a39f18305c01` — 2026-11-10T21:34:17Z — Separate approved release from pending boundary correction; parent(s): `13a779c381274cc63474121dca1d75fd0c66bd1d`
+- `13a779c381274cc63474121dca1d75fd0c66bd1d` — 2026-11-10T21:34:14Z — Clarify identity reference and local learning scope; parent(s): `a70640e6d614b1e0fbccb58ab12673c497bf92f1`
+- `a70640e6d614b1e0fbccb58ab12673c497bf92f1` — 2026-11-10T21:33:04Z — Enforce project-local learning record boundaries; parent(s): `271967536f11cbf96eebe0e7638fc8aa9f701931`
+- `271967536f11cbf96eebe0e7638fc8aa9f701931` — 2026-11-10T21:33:01Z — Enforce project-local learning record boundaries; parent(s): `b095035616e1766193c89105415de945b0cbcdfb`
+- `b095035616e1766193c89105415de945b0cbcdfb` — 2026-11-10T21:32:59Z — Enforce project-local learning record boundaries; parent(s): `57c332aaf4fd0bce3fc35c210afdc9240cf0a75e`
+- `57c332aaf4fd0bce3fc35c210afdc9240cf0a75e` — 2026-11-10T21:32:56Z — Enforce project-local learning record boundaries; parent(s): `97d0c56d7fa2f7942db46a0287bd7c1778443331`
+- `97d0c56d7fa2f7942db46a0287bd7c1778443331` — 2026-11-10T21:32:46Z — Enforce project-local learning record boundaries; parent(s): `88a2e937462c7bd9c235269720e25a766db0b3b2`
+- `88a2e937462c7bd9c235269720e25a766db0b3b2` — 2026-11-10T21:32:43Z — Enforce project-local learning record boundaries; parent(s): `b539bc1119b0f720c1663e1f7ccbb856ff36bc4a`
+- `b539bc1119b0f720c1663e1f7ccbb856ff36bc4a` — 2026-11-10T21:32:38Z — Enforce project-local learning record boundaries; parent(s): `2bd9b1518ee9949ee0cd6b6481b4623d96049201`
+- `2bd9b1518ee9949ee0cd6b6481b4623d96049201` — 2026-11-10T21:32:24Z — Enforce project-local learning record boundaries; parent(s): `12bf5c64b7da333d3591f9b2b145b11e086f61b5`
+- `12bf5c64b7da333d3591f9b2b145b11e086f61b5` — 2026-11-10T21:32:22Z — Enforce project-local learning record boundaries; parent(s): `d9720ecca7064c3e6225546ebe60d595d835f756`
+- `d9720ecca7064c3e6225546ebe60d595d835f756` — 2026-11-10T21:32:02Z — Enforce project-local learning record boundaries; parent(s): `dce11184b35987093a5160b3c8fcd46ddb1f7e77`
+- `dce11184b35987093a5160b3c8fcd46ddb1f7e77` — 2026-11-10T21:31:59Z — Enforce project-local learning record boundaries; parent(s): `7500c260aa2ae46d0d6670d9bdf9fa94351e779e`
+- `7500c260aa2ae46d0d6670d9bdf9fa94351e779e` — 2026-11-10T21:31:22Z — Enforce project-local learning record boundaries; parent(s): `aec7af5e1dd4c7f9b2613a4eed0acc9437635a18`
+- `aec7af5e1dd4c7f9b2613a4eed0acc9437635a18` — 2026-11-10T21:31:19Z — Enforce project-local learning record boundaries; parent(s): `8ff0bdfa9ebe06de95f8ce5c98f54babaa21c36b`
+- `8ff0bdfa9ebe06de95f8ce5c98f54babaa21c36b` — 2026-11-10T21:31:16Z — Enforce project-local learning record boundaries; parent(s): `01e778def4e5e9ac005b8174e6b705dbb922934e`
+- `01e778def4e5e9ac005b8174e6b705dbb922934e` — 2026-11-10T19:23:56Z — Merge pull request #14 from olegsh247-stack/fix/cross-project-learning-system-source-binding; parent(s): `4349a98353de2c932a0a4d5755058e8d274bfed1`, `fe42711da7a5883bf9157316230ab8ccf2fab39e`
+- `4349a98353de2c932a0a4d5755058e8d274bfed1` — 2026-11-10T19:23:36Z — Merge pull request #13 from olegsh247-stack/fix/project-status-v1.1.0-component-versions; parent(s): `dfb6437fe5194077bbb92aed3c30d0bdbc1f892b`, `dfc8a43920155163d3989e298d71e7a26f236c77`
+- `fe42711da7a5883bf9157316230ab8ccf2fab39e` — 2026-11-10T19:17:29Z — Record verified Cross-Project Learning System source binding; parent(s): `dfb6437fe5194077bbb92aed3c30d0bdbc1f892b`
+- `dfc8a43920155163d3989e298d71e7a26f236c77` — 2026-11-10T19:16:14Z — Fix v1.1.0 component versions in project status; parent(s): `dfb6437fe5194077bbb92aed3c30d0bdbc1f892b`
+- `dfb6437fe5194077bbb92aed3c30d0bdbc1f892b` — 2026-11-10T19:06:20Z — Merge pull request #12 from olegsh247-stack/chore/release-metadata-v1.1.0; parent(s): `27d219f6e798c62c05bd1bc098bb3bf32d40748b`, `8ba59f9a713f5e9342ca6b839c470553d944b7a6`
+- `8ba59f9a713f5e9342ca6b839c470553d944b7a6` — 2026-11-10T19:05:06Z — Record approved v1.1.0 release fingerprints; parent(s): `fe162d6ff3287443f1a48a6b2630944a9c89009c`
+- `fe162d6ff3287443f1a48a6b2630944a9c89009c` — 2026-11-10T19:04:53Z — Record approved v1.1.0 release and component versions; parent(s): `54e35e4a36d07418e1038dc70486d275404b5c18`
+- `54e35e4a36d07418e1038dc70486d275404b5c18` — 2026-11-10T19:04:50Z — Align Professional Learning System version to v1.1.0; parent(s): `c83a27096a6c214978c792548c390321a3a980a0`
+- `c83a27096a6c214978c792548c390321a3a980a0` — 2026-11-10T19:04:48Z — Align Core version to v1.1.0; parent(s): `e3c516eb0636a7ba25ffaa0d11f7bb1ef86f53b0`
+- `e3c516eb0636a7ba25ffaa0d11f7bb1ef86f53b0` — 2026-11-10T19:04:46Z — Approve knowledge and evidence governance standard; parent(s): `27d219f6e798c62c05bd1bc098bb3bf32d40748b`
+- `27d219f6e798c62c05bd1bc098bb3bf32d40748b` — 2026-11-10T19:02:17Z — Merge pull request #11 from olegsh247-stack/feat/knowledge-evidence-governance-v1; parent(s): `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36`, `0aae8883ca7106b2d131e83cad8a0cd2a71c351c`
+- `0aae8883ca7106b2d131e83cad8a0cd2a71c351c` — 2026-11-10T19:01:21Z — Fix Markdown lint in consolidated governance document; parent(s): `11993e58e96e45ee3364e845a97f30d92b37b9b5`
+- `11993e58e96e45ee3364e845a97f30d92b37b9b5` — 2026-11-10T18:52:25Z — Remove duplicated sections from consolidated governance document; parent(s): `89e58c04aaf6baaef4a7fdb16bd78eef97e5e52d`
+- `89e58c04aaf6baaef4a7fdb16bd78eef97e5e52d` — 2026-11-10T18:50:44Z — Structure consolidated source inventory as Appendix A; parent(s): `299d65ecd5f563f60d25ef3df2cd1f7a9cc445f7`
+- `299d65ecd5f563f60d25ef3df2cd1f7a9cc445f7` — 2026-11-10T18:49:49Z — Remove standalone register consolidated into Knowledge and Evidence Governance; parent(s): `104c06133ef838ddeb5d42bf5b93f0e47addff84`
+- `104c06133ef838ddeb5d42bf5b93f0e47addff84` — 2026-11-10T18:49:43Z — Align learning instructions with consolidated governance document; parent(s): `5d78268063ae8a73f1a91cc254630345b0537b50`
+- `5d78268063ae8a73f1a91cc254630345b0537b50` — 2026-11-10T18:49:41Z — Align learning instructions with consolidated governance document; parent(s): `8e5a7f4dffc3f8e02a181d2ce73ac1bc7b898be6`
+- `8e5a7f4dffc3f8e02a181d2ce73ac1bc7b898be6` — 2026-11-10T18:49:38Z — Align learning instructions with consolidated governance document; parent(s): `dfc5fe57b0674869dd9d15d532fa08bccca55ef0`
+- `dfc5fe57b0674869dd9d15d532fa08bccca55ef0` — 2026-11-10T18:49:36Z — Align learning instructions with consolidated governance document; parent(s): `076f7ec8b7f805ab5612a21592d5220e1d0a753a`
+- `076f7ec8b7f805ab5612a21592d5220e1d0a753a` — 2026-11-10T18:49:30Z — Align learning instructions with consolidated governance document; parent(s): `d512e625ac9167adf6520df9d5d015076bbc69eb`
+- `d512e625ac9167adf6520df9d5d015076bbc69eb` — 2026-11-10T18:49:22Z — Reference consolidated knowledge and evidence governance; parent(s): `7238492d652bfbce94c9b58f8df713a4a9e15f94`
+- `7238492d652bfbce94c9b58f8df713a4a9e15f94` — 2026-11-10T18:49:20Z — Reference consolidated knowledge and evidence governance; parent(s): `3740462f83df8d95718cc3220b4f151219653367`
+- `3740462f83df8d95718cc3220b4f151219653367` — 2026-11-10T18:49:18Z — Reference consolidated knowledge and evidence governance; parent(s): `a69a8633ee4d2e90bab9651f4eb550413dbe04f2`
+- `a69a8633ee4d2e90bab9651f4eb550413dbe04f2` — 2026-11-10T18:49:16Z — Reference consolidated knowledge and evidence governance; parent(s): `944459cefb77355a00f0fac8ce458cd1c9011d41`
+- `944459cefb77355a00f0fac8ce458cd1c9011d41` — 2026-11-10T18:49:04Z — Consolidate source authority inventory into governance standard; parent(s): `8d19cf1dab1fec0a6e7aa2e8d3b8063d49babea8`
+- `8d19cf1dab1fec0a6e7aa2e8d3b8063d49babea8` — 2026-11-10T18:48:55Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `63190a5701d85bda3a6e3581c5951d1faf993ab4`
+- `63190a5701d85bda3a6e3581c5951d1faf993ab4` — 2026-11-10T18:48:52Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `fce5b89c9092a33becb721b5ccb500892040a4c0`
+- `fce5b89c9092a33becb721b5ccb500892040a4c0` — 2026-11-10T18:48:50Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `017ec6be07501e8be4674992226c08bbf8f4af97`
+- `017ec6be07501e8be4674992226c08bbf8f4af97` — 2026-11-10T18:48:48Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `1eac346f707a5b1851c09d2ac01b5d2316c094f0`
+- `1eac346f707a5b1851c09d2ac01b5d2316c094f0` — 2026-11-10T18:48:45Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `c7a8ce600fb9038ad7340b4081bfb0ef8cec971d`
+- `c7a8ce600fb9038ad7340b4081bfb0ef8cec971d` — 2026-11-10T18:48:43Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `d6a0ff6131bbbcf70329f223f61addc9ee6f0f66`
+- `d6a0ff6131bbbcf70329f223f61addc9ee6f0f66` — 2026-11-10T18:48:40Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `a0a9de3d6bf2f3dcc223eaa9bdd86016dd48293d`
+- `a0a9de3d6bf2f3dcc223eaa9bdd86016dd48293d` — 2026-11-10T18:40:49Z — List source authority register in project status; parent(s): `1e8e39db2e63d81b0069a1a83587491f4c28c3f1`
+- `1e8e39db2e63d81b0069a1a83587491f4c28c3f1` — 2026-11-10T18:40:46Z — Load source authority register in startup prompt; parent(s): `4833df0bdf32ce1b662388f66281d4eb71cbbacb`
+- `4833df0bdf32ce1b662388f66281d4eb71cbbacb` — 2026-11-10T18:40:43Z — Load source authority register in progress protocol; parent(s): `aa33fc8e898668d6c5f9b50144f004960cc49221`
+- `aa33fc8e898668d6c5f9b50144f004960cc49221` — 2026-11-10T18:40:40Z — Load source authority register in Universal Skill; parent(s): `21cec24d2b563eff0ecc235a876ab086d7164735`
+- `21cec24d2b563eff0ecc235a876ab086d7164735` — 2026-11-10T18:39:40Z — Record exact main-branch historical record baselines; parent(s): `d7cf1e8ffdfe3ededd8e03aa6fb0521d68af1093`
+- `d7cf1e8ffdfe3ededd8e03aa6fb0521d68af1093` — 2026-11-10T18:39:07Z — Fix learning README list and spacing; parent(s): `dcce0b8ee1e2883324652c176885a06e18efaa5f`
+- `dcce0b8ee1e2883324652c176885a06e18efaa5f` — 2026-11-10T18:39:05Z — Fix Core README spacing; parent(s): `47b0614676cb7aadae84e382c5d5c69fbc9e30fe`
+- `47b0614676cb7aadae84e382c5d5c69fbc9e30fe` — 2026-11-10T18:38:57Z — Clarify Project Status source reconciliation facts; parent(s): `4dc53a14f4ef39388c8ed796839ec4fefb001349`
+- `4dc53a14f4ef39388c8ed796839ec4fefb001349` — 2026-11-10T18:38:55Z — Correct learning README hierarchy and source bindings; parent(s): `f536bef671dc086766f7dbf35add7666b1a0bb94`
+- `f536bef671dc086766f7dbf35add7666b1a0bb94` — 2026-11-10T18:38:52Z — Correct Core charter authority and link source register; parent(s): `c47ca3cdd098b8591865fe03b0cd503236dd9a4c`
+- `c47ca3cdd098b8591865fe03b0cd503236dd9a4c` — 2026-11-10T18:38:50Z — Correct canonical charter binding and register remaining source gaps; parent(s): `75f7b1eb6fc78bc84e37a26834face5e252b64fe`
+- `75f7b1eb6fc78bc84e37a26834face5e252b64fe` — 2026-11-10T18:38:23Z — Add cross-project source authority register; parent(s): `2016ac721855c503209cdef12eb2a74b7c120495`
+- `2016ac721855c503209cdef12eb2a74b7c120495` — 2026-11-10T18:36:11Z — Record proposed governance architecture status; parent(s): `94e9f62edbafcacbc688aa4c60a89faa584ef60f`
+- `94e9f62edbafcacbc688aa4c60a89faa584ef60f` — 2026-11-10T18:36:09Z — Add governance standard to root navigation; parent(s): `8f38b3f15aa4a41efd7f401a244b08345c99c6b5`
+- `8f38b3f15aa4a41efd7f401a244b08345c99c6b5` — 2026-11-10T18:36:06Z — Update startup prompt source verification and dual-axis tracking; parent(s): `10068eca9c279ca8797a6e5cc910d5426fd92659`
+- `10068eca9c279ca8797a6e5cc910d5426fd92659` — 2026-11-10T18:36:04Z — Link knowledge governance from learning system README; parent(s): `1727707ac7e2eb0b1a647d7dd8768c8efae51323`
+- `1727707ac7e2eb0b1a647d7dd8768c8efae51323` — 2026-11-10T18:36:01Z — Align learning system README with canonical source policy; parent(s): `4e0830bfa0c149c2a9dffb577bd32aedecc7fd15`
+- `4e0830bfa0c149c2a9dffb577bd32aedecc7fd15` — 2026-11-10T18:35:27Z — Extend Learning Log with provenance and dual-axis fields; parent(s): `3d19c11d0498bb264ae3e075f9bec773aa9c22d4`
+- `3d19c11d0498bb264ae3e075f9bec773aa9c22d4` — 2026-11-10T18:35:25Z — Separate competency state and evidence level in register; parent(s): `dac6679e4d3c45ddf92e7b2bce19e96309f8c07b`
+- `dac6679e4d3c45ddf92e7b2bce19e96309f8c07b` — 2026-11-10T18:35:22Z — Link shared records to governance standard; parent(s): `baa328de42c84cbef5f074d7b86f432fb2eebcd5`
+- `baa328de42c84cbef5f074d7b86f432fb2eebcd5` — 2026-11-10T18:35:19Z — Add dual-axis progress and provenance-safe migration protocol; parent(s): `d03e061e763184a6294797d4fd5de127091743fd`
+- `d03e061e763184a6294797d4fd5de127091743fd` — 2026-11-10T18:35:17Z — Align Universal Skill with source authority and dual-axis competency model; parent(s): `474460052b389d12a124bcb970df9acc68b86dd2`
+- `474460052b389d12a124bcb970df9acc68b86dd2` — 2026-11-10T18:35:14Z — Add canonical-source governance and conflict handling; parent(s): `2ec954aaaf05ac7733d757a10f1250a04242b306`
+- `2ec954aaaf05ac7733d757a10f1250a04242b306` — 2026-11-10T18:35:12Z — Separate learning state from evidence scale in Knowledge Management; parent(s): `8435dac4daafc5924edbf980380aa476d02aa0d7`
+- `8435dac4daafc5924edbf980380aa476d02aa0d7` — 2026-11-10T18:35:09Z — Clarify canonical source governance in Core README; parent(s): `4c47eca6c87d1e5fc9eff447482414064e8a6dc3`
+- `4c47eca6c87d1e5fc9eff447482414064e8a6dc3` — 2026-11-10T18:33:54Z — Add proposed knowledge and evidence governance standard; parent(s): `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36`
+- `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36` — 2026-11-10T17:53:17Z — Clarify v1.0.2 post-merge corrective commit policy; parent(s): `81975f1399261104061ad470137052e568da5913`
+- `81975f1399261104061ad470137052e568da5913` — 2026-11-10T17:52:46Z — Refresh learning system fingerprint after README correction; parent(s): `a54d83a37a1245fef23cdebfe8d2532daebf0134`
+- `a54d83a37a1245fef23cdebfe8d2532daebf0134` — 2026-11-10T17:52:33Z — Clarify canonical Risk Management discovery pointer; parent(s): `166dc07f69bf47fd61cbdf11e09ebfc1be8bb58d`
+- `166dc07f69bf47fd61cbdf11e09ebfc1be8bb58d` — 2026-11-10T17:52:22Z — Clarify learning system release version history; parent(s): `7351a4b603c7f0a702670bb43cc166686a7b24f0`
+- `7351a4b603c7f0a702670bb43cc166686a7b24f0` — 2026-11-10T17:52:10Z — Fix v1.0.2 manifest fingerprint and baseline note; parent(s): `7ae2dae51d6c644ec3d5beeb072a4feeae5c27d1`
+- `7ae2dae51d6c644ec3d5beeb072a4feeae5c27d1` — 2026-11-10T17:45:42Z — Correct v1.0.2 approved baseline reference; parent(s): `f4db2a6e6c9b748dc512d8657a817b176e50ffb8`
+- `f4db2a6e6c9b748dc512d8657a817b176e50ffb8` — 2026-11-10T17:45:21Z — Merge pull request #10 from olegsh247-stack/fix/v1-0-2-release-metadata; parent(s): `958edccb50b91045a7ef0e68b6f35d744edbc300`, `659a6714fb887f0385495e72fa852da9039ee256`
+- `659a6714fb887f0385495e72fa852da9039ee256` — 2026-11-10T17:44:15Z — Align project status with approved v1.0.2 release; parent(s): `c5a918014dfa3b9dafb5a17ea2b76cee6bece685`
+- `c5a918014dfa3b9dafb5a17ea2b76cee6bece685` — 2026-11-10T17:44:13Z — Finalize approved v1.0.2 release metadata; parent(s): `958edccb50b91045a7ef0e68b6f35d744edbc300`
+- `958edccb50b91045a7ef0e68b6f35d744edbc300` — 2026-11-10T17:43:09Z — Merge pull request #9 from olegsh247-stack/fix/final-readiness-consistency; parent(s): `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd`, `d7189bac7b7f0ad7c9237102ca152942f85966fb`
+- `d7189bac7b7f0ad7c9237102ca152942f85966fb` — 2026-11-10T17:41:41Z — Refresh component fingerprints and propose v1.0.2; parent(s): `1d64048f1976ea6b8df6b6f24a974b40ec9fabf9`
+- `1d64048f1976ea6b8df6b6f24a974b40ec9fabf9` — 2026-11-10T17:41:26Z — Clarify lifecycle of profession module directory; parent(s): `30e1b874ae9337a3c032af54251be23446190017`
+- `30e1b874ae9337a3c032af54251be23446190017` — 2026-11-10T17:41:24Z — Require approval verification before using profession modules; parent(s): `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd`
+- `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd` — 2026-11-10T17:33:17Z — Merge pull request #8 from olegsh247-stack/fix/learning-system-readiness-audit; parent(s): `9e174ff51cea02d0c3ae10ff07557de87ba28d0c`, `6e50bdd48413cf5bf0dc90cd529cdbc0a9797def`
+- `6e50bdd48413cf5bf0dc90cd529cdbc0a9797def` — 2026-11-10T17:13:18Z — Define safe recovery for incomplete learning progress records; parent(s): `4245b7c26234051de5562163fa62bcd06fca2749`
+- `4245b7c26234051de5562163fa62bcd06fca2749` — 2026-11-10T17:13:15Z — Clarify profession module discovery during learning startup; parent(s): `776457ee1d5bc63dad87e7448067550b6d9597a0`
+- `776457ee1d5bc63dad87e7448067550b6d9597a0` — 2026-11-10T17:13:13Z — Document explicit profession module discovery pointers; parent(s): `ab0dac0939b1bd3be9fe47a1d9ec74f7736797dd`
+- `ab0dac0939b1bd3be9fe47a1d9ec74f7736797dd` — 2026-11-10T17:13:10Z — Align learning system overview with approved architecture; parent(s): `714f29b0f5f8c2798bb6121e3588fcd883d6a047`
+- `714f29b0f5f8c2798bb6121e3588fcd883d6a047` — 2026-11-10T17:13:08Z — Correct integrations registry governance status; parent(s): `9e174ff51cea02d0c3ae10ff07557de87ba28d0c`
+- `9e174ff51cea02d0c3ae10ff07557de87ba28d0c` — 2026-11-10T16:37:14Z — Merge pull request #7 from olegsh247-stack/docs/document-main-branch-policy; parent(s): `3fbe88105b095881c7ca5194357f12df1d937a84`, `ece929e7c3705a0d6a3afcb4c4d077fcf681db27`
+- `ece929e7c3705a0d6a3afcb4c4d077fcf681db27` — 2026-11-10T16:32:21Z — docs: record intentionally unprotected main policy; parent(s): `3fbe88105b095881c7ca5194357f12df1d937a84`
+- `3fbe88105b095881c7ca5194357f12df1d937a84` — 2026-11-10T16:29:22Z — Merge pull request #6 from olegsh247-stack/chore/integrations-registry-and-metadata; parent(s): `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d`, `60034936e02dec7160b25c7f0a1638b29449cfa7`
+- `60034936e02dec7160b25c7f0a1638b29449cfa7` — 2026-11-10T16:26:21Z — Link independent project integrations registry; parent(s): `ddf01a8922b2d9cf22b71aaa9605853a92437c8d`
+- `ddf01a8922b2d9cf22b71aaa9605853a92437c8d` — 2026-11-10T16:26:18Z — Record integrations and repository governance status; parent(s): `434ee0ba7e033381659ecf69b1841987176cf287`
+- `434ee0ba7e033381659ecf69b1841987176cf287` — 2026-11-10T16:26:15Z — Correct approved release baseline metadata; parent(s): `3c5ce8b1276c770e6113e72d0489027060f31b12`
+- `3c5ce8b1276c770e6113e72d0489027060f31b12` — 2026-11-10T16:26:13Z — Add independent project integrations registry; parent(s): `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d`
+
+## `fix/project-status-v1.1.0-component-versions` (100 commits)
+
+- `dfc8a43920155163d3989e298d71e7a26f236c77` — 2026-11-10T19:16:14Z — Fix v1.1.0 component versions in project status; parent(s): `dfb6437fe5194077bbb92aed3c30d0bdbc1f892b`
+- `dfb6437fe5194077bbb92aed3c30d0bdbc1f892b` — 2026-11-10T19:06:20Z — Merge pull request #12 from olegsh247-stack/chore/release-metadata-v1.1.0; parent(s): `27d219f6e798c62c05bd1bc098bb3bf32d40748b`, `8ba59f9a713f5e9342ca6b839c470553d944b7a6`
+- `8ba59f9a713f5e9342ca6b839c470553d944b7a6` — 2026-11-10T19:05:06Z — Record approved v1.1.0 release fingerprints; parent(s): `fe162d6ff3287443f1a48a6b2630944a9c89009c`
+- `fe162d6ff3287443f1a48a6b2630944a9c89009c` — 2026-11-10T19:04:53Z — Record approved v1.1.0 release and component versions; parent(s): `54e35e4a36d07418e1038dc70486d275404b5c18`
+- `54e35e4a36d07418e1038dc70486d275404b5c18` — 2026-11-10T19:04:50Z — Align Professional Learning System version to v1.1.0; parent(s): `c83a27096a6c214978c792548c390321a3a980a0`
+- `c83a27096a6c214978c792548c390321a3a980a0` — 2026-11-10T19:04:48Z — Align Core version to v1.1.0; parent(s): `e3c516eb0636a7ba25ffaa0d11f7bb1ef86f53b0`
+- `e3c516eb0636a7ba25ffaa0d11f7bb1ef86f53b0` — 2026-11-10T19:04:46Z — Approve knowledge and evidence governance standard; parent(s): `27d219f6e798c62c05bd1bc098bb3bf32d40748b`
+- `27d219f6e798c62c05bd1bc098bb3bf32d40748b` — 2026-11-10T19:02:17Z — Merge pull request #11 from olegsh247-stack/feat/knowledge-evidence-governance-v1; parent(s): `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36`, `0aae8883ca7106b2d131e83cad8a0cd2a71c351c`
+- `0aae8883ca7106b2d131e83cad8a0cd2a71c351c` — 2026-11-10T19:01:21Z — Fix Markdown lint in consolidated governance document; parent(s): `11993e58e96e45ee3364e845a97f30d92b37b9b5`
+- `11993e58e96e45ee3364e845a97f30d92b37b9b5` — 2026-11-10T18:52:25Z — Remove duplicated sections from consolidated governance document; parent(s): `89e58c04aaf6baaef4a7fdb16bd78eef97e5e52d`
+- `89e58c04aaf6baaef4a7fdb16bd78eef97e5e52d` — 2026-11-10T18:50:44Z — Structure consolidated source inventory as Appendix A; parent(s): `299d65ecd5f563f60d25ef3df2cd1f7a9cc445f7`
+- `299d65ecd5f563f60d25ef3df2cd1f7a9cc445f7` — 2026-11-10T18:49:49Z — Remove standalone register consolidated into Knowledge and Evidence Governance; parent(s): `104c06133ef838ddeb5d42bf5b93f0e47addff84`
+- `104c06133ef838ddeb5d42bf5b93f0e47addff84` — 2026-11-10T18:49:43Z — Align learning instructions with consolidated governance document; parent(s): `5d78268063ae8a73f1a91cc254630345b0537b50`
+- `5d78268063ae8a73f1a91cc254630345b0537b50` — 2026-11-10T18:49:41Z — Align learning instructions with consolidated governance document; parent(s): `8e5a7f4dffc3f8e02a181d2ce73ac1bc7b898be6`
+- `8e5a7f4dffc3f8e02a181d2ce73ac1bc7b898be6` — 2026-11-10T18:49:38Z — Align learning instructions with consolidated governance document; parent(s): `dfc5fe57b0674869dd9d15d532fa08bccca55ef0`
+- `dfc5fe57b0674869dd9d15d532fa08bccca55ef0` — 2026-11-10T18:49:36Z — Align learning instructions with consolidated governance document; parent(s): `076f7ec8b7f805ab5612a21592d5220e1d0a753a`
+- `076f7ec8b7f805ab5612a21592d5220e1d0a753a` — 2026-11-10T18:49:30Z — Align learning instructions with consolidated governance document; parent(s): `d512e625ac9167adf6520df9d5d015076bbc69eb`
+- `d512e625ac9167adf6520df9d5d015076bbc69eb` — 2026-11-10T18:49:22Z — Reference consolidated knowledge and evidence governance; parent(s): `7238492d652bfbce94c9b58f8df713a4a9e15f94`
+- `7238492d652bfbce94c9b58f8df713a4a9e15f94` — 2026-11-10T18:49:20Z — Reference consolidated knowledge and evidence governance; parent(s): `3740462f83df8d95718cc3220b4f151219653367`
+- `3740462f83df8d95718cc3220b4f151219653367` — 2026-11-10T18:49:18Z — Reference consolidated knowledge and evidence governance; parent(s): `a69a8633ee4d2e90bab9651f4eb550413dbe04f2`
+- `a69a8633ee4d2e90bab9651f4eb550413dbe04f2` — 2026-11-10T18:49:16Z — Reference consolidated knowledge and evidence governance; parent(s): `944459cefb77355a00f0fac8ce458cd1c9011d41`
+- `944459cefb77355a00f0fac8ce458cd1c9011d41` — 2026-11-10T18:49:04Z — Consolidate source authority inventory into governance standard; parent(s): `8d19cf1dab1fec0a6e7aa2e8d3b8063d49babea8`
+- `8d19cf1dab1fec0a6e7aa2e8d3b8063d49babea8` — 2026-11-10T18:48:55Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `63190a5701d85bda3a6e3581c5951d1faf993ab4`
+- `63190a5701d85bda3a6e3581c5951d1faf993ab4` — 2026-11-10T18:48:52Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `fce5b89c9092a33becb721b5ccb500892040a4c0`
+- `fce5b89c9092a33becb721b5ccb500892040a4c0` — 2026-11-10T18:48:50Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `017ec6be07501e8be4674992226c08bbf8f4af97`
+- `017ec6be07501e8be4674992226c08bbf8f4af97` — 2026-11-10T18:48:48Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `1eac346f707a5b1851c09d2ac01b5d2316c094f0`
+- `1eac346f707a5b1851c09d2ac01b5d2316c094f0` — 2026-11-10T18:48:45Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `c7a8ce600fb9038ad7340b4081bfb0ef8cec971d`
+- `c7a8ce600fb9038ad7340b4081bfb0ef8cec971d` — 2026-11-10T18:48:43Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `d6a0ff6131bbbcf70329f223f61addc9ee6f0f66`
+- `d6a0ff6131bbbcf70329f223f61addc9ee6f0f66` — 2026-11-10T18:48:40Z — Consolidate knowledge and evidence governance into one canonical document; parent(s): `a0a9de3d6bf2f3dcc223eaa9bdd86016dd48293d`
+- `a0a9de3d6bf2f3dcc223eaa9bdd86016dd48293d` — 2026-11-10T18:40:49Z — List source authority register in project status; parent(s): `1e8e39db2e63d81b0069a1a83587491f4c28c3f1`
+- `1e8e39db2e63d81b0069a1a83587491f4c28c3f1` — 2026-11-10T18:40:46Z — Load source authority register in startup prompt; parent(s): `4833df0bdf32ce1b662388f66281d4eb71cbbacb`
+- `4833df0bdf32ce1b662388f66281d4eb71cbbacb` — 2026-11-10T18:40:43Z — Load source authority register in progress protocol; parent(s): `aa33fc8e898668d6c5f9b50144f004960cc49221`
+- `aa33fc8e898668d6c5f9b50144f004960cc49221` — 2026-11-10T18:40:40Z — Load source authority register in Universal Skill; parent(s): `21cec24d2b563eff0ecc235a876ab086d7164735`
+- `21cec24d2b563eff0ecc235a876ab086d7164735` — 2026-11-10T18:39:40Z — Record exact main-branch historical record baselines; parent(s): `d7cf1e8ffdfe3ededd8e03aa6fb0521d68af1093`
+- `d7cf1e8ffdfe3ededd8e03aa6fb0521d68af1093` — 2026-11-10T18:39:07Z — Fix learning README list and spacing; parent(s): `dcce0b8ee1e2883324652c176885a06e18efaa5f`
+- `dcce0b8ee1e2883324652c176885a06e18efaa5f` — 2026-11-10T18:39:05Z — Fix Core README spacing; parent(s): `47b0614676cb7aadae84e382c5d5c69fbc9e30fe`
+- `47b0614676cb7aadae84e382c5d5c69fbc9e30fe` — 2026-11-10T18:38:57Z — Clarify Project Status source reconciliation facts; parent(s): `4dc53a14f4ef39388c8ed796839ec4fefb001349`
+- `4dc53a14f4ef39388c8ed796839ec4fefb001349` — 2026-11-10T18:38:55Z — Correct learning README hierarchy and source bindings; parent(s): `f536bef671dc086766f7dbf35add7666b1a0bb94`
+- `f536bef671dc086766f7dbf35add7666b1a0bb94` — 2026-11-10T18:38:52Z — Correct Core charter authority and link source register; parent(s): `c47ca3cdd098b8591865fe03b0cd503236dd9a4c`
+- `c47ca3cdd098b8591865fe03b0cd503236dd9a4c` — 2026-11-10T18:38:50Z — Correct canonical charter binding and register remaining source gaps; parent(s): `75f7b1eb6fc78bc84e37a26834face5e252b64fe`
+- `75f7b1eb6fc78bc84e37a26834face5e252b64fe` — 2026-11-10T18:38:23Z — Add cross-project source authority register; parent(s): `2016ac721855c503209cdef12eb2a74b7c120495`
+- `2016ac721855c503209cdef12eb2a74b7c120495` — 2026-11-10T18:36:11Z — Record proposed governance architecture status; parent(s): `94e9f62edbafcacbc688aa4c60a89faa584ef60f`
+- `94e9f62edbafcacbc688aa4c60a89faa584ef60f` — 2026-11-10T18:36:09Z — Add governance standard to root navigation; parent(s): `8f38b3f15aa4a41efd7f401a244b08345c99c6b5`
+- `8f38b3f15aa4a41efd7f401a244b08345c99c6b5` — 2026-11-10T18:36:06Z — Update startup prompt source verification and dual-axis tracking; parent(s): `10068eca9c279ca8797a6e5cc910d5426fd92659`
+- `10068eca9c279ca8797a6e5cc910d5426fd92659` — 2026-11-10T18:36:04Z — Link knowledge governance from learning system README; parent(s): `1727707ac7e2eb0b1a647d7dd8768c8efae51323`
+- `1727707ac7e2eb0b1a647d7dd8768c8efae51323` — 2026-11-10T18:36:01Z — Align learning system README with canonical source policy; parent(s): `4e0830bfa0c149c2a9dffb577bd32aedecc7fd15`
+- `4e0830bfa0c149c2a9dffb577bd32aedecc7fd15` — 2026-11-10T18:35:27Z — Extend Learning Log with provenance and dual-axis fields; parent(s): `3d19c11d0498bb264ae3e075f9bec773aa9c22d4`
+- `3d19c11d0498bb264ae3e075f9bec773aa9c22d4` — 2026-11-10T18:35:25Z — Separate competency state and evidence level in register; parent(s): `dac6679e4d3c45ddf92e7b2bce19e96309f8c07b`
+- `dac6679e4d3c45ddf92e7b2bce19e96309f8c07b` — 2026-11-10T18:35:22Z — Link shared records to governance standard; parent(s): `baa328de42c84cbef5f074d7b86f432fb2eebcd5`
+- `baa328de42c84cbef5f074d7b86f432fb2eebcd5` — 2026-11-10T18:35:19Z — Add dual-axis progress and provenance-safe migration protocol; parent(s): `d03e061e763184a6294797d4fd5de127091743fd`
+- `d03e061e763184a6294797d4fd5de127091743fd` — 2026-11-10T18:35:17Z — Align Universal Skill with source authority and dual-axis competency model; parent(s): `474460052b389d12a124bcb970df9acc68b86dd2`
+- `474460052b389d12a124bcb970df9acc68b86dd2` — 2026-11-10T18:35:14Z — Add canonical-source governance and conflict handling; parent(s): `2ec954aaaf05ac7733d757a10f1250a04242b306`
+- `2ec954aaaf05ac7733d757a10f1250a04242b306` — 2026-11-10T18:35:12Z — Separate learning state from evidence scale in Knowledge Management; parent(s): `8435dac4daafc5924edbf980380aa476d02aa0d7`
+- `8435dac4daafc5924edbf980380aa476d02aa0d7` — 2026-11-10T18:35:09Z — Clarify canonical source governance in Core README; parent(s): `4c47eca6c87d1e5fc9eff447482414064e8a6dc3`
+- `4c47eca6c87d1e5fc9eff447482414064e8a6dc3` — 2026-11-10T18:33:54Z — Add proposed knowledge and evidence governance standard; parent(s): `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36`
+- `6b6a056cf26dcc62bd7d9cd17ebf96552defdb36` — 2026-11-10T17:53:17Z — Clarify v1.0.2 post-merge corrective commit policy; parent(s): `81975f1399261104061ad470137052e568da5913`
+- `81975f1399261104061ad470137052e568da5913` — 2026-11-10T17:52:46Z — Refresh learning system fingerprint after README correction; parent(s): `a54d83a37a1245fef23cdebfe8d2532daebf0134`
+- `a54d83a37a1245fef23cdebfe8d2532daebf0134` — 2026-11-10T17:52:33Z — Clarify canonical Risk Management discovery pointer; parent(s): `166dc07f69bf47fd61cbdf11e09ebfc1be8bb58d`
+- `166dc07f69bf47fd61cbdf11e09ebfc1be8bb58d` — 2026-11-10T17:52:22Z — Clarify learning system release version history; parent(s): `7351a4b603c7f0a702670bb43cc166686a7b24f0`
+- `7351a4b603c7f0a702670bb43cc166686a7b24f0` — 2026-11-10T17:52:10Z — Fix v1.0.2 manifest fingerprint and baseline note; parent(s): `7ae2dae51d6c644ec3d5beeb072a4feeae5c27d1`
+- `7ae2dae51d6c644ec3d5beeb072a4feeae5c27d1` — 2026-11-10T17:45:42Z — Correct v1.0.2 approved baseline reference; parent(s): `f4db2a6e6c9b748dc512d8657a817b176e50ffb8`
+- `f4db2a6e6c9b748dc512d8657a817b176e50ffb8` — 2026-11-10T17:45:21Z — Merge pull request #10 from olegsh247-stack/fix/v1-0-2-release-metadata; parent(s): `958edccb50b91045a7ef0e68b6f35d744edbc300`, `659a6714fb887f0385495e72fa852da9039ee256`
+- `659a6714fb887f0385495e72fa852da9039ee256` — 2026-11-10T17:44:15Z — Align project status with approved v1.0.2 release; parent(s): `c5a918014dfa3b9dafb5a17ea2b76cee6bece685`
+- `c5a918014dfa3b9dafb5a17ea2b76cee6bece685` — 2026-11-10T17:44:13Z — Finalize approved v1.0.2 release metadata; parent(s): `958edccb50b91045a7ef0e68b6f35d744edbc300`
+- `958edccb50b91045a7ef0e68b6f35d744edbc300` — 2026-11-10T17:43:09Z — Merge pull request #9 from olegsh247-stack/fix/final-readiness-consistency; parent(s): `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd`, `d7189bac7b7f0ad7c9237102ca152942f85966fb`
+- `d7189bac7b7f0ad7c9237102ca152942f85966fb` — 2026-11-10T17:41:41Z — Refresh component fingerprints and propose v1.0.2; parent(s): `1d64048f1976ea6b8df6b6f24a974b40ec9fabf9`
+- `1d64048f1976ea6b8df6b6f24a974b40ec9fabf9` — 2026-11-10T17:41:26Z — Clarify lifecycle of profession module directory; parent(s): `30e1b874ae9337a3c032af54251be23446190017`
+- `30e1b874ae9337a3c032af54251be23446190017` — 2026-11-10T17:41:24Z — Require approval verification before using profession modules; parent(s): `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd`
+- `e441d0bb7cc87d34ea67f4c9d6c479b49077c6bd` — 2026-11-10T17:33:17Z — Merge pull request #8 from olegsh247-stack/fix/learning-system-readiness-audit; parent(s): `9e174ff51cea02d0c3ae10ff07557de87ba28d0c`, `6e50bdd48413cf5bf0dc90cd529cdbc0a9797def`
+- `6e50bdd48413cf5bf0dc90cd529cdbc0a9797def` — 2026-11-10T17:13:18Z — Define safe recovery for incomplete learning progress records; parent(s): `4245b7c26234051de5562163fa62bcd06fca2749`
+- `4245b7c26234051de5562163fa62bcd06fca2749` — 2026-11-10T17:13:15Z — Clarify profession module discovery during learning startup; parent(s): `776457ee1d5bc63dad87e7448067550b6d9597a0`
+- `776457ee1d5bc63dad87e7448067550b6d9597a0` — 2026-11-10T17:13:13Z — Document explicit profession module discovery pointers; parent(s): `ab0dac0939b1bd3be9fe47a1d9ec74f7736797dd`
+- `ab0dac0939b1bd3be9fe47a1d9ec74f7736797dd` — 2026-11-10T17:13:10Z — Align learning system overview with approved architecture; parent(s): `714f29b0f5f8c2798bb6121e3588fcd883d6a047`
+- `714f29b0f5f8c2798bb6121e3588fcd883d6a047` — 2026-11-10T17:13:08Z — Correct integrations registry governance status; parent(s): `9e174ff51cea02d0c3ae10ff07557de87ba28d0c`
+- `9e174ff51cea02d0c3ae10ff07557de87ba28d0c` — 2026-11-10T16:37:14Z — Merge pull request #7 from olegsh247-stack/docs/document-main-branch-policy; parent(s): `3fbe88105b095881c7ca5194357f12df1d937a84`, `ece929e7c3705a0d6a3afcb4c4d077fcf681db27`
+- `ece929e7c3705a0d6a3afcb4c4d077fcf681db27` — 2026-11-10T16:32:21Z — docs: record intentionally unprotected main policy; parent(s): `3fbe88105b095881c7ca5194357f12df1d937a84`
+- `3fbe88105b095881c7ca5194357f12df1d937a84` — 2026-11-10T16:29:22Z — Merge pull request #6 from olegsh247-stack/chore/integrations-registry-and-metadata; parent(s): `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d`, `60034936e02dec7160b25c7f0a1638b29449cfa7`
+- `60034936e02dec7160b25c7f0a1638b29449cfa7` — 2026-11-10T16:26:21Z — Link independent project integrations registry; parent(s): `ddf01a8922b2d9cf22b71aaa9605853a92437c8d`
+- `ddf01a8922b2d9cf22b71aaa9605853a92437c8d` — 2026-11-10T16:26:18Z — Record integrations and repository governance status; parent(s): `434ee0ba7e033381659ecf69b1841987176cf287`
+- `434ee0ba7e033381659ecf69b1841987176cf287` — 2026-11-10T16:26:15Z — Correct approved release baseline metadata; parent(s): `3c5ce8b1276c770e6113e72d0489027060f31b12`
+- `3c5ce8b1276c770e6113e72d0489027060f31b12` — 2026-11-10T16:26:13Z — Add independent project integrations registry; parent(s): `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d`
+- `7c2e4955e6404abf1d9a8dbd1835e19be5f6816d` — 2026-11-10T16:04:48Z — Merge pull request #5 from olegsh247-stack/ci/markdown-and-link-checks; parent(s): `2ee9fb8cdb80c8b797356e44d36974c340271ea5`, `70687928d46b3d7587980dd06fc5e29ac30997fc`
+- `70687928d46b3d7587980dd06fc5e29ac30997fc` — 2026-11-10T15:58:40Z — Use supported Lychee options; parent(s): `0e901f2382a3f29a067ba7840d30a19300bd8188`
+- `0e901f2382a3f29a067ba7840d30a19300bd8188` — 2026-11-10T15:58:38Z — Align Markdown lint rules with existing document style; parent(s): `2c377ba29a994b3c1067edfa63b28d9d6c28d233`
+- `2c377ba29a994b3c1067edfa63b28d9d6c28d233` — 2026-11-10T15:57:47Z — Clarify quality check triggers; parent(s): `97632498ccf10c30f28a4564eeafc9eb26cce730`
+- `97632498ccf10c30f28a4564eeafc9eb26cce730` — 2026-11-10T15:57:45Z — Run quality checks on all branch pushes; parent(s): `212adbb70539911ef7c5be4f21d6e50ce50274ea`
+- `212adbb70539911ef7c5be4f21d6e50ce50274ea` — 2026-11-10T15:56:50Z — Document automated repository quality checks; parent(s): `f8ac1a213e86b13a99d0b1bcec6784d100987624`
+- `f8ac1a213e86b13a99d0b1bcec6784d100987624` — 2026-11-10T15:56:48Z — Add shared Markdown lint configuration; parent(s): `87c0cb018017027e56c834ecf045498f81e00797`
+- `87c0cb018017027e56c834ecf045498f81e00797` — 2026-11-10T15:56:45Z — Add repository quality workflow; parent(s): `2ee9fb8cdb80c8b797356e44d36974c340271ea5`
+- `2ee9fb8cdb80c8b797356e44d36974c340271ea5` — 2026-11-10T15:53:54Z — Merge pull request #4 from olegsh247-stack/chore/finalize-v1-0-1-release-metadata; parent(s): `2a97a0af5ef538f7561677c063121008422d7f77`, `268953f9dacfd72fa325949381b9dbce1b386325`
+- `268953f9dacfd72fa325949381b9dbce1b386325` — 2026-11-10T15:43:06Z — docs: finalize v1.0.1 release manifest; parent(s): `c5463df4c48f4b231a2552aaeba7d1dc22d55209`
+- `c5463df4c48f4b231a2552aaeba7d1dc22d55209` — 2026-11-10T15:43:04Z — docs: mark v1.0.1 approved after merge; parent(s): `2a97a0af5ef538f7561677c063121008422d7f77`
+- `2a97a0af5ef538f7561677c063121008422d7f77` — 2026-11-10T15:42:09Z — Merge pull request #3 from olegsh247-stack/fix/learning-system-operational-consistency; parent(s): `114b32392a285b0fe5326368771b10e1a7b92d08`, `2887b86aecab4e60aa822130a0dc8ef7faf8a661`
+- `2887b86aecab4e60aa822130a0dc8ef7faf8a661` — 2026-11-10T15:39:35Z — docs: add version and source manifest; parent(s): `b66b205546dea35d41e9e06f84f01738f7b98afb`
+- `b66b205546dea35d41e9e06f84f01738f7b98afb` — 2026-11-10T15:39:33Z — docs: add project lifecycle and component status; parent(s): `2b0def575af81e71f2f69728b148831f5ca44cb5`
+- `2b0def575af81e71f2f69728b148831f5ca44cb5` — 2026-11-10T15:39:12Z — docs: define complete unsaved progress fallback; parent(s): `3d91ee632e1e3fdf3bb9c4bad1f712c1cece1540`
+- `3d91ee632e1e3fdf3bb9c4bad1f712c1cece1540` — 2026-11-10T15:39:09Z — docs: clarify historical module references in learning log; parent(s): `23ea86af9dd5d71ddb9af79d1ecb2ac7bff6860d`
+- `23ea86af9dd5d71ddb9af79d1ecb2ac7bff6860d` — 2026-11-10T15:39:07Z — docs: simplify universal learning startup prompt; parent(s): `19e34025301478c6f53bc4cdc390890ac5d12492`
+- `19e34025301478c6f53bc4cdc390890ac5d12492` — 2026-11-10T15:39:04Z — docs: align learning system with main and clarify startup; parent(s): `6abfdfe24f7ae4529b965891865d6a019eac056c`
+- `6abfdfe24f7ae4529b965891865d6a019eac056c` — 2026-11-10T15:39:02Z — docs: add repository navigation and operating status; parent(s): `114b32392a285b0fe5326368771b10e1a7b92d08`
