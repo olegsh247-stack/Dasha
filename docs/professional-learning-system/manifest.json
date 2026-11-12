@@ -37,27 +37,25 @@
     "risk_management_skill": "cfa78cb761440d4a414897facc6f819814ab8747",
     "risk_management_curriculum": "830f7351619fcd08331694edbb5c6a6b707bdcd3",
     "risk_management_start_prompt": "21ce72303c403cca08777ed45fc9cdff084ea885",
-    "module_registry": "dc1810437c565a7cffa83b067abfd4f5435d68d4",
+    "module_registry": "93a3804a3c324bc9af056887e26bb93231b40866",
     "professions_index": "ed24133216f84f1bc9e9583cf5f0a7836d2c6673",
-    "status": "9b9b1a4f08c6af09fed3a379952c82e13ac81a91",
+    "status": "b2952779227b85b561bc191010e6579834772f7b",
     "shared_learning_system": "7cb20cf0b3d0f8d614b77a4930edbdc32044128d",
     "shared_learning_log": "b6d0769bd88a7ef4856b6a1125e5a6858a0716f7",
     "shared_competency_register": "4a24526435fec87960d37b42119892ab3c51777f",
-    "current_state": "b75a665f5bb02837ff17081e70f7cd42a846eb5b",
-    "dasha_navigation": "34493c977145912c4c818048f1cd618eadd35df3",
+    "current_state": "d4cd4577fab5a69da8339989c8b21cf30a1a3a04",
+    "dasha_navigation": "abeeb05fec39fa81ce6fe01a28a983b0f8ecfcda",
     "quality_workflow": "80745263bf104094fc7cbbbedf04b129c7412f8b",
-    "canonical_charter": "031be96a064bca5b1db5e1b11812b9b3b00d88fa",
-    "charter_mirror": "031be96a064bca5b1db5e1b11812b9b3b00d88fa"
+    "canonical_charter": "e8eaaa5883f675581e40720d43ec1dbcc8c66f7a",
+    "charter_mirror": "e8eaaa5883f675581e40720d43ec1dbcc8c66f7a"
   },
   "learning_directions": {
     "psychology": {
       "status": "active",
-      "learning_stage": "more_advanced",
       "module_scope": "separate psychology curriculum and records"
     },
     "risk_management": {
       "status": "active",
-      "learning_stage": "initial",
       "module_status": "draft",
       "module_approval": "pending"
     }
