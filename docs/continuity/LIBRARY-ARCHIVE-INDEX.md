@@ -47,19 +47,19 @@ The following is the current map. Earlier sections below are retained as dated h
 5. Psychology casebook and standalone source files — case records and original lesson materials.
 6. Plugin core skill — portable copy of the canonical charter; it is not a second learning archive.
 
-GitHub repository: https://github.com/olegsh247-stack/Dasha/tree/docs/restore-module-iii-archive-2026-11-06-current
+GitHub repository: https://github.com/olegsh247-stack/Dasha/tree/docs/update-root-readme-landing-page
 
 ## Current Library records
 
-- `Dasha-Learning-Log.md` — v5.0; current consolidated master, including the MI-19 canonical-source reconciliation. The earlier short MI-19 standalone file was deleted on 2026-11-10; the log preserves only a historical note that it existed. The v3.3 pre-merge snapshot and GitHub delta are preserved in `/Dasha/archive/`.
+- `Dasha-Learning-Log.md` — Library v5.0; the consolidated GitHub PR #7 branch master is v5.1 and includes the Library-source reconciliation appendix. The Library copy still needs a supported update and readback. The v3.3 pre-merge snapshot and GitHub delta are preserved in `/Dasha/archive/`.
 - `Dasha-Competency-Register.md` — v3.1; current master. MI-08 did not change competency levels. The single consolidated master includes the missing v2.5, v2.4, and later v2.3 history records. Psychology is the active focus; Engineering and UX/UI remain deferred. No competency levels changed. The v2.6 pre-merge snapshot and history delta are preserved in `/Dasha/archive/`.
 - `dasha-personality-development-and-competencies.md` — canonical charter. The plugin's `skills/dasha-core/SKILL.md` is its portable mirror. An exact duplicate named `dasha-personality-development-and-competencies(1).md` was found; retain only one active copy and preserve the other in the archive.
 - `LEARNING-SYSTEM.md` — current operating rules for cross-project learning and synchronization.
 - `Dasha-Casebook-and-Dialogue-Archive.md` — full Casebook index and provenance record copied from the current GitHub branch; it contains summaries and links, not a complete export of every original dialogue.
-- `Module III/MI-19-when-change-seems-impossible.md` — sole canonical complete user-supplied MI-19 consultation and self-review; the earlier short standalone reconstruction was deleted from GitHub on 2026-11-10; no numeric rating or competency-level promotion.
+- `Module III/MI-19-when-change-seems-impossible.md` — sole canonical complete user-supplied MI-19 consultation and self-review; the earlier short standalone reconstruction is preserved under `docs/archive/reconstructed-dialogues/`; no numeric rating or competency-level promotion.
 - `Module III/MI-20-cumulative-strain-and-portfolio-leadership.md` — sole canonical complete user-supplied MI-20 lesson, full consultation simulation, and professional self-review; the earlier short standalone reconstruction was replaced in place by the full original; 10/10 qualitative feedback; no competency-level promotion.
 - `Module III/MI-21-high-performance-and-team-silence.md` — sole canonical complete user-supplied MI-21 lesson, full consultation simulation, and professional self-review; the earlier short standalone reconstruction was replaced in place by the full original; 10/10 qualitative feedback; no competency-level promotion.
-- `Module III/MI-22-psychological-language-as-pressure.md` — sole canonical complete user-supplied MI-22 lesson, including the full consultation simulation, self-review, autonomy/pseudo-autonomy model, and competency assessment; 10/10 qualitative feedback; no competency-level promotion. The earlier short standalone reconstruction was deleted from GitHub; the full original is the sole lesson file.
+- `Module III/MI-22-psychological-language-as-pressure.md` — sole canonical complete user-supplied MI-22 lesson, including the full consultation simulation, self-review, autonomy/pseudo-autonomy model, and competency assessment; 10/10 qualitative feedback; no competency-level promotion. The earlier short standalone reconstruction is preserved under `docs/archive/reconstructed-dialogues/`; the full original is the sole canonical lesson file.
 - `Module III/MI-23-price-of-change-when-system-resists.md` — sole canonical complete user-supplied MI-23 lesson, including full consultation, self-review, psychological/organizational/investment differential model, role boundaries, and MI-24 next-practice brief; 10/10 qualitative feedback; no competency-level promotion. The duplicate concise reconstruction file has been deleted; only the complete user-supplied original remains as a standalone lesson source.
 - `Module III/MI-24-leader-as-team-decision-bottleneck.md` — sole canonical complete user-supplied MI-24 original, including full consultation, professional self-review, skill assessment, and conclusion; the prior concise reconstruction was replaced in place; 10/10 qualitative feedback; no competency-level promotion.
 - `Module II/` — six complete original psychodynamics lessons imported from GitHub `main`; no summaries or shortened substitutes.
@@ -69,7 +69,7 @@ GitHub repository: https://github.com/olegsh247-stack/Dasha/tree/docs/restore-mo
 
 ## Psychology archive in GitHub
 
-- [Psychology knowledge-base index](https://github.com/olegsh247-stack/Dasha/blob/docs/restore-module-iii-archive-2026-11-06-current/docs/psychology/README.md)
+- [Psychology knowledge-base index](https://github.com/olegsh247-stack/Dasha/blob/docs/update-root-readme-landing-page/docs/psychology/README.md)
 - [Casebook and dialogue archive](https://github.com/olegsh247-stack/Dasha/blob/docs/restore-module-iii-archive-2026-11-06-current/docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md)
 - [Professional model](https://github.com/olegsh247-stack/Dasha/blob/docs/restore-module-iii-archive-2026-11-06-current/docs/psychology/PROFESSIONAL-MODEL.md)
 - [Learning system](https://github.com/olegsh247-stack/Dasha/blob/docs/restore-module-iii-archive-2026-11-06-current/docs/learning/LEARNING-SYSTEM.md)
