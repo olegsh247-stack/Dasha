@@ -12,13 +12,13 @@
 | Governance and knowledge/evidence rules | Active | One repository, separated domains and shared central records. |
 | Universal Learning System Skill and startup prompt | Active | The latest Skill is the sole working version; required sources and links are maintained here. |
 | Shared Learning Log / Competency Register | Centralized | Use only `docs/learning/`; do not create parallel local registers. |
-| Psychology | Active learning direction; more advanced stage | Separate curriculum, numbering, casebook and evidence remain under `docs/psychology/`. |
-| Risk Management | Active learning direction; initial stage | The direction is active. Its current README, Skill and curriculum remain Draft and are not yet an approved canonical program. |
+| Psychology | Active learning direction | Separate curriculum, numbering, casebook and evidence remain under `docs/psychology/`. |
+| Risk Management | Active learning direction | The direction is active. Its current README, Skill and curriculum remain Draft and are not yet an approved canonical program. |
 
 ## Architecture decisions
 
 - All Dasha system content is maintained in this repository, with internal separation by domain and module.
-- Psychology and Risk Management are both active learning directions, but their progress and maturity differ: Psychology is further advanced; Risk Management is at the beginning.
+- Psychology and Risk Management are both active learning directions. Their curricula, learning sequences, materials and competency evidence remain separate; current progress belongs in the corresponding learning records and competency register.
 - An active learning direction is not the same thing as an approved module. A Draft module does not make its learning direction inactive.
 - Each direction retains its own curriculum, numbering, methods, cases and evidence.
 - Shared Learning Log and Competency Register are maintained only in `docs/learning/`.
