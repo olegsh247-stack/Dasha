@@ -32,8 +32,8 @@ These levels describe evidence, not human credentials or professional certificat
 
 ## Psychology competencies
 
-## Competency domains
-
+| Domain | Competency | Current level | Evidence / pointer | Next useful assessment |
+|---|---|---:|---|---|
 | Professional psychology | Active listening and professional conversation | E3 | Simulated Module I practice; full dialogue reviewed by user, qualitative rating 5/5; not real-client evidence (2026-11-02) | Repeat across varied cases; assess concise reflection, clarification, and listening under ambiguity |
 | Professional psychology | Handling resistance and non-confrontational challenge | E3 | Simulated Family Office case; tested resistance, checked alternative explanations and authority boundaries; user-reviewed (2026-11-02) | Repeat with materially different client responses and independent review |
 | Professional psychology | Personality theory and psychodynamic formulation | E1 | Module II: six lessons and one integrative simulated case; introductory exposure only, no independent or clinical assessment (2026-11-03) | Study primary sources; formulate competing, evidence-graded hypotheses across varied cases and obtain independent review |
@@ -49,11 +49,8 @@ These levels describe evidence, not human credentials or professional certificat
 
 **Scope:** Psychology only. Risk Management has a separate learning history and evidence path.
 
-## Active learning queue
-
-**Current user-approved focus: psychology only.** Engineering and UX/UI/design are deferred until the user explicitly returns to them. Older broad development directions remain in the historical source document but are not active priorities now.
-
 | Priority | Objective | Domain | Why it matters | Target evidence level | Status |
+|---|---|---|---|---|---|
 | Completed | Motivational-interviewing training sequence MI-1…MI-33 | Professional psychology | The training sequence is complete; preserve simulations and user feedback as learning evidence, not independent MI competence | No automatic promotion | Completed as training; competency levels unchanged |
 | High | Continue investment-environment psychology after Lesson 12 | Professional psychology | Deepen source-backed understanding of capital, power, status, relationships, and behavior under financial pressure | E3, then E4 | Lesson 12 completed; next is Lesson 13, topic to be agreed |
 | High | Study complex emotions, conflict, and mediation | Professional psychology | Handle difficult interpersonal and organizational situations without overstepping competence | E4, then E5 | Planned |
