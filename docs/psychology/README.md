@@ -39,3 +39,24 @@ The third lesson is titled **«Занятие 3 — „Руководитель,
 
 
 The source text of Lesson 2 contains embedded image/search-result captions and source labels. They are retained as supplied for provenance; they have not been independently verified as scholarly references.
+
+## Module II-A — Situational Thinking
+
+**Archive status: complete for all 13 supplied lesson originals.** This is a separate applied block placed after Module II — Psychodynamics of Personality and before Module III — Motivational Interviewing. It is not part of Module II and must not be conflated with Module III / MI.
+
+- [Lesson 01 — situational thinking lesson 01 first assessment.md](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-01-FIRST-ASSESSMENT.md)
+- [Lesson 02 — situational thinking lesson 02 conflicting accounts.md](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-02-CONFLICTING-ACCOUNTS.md)
+- [Lesson 03 — situational thinking lesson 03 distorted memory and omission.md](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-03-DISTORTED-MEMORY-AND-OMISSION.md)
+- [Lesson 04 — situational thinking lesson 04 ambivalence and role transition.md](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-04-AMBIVALENCE-AND-ROLE-TRANSITION.md)
+- [Lesson 05 — situational thinking lesson 05 words and actions.md](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-05-WORDS-AND-ACTIONS.md)
+- [Lesson 06 — situational thinking lesson 06 hidden interest.md](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-06-HIDDEN-INTEREST.md)
+- [Lesson 07 — situational thinking lesson 07 conflict of interest.md](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md)
+- [Lesson 08 — situational thinking lesson 08 incompatible versions of one event.md](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-08-INCOMPATIBLE-VERSIONS-OF-ONE-EVENT.md)
+- [Lesson 09 — situational thinking lesson 09 convenient version of events.md](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md)
+- [Lesson 10 — situational thinking lesson 10 truth as misleading tool.md](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-10-TRUTH-AS-MISLEADING-TOOL.md)
+- [Lesson 11 — situational thinking lesson 11 multiple sides of pressure.md](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-11-MULTIPLE-SIDES-OF-PRESSURE.md)
+- [Lesson 12 — situational thinking lesson 12 irreversible tradeoffs.md](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-12-IRREVERSIBLE-TRADEOFFS.md)
+- [Lesson 13 — situational thinking lesson 13 integration practice.md](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-13-INTEGRATION-PRACTICE.md)
+
+The files preserve the complete supplied originals, including the integration practice in Lesson 13. No summaries or reconstructed substitutes are used.
+
