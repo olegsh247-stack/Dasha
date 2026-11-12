@@ -1,9 +1,19 @@
 # Dasha — Learning and Evidence Log
 
-**Version:** 5.0  
+**Version:** 5.1  
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
 **Historical reconciliation note (2026-11-05):** This records the interim archive state at that date. It is superseded by the 2026-11-11 cross-module audit below; do not use it as the current Library file inventory.
+
+## Library-to-GitHub reconciliation — 2026-11-12
+
+- Compared the Library Learning Log v5.0 (1,298 lines) with the PR #7 branch Learning Log v5.0 (1,324 lines).
+- Retained every GitHub-only entry, including MI-23, MI-24, MI-25, and MI-29 records. No GitHub-only history was removed.
+- Compared all Library-only headings and same-heading content differences. Exact/semantic matches were not duplicated. Library-specific source records and additional detail are preserved verbatim in the reconciliation appendix at the end of this file.
+- The earlier 2026-11-04 MI-26 case formulation is explicitly marked historical and superseded by the full original recorded on 2026-11-09.
+- The Lesson 5 heading typo in the Library copy does not represent a separate learning event; its body matches the GitHub entry exactly.
+- Competency Register v3.1 remains aligned; no competency level or evidence status was changed by this reconciliation.
+- **Library write limitation:** the current Library Learning Log is surfaced as a Project attachment. The available Library mutation operation rejected the write as unsupported. This branch file is v5.1; the Library copy remains v5.0 until the Project attachment can be updated through a supported Project operation. No Library content was deleted.
 
 ## Current archive status — cross-module audit (2026-11-11)
 
@@ -1321,3 +1331,95 @@
 - **Пользовательская оценка:** числовая оценка в исходнике отсутствует; не добавлялась.
 - **Компетенции:** автоматическое повышение уровней не заявлено; Competency Register не изменён.
 - **Ограничения статуса:** учебная симуляция, не реальная практика, независимая супервизия или стандартизированная оценка MI fidelity.
+
+## Library-source reconciliation appendix — 2026-11-12
+
+The following records are retained verbatim from the Library v5.0 master. They preserve source-specific wording, chronology, and detail that was not fully represented in the PR #7 v5.0 text. They are historical reconciliation material, not additional canonical lesson files. The current canonical full originals remain in the standalone lesson archive.
+
+### 2026-11-04 — MI-26: early reconstructed case formulation (superseded by the full original on 2026-11-09)
+
+- **Project/chat:** Dasha professional development; Module III, MI applied simulation, Павел, professional manager of a family investment office.
+- **Canonical source:** Complete user-supplied Russian original, preserved at `docs/psychology/dialogues/MI-26-family-succession-loyalty-and-boundaries.md` and `/Dasha/Module III/MI-26-family-succession-loyalty-and-boundaries.md`. The earlier reconstructed English version was deleted/replaced; this is the sole standalone canonical lesson.
+- **Case background:** A 72-year-old founder formally transfers authority to his 38-year-old daughter but continues issuing informal instructions to the 51-year-old manager who has served the family for 14 years. Павел is caught between both generations and is also carrying caregiving responsibilities for his father after surgery.
+- **Learning focus:** Павел recognizes his own role in sustaining dual authority by acting as intermediary. He chooses to stop mediating, request a joint meeting with a clear agenda on authority, accountability, and his professional role, and decline informal instructions that contradict agreed governance.
+- **Professional formulation:** Keep family loyalty, professional identity, organizational authority, legal ownership, and investment accountability distinct. Retain competing hypotheses and unknowns; do not become partisan or replace legal/governance clarification with psychological interpretation.
+- **Self-review and safeguards:** The original preserves the full consultation dialogue, professional self-review, skill assessment, and conclusion. Unknowns include legal structure, Anna's readiness, Viktor's succession concerns, Pavel's financial dependence, family relationships, caregiving allocation, and independent dispute resolution. Clarify sponsor, confidentiality, and reporting limits.
+- **Evidence level:** No competency-level promotion. A teaching simulation is not independent supervision, standardized MI fidelity assessment, or professional certification.
+- **Next practice:** MI-27 — conflict of interest between the heir, independent manager, and external investment adviser.
+
+### 2026-11-04 — MI-22: psychological language used as a tool of managerial pressure
+
+- **Project/chat:** Dasha — professional development; Module III, MI applied simulation, Sergey, investment-direction head.
+- **Competency:** Detecting pseudo-autonomy, covert pressure, motive attribution, and misuse of coaching/MI language in hierarchical relationships.
+- **Question or task:** Conduct a complete consultation with a manager who publicly endorses autonomy and psychological safety but may steer employees toward a predetermined answer through reflective questions and interpretations of their motives.
+- **Dasha's actual contribution:** Distinguished the manager's stated intention from the actual freedom available to employees; tested whether disagreement could survive without hidden career consequences; challenged the substitution of motive interpretation for examination of an employee's substantive argument; identified the need for confidential, appropriately bounded independent feedback and evidence about departures and decision rights.
+- **Result/artifact:** The complete user-supplied original dialogue and structured self-review are now archived at `docs/psychology/dialogues/MI-22-psychological-language-as-pressure.md` and `/Dasha/Module III/MI-22-psychological-language-as-pressure.md`. The earlier concise record is superseded by this canonical full source. The user rated the lesson 10/10. The user also clarified that Wendy Rhoades is a useful example of a professional working model in *Billions*, not a model to copy; references to other characters should not imply they are psychologists by profession. The show is a case-study source, not scientific evidence or a professional template.
+- **What was learned:** MI must not become covert persuasion. A manager's authority over evaluation and career opportunities can make apparently voluntary conversations coercive in practice. Do not label a client manipulative without evidence; examine observable behavior, consequences, decision rights, and employees' actual ability to disagree. Psychological tools cannot repair an organizational system that blocks change by design.
+- **Limitations / unresolved questions:** Simulated case only; the degree of intent and actual employee impact remain unknown. No independent expert review, real-client outcome, MI fidelity coding, or competency promotion is claimed.
+- **Evidence level before → after:** No level change.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Module III, MI-22, Sergey/investment-direction head case and user's explicit 10/10 review and correction about the series reference.
+- **Register updated:** No — qualitative user feedback and one simulation do not justify a competency-level promotion.
+
+### 2026-11-08 — Module III / MI-13: full original lesson archived
+
+- **Project/chat:** Dasha — Module III, Motivational Interviewing.
+- **User-supplied source:** “Модуль III. Занятие №13. Я хочу уйти, но чувствую, что подвожу команду” (100 lines; 6,378 characters before the separately appended research note), supplied on 2026-11-08.
+- **Case mapping:** MI-13 — Elena, 34, operations-group coordinator in an asset-management company. For eighteen months she has effectively performed senior-coordinator duties without formal promotion; following process changes and two colleagues' departures, her workload increased. She has begun looking for another job and received an interview invitation, but feels responsible for the remaining team.
+- **Canonical artifact:** `docs/psychology/dialogues/MI-13-original-user-supplied-lesson.md`; Library copy `/Dasha/Module III/MI-13-ORIGINAL-USER-SUPPLIED-LESSON.md`.
+- **Content preserved:** Complete user-supplied lesson and consultation, four competing interpretations, concrete outcomes, and self-review. A separately labelled research note is appended without changing the source text.
+- **Scientific verification:** Bowling et al. (2015), DOI 10.1080/02678373.2015.1033037, meta-analysis of workload research (336 effects), reports a positive association between workload and turnover intention (ρ = .16). Michel et al. (2011), DOI 10.1002/job.695, meta-analytic review of 178 samples, examines role stressors including role conflict, ambiguity, and overload as antecedents of work–family conflict. These are population-level associations, not proof of why Elena is considering leaving or what she should decide.
+- **What was learned:** MI should preserve both sides of ambivalence: care for colleagues and a wish to leave an unsustainable role. The consultant can help convert a vague moral obligation into bounded, self-chosen commitments (a responsible handover, a defined availability boundary) while keeping staffing, workload, role design, and management promises as organizational questions.
+- **Evidence boundary:** Elena and the case are fictional. The actual job description, formal authority, compensation, contract, notice period, management commitments, financial safety of a transition, and conditions at the prospective employer are not verified. The source does not support a recommendation to resign or stay. MI in this corporate context is an adaptation; this simulation does not establish independent MI fidelity, clinical competence, or real-client outcomes.
+- **Rating:** The supplied source contains no numeric rating. Under the standing user-feedback convention, the completed lesson is recorded as 10/10 qualitative user feedback; this is not independent supervision or competency assessment.
+- **Competency:** No Competency Register change. The lesson reinforces conceptual understanding only; it does not establish E3/E4 competence, independent MI fidelity, clinical qualification, or real-client outcomes.
+
+### 2026-11-08 — Module III, MI-17: Control, responsibility, and fear of letting go
+
+- **User-supplied source:** “Контроль, ответственность и страх отпустить” (163 lines; 8,308 characters before the separately appended research note), supplied on 2026-11-08. The previous concise reconstructed MI-17 case record is superseded; the full original is now the sole canonical lesson.
+- **Case mapping:** MI-17 — Михаил, 38, head of a seven-person operations group at an investment company. He wants to restore team independence while remaining accountable for results and is tired of constant checking and reminders.
+- **Canonical artifact:** `docs/psychology/dialogues/MI-17-control-responsibility-fear-of-letting-go.md`; Library copy `/Dasha/Module III/MI-17-control-responsibility-fear-of-letting-go.md`.
+- **Content preserved:** Full supplied scenario and dialogue; four competing hypotheses with confidence levels; MI skill review; self-review; bounded two-week experiment; explicit recognition that the actual organizational causes of missed deadlines remain unknown. A separate research and method note is appended without changing the source wording.
+- **Scientific verification:** Slemp et al. (2018), DOI 10.1007/s11031-018-9698-y, meta-analyse 72 studies / 83 samples / N=32,870 and report associations between leader autonomy support and autonomous work motivation, well-being, and positive work behaviours. Lee, Willis & Tian (2018), DOI 10.1002/job.2220, meta-analyse 105 samples and report positive associations between empowering leadership and employee/team outcomes. A 2024 professional-services study of 215 unit managers (DOI 10.1016/j.emj.2022.08.007) finds delegation patterns depend on employee-specific knowledge, task exceptions, and monitoring costs. These sources support a contextual rather than all-or-nothing view of delegation; they do not establish causation or explain Михаил's particular team.
+- **What was learned:** Responsibility does not require continuous surveillance, but autonomy does not mean abandoning oversight. A sound delegation experiment defines task ownership, authority, dependencies, checkpoints, and objective escalation signals. Early risk disclosure should be safer than concealment, while not removing accountability for subsequent action. The diagnostic sequence must precede planning: establish when the pattern began, what changed, whether it affects all seven employees, which checks are required by the role, and whether resources or interdepartmental dependencies explain delays.
+- **Evidence boundary:** Михаил and the team are fictional. The actual causes of missed deadlines, formal duties, resources, authority, process quality, individual performance, and the superior manager's position are unknown. The temporary relief after checking is a plausible client-derived hypothesis, not a clinical assessment. The two-week experiment is not a validated organizational intervention. MI in this corporate setting is an adaptation; the simulation does not establish independent MI fidelity, clinical competence, or real-client outcomes.
+- **Rating:** The user explicitly rated MI-17 **10/10**. This is qualitative feedback on the lesson, not independent supervision or competency assessment.
+- **Competency:** No Competency Register change.
+
+### 2026-11-08 — MI-17 follow-up: three-level formulation and the purpose of MI
+
+- **User feedback:** The user reviewed the complete MI-17 archive and highlighted a useful direction of development: distinguish (1) organizational conditions — processes, authority, resources, dependencies, and accountability; (2) psychological mechanisms — anxiety, need for control, and fear of uncertainty; and (3) reciprocal influence — how a manager's behaviour shapes team responses and how team responses reinforce the manager's behaviour.
+- **Strength identified:** The MI-17 formulation did not automatically blame Михаил or the employees. Organizational explanations and psychological hypotheses remained competing possibilities rather than established facts.
+- **Professional correction:** MI is not a covert method for leading a person to the consultant's preferred management decision. It should help the client explore ambivalence, clarify personally meaningful motives, and formulate their own reasons for change. Eliciting change talk must not become disguised persuasion.
+- **Application to future sessions:** Preserve the distinction between organizational facts, psychological hypotheses, and reciprocal interaction patterns. Explore the client's own desired direction before planning; investigate context deeply enough to avoid psychologizing structural problems; do not assume the outcome in advance.
+- **Evidence and limits:** This is a user-provided learning correction based on a fictional training simulation. It is a development priority and qualitative feedback, not an independent MI fidelity assessment, clinical supervision, competency promotion, or evidence of real-client outcomes.
+- **Competency:** No Competency Register change.
+
+### 2026-11-08 — MI-22 original-source restoration
+
+- **Canonical source:** The full user-supplied original “Когда психологический язык становится инструментом давления” is archived at `/Dasha/Module III/MI-22-psychological-language-as-pressure.md` and `docs/psychology/dialogues/MI-22-psychological-language-as-pressure.md`.
+- **Preservation:** The consultation simulation, self-review, autonomy/pseudo-autonomy model, follow-up research questions, and competency assessment are retained. The concise Casebook record remains only as an index summary.
+- **Learning:** Do not let reflective questions or interpretations of motives displace examination of an employee’s substantive argument. A manager’s control over evaluation, career prospects, and opportunities can make formally voluntary conversations coercive. MI must not be used to steer a person toward a predetermined answer.
+- **Safeguard:** Independent employee feedback must be voluntary, confidential, and governed by clear limits on employer access. Keep intent and impact as hypotheses until supported by evidence.
+- **User evaluation:** 10/10, qualitative feedback only; no competency-level change and no Competency Register update.
+- **Synchronization verification (2026-11-09):** The complete GitHub canonical file and Library standalone file were read back and matched exactly (14,327 characters); one active MI-22 file is present in `/Dasha/Module III/`. The four Library summary documents were reconciled and re-uploaded after the previous upload throttle cleared.
+
+### 2026-11-09 — MI-26: Наследник и хранитель капитала
+
+- **Источник:** полный оригинал пользователя; канонический файл `docs/psychology/dialogues/MI-26-family-succession-loyalty-and-boundaries.md` и зеркальная копия `/Dasha/Module III/MI-26-family-succession-loyalty-and-boundaries.md`.
+- **Ситуация:** Павел, 51 год, четырнадцать лет управляет семейным инвестиционным офисом. Основатель Виктор формально передаёт полномочия дочери Анне, но сохраняет неформальные каналы распоряжений. Павел оказался посредником между поколениями и одновременно испытывает нагрузку из-за ухода за собственным отцом после операции.
+- **Ход работы:** Павел распознаёт собственное участие в поддержании двойного управления и выбирает перестать быть посредником. Его следующий шаг — совместная встреча с Виктором и Анной с повесткой о полномочиях, ответственности и его профессиональной роли; противоречащие утверждённой системе неформальные поручения он больше не принимает.
+- **Психологическая формулировка:** удерживать несколько гипотез — лояльность основателю, профессиональная идентичность, конфликтующие обязательства, тревога за капитал и истощение. Не превращать семейную динамику в диагноз и не подменять психологической работой юридические, управленческие или инвестиционные решения.
+- **Неизвестное:** юридическая структура офиса, фактическая готовность Анны, мотивы и опасения Виктора, финансовая зависимость Павла, распределение ухода за его отцом и независимый механизм разрешения разногласий.
+- **Профессиональные границы:** заранее прояснять заказчика консультации, конфиденциальность и объём отчётности; не становиться стороной семейного конфликта и не обещать того, что зависит от других участников.
+- **Саморазбор и оценка навыков:** сохранить исходную оценку из урока без повышения уровней компетенций. Учебная симуляция не является независимой супервизией, стандартизированной оценкой MI или профессиональной сертификацией.
+- **Следующая практика:** MI-27 — конфликт интересов между наследником, независимым управляющим и внешним инвестиционным советником.
+
+### 2026-11-09 — MI-27: полный оригинал восстановлен и синхронизирован
+
+- **Канонический источник:** полный пользовательский оригинал `MI-27. Конфликт интересов вокруг семейного капитала` сохранён в GitHub `docs/psychology/dialogues/MI-27-independent-judgment-family-capital-conflicts.md` и Library `/Dasha/Module III/MI-27-independent-judgment-family-capital-conflicts.md`.
+- **Содержание:** исходная ситуация, полный консультационный диалог, профессиональный саморазбор, разделение фактов/гипотез/неизвестного, оценка навыков и главный вывод сохранены в одном каноническом файле.
+- **Ключевое обучение:** различать инвестиционное разногласие, полномочия и ответственность, профессиональную идентичность и личную лояльность. Отдельно исследовать финансовую зависимость управляющего, позицию председателя комитета, стимулы внешнего советника и историю прежних разногласий.
+- **Саморазбор:** отмечены недостаточная проверка финансовой зависимости Александра, позиции Марии, вознаграждения и возможных конфликтов Дмитрия, истории конфликта и готовности Александра к обсуждению нового мандата до перехода к документу о полномочиях.
+- **Обратная связь:** пользовательская оценка 10/10 — качественная оценка занятия, не независимая супервизия, стандартизированная оценка MI или сертификация. Уровни компетенций и Competency Register не повышались.
+- **Синхронизация:** Casebook, Archive Index и Sync Gap Register приведены к полному оригиналу; самостоятельный файл MI-27 в Library и GitHub проверен отдельно.
+- **Контроль изменений:** документационная работа на существующей рабочей ветке и в личной Library. Без изменений `main`, без PR, merge или deployment.
