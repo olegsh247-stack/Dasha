@@ -38,8 +38,8 @@
     "governance": "5ccd5c0dd4addf40568827529cd5f6e8b1ee1b86",
     "knowledge_evidence_governance": "d4bd672bf3f9d259cab6b616e2247ee05d6687e1",
     "universal_learning_system": "e210026f29d7cfef66191542875c8411f24ccb29",
-    "universal_skill": "6980aaffe0a1435084a29d0b8496d525df7998cb",
-    "startup_prompt": "dbdf60097f6ca2e21a1bde0983cda1875534b770",
+    "universal_skill": "aa2d9378143cf07399a148e5aba0e2817e69f31b",
+    "startup_prompt": "be9381d610bb677eb66011ba991d0c2c1bae28af",
     "profession_template": "e1f256ea2db114ea6119313efa3fcbd814eb2cb6",
     "progress_protocol": "b5c4805f3621cd76c5241ea6d948e1c9b792b4cd",
     "risk_management_readme": "a6bf49a5737ab3d37e40d4dea5eb3d7ce93a916c",
@@ -48,13 +48,13 @@
     "risk_management_start_prompt": "21ce72303c403cca08777ed45fc9cdff084ea885",
     "module_registry": "6281badd059e653ce45c8a34005245e4b44f7531",
     "professions_index": "ed24133216f84f1bc9e9583cf5f0a7836d2c6673",
-    "status": "8ab7b0e67ac15331330e4ce9e0b4a42d541f62d5",
-    "migration_report": "0332a6074e7a10793b4e9df6c2e33586ed289153",
+    "status": "cae6ca0dc75b43b01e66c0ea4c34695a7b0670e5",
+    "migration_report": "9cc2d3cca15c37121733c0201bf3d654654c2328",
     "shared_learning_system": "7cb20cf0b3d0f8d614b77a4930edbdc32044128d",
     "shared_learning_log": "5568ff0edb70fccfc7d5122b70fbd801bf4d2352",
     "shared_competency_register": "4a24526435fec87960d37b42119892ab3c51777f",
-    "current_state": "255983eba58dbd9c9ba765d84dbcc418667a57ee",
-    "dasha_navigation": "1d33e8bef5a6a689b90ba0aa5054e98a39aa9d3e",
+    "current_state": "618f07974fcf1742d273f7aec372c6f36f88d1bb",
+    "dasha_navigation": "98326be470e4c0f03d7d8ec99d82f4a7b0f9e15f",
     "quality_workflow": "ad9c2d8da8b9d5886f6cb78e91b482c03c775eab"
   }
 }

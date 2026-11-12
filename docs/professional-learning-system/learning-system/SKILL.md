@@ -17,7 +17,7 @@ At the beginning of a learning chat, retrieve the current versions of:
 
 1. Load the canonical Dasha charter from ../../dasha-personality-development-and-competencies.md; GitHub main is the source of truth for this repository.
 2. Load ../../learning/LEARNING-SYSTEM.md as the cross-project learning rules. Verify the actual file and current ref; Library/plugin copies remain mirrors.
-3. ../core/knowledge-and-evidence-governance.md — exact source bindings, versions, fingerprints and open discrepancies.
+3. ../core/knowledge-and-evidence-governance.md — canonical-source, Learning State, E0–E5 and migration rules.
 4. ../core/knowledge-and-evidence-governance.md — canonical-source, Learning State, E0–E5 and migration rules.
 5. ../core/README.md;
 6. relevant Core documents: identity, principles, methodology, quality, error management, communication, knowledge management and governance;

@@ -2,7 +2,7 @@
 
 **Срез:** 2026-11-12 (Europe/Riga).  
 **Источник статуса:** Learning Log и Competency Register в этой ветке.  
-**Ветка документации:** `docs/psychology-mi-19-22-2026-11-04`.
+**Ветка документации:** `migration/professional-learning-system-into-dasha` (подготовлен PR; main ещё не изменена).
 
 ## Активный фокус
 

@@ -16,6 +16,13 @@
 | Profession modules | Not established by this migration | Each module requires its own audit and explicit approval. |
 | Historical learning records | Not imported as a bulk archive | Preserve source provenance; migrate only individually approved events/artifacts. |
 
+## Profession module discovery pointers
+
+| Profession/domain | Canonical location | Status | Required handling |
+|---|---|---|---|
+| Risk Management | `docs/professional-learning-system/professions/risk-management/` | Draft; recovered from historical branch | Audit curriculum and Skill; obtain explicit approval before treating it as an approved module |
+| Psychology / MI | `docs/psychology/` | Separate active learning domain | Preserve its own curriculum, numbering, casebook and records; do not merge with Risk Management |
+
 ## Architecture decisions
 
 - All Dasha system content is organized in one repository with internal domain separation.
