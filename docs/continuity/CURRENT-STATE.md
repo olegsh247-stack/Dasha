@@ -1,9 +1,9 @@
 # Текущее состояние Даши
 
 **Срез:** 2026-11-12 (Europe/Riga).  
-**Источник статуса:** Learning Log v5.1 и Competency Register v3.1 на ветке PR #7; Library Learning Log пока v5.0.  
+**Источники Psychology:** `docs/psychology/LEARNING-HISTORY.md` v5.2 и `docs/psychology/COMPETENCY-REGISTER.md` v3.2; cross-domain индексы — v1.0. Старые Library-записи остаются v5.0 и v3.1 и не синхронизированы.  
 **Проверенная рабочая ветка (источник PR #7):** `docs/update-root-readme-landing-page`.  
-**GitHub main:** `c56dfd7`; PR #7 открыт и не слит. Текущий HEAD и объём diff следует брать из живых метаданных PR, а не фиксировать в этом snapshot.
+**GitHub:** `main` на `dd012eb` (проверка 2026-11-12). Ветка PR #7 `docs/update-root-readme-landing-page` разошлась с `main`: 499 commits ahead / 17 behind, merge base `c56dfd7`. PR #7 открыт и не слит; слияние не выполнялось.
 
 ## Активный фокус
 
@@ -27,7 +27,7 @@
 
 ## Текущие компетенции
 
-Единый источник уровней — [Competency Register](../learning/COMPETENCY-REGISTER.md). Ключевые ограничения:
+Единый источник уровней Psychology — [Psychology Competency Register](../psychology/COMPETENCY-REGISTER.md). Ключевые ограничения:
 
 - Активное слушание и профессиональная беседа — E3, симуляции с помощью.
 - Работа с сопротивлением и уважительная конфронтация — E3, симуляции с помощью.
@@ -60,11 +60,11 @@
 
 ### Investment-environment psychology archive
 - The completed learning history covers the introductory item and Lessons 2–12, with Integration Practice 1 separately recorded after Lesson 12.
-- Full standalone GitHub files are present for Lessons 8–12 and Integration Practice 1. The introductory item and Lessons 2–7 are recorded in the Learning Log but are not currently present as standalone full source files in this repository. For Lesson 4, the original user message was present in the 2026-11-04 chat, but commit `8cc5668` changed only the Learning Log (+17/-1), not a standalone lesson file; the full source is not available in the current archive and must not be reconstructed. Library copies of Lessons 8–12 and the integration practice are not present.
+- Standalone GitHub files exist for Lessons 8–12 and Integration Practice 1, but Lesson 11 provenance is unconfirmed and Lesson 12 is a reconstructed archival edition, not a verbatim transcript. The introductory item and Lessons 2–7 have no standalone full-source files. Lesson 4's complete original was supplied in chat on 2026-11-04, but no standalone source file is present; do not reconstruct it. Library copies of Lessons 8–12 and the integration practice are absent.
 
 ## Архив и происхождение материалов
 
-- Learning Log — хронология значимых занятий и изменений.
+- Psychology Learning History — полная хронология Psychology; cross-domain Learning Log хранит только одобренные переносы между направлениями.
 - Casebook — структурированный индекс и краткие описания; это не полный дословный экспорт переписок.
 - Модуль II-А — самостоятельный блок ситуационного мышления; его нумерация не совпадает с номерами Модулей II/III или инвестиционных занятий.
 - Отдельные MI-диалоги и инвестиционные уроки имеют разные индексы. Не смешивать MI-1…MI-33 с инвестиционными Lesson 1…12.
@@ -74,11 +74,12 @@
 ## Единая иерархия документов
 
 1. Профессиональная идентичность и постоянные правила: `docs/dasha-personality-development-and-competencies.md`.
-2. Текущий прогресс: этот файл, производный от Learning Log и Competency Register.
-3. Хронология: `docs/learning/LEARNING-LOG.md`.
-4. Компетенции и очередь: `docs/learning/COMPETENCY-REGISTER.md`.
-5. Кейсы и диалоги: `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md` и отдельные файлы.
-6. Plugin skills: компактные рабочие копии и инструкции, не самостоятельный архив.
-7. Library: зеркало GitHub, но не все Project attachments доступны для изменения через текущий Library API. Learning Log Library остаётся v5.0, тогда как PR #7 содержит v5.1; не объявлять полную синхронизацию до поддерживаемого обновления и readback.
+2. Архитектура Psychology: `docs/psychology/DOMAIN-ARCHITECTURE.md`.
+3. Текущий прогресс: этот файл, производный от доменной истории и реестра.
+4. Полная хронология Psychology: `docs/psychology/LEARNING-HISTORY.md`.
+5. Компетенции и очередь Psychology: `docs/psychology/COMPETENCY-REGISTER.md`.
+6. Кейсы и оригиналы: `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md` и отдельные файлы.
+7. Cross-domain Learning Log и Competency Index: `docs/learning/` — только междоменные переносы, маршрутизация и общие компетенции Core.
+8. Library: зеркало GitHub. Старые Library Learning Log v5.0 и Competency Register v3.1 не синхронизированы с доменными файлами v5.2/v3.2; Module I duplicate remains blocked by Project-attachment restrictions. Не объявлять полную синхронизацию до обновления и readback.
 
 **Не изменять уровни компетенций без достаточных новых доказательств. Не утверждать, что Library синхронизирована, пока фактическое сравнение и обратное чтение обновлённых файлов не завершены.**
