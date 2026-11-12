@@ -17,15 +17,15 @@ The following is the current map. Earlier sections below are retained as dated h
 | Competency Register | `docs/learning/COMPETENCY-REGISTER.md`, PR #7 branch, v3.1 | `/Dasha/Dasha-Competency-Register.md`, v3.1 | Content aligned; no level changes. |
 | Learning System | `docs/learning/LEARNING-SYSTEM.md`, PR #7 branch | `/Dasha/LEARNING-SYSTEM.md` | Content matches apart from terminal newline. |
 | Personality charter | `docs/dasha-personality-development-and-competencies.md`, main | Library root; plugin core skill mirror | Version 2; plugin core skill matches. Scope alignment with the newly approved risk-management track remains pending. |
-| Casebook | `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md`, PR #7 branch | `/Dasha/Dasha-Casebook-and-Dialogue-Archive.md` | GitHub links repaired; Library copy not yet updated. |
-| Sync Gap Register | `docs/continuity/LIBRARY-SYNC-GAP-REGISTER.md`, PR #7 branch | `/Dasha/Dasha-Sync-Gap-Register.md` | Current GitHub copy; Library attachment remains unchanged. |
-| Archive Index | `docs/continuity/LIBRARY-ARCHIVE-INDEX.md`, PR #7 branch | `/Dasha/Dasha-Archive-Index.md` | Current GitHub copy; Library attachment remains unchanged. |
+| Casebook | `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md`, PR #7 branch | Library copy moved to trash 2026-11-12 | Unique verbatim fragments and the archive-preservation decision were transferred into the Learning Log; GitHub Casebook is a link-only index. |
+| Sync Gap Register | `docs/continuity/LIBRARY-SYNC-GAP-REGISTER.md`, PR #7 branch | Library copy moved to trash 2026-11-12 | Current GitHub copy is authoritative; historical differences are preserved in its dated sections. |
+| Archive Index | `docs/continuity/LIBRARY-ARCHIVE-INDEX.md`, PR #7 branch | Library copy moved to trash 2026-11-12 | Current GitHub copy is authoritative; dated historical records remain in the index. |
 
 **Repository state:** `main` remains at `c56dfd7`. PR #7 is open and unmerged. Consult the live PR metadata for its current head and diff. Do not treat PR-branch files as merged into main.
 
-**Library inventory:** 81 files under `/Dasha/`; Module I 2, Module II 6, Module II-A 13, Module III 33, archive 16. The separate Cyrillic `/Даша/` folder is absent.
+**Library inventory:** 77 files under `/Dasha/`; Module I 2, Module II 6, Module II-A 13, Module III 33, archive 15. The separate Cyrillic `/Даша/` folder is absent.
 
-**Cleanup rule:** preserve all complete original lessons and unique historical records. Do not delete remaining archive/service copies until the Library mirrors are synchronized and verified. The Library API rejected mutation of the Module I duplicate because it is treated as a Project attachment.
+**Cleanup rule:** preserve all complete original lessons and unique historical records. Move obsolete summaries and service copies to trash only after verifying that their unique material is preserved in the canonical GitHub records. The remaining Module I duplicate could not be removed because the Library API classifies it as a Project attachment.
 
 ## Current cross-module coverage — 2026-11-11
 
