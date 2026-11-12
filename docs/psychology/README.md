@@ -8,13 +8,13 @@
 - [Learning log](../learning/LEARNING-LOG.md) — chronological learning evidence.
 - [Psychology standards and corrections](../continuity/CORRECTIONS-AND-STANDARDS.md) — mandatory user-reviewed corrections.
 
-The Casebook is a navigation and provenance index, not a second lesson archive. Full standalone originals are present in GitHub for Module I (one complete 518-line user-supplied source file), Module II Lessons 1–6, Module II-A Lessons 1–13, and Module III MI-01…MI-33. The Module I Library canonical copy is `/Dasha/Module I/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt`; an exact `(1)` duplicate remains in that folder because the Library mutation API rejected moving it. The original source at `/Даша/Вставленный текст(1).txt` is retained as provenance. Investment-environment psychology has standalone GitHub originals for Lessons 8–12 and Integration Practice 1; the opening item and Lessons 2–7 are recorded in the Learning Log but are not separately archived as full source files. The separate four-dialogue situational-thinking practice block is an explicitly reconstructed teaching simulation, not a numbered lesson.
+The Casebook is a navigation and provenance index, not a second lesson archive. Full standalone originals are present in GitHub for Module I (one complete 518-line user-supplied source file), Module II Lessons 1–6, Module II-A Lessons 1–13, and Module III MI-01…MI-33. The Module I Library contains two byte-identical copies at `/Dasha/Module I/`: the canonical filename and the `(1)` duplicate. The duplicate remains because the Library mutation API classified it as a Project attachment and rejected the move; it has not been deleted. Investment-environment psychology has standalone GitHub originals for Lessons 8–12 and Integration Practice 1; the opening item and Lessons 2–7 are recorded in the Learning Log but are not separately archived as full source files. The former separate four-dialogue reconstructed practice block was removed from the standalone archive on 2026-11-12 under the single-original rule; it is not an active lesson source.
 
 ## Module I — Active listening and professional conversation
 
 - [Complete original user-supplied source (518 lines)](lessons/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt) — two titled lessons, Case 3, Lesson 4, embedded exercises, and the final control practice. This is one source file, not five separately numbered lesson files.
 
-**Training status:** completed — four lessons and a final control practice. The complete 518-line user-supplied source is preserved as one standalone file in GitHub (`lessons/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt`) and in Library (`/Dasha/Module I/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt`). An exact duplicate with suffix `(1)` remains in the same folder; both copies were read and compared. The original source at `/Даша/Вставленный текст(1).txt` is retained as provenance. The source contains two titled lessons, Case 3, Lesson 4, embedded exercises, and the final control practice; it is not five separately numbered lesson files.
+**Training status:** completed — four lessons and a final control practice. The complete 518-line user-supplied source is preserved as one standalone file in GitHub (`lessons/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt`). Two byte-identical Library records remain in `/Dasha/Module I/`; the `(1)` record could not be moved or deleted because the Library mutation API classified it as a Project attachment. Both copies were read and compared. The source contains two titled lessons, Case 3, Lesson 4, embedded exercises, and the final control practice; it is not five separately numbered lesson files.
 
 ## Module II — Psychodynamics of Personality
 
@@ -51,9 +51,6 @@ This is an independent applied training block. It is not part of Module I, Modul
 - [Lesson 13 — “Интеграционная практика: Когда конфликт уже стал системой”](lessons/SITUATIONAL-THINKING-LESSON-13-INTEGRATION-PRACTICE.md) — full original archived; Family Office Atlas case corresponds to ST-14.
 
 **Archive status:** Full originals for Lessons 1–13 are archived in GitHub and Library at `/Dasha/Module II-A/`. The user removed the former Project-linked Lesson 9 and Lesson 11 attachments after the canonical target-folder copies were verified. The course is recorded as completed in the training history. The complete Library Lesson 13 original was read back and used to align the GitHub file; the two full texts now match exactly. Detailed source locations and the lesson-to-case crosswalk are maintained in the [Module II-A source inventory](../learning/2026-11-04-SITUATIONAL-THINKING-SOURCE-INVENTORY.md).
-
-**Separate practice block**
-- [Practice 1 — Four reconstructed dialogues](dialogues/SITUATIONAL-THINKING-PRACTICE-01-FOUR-RECONSTRUCTED-DIALOGUES.md) — Sergey/Zhanna (ST-01), Kolya/Sasha (ST-02), Anna/Mikhail (ST-03), Elena/Pavel (ST-04). These are reconstructed simulations, not four additional numbered lessons. ST-02 is an additional case, not a missing lesson.
 
 ## Module III — Motivational Interviewing
 
