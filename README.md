@@ -13,9 +13,10 @@
 5. [Журнал обучения](docs/learning/LEARNING-LOG.md) — хронология существенных событий и доказательств.
 6. [Реестр компетенций](docs/learning/COMPETENCY-REGISTER.md) — уровни и ограничения доказательств.
 7. [Система межпроектного обучения](docs/learning/LEARNING-SYSTEM.md) и [шаблон фиксации](docs/learning/LEARNING-CAPTURE-TEMPLATE.md).
-8. [Зеркало plugin skills](docs/plugin-skills/) — портативные копии рабочих инструкций.
-9. [Исторический архив](docs/archive/README.md) — прежние версии журналов и реестров.
-10. [Поправки и стандарты](docs/continuity/CORRECTIONS-AND-STANDARDS.md) — обязательные пользовательские коррекции.
+8. [Зеркало plugin skills](docs/plugin-skills/) — переносимые копии рабочих инструкций.
+9. [Навык начала чатов проекта Dasha](docs/plugin-skills/dasha-project-chat-onboarding.md) — обязательная проверка документации и граница единственного репозитория.
+10. [Исторический архив](docs/archive/README.md) — прежние версии журналов и реестров.
+11. [Поправки и стандарты](docs/continuity/CORRECTIONS-AND-STANDARDS.md) — обязательные пользовательские коррекции.
 
 ## Иерархия источников
 
