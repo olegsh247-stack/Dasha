@@ -2,7 +2,7 @@
 
 **Archive status: 33 of 33 full lesson originals transferred from the Dasha Library.**
 
-**Source of truth:** the corresponding full originals in the Dasha Library. Wording is preserved. The archive applies consistent UTF-8/LF line endings, removes trailing whitespace, and normalizes blank-line spacing around headings. No lesson has been summarized or reconstructed.
+**Source of truth:** the corresponding full originals in the Dasha Library. Wording is preserved. The archive applies consistent UTF-8/LF line endings, removes trailing whitespace, normalizes blank-line spacing around headings, and converts tab-delimited or loosely marked tables into valid Markdown tables. No lesson has been summarized or reconstructed.
 
 Module III follows Module II-A — Situational Thinking. It is a separate learning sequence and must not be merged into Module II or Module II-A.
 
