@@ -31,7 +31,7 @@ These levels describe evidence, not human credentials or professional certificat
 | Domain | Status | Canonical evidence location | Boundary |
 |---|---|---|---|
 | Psychology | Active | [Psychology Competency Register](../psychology/COMPETENCY-REGISTER.md) | Psychology methods, cases, learning history, and evidence remain inside the Psychology domain. |
-| Risk Management | Active | Maintained in its own Risk Management workstream and records | Independent discipline; do not import Psychology evidence or treat this index as its register. |
+| Risk Management | Active | Separate Risk Management workstream | Independent discipline; its evidence and register must be maintained separately. This index is not its register. |
 
 ## Dasha Core competencies
 
