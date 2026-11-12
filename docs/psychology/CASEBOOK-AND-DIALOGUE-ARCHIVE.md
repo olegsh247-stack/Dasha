@@ -14,7 +14,27 @@ This repository snapshot contains continuity summaries and learning records, not
 
 This initial file is a structured case index based on currently available records. It does **not** claim that every full dialogue has been recovered.
 
-**Module I source pointer (verified 2026-11-11):** The complete 518-line user-supplied Module I original is archived in GitHub at `docs/psychology/lessons/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt`; the original Library file is `/Даша/Вставленный текст(1).txt`. The full GitHub text was checked against the Library readback. This Casebook remains a navigation index, not a second copy of that source.
+**Module I source pointer (verified 2026-11-11):** The complete 518-line user-supplied Module I original is archived in GitHub at `docs/psychology/lessons/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt`; the Library canonical path is `/Dasha/Module I/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt`. Two exact Library copies remain; the `(1)` deletion was rejected because the file is treated as a Project attachment. The full GitHub text was checked against the Library readback. This Casebook remains a navigation index, not a second copy of that source.
+
+## Historical reconstructed MI records — preserved separately
+
+The following files are retained as historical teaching records, not as canonical full lesson sources. Their original contents were preserved unchanged under `../archive/reconstructed-dialogues/` when PR #7 replaced or removed the former standalone reconstructions:
+
+- [MI-10 — employee does not want to change](../archive/reconstructed-dialogues/MI-10-when-employee-does-not-want-change.md)
+- [MI-11 — career growth without management](../archive/reconstructed-dialogues/MI-11-career-growth-without-management.md)
+- [MI-12 — speaking up after a public mistake](../archive/reconstructed-dialogues/MI-12-speaking-up-after-public-mistake.md)
+- [MI-13 — leaving without abandoning the team](../archive/reconstructed-dialogues/MI-13-leaving-without-abandoning-the-team.md)
+- [MI-14 — salary review and gratitude](../archive/reconstructed-dialogues/MI-14-salary-review-and-gratitude.md)
+- [MI-15 — promotion and readiness](../archive/reconstructed-dialogues/MI-15-promotion-and-readiness.md)
+- [MI-16 — client abuse and boundaries](../archive/reconstructed-dialogues/MI-16-client-abuse-and-boundaries.md)
+- [MI-18 — control, status, and indispensability](../archive/reconstructed-dialogues/MI-18-control-status-indispensability.md)
+- [MI-19 — initiative after blocked proposals](../archive/reconstructed-dialogues/MI-19-initiative-after-blocked-proposals.md)
+- [MI-20 — cumulative strain and portfolio leadership](../archive/reconstructed-dialogues/MI-20-cumulative-strain-and-portfolio-leadership.md)
+- [MI-21 — high performance and team silence](../archive/reconstructed-dialogues/MI-21-high-performance-and-team-silence.md)
+- [MI-22 — pseudo-autonomy and managerial pressure](../archive/reconstructed-dialogues/MI-22-pseudo-autonomy-and-managerial-pressure.md)
+- [MI-26 — family succession and professional boundaries](../archive/reconstructed-dialogues/MI-26-family-succession-loyalty-and-boundaries.md)
+
+These are reconstructions and case records, not verbatim real-client transcripts. The canonical full user-supplied originals remain in `dialogues/MI-01…MI-33`.
 
 ## Case record format
 
