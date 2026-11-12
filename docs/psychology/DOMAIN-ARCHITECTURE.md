@@ -4,7 +4,7 @@
 **Architecture baseline:** 1.2  
 **Snapshot:** 2026-11-13  
 **Canonical repository:** `olegsh247-stack/Dasha`  
-**Migration source:** PR #7 branch `docs/update-root-readme-landing-page`; the archive repair has been copied to the fresh branch `archive/psychology-originals-and-history`, created from the current `main`. The migration PR is not yet merged.
+**Archive extraction:** Six unique Psychology records from PR #18 were extracted selectively through PR #21, which is merged into `main`. PR #18 was closed without merge; its duplicate lesson paths and stale navigation were excluded.
 
 ## 1. Position in Dasha
 
@@ -30,7 +30,7 @@ Psychology is an independent professional domain of Dasha. It is active and equa
 10. **README** — navigation only.
 11. **Library** — read/use mirror, not an independent source of changes. GitHub remains canonical until a deliberate mirror update has been completed and read back.
 
-The archive repair is staged on `archive/psychology-originals-and-history`, created from the current `main`. Until its migration PR is merged, `main` does not yet contain the full updated Psychology archive.
+The canonical lesson archive and six extracted domain records are now present in `main`. PR #20 removed the 13 reconstructed MI duplicates; PR #21 added the six unique domain records and reconciled the cross-domain indexes. PR #18 remains closed without merge.
 
 ## 3. Complete program map
 
@@ -88,8 +88,8 @@ A file's presence does not prove that it is a verbatim original. The current sta
 ### Library synchronization
 
 1. Investment-environment Lessons 8–12 and Integration Practice 1 have no standalone Library mirrors.
-2. Library Learning Log v5.0 is a legacy pre-domain-split record; the canonical Psychology Learning History is v5.2 and has no Library mirror. They are not synchronized.
-3. Library Competency Register remains v3.1; the canonical Psychology register is based on GitHub v3.2. They are not synchronized.
+2. Library Learning Log v5.0 is a legacy pre-domain-split record; the canonical Psychology Learning History is v5.3 and has no Library mirror. They are not synchronized.
+3. Library Competency Register remains v3.1; the canonical Psychology register is based on GitHub v3.3. They are not synchronized.
 4. The Library Casebook contains unique historical material not present in the GitHub Casebook. Do not overwrite it wholesale; a controlled, content-preserving reconciliation is required.
 5. One corrected canonical Module I copy remains in the personal Library. The former exact duplicate was removed on 2026-11-12 and the Library inventory was rechecked.
 6. The current Library inventory contains the Module I, II, II-A, and III folders, but the `/Dasha/psychology/lessons` and `/Dasha/psychology/dialogues` folders have no standalone investment-psychology mirrors.
