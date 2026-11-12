@@ -35,11 +35,11 @@ The user supplied a distinct block after Lessons 1–3, on 2026-11-03 at approxi
 3. Anna and Mikhail — linked to ST-03 / Lesson 2.
 4. Elena and Pavel — linked to ST-04 / Lesson 3.
 
-These are explicitly reconstructed teaching simulations based on case conditions, not recordings or verbatim real-client transcripts. The full block is archived at [Practice 1 — Four reconstructed dialogues](../psychology/dialogues/SITUATIONAL-THINKING-PRACTICE-01-FOUR-RECONSTRUCTED-DIALOGUES.md).
+These are explicitly reconstructed teaching simulations based on case conditions, not recordings or verbatim real-client transcripts. The four-dialogue practice block is retained only as a historical provenance record. Its reconstructed standalone file is intentionally not retained in the canonical archive; only complete user-supplied original lessons are kept as standalone lesson sources.
 
 ## Existing archive facts and separation rules
 
-- `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md` contains case summaries for ST-01 through ST-14. These entries do not constitute the full original lessons or the four full simulations.
+- `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md` contains case summaries for ST-01 through ST-14. These entries do not constitute the full original lessons or verbatim transcripts of the four reconstructed practice simulations.
 - The Module II psychodynamics Lessons 1–6, Module III MI-1…MI-33, and investment-psychology lessons are separate curricula. Matching lesson numbers must not be used to fill gaps in Module II-A.
 - The investment-psychology `LESSON-09-ENVY-RIVALRY-LEADERSHIP-COMPETITION.md` is a different Lesson 9. Module II-A Lesson 9 must use the `SITUATIONAL-THINKING-LESSON-09-` namespace.
 - The course history records 13 completed items; all 13 full originals are archived in this branch and mirrored as standalone files in Library. Training completion and archive coverage remain distinct records.
