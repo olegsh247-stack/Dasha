@@ -25,7 +25,9 @@
 | [Casebook и архив диалогов](docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md) | Индекс кейсов, диалогов и указание на происхождение материалов |
 | [Поправки и стандарты](docs/continuity/CORRECTIONS-AND-STANDARDS.md) | Обязательные исправления и методологические предохранители |
 | [Зеркало plugin skills](docs/plugin-skills/) | Переносимые копии рабочих инструкций плагина |
-| [Исторический архив](docs/archive/README.md) | Прежние версии документов; не действующие инструкции |
+| [Исторический архив](docs/archive/README.md) | Прежние версии документов и реконструированные исторические диалоги; не действующие инструкции |
+| [Индекс Library и учебного архива](docs/continuity/LIBRARY-ARCHIVE-INDEX.md) | Навигация по проверенным оригиналам и зеркалам Library |
+| [Реестр расхождений Library](docs/continuity/LIBRARY-SYNC-GAP-REGISTER.md) | Текущие расхождения между Library, GitHub и плагином |
 
 ## Как читать источники
 
