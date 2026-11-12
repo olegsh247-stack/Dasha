@@ -17,8 +17,7 @@
 6. [Реестр компетенций](docs/learning/COMPETENCY-REGISTER.md) — уровни и ограничения доказательств.
 7. [Система межпроектного обучения](docs/learning/LEARNING-SYSTEM.md) и [шаблон фиксации](docs/learning/LEARNING-CAPTURE-TEMPLATE.md).
 8. [Зеркало plugin skills](docs/plugin-skills/) — портативные копии рабочих инструкций.
-9. [Исторический архив](docs/archive/README.md) — прежние версии журналов и реестров.
-10. [Поправки и стандарты](docs/continuity/CORRECTIONS-AND-STANDARDS.md) — обязательные пользовательские коррекции.
+9. [Поправки и стандарты](docs/continuity/CORRECTIONS-AND-STANDARDS.md) — обязательные пользовательские коррекции.
 
 ## Иерархия источников
 
