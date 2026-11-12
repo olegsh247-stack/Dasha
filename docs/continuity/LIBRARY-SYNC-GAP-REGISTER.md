@@ -165,7 +165,7 @@ The central Learning Log and Competency Register synchronization is complete and
 
 ## 13. Module III / MI-17 — GitHub branch verification (2026-11-08)
 
-- The full canonical MI-17 source and Casebook are present on GitHub branch `docs/update-root-readme-landing-page`; both were fetched back and matched their Library copies exactly.
+- The full canonical MI-17 source and Casebook are present on GitHub branch `docs/restore-module-iii-archive-2026-11-06-current`; both were fetched back and matched their Library copies exactly.
 - The GitHub Learning Log is version 5.0 and records the complete MI-17 lesson and the user's follow-up correction: organizational conditions, psychological mechanisms, reciprocal influence, and the MI boundary against covertly steering the client.
 - The GitHub Module III Archive Status no longer describes MI-17 as reconstructed or missing its original; the Psychology README links to the full source.
 - The Library Archive Index and Sync Gap Register were updated to record this verification. No merge to `main` and no PR.
@@ -351,7 +351,7 @@ The central Learning Log and Competency Register synchronization is complete and
 ## 2026-11-11 — Module II-A Lesson 9 formatting and pointer reconciliation
 
 - Uploaded the complete formatted Lesson 9 to `/Dasha/Module II-A/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md`. The full lesson was preserved; only Markdown structure and formatting were normalized, with the scraper fragment `Annual Reviews+2` removed.
-- Updated GitHub file `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md` on PR #7 head branch `docs/update-root-readme-landing-page`. Readback verified exact parity with the Library target file (10,576 characters). The Psychology README on that branch already contains the Lesson 9 link. PR #7 remains open; `main` has not been changed or merged.
+- Updated GitHub file `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md` on PR #7 head branch `docs/restore-module-iii-archive-2026-11-06-current`. Readback verified exact parity with the Library target file (10,576 characters). The Psychology README on that branch already contains the Lesson 9 link. PR #7 remains open; `main` has not been changed or merged.
 - Updated private Dasha Assistant plugin to v0.3.9. Added `knowledge/MODULE-II-A-ARCHIVE-POINTER.md` with the exact Library path and GitHub PR-branch URL, plus the rule not to treat the PR revision as merged to `main`.
 - **Historical status at the time of this entry:** the original Lesson 9 and Lesson 11 records were still Project-linked in the legacy location. The user later removed both old attachments after the canonical full copies had been created in `/Dasha/Module II-A/`. Current recursive Library inventory no longer shows either legacy record.
 - **Historical verification at that time:** `/Dasha/Module II-A/` had 12 target files and two legacy Project-linked originals. Both legacy attachments were subsequently replaced by canonical target-folder copies and removed by the user. No competency levels changed.
@@ -359,7 +359,7 @@ The central Learning Log and Competency Register synchronization is complete and
 ## 2026-11-11 — Module II-A Lesson 11 formatting and synchronization
 
 - Uploaded the complete formatted Lesson 11 to `/Dasha/Module II-A/SITUATIONAL-THINKING-LESSON-11-MULTIPLE-SIDES-OF-PRESSURE.md`; the original full text was preserved. Only Markdown structure was normalized and the extraction-only `souryokomon.com` fragment was removed.
-- Updated GitHub file `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-11-MULTIPLE-SIDES-OF-PRESSURE.md` on PR #7 head branch `docs/update-root-readme-landing-page`. Readback verified exact parity with the Library target file (11,287 characters). PR #7 remains open; `main` has not been changed or merged.
+- Updated GitHub file `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-11-MULTIPLE-SIDES-OF-PRESSURE.md` on PR #7 head branch `docs/restore-module-iii-archive-2026-11-06-current`. Readback verified exact parity with the Library target file (11,287 characters). PR #7 remains open; `main` has not been changed or merged.
 - Historical status at the time of this entry: the old Lesson 9 attachment had been removed; the old Lesson 11 attachment was removed by the user subsequently. Neither legacy attachment appears in the current Library inventory.
 - `/Dasha/Module II-A/` now contains 13 canonical full lesson files. No competency levels or professional status changed.
 
