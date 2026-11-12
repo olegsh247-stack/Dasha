@@ -4,24 +4,10 @@
   "component": "professional_learning_system",
   "repository": "olegsh247-stack/Dasha",
   "canonical_path": "docs/professional-learning-system",
-  "source_baseline": {
-    "repository": "olegsh247-stack/Dasha_Professional",
-    "branch": "main",
-    "commit": "01e778def4e5e9ac005b8174e6b705dbb922934e",
-    "approved_release": "1.1.0",
-    "approved_baseline_commit": "27d219f6e798c62c05bd1bc098bb3bf32d40748b",
-    "risk_management_source_branch": "feat/risk-management-learning-kit",
-    "risk_management_source_head": "7fd413af31fdfebca2774a7c2907896eea6c0885",
-    "migration_pr": 11,
-    "migration_merge_commit": "5ecb8167a41c95cf50d1a8115560339054737637"
-  },
   "release": {
     "version": "1.0.0",
-    "status": "migrated_to_main",
-    "approved_date": null,
-    "merged_date": "2026-11-12",
-    "merge_pr": 11,
-    "merge_commit": "5ecb8167a41c95cf50d1a8115560339054737637"
+    "status": "operational",
+    "approved_date": null
   },
   "policy": {
     "default_branch": "main",
@@ -43,7 +29,7 @@
     "governance": "5ccd5c0dd4addf40568827529cd5f6e8b1ee1b86",
     "knowledge_evidence_governance": "d4bd672bf3f9d259cab6b616e2247ee05d6687e1",
     "universal_learning_system": "e210026f29d7cfef66191542875c8411f24ccb29",
-    "universal_skill": "aa2d9378143cf07399a148e5aba0e2817e69f31b",
+    "universal_skill": "dab74994cb0389ecf6daada275ca10bc41906b1f",
     "startup_prompt": "be9381d610bb677eb66011ba991d0c2c1bae28af",
     "profession_template": "e1f256ea2db114ea6119313efa3fcbd814eb2cb6",
     "progress_protocol": "58d9c9d5d1358341531677ac90f0513a4fa5c05c",
@@ -51,33 +37,29 @@
     "risk_management_skill": "cfa78cb761440d4a414897facc6f819814ab8747",
     "risk_management_curriculum": "830f7351619fcd08331694edbb5c6a6b707bdcd3",
     "risk_management_start_prompt": "21ce72303c403cca08777ed45fc9cdff084ea885",
-    "module_registry": "6281badd059e653ce45c8a34005245e4b44f7531",
+    "module_registry": "dc1810437c565a7cffa83b067abfd4f5435d68d4",
     "professions_index": "ed24133216f84f1bc9e9583cf5f0a7836d2c6673",
-    "status": "8b850051f04dffad8c4bde820631f3484a7aac18",
-    "migration_report": "623792b998d33e99e23cfc3f6d278e7eb70be90e",
+    "status": "9b9b1a4f08c6af09fed3a379952c82e13ac81a91",
     "shared_learning_system": "7cb20cf0b3d0f8d614b77a4930edbdc32044128d",
     "shared_learning_log": "579dabc4e44a846ca7533172dd86456bd33ac82b",
     "shared_competency_register": "4a24526435fec87960d37b42119892ab3c51777f",
-    "current_state": "f68b4e696c5054bd3970d9e17ff0f7e890e61bec",
-    "dasha_navigation": "98326be470e4c0f03d7d8ec99d82f4a7b0f9e15f",
-    "quality_workflow": "80745263bf104094fc7cbbbedf04b129c7412f8b"
+    "current_state": "b75a665f5bb02837ff17081e70f7cd42a846eb5b",
+    "dasha_navigation": "59603fa9d1882b9654a0deef0761df1a50af88aa",
+    "quality_workflow": "80745263bf104094fc7cbbbedf04b129c7412f8b",
+    "canonical_charter": "031be96a064bca5b1db5e1b11812b9b3b00d88fa",
+    "charter_mirror": "031be96a064bca5b1db5e1b11812b9b3b00d88fa"
   },
-  "source_archive": {
-    "repository": "olegsh247-stack/Dasha",
-    "path": "docs/archive/dasha-professional-source/",
-    "source_repository": "olegsh247-stack/Dasha_Professional",
-    "source_branch_count": 9,
-    "source_file_instances": 214,
-    "unique_source_blobs": 71,
-    "source_pull_requests": 16,
-    "commit_history_exports": [
-      "COMMIT-HISTORY.md",
-      "COMMIT-HISTORY-PAGE-2.md"
-    ],
-    "archive_pr": 13,
-    "archive_merge_commit": "9168321477138645e375cde7d8af2044be67be51",
-    "post_merge_integrity": "214/214 paths present; zero missing; zero blob SHA mismatches",
-    "quality_checks": "Markdown lint PASS; Markdown link check PASS",
-    "historical_pr15_pr16": "Preserved as unapproved historical artifacts; not activated"
+  "learning_directions": {
+    "psychology": {
+      "status": "active",
+      "learning_stage": "more_advanced",
+      "module_scope": "separate psychology curriculum and records"
+    },
+    "risk_management": {
+      "status": "active",
+      "learning_stage": "initial",
+      "module_status": "draft",
+      "module_approval": "pending"
+    }
   }
 }
