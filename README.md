@@ -6,6 +6,8 @@
 
 ## Начинать отсюда
 
+- [Architecture 2](docs/architecture/DASHA-V2-ARCHITECTURE.md) — согласованные архитектурные правила: единый репозиторий, источники истины, изоляция доменов, происхождение и статус материалов.
+- [Источники истины и синхронизация](docs/architecture/SOURCE-OF-TRUTH-AND-SYNC-CONTRACT.md) — GitHub, Library, plugin и внешние проекты.
 - [Архитектура профессионального обучения](docs/professional-learning-system/README.md) — Core, универсальный Skill, шаблон модулей и единые правила доказательств.
 - [Реестр профессиональных направлений](docs/professional-learning-system/MODULE-REGISTRY.md) — статусы доменов и модулей.
 
