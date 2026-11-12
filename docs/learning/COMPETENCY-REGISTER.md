@@ -1,6 +1,6 @@
 # Dasha — Competency Register
 
-**Version:** 3.1  
+**Version:** 3.2  
 **Status:** Evidence-based baseline with narrowly scoped competencies assessed through simulated practice; no independent professional qualification is implied.  
 **Purpose:** One cross-project index of Dasha's learning and demonstrated capabilities.
 
@@ -74,6 +74,8 @@ These levels describe evidence, not human credentials or professional certificat
 | Deferred | UX research, UI, responsive design, accessibility, design systems | Design | Preserve the agreed future direction without displacing the current psychology focus | Revisit later | Deferred by user |
 
 ## Change history
+
+- 2026-11-12 — Updated to v3.2 after a residual review of this history. No competency level, evidence row, or queue item changed. Clarification only: the label **v2.1** was used for two different events on 2026-11-03 (the user's 10/10 review of motivational-interviewing lesson 3; and motivational psychology lesson 4 with the new E2 entry), and the label **v2.3** was used for two different events (2026-11-04, after MI-21 and MI-22; and 2026-11-03, after the 10/10 reviews of motivational-interviewing lessons 8 and 9, listed near the end of this history). Entries v1.1–v1.3 appear after v1.4, and the late v2.3 entry is out of chronological order, because earlier restorations appended entries without reordering them. Historical entries were deliberately not edited or renumbered; cite them by date and description, not by version label alone.
 
 - 2026-11-10 — Updated to v3.1 after the cross-module archive and documentation audit. Corrected situational-thinking evidence from eight to thirteen full original lessons, confirmed the full Module III MI-01…MI-33 archive, and recorded archive coverage limits for Module I and investment-psychology Lessons 2–7. No competency levels were promoted.
 
