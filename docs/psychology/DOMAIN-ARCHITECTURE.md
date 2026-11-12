@@ -26,8 +26,9 @@ Psychology is an independent professional domain of Dasha. It is active and equa
 6. **Canonical lesson and practice files** — complete source artifacts, one canonical standalone file per lesson where a source file exists.
 7. **Casebook** — `CASEBOOK-AND-DIALOGUE-ARCHIVE.md`. Navigation and provenance index only; never a replacement for lesson originals.
 8. **Module III archive status** — `MODULE-III-ARCHIVE-STATUS.md`. Detailed per-session provenance and canonical-file status for MI-01…MI-33.
-9. **README** — navigation only.
-10. **Library** — read/use mirror, not an independent source of changes. GitHub remains canonical until a deliberate mirror update has been completed and read back.
+9. **Situational-thinking source inventory and recovery note** — `SITUATIONAL-THINKING-SOURCE-INVENTORY.md` and `SITUATIONAL-THINKING-LESSONS-06-07-ARCHIVE.md`; detailed source mapping for Module II-A only.
+10. **README** — navigation only.
+11. **Library** — read/use mirror, not an independent source of changes. GitHub remains canonical until a deliberate mirror update has been completed and read back.
 
 The GitHub working branch contains the current proposed consolidation. Until its changes are merged, `main` must not be described as containing the full updated Psychology architecture.
 
@@ -80,14 +81,14 @@ A file's presence does not prove that it is a verbatim original. The current sta
 ### Source recovery
 
 1. The introductory investment-environment stage and Lessons 2–7 are described in the Learning History but lack standalone full-source files.
-2. Lesson 4's full original was supplied in the 2026-11-04 conversation. The current archive does not contain the standalone original; it must not be reconstructed from the Learning Log.
+2. Lesson 4's full original was supplied in the 2026-11-04 conversation. The current archive does not contain the standalone original; it must not be reconstructed from the Psychology Learning History.
 3. Lesson 11's standalone file has no confirmed provenance. Until the original source is located and compared, do not call it a verified user-supplied original.
 4. Lesson 12's standalone file is a reconstructed archival edition. The Learning History records a provenance conflict: the 2026-11-04 entry says the full lesson was supplied in conversation, while the file is marked as reconstructed. The exact original must be recovered or the gap must remain open.
 
 ### Library synchronization
 
 1. Investment-environment Lessons 8–12 and Integration Practice 1 have no standalone Library mirrors.
-2. Library Learning Log remains v5.0; the canonical Psychology Learning History is based on GitHub Learning Log v5.2. They are not synchronized.
+2. Library Learning Log v5.0 is a legacy pre-domain-split record; the canonical Psychology Learning History is v5.2 and has no Library mirror. They are not synchronized.
 3. Library Competency Register remains v3.1; the canonical Psychology register is based on GitHub v3.2. They are not synchronized.
 4. The Library Casebook contains unique historical material not present in the GitHub Casebook. Do not overwrite it wholesale; a controlled, content-preserving reconciliation is required.
 5. The Module I duplicate `MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE(1).txt` remains in Library. A deletion attempt returned `project_library_mutation_unsupported`; no unsupported retry is permitted.
