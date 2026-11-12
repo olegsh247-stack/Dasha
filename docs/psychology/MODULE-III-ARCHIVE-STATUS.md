@@ -1,6 +1,6 @@
 # Module III — Motivational Interviewing archive recovery and status
 
-**Domain-history pointer (2026-11-12):** Psychology chronology and source-recovery decisions are canonical in `LEARNING-HISTORY.md`. The cross-domain `docs/learning/LEARNING-LOG.md` is now an index only. Historical references below to the Learning Log refer to the Psychology Learning History unless they explicitly describe an earlier file path.
+**Domain-history pointer (2026-11-13):** Psychology chronology and source-recovery decisions are canonical in `LEARNING-HISTORY.md`. The cross-domain `docs/learning/LEARNING-LOG.md` is now an index only. Historical references below to the Learning Log refer to the Psychology Learning History unless they explicitly describe an earlier file path.
 
 **Review date:** 2026-11-13  
 **Scope:** MI-01…MI-33 only. This document tracks archive completeness; it does not reopen or renumber completed training sessions.
