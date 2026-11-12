@@ -8,7 +8,7 @@
 This section supersedes earlier status statements below where they conflict. Earlier dated entries remain as historical audit records.
 
 - **GitHub baseline:** `main` remains `c56dfd7cd40f4ca5882cb9b841214d43522e6d86`. PR #7 is open and unmerged. Its live head and diff size are intentionally not hardcoded here because this register is maintained on the PR branch. No merge has been performed.
-- **Library inventory:** 100 files across the visible Library inventory; 81 under `/Dasha/`. Current counts: Module I — 2; Module II — 6; Module II-A — 13; Module III — 33; archive — 16. The separate Cyrillic `/Даша/` folder is no longer present.
+- **Library inventory:** 81 files under `/Dasha/`; current counts: Module I — 2; Module II — 6; Module II-A — 13; Module III — 33; archive — 16; the separate Cyrillic `/Даша/` folder is absent. A second-pass exact-duplicate screen found one duplicate pair: the two Module I files (same 64,296-byte size and identical 35,021-character extracted text). The `(1)` copy remains because the Library mutation API classifies it as a Project attachment. The two 7,904-byte Learning Log v1.1/v1.2 snapshots are not exact duplicates: their version fields differ, so both historical records remain. No other exact duplicate pair was found in the 81-file `/Dasha/` inventory.
 - **Module I:** both Library files in `/Dasha/Module I/` are exact copies of the 518-line original and the GitHub source. Deletion of the `(1)` copy was attempted after user approval but rejected because the file is treated as a Project attachment. Both copies remain; no source was lost.
 - **Module II:** six complete originals remain in Library and GitHub main.
 - **Module II-A:** all 13 complete originals remain in Library and the PR #7 branch. All 13 were compared: 12 match after normalizing the terminal newline; Lesson 10 differs only in blank-line formatting, with substantive text preserved.
@@ -20,7 +20,7 @@ This section supersedes earlier status statements below where they conflict. Ear
 - **Index and gap register:** current GitHub copies are being established in `docs/continuity/`. The Library copies remain unchanged because they are Project attachments and the available Library mutation route is unsupported.
 - **Plugin:** version 0.3.11; both manifests agree. The core skill remains aligned with the canonical personality document v2.
 - **Scope alignment pending:** the v2 personality document says psychology is the sole active development focus, while a separate risk-management learning direction was approved on 2026-11-10. This register records the mismatch for an explicit scope decision; it does not silently rewrite the charter.
-- **Cleanup status:** the 15 reconstructed/summary files identified in the PR branch were deleted; further Library cleanup awaits a supported inventory and verification. Further Library cleanup is deferred until mirror synchronization is complete.
+- **Cleanup status:** all 15 targeted reconstruction/summary paths are absent from the current PR branch; the current net comparison against `main` records six removed standalone MI dialogue files, while other targeted paths had already been superseded or were absent from the PR base. The separate reconstructed-practice link was removed from the Psychology README. The 33 canonical MI originals were fetched individually and have distinct Git blob SHAs. Further Library cleanup awaits supported Project-attachment removal and completion of mirror synchronization.
 
 ## Current cross-module archive status — 2026-11-11
 
