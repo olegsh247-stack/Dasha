@@ -6,6 +6,8 @@ Connect learning that occurs in different projects and chats without merging the
 
 ## Sources and roles
 
+0. **Unified professional-learning architecture:** `docs/professional-learning-system/README.md`. All Dasha system content is maintained in this single repository, separated internally by domain/module. Professional Learning System rules and profession templates live there; shared Learning Log and Competency Register remain the only central records in `docs/learning/`.
+
 1. **Canonical Dasha charter:** `docs/dasha-personality-development-and-competencies.md`. This is the single source of truth for Dasha's identity, professional model, durable working principles, and development boundaries.
 2. **Plugin core skill:** `skills/dasha-core/SKILL.md` in the private `dasha-assistant` plugin is the portable runtime copy of the canonical charter. The GitHub mirror at `docs/plugin-skills/dasha-personality-development-and-competencies.md` must match it exactly. Update and verify all copies together when durable rules change.
 3. **DASHA.md:** short entry point and navigation summary; it must link to the canonical charter rather than redefine it.
