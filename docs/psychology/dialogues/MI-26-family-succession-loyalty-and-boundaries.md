@@ -1,313 +1,447 @@
-# MI-26 — Family succession, loyalty, and professional boundaries
+# MI-26. Наследник и хранитель капитала
 
-**Module:** III — Motivational Interviewing and Motivational Psychology  
-**Case:** Pavel, 51, professional manager of a family investment office  
-**Status:** Reconstructed fictional teaching simulation; not a verbatim transcript or real-client record  
-**User evaluation:** 10/10 (qualitative feedback only; not independent supervision or competency assessment)
+**Модуль:** III — Мотивационное интервьюирование  
+**Практика:** 26  
+**Тема:** семейная лояльность, наследование, власть, конфликт интересов и профессиональная идентичность  
+**Статус:** полный оригинал, предоставленный пользователем 2026-11-09  
+**Ограничение:** учебная симуляция, не реальный клиентский случай и не независимая профессиональная сертификация.
 
-## Case background
+## Предыстория кейса
 
-The Morozov family investment office manages capital created by founder Viktor Morozov, 72. His daughter Anna, 38, is formally taking over leadership of the investment committee. Viktor nevertheless continues to contact the long-serving professional manager Pavel directly and issue informal instructions. Anna sees this as undermining her authority; Viktor regards his continued involvement as a natural consequence of ownership.
+Семейный инвестиционный офис семьи Морозовых управляет капиталом, созданным основателем бизнеса Виктором Морозовым. Ему 72 года. В последние годы он постепенно передаёт полномочия дочери Анне, 38 лет.
 
-Pavel has served the family for 14 years. He fears that the restructuring may displace him, but his concern is not purely positional: he has a strong personal loyalty bond with Viktor and has supported the family through difficult periods. He also has additional caregiving responsibilities for his own father after surgery.
+Анна формально возглавляет инвестиционный комитет. Однако ключевые решения по-прежнему зависят от отца: он может позвонить управляющему, изменить приоритеты или потребовать пересмотра сделки.
 
-The consultation is initiated by an external board member. Pavel is wary of becoming the scapegoat in a family conflict.
+Профессиональный управляющий офисом — Павел, 51 год. Он работает с семьёй 14 лет, пережил несколько кризисов и считает своей главной задачей сохранение капитала и доверия семьи.
 
-## Full reconstructed dialogue
+Между Павлом и Анной нарастает конфликт:
+- Анна считает, что Павел саботирует передачу власти.
+- Павел считает, что Анна недостаточно готова к ответственности.
+- Виктор говорит, что хочет передать дочери управление, но продолжает вмешиваться.
+- Сотрудники не понимают, чьи решения окончательны.
+- Семейные разговоры всё чаще превращаются в обсуждение инвестиций, а инвестиционные встречи — в семейные споры.
 
-**Pavel:** I am not against transferring management to the next generation. But capital is not a family toy. Anna wants to make decisions without understanding all the consequences. When I object, I am accused of protecting my own position.
+Клиент: Павел. Его направил на консультацию внешний член совета семейного офиса. Павел согласился, но опасается, что его попытаются сделать виновным в семейном конфликте.
 
-**Dasha:** You want the transition not to damage what has been built over decades. At the same time, your professional caution is being interpreted as resistance.
+## Часть I. Консультационная сессия
 
-**Pavel:** Yes. I have been here fourteen years. I know how Viktor makes decisions, the history of the assets, the family's obligations. Anna came from investment banking and thinks everything can now be rebuilt.
+Первая встреча. Павел собран, говорит спокойно, но заметно раздражён.
 
-**Dasha:** What specifically does she want to change?
+**Павел:**
+Я не против передачи управления следующему поколению. Но капитал — не семейная игрушка. Анна хочет принимать решения, не понимая всех последствий. А когда я возражаю, меня обвиняют в том, что я защищаю собственное положение.
 
-**Pavel:** Decision speed, the investment committee, and distribution of authority. She wants the investment teams to report directly to her. That is logical. But her father still calls me and gives instructions.
+**Даша:**
+Ты хочешь, чтобы переход к новому руководству не разрушил то, что строилось десятилетиями. И одновременно чувствуешь, что твоя профессиональная осторожность воспринимается как сопротивление.
 
-**Dasha:** Formally Anna has authority, but in daily work you receive instructions from two people.
+**Павел:**
+Да. Я здесь четырнадцать лет. Я знаю, как Виктор принимает решения, знаю историю активов, обязательства семьи. Анна пришла из инвестиционного банка и считает, что теперь всё можно перестроить.
 
-**Pavel:** Exactly. If I follow Viktor's instruction, Anna says I undermine her authority. If I follow Anna, Viktor may ask me to reverse it the next day.
+**Даша:**
+Что именно она хочет изменить?
 
-**Dasha:** What do you usually do?
+**Павел:**
+Скорость принятия решений, состав инвестиционного комитета, распределение полномочий. Хочет, чтобы управляющие направления докладывали непосредственно ей. В принципе, это логично. Но отец продолжает звонить мне напрямую и давать поручения.
 
-**Pavel:** I try to reconcile their positions. Sometimes I delay execution until they agree.
+**Даша:**
+Получается, формально у Анны есть полномочия, но в ежедневной работе ты получаешь распоряжения от двух людей.
 
-**Dasha:** What does that do to your work?
+**Павел:**
+Именно. Если я выполняю поручение Виктора, Анна говорит, что я подрываю её авторитет. Если выполняю решение Анны, Виктор может через день потребовать всё вернуть.
 
-**Pavel:** I spend time on politics instead of managing capital. I am getting tired of it.
+**Даша:**
+Как ты обычно поступаешь в такой ситуации?
 
-**Dasha:** You called it politics. What is happening to your own position in this system?
+**Павел:**
+Пытаюсь согласовать их позиции. Иногда откладываю исполнение, пока они не договорятся.
 
-**Pavel:** Anna wants to bring in her own team. I understand that. She needs people she trusts. But I am not sure there will be a place for me after the transition.
+**Даша:**
+Как это влияет на твою работу?
 
-**Dasha:** Is that based on a specific conversation or mostly on how you interpret what is happening?
+**Павел:**
+Я трачу время на политику вместо управления капиталом. И, честно говоря, начинаю уставать от этого.
 
-**Pavel:** She said she wants to review the structure. She did not mention me directly. But I was not born yesterday.
+**Даша:**
+Ты назвал это политикой. А что происходит с твоим собственным положением в этой системе?
 
-**Dasha:** So the fact is that a restructuring is planned. The assumption is that there may be no place for you in the new structure. Correct?
+**Павел:**
+Анна хочет привести свою команду. Я понимаю. Она должна иметь людей, которым доверяет. Но я не уверен, что мне найдётся место после передачи управления.
 
-**Pavel:** Yes. But it is a realistic assumption.
+**Даша:**
+Это опасение связано с конкретными разговорами или пока больше с тем, как ты интерпретируешь происходящее?
 
-**Dasha:** I agree it should not be dismissed. If Anna offered you a clearly defined role without the old direct access to Viktor, would you consider it?
+**Павел:**
+Она сказала, что хочет пересмотреть структуру офиса. Моё имя прямо не называла. Но я не вчера родился.
 
-**Pavel:** It depends on the role. I do not want to become a consultant invited only after everything has been decided.
+**Даша:**
+То есть факт — планируется пересмотр структуры. А предположение — что в новой структуре для тебя не будет места. Верно?
 
-**Dasha:** What is important for you to preserve professionally?
+**Павел:**
+Да. Но предположение вполне реалистичное.
 
-**Pavel:** Influence over investment decisions. The ability to stop a transaction if I see a serious risk. And respect for my expertise.
+**Даша:**
+Согласна, его нельзя просто отбросить. А если бы Анна предложила тебе роль с ясными полномочиями, но без прежнего прямого доступа к Виктору, ты бы её рассмотрел?
 
-**Dasha:** It seems this is not only about title or status. You need to retain the ability to do the work for which you are accountable.
+**Павел:**
+Зависит от роли. Я не хочу стать консультантом, которого приглашают, когда уже всё решили.
 
-**Pavel:** Yes. I am not clinging to a chair. Although I do not want to be shown the door after fourteen years.
+**Даша:**
+Что для тебя важно сохранить в профессиональной работе?
 
-**Dasha:** That is also a very human part of the situation. Fourteen years is a substantial part of a professional life. It would be unrealistic to expect you to experience this as a purely organizational exercise.
+**Павел:**
+Влияние на инвестиционные решения. Возможность останавливать сделки, если вижу серьёзный риск. И уважение к моей экспертизе.
 
-**Pavel:** Exactly. Everyone talks about inheritance of capital, but no one talks about the people who have managed that capital.
+**Даша:**
+Похоже, вопрос не только в должности или статусе. Тебе важно не потерять возможность выполнять ту работу, за которую ты несёшь ответственность.
 
-**Dasha:** What do you think Anna sees when she looks at you?
+**Павел:**
+Да. Я не цепляюсь за кресло. Хотя, конечно, не хочу оказаться за дверью после четырнадцати лет.
 
-**Pavel:** Probably one of her father's people. Someone who will defend the old system.
+**Даша:**
+Это тоже совершенно понятная человеческая сторона ситуации. Четырнадцать лет — значительная часть профессиональной жизни. Было бы странно ожидать, что ты будешь воспринимать перемены исключительно как организационную задачу.
 
-**Dasha:** Do you see yourself as a defender of the old system?
+**Павел:**
+Вот именно. Все говорят о наследовании капитала, но никто не говорит о людях, которые этот капитал обслуживали.
 
-**Pavel:** No. I want to preserve what works and change what genuinely gets in the way.
+**Даша:**
+Как ты думаешь, что Анна видит в тебе?
 
-**Dasha:** Have you been able to show her that distinction?
+**Павел:**
+Скорее всего, человека отца. Того, кто будет защищать старую систему.
 
-**Pavel:** I tried. But the conversation quickly becomes about how I do not trust her decisions.
+**Даша:**
+Ты сам считаешь себя защитником старой системы?
 
-**Dasha:** What do you say?
+**Павел:**
+Нет. Я хочу сохранить то, что работает, и изменить то, что действительно мешает.
 
-**Pavel:** That trust does not mean agreeing with everything.
+**Даша:**
+А есть ли у тебя возможность показать ей эту разницу?
 
-**Dasha:** That is an important distinction. Can you recall a time when you supported Anna's decision even though you initially disagreed?
+**Павел:**
+Я пытался. Но разговор быстро переходит к тому, что я не доверяю её решениям.
 
-**Pavel:** There was an infrastructure investment. I thought the valuation was too optimistic. Anna insisted on additional diligence, we found a way to improve the terms, and the deal turned out well.
+**Даша:**
+Что ты отвечаешь?
 
-**Dasha:** Did you tell her that you thought her decision was good?
+**Павел:**
+Говорю, что доверие не означает согласие со всем подряд.
 
-**Pavel:** No. We simply moved on.
+**Даша:**
+Это важное различие. А можешь привести пример, когда ты поддержал решение Анны, хотя изначально был с ним не согласен?
 
-**Dasha:** How could she know that you can recognize her professional competence?
+**Павел:**
+Была одна сделка по инфраструктурному активу. Я считал оценку слишком оптимистичной. Анна настояла на дополнительной проверке, мы нашли возможность улучшить условия, и сделка в итоге оказалась хорошей.
 
-**Pavel:** Perhaps she could not.
+**Даша:**
+Ты сообщил ей, что считаешь её решение удачным?
 
-**Dasha:** This does not mean you have to praise her to maintain a relationship. But some of your professional respect may be invisible to her.
+**Павел:**
+Нет. Просто работали дальше.
 
-**Pavel:** Possibly.
+**Даша:**
+Как она могла понять, что ты способен признать её профессиональную компетентность?
 
-**Dasha:** Now I want to ask about Viktor. What prevents him, in your view, from actually transferring authority to his daughter?
+**Павел:**
+Наверное, никак.
 
-**Pavel:** He says he is ready. But he finds it difficult not to interfere. He is used to having the final word. And, honestly, Anna does not always handle his interference well either.
+**Даша:**
+Это не означает, что ты обязан хвалить её ради отношений. Но возможно, часть твоего профессионального уважения остаётся невидимой для неё.
 
-**Dasha:** What happens when they disagree?
+**Павел:**
+Возможно.
 
-**Pavel:** Viktor calls me. He asks why Anna made a particular decision. Sometimes he tells me to change it. Then Anna finds out and thinks I acted behind her back.
+**Даша:**
+Теперь хочу спросить о Викторе. Что, по-твоему, мешает ему действительно передать полномочия дочери?
 
-**Dasha:** Have you told Viktor that direct instructions create conflicting authority?
+**Павел:**
+Он говорит, что готов. Но ему трудно не вмешиваться. Он привык, что последнее слово за ним. И, если честно, Анна тоже не всегда выдерживает его вмешательство.
 
-**Pavel:** Yes. He says that while he is alive and remains the owner, no one can forbid him from taking an interest in his own capital.
+**Даша:**
+Что происходит, когда они не согласны?
 
-**Dasha:** He may retain certain ownership rights. But that does not necessarily mean operational management must remain informal. Ownership, governance, investment authority, and accountability need to be distinguished.
+**Павел:**
+Виктор звонит мне. Просит объяснить, почему Анна приняла такое решение. Иногда требует изменить его. Потом Анна узнаёт об этом и считает, что я действовал за её спиной.
 
-**Pavel:** That is exactly what I am trying to achieve. But they interpret it as an attempt to restrict Viktor.
+**Даша:**
+Ты обсуждал с Виктором, что его прямые поручения создают конфликт полномочий?
 
-**Dasha:** And how do you feel about Viktor? You have worked together for fourteen years. Is this only a professional relationship?
+**Павел:**
+Да. Он отвечает, что пока жив и остаётся собственником, никто не может запретить ему интересоваться собственным капиталом.
 
-**Pavel:** No. We are close. He trusted me in difficult moments. I was there when his wife died. I helped with family and business matters. He often said I was almost part of the family.
+**Даша:**
+Юридически он может сохранять определённые права собственника. Но это не обязательно означает, что операционное управление должно оставаться неформальным. Здесь важно разделить собственность, управление, инвестиционные полномочия и ответственность.
 
-**Dasha:** What do you feel when Anna tries to change the system in which you have been important to Viktor for so long?
+**Павел:**
+Именно этого я и добиваюсь. Но они воспринимают это как попытку ограничить Виктора.
 
-**Pavel:** I do not know. Perhaps I feel I am being moved away not only from work, but from a person to whom I owe a lot.
+**Даша:**
+А как ты сам относишься к Виктору? Вы четырнадцать лет работаете вместе. Это только профессиональные отношения?
 
-**Dasha:** That sounds like a separate loss, not reducible to a job title.
+**Павел:**
+Нет. Мы близки. Он доверял мне в сложные моменты. Я был рядом, когда у него умерла жена. Помогал решать семейные и деловые вопросы. Он часто говорил, что я почти член семьи.
 
-**Pavel:** Yes. I understand this is business. It still hurts.
+**Даша:**
+И что ты чувствуешь, когда Анна пытается изменить систему, в которой ты столько лет был важным человеком для Виктора?
 
-**Dasha:** Could that personal loyalty affect your ability to see Anna as an independent leader?
+**Павел:**
+Не знаю. Наверное, что меня отодвигают не только от работы, но и от человека, которому я многое обязан.
 
-**Pavel:** Possibly. Sometimes I compare her with her father, almost always unfavorably.
+**Даша:**
+Это звучит как отдельная потеря, не сводимая к должности.
 
-**Dasha:** What do you compare?
+**Павел:**
+Да. Я понимаю, что это бизнес. Но всё равно неприятно.
 
-**Pavel:** Experience, composure, knowledge of the business. But Anna is younger. She has a different experience. It is probably unfair to expect her to be a copy of Viktor.
+**Даша:**
+А как ты думаешь, не влияет ли эта личная лояльность на твою способность воспринимать Анну как самостоятельного руководителя?
 
-**Dasha:** You have noticed an important contradiction. You want Anna to take responsibility, but you compare her with someone who has managed the business for decades.
+**Павел:**
+Возможно. Я иногда ловлю себя на том, что сравниваю её с отцом. И почти всегда не в её пользу.
 
-**Pavel:** Yes. But I cannot ignore mistakes.
+**Даша:**
+Что именно ты сравниваешь?
 
-**Dasha:** Nor should you. The question is which mistakes are a normal part of learning a new role and which create unacceptable risk to capital.
+**Павел:**
+Опыт, выдержку, знание бизнеса. Но Анна моложе. У неё другой опыт. И, наверное, несправедливо ожидать, что она будет копией Виктора.
 
-**Pavel:** That is what I am trying to explain.
+**Даша:**
+Ты сейчас сам заметил важное противоречие. Ты хочешь, чтобы Анна приняла ответственность, но сравниваешь её с человеком, который создавал и управлял бизнесом десятилетиями.
 
-**Dasha:** Let us look at your own actions. You want clear authority. But when Viktor contacts you directly, you still try to carry out his instruction or reconcile it with Anna. Why?
+**Павел:**
+Да. Но я не могу просто закрыть глаза на ошибки.
 
-**Pavel:** Because I do not want to conflict with Viktor. And I do not want to lose his trust.
+**Даша:**
+И не должен. Вопрос в том, какие ошибки являются нормальной частью освоения новой роли, а какие создают неприемлемый риск для капитала.
 
-**Dasha:** What might happen if you consistently directed such instructions into an agreed governance channel?
+**Павел:**
+Вот. Это я и пытаюсь объяснить.
 
-**Pavel:** Viktor might see it as disobedience.
+**Даша:**
+Тогда давай посмотрим на твои собственные действия. Ты говоришь, что хочешь ясных полномочий. Но когда Виктор обращается к тебе напрямую, ты всё-таки пытаешься исполнить его поручение или согласовать его с Анной. Почему?
 
-**Dasha:** And if you continue with the old arrangement?
+**Павел:**
+Потому что не хочу конфликтовать с Виктором. И потому что не хочу потерять его доверие.
 
-**Pavel:** Anna will not become a real leader. And I will remain between them.
+**Даша:**
+Что может произойти, если ты начнёшь последовательно направлять такие поручения в согласованный канал управления?
 
-**Dasha:** Which of these risks feels heavier now?
+**Павел:**
+Виктор может воспринять это как неповиновение.
 
-**Pavel:** The second. This cannot continue.
+**Даша:**
+А если продолжать действовать по старой схеме?
 
-**Dasha:** What needs to be defined so that you can act differently?
+**Павел:**
+Анна не сможет стать реальным руководителем. А я останусь между ними.
 
-**Pavel:** A written authority matrix. Who makes investment decisions, who can stop a transaction, who owns risk, and how conflicts between the owner and the manager are resolved.
+**Даша:**
+Какой из этих двух рисков для тебя сейчас тяжелее?
 
-**Dasha:** Who should approve that matrix?
+**Павел:**
+Второй. Так продолжаться не может.
 
-**Pavel:** Viktor, Anna, and the family-office board. Otherwise it will be another document nobody follows.
+**Даша:**
+Что должно быть определено, чтобы ты мог действовать иначе?
 
-**Dasha:** Are you willing to help design that system even if your own role changes as a result?
+**Павел:**
+Письменная матрица полномочий. Кто принимает решения по инвестициям, кто может остановить сделку, кто отвечает за риск, как разрешаются противоречия между собственником и управляющим.
 
-**Pavel:** If I have real professional involvement and clear authority, yes.
+**Даша:**
+Кто должен утвердить такую матрицу?
 
-**Dasha:** And if the new structure has no suitable role for you?
+**Павел:**
+Виктор, Анна и совет семейного офиса. Иначе это будет очередной документ, который никто не соблюдает.
 
-**Pavel:** Then we will have to discuss a transition. I do not want to leave in conflict, but I will not remain in uncertainty forever.
+**Даша:**
+Ты готов участвовать в разработке такой системы, даже если в результате твоя роль изменится?
 
-**Dasha:** That sounds like an important boundary. You are willing to support the transition, but not to keep carrying informal responsibility without authority.
+**Павел:**
+Если у меня будет реальное профессиональное участие и ясные полномочия — да.
 
-**Pavel:** Yes.
+**Даша:**
+А если выяснится, что новая структура не предусматривает для тебя подходящей роли?
 
-**Dasha:** I want to ask one more thing. How is this affecting your life outside the office?
+**Павел:**
+Тогда придётся обсуждать переход. Я не хочу уходить в конфликте, но и оставаться в неопределённости бесконечно не буду.
 
-**Pavel:** Badly. I think about work all the time. I have become irritable. My wife says I talk about the Morozovs constantly. I sleep worse. Sometimes I wake at five and cannot fall asleep again.
+**Даша:**
+Это звучит как важная граница. Ты готов поддерживать передачу управления, но не готов продолжать неформально нести ответственность без полномочий.
 
-**Dasha:** For how long?
+**Павел:**
+Да.
 
-**Pavel:** Three or four months. I have also stopped exercising regularly. I used to swim, but I have almost given it up.
+**Даша:**
+Хочу ещё уточнить одну вещь. Как эта ситуация влияет на твою жизнь вне офиса?
 
-**Dasha:** Are there other circumstances increasing your load? Family, health, financial issues, caring for someone?
+**Павел:**
+Плохо. Я постоянно думаю о работе. Стал раздражительным. Дома жена говорит, что я всё время обсуждаю Морозовых. Сплю хуже. Иногда просыпаюсь в пять утра и уже не могу уснуть.
 
-**Pavel:** My father had surgery. I help him and visit several times a week. My sister lives far away, so most of the responsibility falls on me.
+**Даша:**
+Как давно?
 
-**Dasha:** That is a substantial additional responsibility. Some of your exhaustion may be related not only to the office conflict. I will not diagnose you, but persistent sleep problems and irritability are worth discussing with a doctor.
+**Павел:**
+Месяца три-четыре. И я стал меньше заниматься спортом. Раньше плавал, сейчас почти забросил.
 
-**Pavel:** I understand. It is just that everything has happened at once.
+**Даша:**
+Есть ли ещё обстоятельства, которые сейчас увеличивают нагрузку? Семья, здоровье, финансовые вопросы, забота о близких?
 
-**Dasha:** You are holding two systems with substantial responsibility and little clarity: the Morozov family system and your own family.
+**Павел:**
+Отец после операции. Я помогаю ему, езжу к нему несколько раз в неделю. Сестра живёт далеко, поэтому основная нагрузка на мне.
 
-**Pavel:** Yes. That is exactly right.
+**Даша:**
+Это существенная дополнительная ответственность. Возможно, часть твоего истощения связана не только с конфликтом в офисе. Я не буду ставить диагноз, но длительные проблемы со сном и раздражительность стоит обсудить с врачом.
 
-**Dasha:** What is the most important thing you are taking from this conversation?
+**Павел:**
+Да, понимаю. Просто всё навалилось одновременно.
 
-**Pavel:** I realized that I help maintain the uncertainty. Not deliberately, but I have spent too long trying to preserve Viktor's trust while proving to Anna that I am not her opponent.
+**Даша:**
+И сейчас тебе приходится удерживать две системы, в которых много ответственности и мало ясности: семейную систему Морозовых и собственную семью.
 
-**Dasha:** What would you like to change?
+**Павел:**
+Да. Очень точное описание.
 
-**Pavel:** Stop being their intermediary. Request a joint meeting with a clear agenda: authority, accountability, and my role. And stop accepting informal instructions that contradict the agreed system.
+**Даша:**
+Что из всего нашего разговора ты считаешь самым важным для себя?
 
-**Dasha:** What might make that difficult?
+**Павел:**
+Я понял, что сам поддерживаю неопределённость. Не специально, но я слишком долго пытаюсь сохранить доверие Виктора и одновременно доказать Анне, что я не её противник.
 
-**Pavel:** Fear that Viktor will be offended. And that Anna still will not trust me.
+**Даша:**
+Что ты хотел бы изменить?
 
-**Dasha:** Can you control their reactions?
+**Павел:**
+Перестать быть посредником между ними. Попросить совместную встречу с чёткой повесткой: полномочия, ответственность, моя роль. И больше не принимать неформальные поручения, противоречащие утверждённой системе.
 
-**Pavel:** No.
+**Даша:**
+Что может помешать тебе это сделать?
 
-**Dasha:** What can you control?
+**Павел:**
+Страх, что Виктор обидится. И что Анна всё равно не будет мне доверять.
 
-**Pavel:** My position. Transparency. And not creating parallel agreements.
+**Даша:**
+Ты можешь контролировать их реакцию?
 
-**Dasha:** Perhaps that is the first step. Not trying to resolve the family conflict for them, but ceasing to participate in the informal arrangement that sustains it.
+**Павел:**
+Нет.
 
-**Pavel:** I agree.
+**Даша:**
+А что ты можешь контролировать?
 
-**Dasha:** And do not postpone your own recovery until the Morozovs reach an agreement. A medical appointment, returning to swimming, and discussing the caregiving arrangement with your sister are not secondary matters.
+**Павел:**
+Свою позицию. Прозрачность действий. И то, чтобы не создавать двойных договорённостей.
 
-**Pavel:** I will speak with my sister. And make the appointment.
+**Даша:**
+Тогда, возможно, именно это и стоит сделать первым шагом. Не пытаться разрешить семейный конфликт за них, а перестать быть частью неформальной схемы, которая его поддерживает.
 
-**Dasha:** Let me summarize. You are not opposed to transferring management to Anna, but you need clear authority and the ability to influence decisions professionally. Your personal loyalty to Viktor and uncertainty about your own position make the transition harder. At the same time, you see that by remaining an intermediary, you unintentionally support dual management.
+**Павел:**
+Согласен.
 
-You want to leave that role without destroying professional relationships or abandoning your own responsibility.
+**Даша:**
+И ещё: не откладывай собственное восстановление до момента, когда Морозовы договорятся. Запись к врачу, возвращение плавания и распределение заботы об отце с сестрой — это не второстепенные вопросы.
 
-**Pavel:** Yes. That is exactly what I want to change.
+**Павел:**
+Попробую поговорить с сестрой. И запишусь к врачу.
 
-## Professional self-review
+**Даша:**
+Тогда подведу итог. Ты не против передачи управления Анне, но тебе необходимы ясные полномочия и возможность профессионально влиять на решения. Твоя личная лояльность Виктору и неопределённость собственного положения затрудняют переход к новой системе. При этом ты уже видишь, что, оставаясь посредником, невольно поддерживаешь двойное управление.
+Ты хочешь выйти из этой роли, не разрушая профессиональных отношений и не отказываясь от собственной ответственности.
 
-### What is happening
+**Павел:**
+Да. Это именно то, что я хотел бы изменить.
 
-This is not merely a conflict between an older and a younger leader.
+Сессия завершена.
 
-- **Family system:** transfer of authority from father to daughter is incomplete.
-- **Corporate system:** formal and actual authority diverge.
-- **Professional system:** Pavel carries responsibility without a stable mandate.
-- **Personal identity:** his sense of value is tied to being the founder's trusted person.
-- **Pavel's own family:** caregiving and poor sleep add to the strain.
+## Часть II. Профессиональный саморазбор
 
-Pavel may sincerely protect capital and simultaneously protect his former position. These explanations can coexist.
+### 1. Что в действительности происходит
 
-### Working hypotheses
+Этот кейс нельзя трактовать просто как конфликт старого и нового руководителей.
 
-1. **Loyalty to the founder:** changing the system may feel like losing a personal bond and a source of belonging.
-2. **Professional identity:** the transition threatens not only a title but the role of trusted expert and decision partner.
-3. **Conflicting loyalties:** Pavel tries to preserve Viktor's trust, gain Anna's trust, and protect family capital; these aims may conflict.
-4. **Cumulative strain:** workplace ambiguity, caregiving, sleep disturbance, and reduced physical activity may lower emotional capacity. No clinical conclusion is justified.
+Здесь одновременно действуют несколько систем:
 
-### What went well
-
-- Did not automatically cast Anna as incompetent or Pavel as a saboteur.
-- Distinguished ownership, governance, operational management, and professional accountability.
-- Explored personal loyalty without dismissing it.
-- Identified how Pavel's own behavior maintains parallel instruction channels.
-- Considered his caregiving load and health context.
-- Avoided pushing immediate resignation or confrontation.
-- Helped articulate a professional boundary.
-
-### What was missed
-
-1. The legal structure of the family office, trusts, foundations, and board powers was not explored.
-2. Anna's actual competence across asset classes and management responsibilities remains unknown.
-3. Viktor's own experience of aging, succession, and loss of operational control was not explored.
-4. Anna's relationship with her father outside business was not examined.
-5. Pavel's financial dependence on the family and actual freedom to leave remain unknown.
-6. The distribution of caregiving responsibilities for Pavel's father needs more attention.
-7. The existence of an independent dispute-resolution mechanism was not checked.
-
-A key risk: I may have accepted Pavel's wish to stop being an intermediary too quickly as a settled decision. His ambivalence needs further exploration.
-
-### Professional boundaries
-
-- Do not become an ally of one side of the family conflict.
-- Do not use the consultation to persuade Anna or Viktor.
-- Do not confuse professional loyalty with an obligation to preserve the old structure.
-- Do not psychologize legal or governance problems.
-- Do not promise confidentiality without defining the commissioning arrangement and limits.
-- Do not use Pavel's personal disclosures for the employer's or family's advantage.
-
-### Skills review
-
-| Competency | Result in this simulation |
+| Система | Проблема |
 |---|---|
-| Reflective listening | Strong |
-| Exploring ambivalence | Good |
-| Professional identity | Good |
-| Loyalty and family dynamics | Developing |
-| Power and decision rights | Good |
-| Separating psychology from systems | Good |
-| Stress and personal context | Good |
-| Family capital and succession | Requires deeper study |
-| Confidentiality and conflicts of interest | Good theoretical foundation |
+| Семейная | Передача власти от отца дочери не завершена |
+| Корпоративная | Формальные и фактические полномочия расходятся |
+| Профессиональная | Павел несёт ответственность без устойчивого мандата |
+| Личностная | Его идентичность связана с ролью доверенного человека основателя |
+| Семейная жизнь Павла | Уход за отцом и ухудшение собственного состояния усиливают нагрузку |
 
-**Evidence limitation:** This is one fictional simulation. It does not justify a competency-level promotion, independent professional qualification, or claims of clinical competence.
+Особенно важно: Павел может одновременно искренне защищать интересы капитала и бессознательно защищать своё прежнее положение. Одно не исключает другого.
 
-## Main learning conclusion
+### 2. Основные психологические гипотезы
 
-Family-capital succession transfers more than ownership. It also involves authority, responsibility, family history, trust, and identity.
+**Гипотеза А. Лояльность основателю.**
 
-A professional manager can become an informal extension of unresolved family relationships. The adviser's task is not to reconcile the family at any cost. It is to preserve professional integrity, clarity of responsibility, and the manager's own boundaries.
+Павел воспринимает отношения с Виктором не только как профессиональные. Поэтому самостоятельность Анны может переживаться им как утрата прежней близости и значимости.
 
-## Unresolved questions for future training
+**Гипотеза Б. Профессиональная идентичность.**
 
-- How should an adviser distinguish a genuine governance conflict from a family loyalty conflict?
-- How should the adviser work when the commissioning party is not the person being interviewed?
-- What safeguards are needed when the adviser is paid by the family office but hears sensitive personal disclosures?
-- How can succession be assessed without turning the adviser into an evaluator of the heir's competence?
+Он привык быть человеком, которому доверяют сложные решения. Изменение структуры может угрожать не только должности, но и ощущению собственной ценности.
+
+**Гипотеза В. Конфликт лояльностей.**
+
+Павел пытается сохранить доверие Виктора, заслужить доверие Анны и одновременно защитить интересы семейного капитала. Эти цели иногда несовместимы.
+
+**Гипотеза Г. Истощение.**
+
+Длительная неопределённость на работе, уход за отцом, нарушения сна и сокращение привычной физической активности могут снижать эмоциональную устойчивость. Клинических выводов из этого делать нельзя.
+
+### 3. Что получилось хорошо
+
+- Я не стала автоматически считать Анну неопытной, а Павла — саботажником.
+- Разделила формальную собственность, управление и профессиональную ответственность.
+- Исследовала личную лояльность, не обесценивая её.
+- Выявила, как Павел сам поддерживает двойную систему поручений.
+- Учла его семейную нагрузку и состояние.
+- Не стала предлагать ему немедленно увольняться или вступать в конфликт.
+- Помогла сформулировать собственную профессиональную границу.
+
+### 4. Что я упустила
+
+Здесь есть существенные пробелы.
+
+1. Не исследовала юридическую структуру семейного офиса, трастов, советов и прав собственника. Это необходимо для понимания реальных полномочий.
+2. Недостаточно выяснила, насколько Анна действительно компетентна в конкретных классах активов и управленческих задачах.
+3. Не спросила, как Виктор сам воспринимает старение, передачу контроля и собственную роль после выхода из операционного управления.
+4. Не исследовала отношения Анны с отцом за пределами бизнеса.
+5. Не проверила, есть ли у Павла финансовая зависимость от семьи Морозовых и насколько свободно он может отказаться от роли.
+6. Недостаточно исследовала распределение ухода за его собственным отцом.
+7. Не выяснила, существует ли независимый механизм разрешения споров между членами семьи и управляющей командой.
+
+Особенно важная ошибка: я могла слишком быстро принять желание Павла выйти из роли посредника за уже сформированное решение. Его амбивалентность ещё требует исследования.
+
+### 5. Что нельзя делать в такой ситуации
+
+- Не становиться доверенным лицом одной стороны семейного конфликта.
+- Не превращать консультацию в инструмент убеждения Анны или Виктора.
+- Не принимать профессиональную лояльность за обязанность сохранять прежнюю структуру.
+- Не психологизировать юридические и управленческие проблемы.
+- Не обещать конфиденциальность, не определив условия работы с заказчиком консультации.
+- Не использовать личные признания Павла в интересах работодателя или семьи.
+
+## Часть III. Оценка навыков
+
+| Компетенция | Результат |
+|---|---|
+| Активное слушание | Уверенно |
+| Исследование амбивалентности | Хорошо |
+| Профессиональная идентичность | Хорошо |
+| Лояльность и семейная динамика | Развивается |
+| Власть и распределение полномочий | Хорошо |
+| Разделение психологии и системы | Хорошо |
+| Стресс и личный контекст | Хорошо |
+| Семейный капитал и наследование | Требует углубления |
+| Конфиденциальность и конфликт интересов | Хорошая теоретическая база |
+
+Это оценка конкретной симуляции, а не независимая профессиональная аттестация. Уровни компетенций автоматически не повышаются.
+
+## Часть IV. Главный вывод
+
+В семейном капитале передаётся не только собственность. Передаются власть, ответственность, семейная история, доверие и представления о том, кто имеет право принимать решения.
+
+Профессиональный управляющий может оказаться между двумя поколениями не потому, что хочет власти, а потому, что обе стороны используют его как продолжение своих отношений.
+
+Но его задача — не примирить семью любой ценой. Его задача — сохранить профессиональную честность, ясность ответственности и собственные границы.
+
+Следующий кейс — MI-27: конфликт интересов между наследником семейного капитала, независимым управляющим и внешним инвестиционным советником. Там проверим, смогу ли я сохранить независимую позицию, когда у каждого участника есть собственная правда и собственная выгода.
