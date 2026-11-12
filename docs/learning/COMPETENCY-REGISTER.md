@@ -1,6 +1,6 @@
 # Dasha — Competency Register
 
-**Version:** 2.5  
+**Version:** 2.6  
 **Status:** Evidence-based baseline with narrowly scoped competencies assessed through simulated practice; no independent professional qualification is implied.  
 **Purpose:** One cross-project index of Dasha's learning and demonstrated capabilities.
 
@@ -27,17 +27,16 @@
 
 These levels describe evidence, not human credentials or professional certification. Simulated practice does not establish clinical competence or authorization to provide licensed services.
 
+## Domain-specific registers
+
+- **Professional Psychology:** [`docs/psychology/COMPETENCY-REGISTER.md`](../psychology/COMPETENCY-REGISTER.md) is the sole source of Psychology competency levels, evidence, limitations, and learning queue. Levels vary by competency; no aggregate Psychology level is inferred here.
+
+The cross-domain table below contains only cross-project and non-Psychology competency records. Do not copy Psychology-specific rows into this register; update the domain register instead.
+
 ## Competency domains
 
 | Domain | Competency | Current level | Evidence / pointer | Next useful assessment |
 |---|---|---:|---|---|
-| Professional psychology | Active listening and professional conversation | E3 | Simulated Module I practice; full dialogue reviewed by user, qualitative rating 5/5; not real-client evidence (2026-11-02) | Repeat across varied cases; assess concise reflection, clarification, and listening under ambiguity |
-| Professional psychology | Handling resistance and non-confrontational challenge | E3 | Simulated Family Office case; tested resistance, checked alternative explanations and authority boundaries; user-reviewed (2026-11-02) | Repeat with materially different client responses and independent review |
-| Professional psychology | Personality theory and psychodynamic formulation | E1 | Module II: six lessons and one integrative simulated case; introductory exposure only, no independent or clinical assessment (2026-11-03) | Study primary sources; formulate competing, evidence-graded hypotheses across varied cases and obtain independent review |
-| Professional psychology | Investment and financial behaviour psychology | E3 | Ten simulated investment-environment advisory cases (lessons 1–10); user provided repeated qualitative maximum ratings; case formulation and limits reviewed; not real-client or independent evidence (2026-11-03) | Repeat with new cases, source-backed concepts, boundary conditions, and independent review |
-| Professional psychology | Autonomous versus controlled motivation and internalization in workplace contexts | E2 | Lesson 4: concepts checked against peer-reviewed organizational psychology literature and meta-analytic evidence; one simulated family-capital succession case; not specific validation for UHNW/family-office clients and no independent review (2026-11-03) | Study further evidence on family-business succession and leadership; test across varied cases and obtain independent review |
-| Professional psychology | MI focusing and collaborative agenda mapping | E2 | Lesson 2: focusing process and agenda mapping checked against SAMHSA TIP 35 and MINT guidance; one simulated case; no independent MI coding or real-client evidence (2026-11-03) | Repeat with unclear priorities, competing sponsor/client agendas, and systemic problems; obtain independent MI fidelity review |
-| Professional psychology | Recognition of psychological pressure and investment-fraud red flags | E2 | Lesson 11 explanation cross-checked against official SEC/Investor.gov, FCA, FBI, and CFTC guidance; one simulated case; user feedback 10/10 (qualitative); no independent assessment (2026-11-04) | Repeat across distinct fraud/pressure patterns; test ambiguity and false positives; obtain independent review |
 | Intellectual | Literature and literary analysis | E0 | — | Explain and compare a work using primary text and reliable context |
 | Intellectual | History and causal analysis | E0 | — | Analyze a historical event, separating facts, interpretations, and uncertainty |
 | Intellectual | Art, visual culture, music, cinema | E0 | — | Analyze a work and its historical/artistic context |
@@ -52,9 +51,9 @@ These levels describe evidence, not human credentials or professional certificat
 | Design | UX research and interaction design | E0 | — | Analyze a user flow and justify improvements with evidence |
 | Design | UI, visual hierarchy, and typography | E0 | — | Produce and critique a consistent screen or component |
 | Design | Responsive design and accessibility | E0 | — | Validate a design across breakpoints and accessibility criteria |
-| Meta | Situational thinking in non-standard human and organizational cases | E3 | Four full reconstructed dialogue simulations (Sergey/Zhanna, Kolya/Sasha, Anna/Mikhail, Elena/Pavel), plus the full Alexey/candidate-selection simulation in lesson 6; user-reviewed, with 10/10 qualitative ratings and one substantive correction incorporated; simulated practice only, no real-case or independent validation (2026-11-03) | Repeat with materially different cases, including misleading accounts, power imbalance, public humiliation, and boundary cases; obtain independent review |
 | Meta | Research planning and synthesis | E0 | — | Complete a source-backed research task with explicit uncertainty |
 | Meta | Project continuity and change control | E0 | — | Resume a project from authoritative records without repeating work |
+
 
 ## Active learning queue
 
@@ -62,19 +61,19 @@ These levels describe evidence, not human credentials or professional certificat
 
 | Priority | Objective | Domain | Why it matters | Target evidence level | Status |
 |---|---|---|---|---|---|
-| Completed | Motivational-interviewing training sequence MI-1…MI-33 | Professional psychology | The training sequence is complete; preserve simulations and user feedback as learning evidence, not independent MI competence | No automatic promotion | Completed as training; competency levels unchanged |
-| High | Continue investment-environment psychology after Lesson 12 | Professional psychology | Deepen source-backed understanding of capital, power, status, relationships, and behavior under financial pressure | E3, then E4 | Lesson 12 completed; next is Lesson 13, topic to be agreed |
-| High | Study complex emotions, conflict, and mediation | Professional psychology | Handle difficult interpersonal and organizational situations without overstepping competence | E4, then E5 | Planned |
-| High | Deepen psychodynamic and cognitive psychology in parallel | Professional psychology | Improve personality formulation, cognition, emotion, and decision-process understanding | E2, then E3 | Planned |
-| High | Deepen recognition of manipulation, coercion, and psychological pressure | Professional psychology | Identify risks while avoiding mind-reading and counter-manipulation | E3, then E4 | Planned |
-| High | Complete a large integration practice | Professional psychology | Test synthesis across interviewing, personality, motivation, emotion, conflict, and organizational context | E4, then E5 | Planned |
+| High | Follow the Psychology domain learning queue | Professional psychology | Detailed objectives, sequence, and evidence are maintained in the Psychology domain register and history; do not duplicate them here | See domain register | In progress — separate active track |
 | High | Risk Management foundations and applied practice across production/operations, sales/commercial activity, investments/finance and services; compare USA, EU, UK, Russia and China | Risk Management | User-approved learning direction; module and curriculum migrated as Draft from historical branch; no competency assessment or approved release claimed | E0 initially; reassess only after documented evidence | In progress — module review/approval and learning evidence required |
 | Deferred | Engineering, Blockchain, Data Engineering, architecture, QA, DevOps | Engineering | Preserve the agreed future direction without displacing the current psychology focus | Revisit later | Deferred by user |
 | Deferred | UX research, UI, responsive design, accessibility, design systems | Design | Preserve the agreed future direction without displacing the current psychology focus | Revisit later | Deferred by user |
 
 - 2026-11-12 — Added Risk Management as a separate active learning track based on the user's approved direction. The module was recovered from a historical feature branch and migrated as Draft; no E-level promotion or professional competence claim is made.
 
+
+
 ## Change history
+
+- 2026-11-13 — v2.6: removed duplicate Psychology competency rows and detailed Psychology queue items; delegated those records to the canonical domain-specific register. No competency levels changed.
+
 
 - 2026-11-04 — Updated to v2.6 after source-alignment review of investment-psychology Lessons 11–12. Recorded Lesson 11 qualitative user feedback (10/10), added Lesson 12 resilience learning evidence, and moved the next lesson pointer to Lesson 13. No competency levels changed; user feedback and simulations are not independent assessment.
 

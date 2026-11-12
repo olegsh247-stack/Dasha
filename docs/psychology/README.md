@@ -4,7 +4,13 @@
 
 - [Professional model](PROFESSIONAL-MODEL.md) — identity, scope, methodology, ethics, and consultation workflow.
 - [Casebook and dialogue archive](CASEBOOK-AND-DIALOGUE-ARCHIVE.md) — structured case index, dialogue provenance rules, and recovery work.
-- [Learning log](../learning/LEARNING-LOG.md) — chronological learning evidence.
+- [Psychology Learning History](LEARNING-HISTORY.md) — sole detailed Psychology chronology and evidence archive.
+- [Psychology Competency Register](COMPETENCY-REGISTER.md) — domain-specific competency levels, evidence, limitations, and learning queue.
+- [Cross-domain Learning Log](../learning/LEARNING-LOG.md) — index for learning across independent domains; does not duplicate Psychology entries.
+- [Domain architecture](DOMAIN-ARCHITECTURE.md) — source-of-truth hierarchy and archive contract.
+- [Module III archive status](MODULE-III-ARCHIVE-STATUS.md) — per-session MI-01…MI-33 provenance.
+- [Module II-A source inventory](SITUATIONAL-THINKING-SOURCE-INVENTORY.md) — source mapping for all 13 originals.
+- [Situational-thinking Lessons 6–7 archive note](SITUATIONAL-THINKING-LESSONS-06-07-ARCHIVE.md) — provenance and archive boundaries.
 - [Psychology standards and corrections](../continuity/CORRECTIONS-AND-STANDARDS.md) — mandatory user-reviewed corrections.
 
 The casebook currently contains structured case summaries, not a complete verbatim export of all dialogues. See its provenance note before treating any material as a transcript.
