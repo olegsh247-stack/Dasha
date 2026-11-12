@@ -1259,7 +1259,7 @@
 ### 2026-11-09 — MI-25: complete original restored and archived
 
 - **User-supplied source:** “MI-25. Автономия, за которую наказывают” — full consultation with Виктор, professional self-review, skill assessment, and professional conclusion.
-- **Canonical artifact:** `docs/psychology/dialogues/MI-25-autonomy-dissent-hidden-managerial-consequences.md` on branch `docs/restore-module-iii-archive-2026-11-06-current`; the previous concise reconstructed case summary was replaced in place by the complete user-supplied original. No second standalone MI-25 lesson file was created.
+- **Canonical artifact:** `docs/psychology/dialogues/MI-25-autonomy-dissent-hidden-managerial-consequences.md` on branch `docs/update-root-readme-landing-page`; the previous concise reconstructed case summary was replaced in place by the complete user-supplied original. No second standalone MI-25 lesson file was created.
 - **Core learning:** Autonomy is real only when employees can disagree without arbitrary damage to access, influence, authority, or career prospects. Formal permission to speak does not establish psychological safety. Distinguish declared values, observed behavior, employee impact, and unverified managerial intent; clarify decision rights, escalation criteria, and accountability.
 - **Professional safeguards:** HR referral requires prior agreement on confidentiality, payer, reporting scope, and exceptions. The psychologist must not become an instrument for extracting employee loyalty or helping a manager disguise pressure.
 - **User evaluation:** The existing 10/10 record is retained as qualitative feedback only; it is not independent supervision, standardized MI fidelity assessment, or competency certification.
@@ -1269,7 +1269,7 @@
 ### 2026-11-09 — MI-27: complete original restored and archived
 
 - **User-supplied source:** “MI-27. Конфликт интересов вокруг семейного капитала” — full case setup, consultation dialogue, professional self-review, facts/hypotheses/unknowns, skill assessment, conclusion, and MI-28 next-stage brief.
-- **Canonical artifact:** `docs/psychology/dialogues/MI-27-independent-judgment-family-capital-conflicts.md` on branch `docs/restore-module-iii-archive-2026-11-06-current`; the prior short reconstructed summary was replaced in place. No second standalone MI-27 file was created.
+- **Canonical artifact:** `docs/psychology/dialogues/MI-27-independent-judgment-family-capital-conflicts.md` on branch `docs/update-root-readme-landing-page`; the prior short reconstructed summary was replaced in place. No second standalone MI-27 file was created.
 - **Core learning:** Keep investment merits, governance/accountability, professional identity, and personal loyalty analytically distinct. Do not assume the manager is merely defending status, but do not let claims of professional independence shield unexamined self-interest. Treat the motives and economic incentives of Maria and Dmitry as unknown until explored.
 - **Professional gaps retained:** The self-review identifies insufficient exploration of Alexander's financial dependence, Maria's position, Dmitry's compensation/conflicts/relationship with Maria, prior disagreements, and emotional readiness for role change.
 - **User evaluation:** 10/10, qualitative feedback only; not independent supervision, standardized MI fidelity assessment, or competency certification.
