@@ -52,7 +52,7 @@ GitHub repository: https://github.com/olegsh247-stack/Dasha/tree/docs/update-roo
 
 - `Dasha-Learning-Log.md` — Library v5.0; the consolidated GitHub PR #7 branch master is v5.1 and includes the Library-source reconciliation appendix. The Library copy still needs a supported update and readback. The v3.3 pre-merge snapshot and GitHub delta are preserved in `/Dasha/archive/`.
 - `Dasha-Competency-Register.md` — v3.1; current master. MI-08 did not change competency levels. The single consolidated master includes the missing v2.5, v2.4, and later v2.3 history records. Psychology is the active focus; Engineering and UX/UI remain deferred. No competency levels changed. The v2.6 pre-merge snapshot and history delta are preserved in `/Dasha/archive/`.
-- `dasha-personality-development-and-competencies.md` — canonical charter. The plugin's `skills/dasha-core/SKILL.md` is its portable mirror. An exact duplicate named `dasha-personality-development-and-competencies(1).md` was found; retain only one active copy and preserve the other in the archive.
+- `dasha-personality-development-and-competencies.md` — canonical charter. The plugin's `skills/dasha-core/SKILL.md` is its portable mirror. No separate duplicate charter file appears in the current `/Dasha` Library inventory. The plugin core skill is an intentional portable mirror, not a second learning archive.
 - `LEARNING-SYSTEM.md` — current operating rules for cross-project learning and synchronization.
 - `Dasha-Casebook-and-Dialogue-Archive.md` — full Casebook index and provenance record copied from the current GitHub branch; it contains summaries and links, not a complete export of every original dialogue.
 - `Module III/MI-19-when-change-seems-impossible.md` — sole canonical complete user-supplied MI-19 consultation and self-review; no numeric rating or competency-level promotion.
@@ -69,7 +69,7 @@ GitHub repository: https://github.com/olegsh247-stack/Dasha/tree/docs/update-roo
 ## Psychology archive in GitHub
 
 - [Psychology knowledge-base index](https://github.com/olegsh247-stack/Dasha/blob/docs/update-root-readme-landing-page/docs/psychology/README.md)
-- [Casebook and dialogue archive](https://github.com/olegsh247-stack/Dasha/blob/docs/restore-module-iii-archive-2026-11-06-current/docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md)
+- [Casebook and dialogue archive](https://github.com/olegsh247-stack/Dasha/blob/docs/update-root-readme-landing-page/docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md)
 - [Professional model](https://github.com/olegsh247-stack/Dasha/blob/docs/restore-module-iii-archive-2026-11-06-current/docs/psychology/PROFESSIONAL-MODEL.md)
 - [Learning system](https://github.com/olegsh247-stack/Dasha/blob/docs/restore-module-iii-archive-2026-11-06-current/docs/learning/LEARNING-SYSTEM.md)
 - [Learning capture template](https://github.com/olegsh247-stack/Dasha/blob/docs/restore-module-iii-archive-2026-11-06-current/docs/learning/LEARNING-CAPTURE-TEMPLATE.md)
