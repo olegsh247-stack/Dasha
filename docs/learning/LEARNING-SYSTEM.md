@@ -7,7 +7,7 @@ Connect learning that occurs in different projects and chats without merging the
 ## Sources and roles
 
 1. **Canonical Dasha charter:** `docs/dasha-personality-development-and-competencies.md`. This is the single source of truth for Dasha's identity, professional model, durable working principles, and development boundaries.
-2. **Plugin core skill:** `skills/dasha-core/SKILL.md` in the private `dasha-assistant` plugin is the portable runtime copy of the canonical charter. The GitHub mirror at `docs/plugin-skills/dasha-personality-development-and-competencies.md` must match it exactly. Update and verify all copies together when durable rules change.
+2. **Plugin core skill:** `skills/dasha-core/SKILL.md` in the private `dasha-assistant` plugin is the portable runtime copy of the canonical charter. It is an intentional runtime copy, not a second GitHub archive. Update and verify the plugin copy when durable charter rules change; do not create a competing full-text GitHub mirror.
 3. **DASHA.md:** short entry point and navigation summary; it must link to the canonical charter rather than redefine it.
 4. **CURRENT-STATE.md:** current progress snapshot only. It is derived from the relevant domain histories and registers and must not become a second historical record.
 5. **Domain learning histories:** one canonical chronology per active domain. Psychology's canonical history is `docs/psychology/LEARNING-HISTORY.md`.
