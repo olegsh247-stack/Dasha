@@ -13,7 +13,7 @@ The following is the current map. Earlier sections below are retained as dated h
 | Module II | Six original lesson files on `main` | `/Dasha/Module II/` | 6/6 complete originals present. |
 | Module II-A | `docs/psychology/lessons/SITUATIONAL-THINKING-LESSON-01…13` on PR #7 branch | `/Dasha/Module II-A/` | 13/13 present. Twelve exact after newline normalization; Lesson 10 differs only in blank-line formatting. |
 | Module III | `docs/psychology/dialogues/MI-01…MI-33` on PR #7 branch | `/Dasha/Module III/` | 33/33 full originals present. |
-| Reconstructed MI records | `docs/archive/reconstructed-dialogues/` on PR #7 branch | Historical records remain in Library log/Casebook history | Six former standalone records preserved by exact-content rename; not canonical full originals. |
+| Reconstructed MI records | `docs/archive/reconstructed-dialogues/` on PR #7 branch | Historical records remain in Library log/Casebook history | Thirteen former reconstructed records preserved unchanged (six removed-path renames and seven overwritten-version copies); not canonical full originals. |
 | Learning Log | `docs/learning/LEARNING-LOG.md`, PR #7 branch, v5.1 | `/Dasha/Dasha-Learning-Log.md`, v5.0 | GitHub log now retains both sources; Library copy still requires a supported update and readback. |
 | Competency Register | `docs/learning/COMPETENCY-REGISTER.md`, PR #7 branch, v3.1 | `/Dasha/Dasha-Competency-Register.md`, v3.1 | Content aligned; no level changes. |
 | Learning System | `docs/learning/LEARNING-SYSTEM.md`, PR #7 branch | `/Dasha/LEARNING-SYSTEM.md` | Content matches apart from terminal newline. |
