@@ -57,7 +57,7 @@ This is an independent applied training block. It is not part of Module I, Modul
 
 ## Module III — Motivational Interviewing
 
-Full original lessons supplied by the user and preserved separately from the Casebook summaries. All 33 canonical standalone files are preserved on migration branch `archive/psychology-originals-and-history` and in Library, one per session; merge into `main` is pending. identified superseded short standalone copies have been deleted:
+Full original lessons supplied by the user and linked from the Casebook index. All 33 canonical standalone files are preserved on migration branch `archive/psychology-originals-and-history` and in Library, one per session; merge into `main` is pending. identified superseded short standalone copies have been deleted:
 
 - [MI-01 — Ambivalence](dialogues/MI-01-ambivalence.md)
 - [MI-02 — Focusing and agenda mapping](dialogues/MI-02-focusing-agenda-mapping.md)
