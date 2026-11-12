@@ -29,14 +29,14 @@ Both standalone files preserve the complete lesson texts supplied by the user, i
 - [Lesson 4](../psychology/lessons/SITUATIONAL-THINKING-LESSON-04-AMBIVALENCE-AND-ROLE-TRANSITION.md)
 - [Lesson 5](../psychology/lessons/SITUATIONAL-THINKING-LESSON-05-WORDS-AND-ACTIONS.md)
 - [Lesson 8](../psychology/lessons/SITUATIONAL-THINKING-LESSON-08-INCOMPATIBLE-VERSIONS-OF-ONE-EVENT.md)
-- [Separate four-dialogue reconstructed practice block](../psychology/dialogues/SITUATIONAL-THINKING-PRACTICE-01-FOUR-RECONSTRUCTED-DIALOGUES.md)
+- **Separate four-dialogue reconstructed practice block:** historical provenance is recorded in this document; its reconstructed standalone file is intentionally not retained under the canonical-original-only archive rule.
 - [Casebook](../psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md)
 - [Psychology README](../psychology/README.md)
 - [Source inventory](SITUATIONAL-THINKING-SOURCE-INVENTORY.md)
 
 ## Current archive boundary
 
-The repository contains full user-supplied originals for situational-thinking Lessons 1–8. The separate four-dialogue practice file is explicitly reconstructed. The Casebook also contains summaries for additional cases; a summary is not a substitute for a full original lesson or dialogue.
+The repository contains full user-supplied originals for situational-thinking Lessons 1–8. The separate four-dialogue practice block is documented as reconstructed, but its standalone file is intentionally not retained. The Casebook also contains summaries for additional cases; a summary is not a substitute for a full original lesson or dialogue.
 
-**Branch:** `docs/update-root-readme-landing-page`  
-**PR:** #7 — remains open and unmerged.
+**Branch:** `archive/psychology-originals-and-history`  
+**PR:** #18 — open and unmerged.
