@@ -63,7 +63,7 @@ GitHub repository: https://github.com/olegsh247-stack/Dasha/tree/docs/update-roo
 - `Module III/MI-24-leader-as-team-decision-bottleneck.md` — sole canonical complete user-supplied MI-24 original, including full consultation, professional self-review, skill assessment, and conclusion; the prior concise reconstruction was replaced in place; 10/10 qualitative feedback; no competency-level promotion.
 - `Module II/` — six complete original psychodynamics lessons imported from GitHub `main`; no summaries or shortened substitutes.
 - `Module II-A/` — all 13 complete situational-thinking originals are in the target folder. Lessons 9 and 11 match the GitHub PR #7 branch. The user removed both old Project-linked attachments; neither legacy record is present in the current Library inventory.
-- `Dasha-Sync-Gap-Register.md` — synchronization audit, verified historical differences, and the remaining source-archive import scope.
+- `Dasha-Sync-Gap-Register.md` — stale Library service copy moved to trash on 2026-11-12; the current register is maintained in GitHub at `docs/continuity/LIBRARY-SYNC-GAP-REGISTER.md`.
 - `LESSON-11-PSYCHOLOGICAL-PRESSURE-COERCION-FINANCIAL-FRAUD.md` and the user-supplied source files — lesson/source material. `MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt` at `/Dasha/Module I/` is the canonical Module I Library path; an exact `(1)` duplicate remains because the Library mutation API rejected its move; its GitHub archival copy is linked in the Psychology README. Other generic `Вставленный текст*.txt` files must still be individually mapped before any action; do not delete based on filename alone.
 
 ## Psychology archive in GitHub
