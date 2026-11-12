@@ -17,7 +17,7 @@ The following is the current map. Earlier sections below are retained as dated h
 | Psychology Competency Register | `docs/psychology/COMPETENCY-REGISTER.md`, PR #7 branch, v3.2 | No domain-specific mirror; legacy `/Dasha/Dasha-Competency-Register.md` v3.1 | Domain-specific register created; Library legacy copy is not synchronized. No competency level changed. |
 | Learning System | `docs/learning/LEARNING-SYSTEM.md`, PR #7 branch | `/Dasha/LEARNING-SYSTEM.md` | GitHub now defines domain-specific histories and registers; the Library copy predates this separation and is not synchronized. |
 | Personality charter | `docs/dasha-personality-development-and-competencies.md`, PR #7 branch v3; `main` remains v2 | `/Dasha/archive/dasha-personality-development-and-competencies-v1-legacy.md` (archived legacy v1) | PR branch v3 adds the approved separate risk-management track; until merge, `main` v2 remains canonical. Plugin core skill is v2 and matches `main`, not the proposed v3. Library v1 is preserved as a legacy snapshot pending controlled migration of unique general-development rules. |
-| Casebook | `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md`, PR #7 branch | Library copy moved to trash 2026-11-12 | Unique verbatim fragments and the archive-preservation decision were transferred into the Learning Log; GitHub Casebook is a link-only index. |
+| Casebook | `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md`, PR #7 branch | Library copy moved to trash 2026-11-12 | Unique verbatim fragments and the archive-preservation decision were transferred into the Psychology Learning History; GitHub Casebook is a link-only index. |
 | Sync Gap Register | `docs/continuity/LIBRARY-SYNC-GAP-REGISTER.md`, PR #7 branch | Library copy moved to trash 2026-11-12 | Current GitHub copy is authoritative; historical differences are preserved in its dated sections. |
 | Archive Index | `docs/continuity/LIBRARY-ARCHIVE-INDEX.md`, PR #7 branch | Library copy moved to trash 2026-11-12 | Current GitHub copy is authoritative; dated historical records remain in the index. |
 
@@ -35,7 +35,7 @@ The following is the current map. Earlier sections below are retained as dated h
 | Module II — psychodynamics | Six complete original lesson files on GitHub main | Six complete originals mirrored at `/Dasha/Module II/` | Imported from GitHub main; full lesson bodies preserved; no competency promotion |
 | Module II-A — situational thinking | Lessons 1–13 complete originals on the active GitHub PR branch; not yet merged to `main` | 13 full originals at `/Dasha/Module II-A/` | 13/13 full originals are present. Lessons 9 and 11 match the GitHub PR #7 branch exactly. The user removed the old Project-linked records for both lessons; neither legacy attachment is present in the current Library inventory. PR #7 remains unmerged |
 | Module III — Motivational Interviewing | MI-01…MI-33 complete originals | MI-01…MI-33 present | 33/33 canonical files verified. MI-33 is readable and exactly matches GitHub (421 lines; 22,512 extracted characters), although one direct folder listing intermittently returns only 32 entries. MI-05 differs only in Markdown table delimiters; substantive nonblank text matches. MI-31 matches exactly |
-| Investment-environment psychology | Lessons 8–12 and Integration Practice 1 complete standalone files | Not yet mirrored | Opening item and Lessons 2–7 remain in Learning Log only; no standalone full-source files |
+| Investment-environment psychology | Standalone files for Lessons 8–12 and Integration Practice 1 | Not yet mirrored | Lessons 8–10 contain supplied teaching material with simulated/reconstructed dialogue; Lesson 11 provenance unconfirmed; Lesson 12 reconstructed edition. Opening item and Lessons 2–7 lack standalone full-source files. |
 
 ## Source-of-truth hierarchy
 
@@ -85,7 +85,7 @@ GitHub repository: https://github.com/olegsh247-stack/Dasha/tree/docs/update-roo
 - ST-10–ST-14: case summaries in the casebook; do not describe them as full original transcripts unless the source is separately verified.
 - MI-1…MI-33: completed training sequence; simulations and qualitative user feedback are not independent MI fidelity assessment or clinical qualification.
 - Module II: six supplied complete lesson originals are archived in sequence in GitHub and mirrored in `/Dasha/Module II/`.
-- Investment psychology Lessons 8–12 and Integration Practice 1: archived as standalone source files.
+- Investment psychology Lessons 8–12 and Integration Practice 1: standalone GitHub files exist, but Lesson 11 provenance is unconfirmed and Lesson 12 is reconstructed; no Library mirrors.
 - The full Casebook index is present in Library. Module III originals MI-01–MI-33 are present as standalone files in `/Dasha/Module III/`; MI-33 was read and matched against GitHub even though one direct folder listing omitted it. The Casebook is an index and provenance record; it is not a substitute for every standalone source file.
 
 ## Synchronization status — 2026-11-05
