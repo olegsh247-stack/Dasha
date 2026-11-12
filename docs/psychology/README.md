@@ -101,6 +101,5 @@ Full original lessons supplied by the user and preserved separately from the Cas
 - [Lesson 10 — Manipulation and hidden struggles for influence](lessons/LESSON-10-MANIPULATION-HIDDEN-POWER-STRUGGLES.md)
 - [Lesson 11 — Psychological pressure, coercion, and financial fraud](lessons/LESSON-11-PSYCHOLOGICAL-PRESSURE-COERCION-FINANCIAL-FRAUD.md)
 - [Lesson 12 — Psychological resilience of leaders and investors](lessons/LESSON-12-PSYCHOLOGICAL-RESILIENCE-LEADERS-INVESTORS.md)
-- [Integration Practice 1 — The Price of Silence](lessons/INTEGRATION-PRACTICE-01-PRICE-OF-SILENCE.md)
 
 Full standalone originals for Lessons 8–12 and Integration Practice 1 are present in GitHub. The opening item “Этап 1. Как устроен инвестиционный мир” and Lessons 2–7 are documented in the Learning Log, but their complete original texts are not archived as standalone files. Known source titles are Lesson 2 “Формальная власть и реальное влияние в инвестиционном бизнесе”, Lesson 3 “Путь инвестиционного решения: от идеи до сделки”, Lesson 4 “Когда группа принимает решение, а отвечает один человек”, Lesson 5 “Психология денег и богатства”, Lesson 6 “Психология власти, статуса и контроля”, and Lesson 7 “Нарциссические механизмы в деловой среде”. Library mirrors for the standalone investment files are not present. Do not confuse this sequence with Module II-A Lessons 1–13.
