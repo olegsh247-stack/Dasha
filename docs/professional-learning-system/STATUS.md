@@ -2,7 +2,7 @@
 
 **Repository:** olegsh247-stack/Dasha  
 **Canonical path:** docs/professional-learning-system/  
-**Status:** migrated to Dasha main via PR #11; migration checks passed  
+**Status:** operational architecture migrated via PR #11; complete source-content archive prepared in PR #13; source retirement has no remaining content-migration blocker  
 **Source baseline:** olegsh247-stack/Dasha_Professional, main, approved release v1.1.0, commit 27d219f6e798c62c05bd1bc098bb3bf32d40748b.
 
 ## Component state
@@ -28,9 +28,19 @@
 - All Dasha system content is organized in one repository with internal domain separation.
 - Psychology/MI remains a distinct domain; its curriculum and records are not merged into other profession modules.
 - Risk Management and other professions must have their own module directories and approval states.
-- The former standalone repository is a migration source only, not a permanent architecture dependency.
+- The former standalone repository is a migration source only, not a permanent architecture dependency. Its discovered branch contents and PR diffs are preserved in `docs/archive/dasha-professional-source/`.
 - No automatic synchronization is assumed.
 
 ## Quality and release
 
-Migration to main completed on 2026-11-12 via PR #11 (merge commit 5ecb8167a41c95cf50d1a8115560339054737637). Manifest fingerprints match the Git tree; Markdown lint and Markdown link checks passed. Risk Management remains Draft and source-repository closeout remains pending.
+Migration to main completed on 2026-11-12 via PR #11 (merge commit 5ecb8167a41c95cf50d1a8115560339054737637). Manifest fingerprints match the Git tree; Markdown lint and Markdown link checks passed. Risk Management remains Draft. Source archive PR #13 passed repository quality CI; after merge and readback, the source repository can be retired without losing the discovered branch-tip file contents or PR diffs.
+
+
+## Source archive and retirement
+
+- Archive location: [Dasha_Professional source archive](../archive/dasha-professional-source/README.md).
+- Captured: 9 branches, 214 file instances, 71 unique source blobs, all 16 PR descriptions and full diffs, plus commit metadata from two history pages per branch.
+- Exact source branch commit/tree references and per-file Git blob SHAs are recorded in the archive manifest.
+- PR #15 (withdrawn) and PR #16 (open/unmerged at capture) are preserved as historical, unapproved proposals. Neither is activated.
+- Content archive verification: 214/214 source file paths present; 0 missing; 0 SHA mismatches.
+- Limitation: this is a content/history-metadata archive, not a byte-for-byte clone of Git objects, PR review discussions, workflow artifacts, repository settings or secrets.
