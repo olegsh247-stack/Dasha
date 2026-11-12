@@ -155,7 +155,7 @@ The complete user-supplied original “Когда клиент хочет изм
 
 ### MI-19 — canonical source confirmation (2026-11-08)
 
-The complete user-supplied original “Когда человек перестал верить, что что-то можно изменить” is preserved in `dialogues/MI-19-when-change-seems-impossible.md` and is the sole canonical MI-19. The earlier concise reconstruction `dialogues/MI-19-initiative-after-blocked-proposals.md` was deleted on 2026-11-10; no superseded standalone MI-19 copy is retained. The canonical original includes the case context, full consultation, professional self-review, limitations, and next-practice target MI-20. No numeric user rating was supplied and no competency-level change was made.
+The complete user-supplied original “Когда человек перестал верить, что что-то можно изменить” is preserved in `dialogues/MI-19-when-change-seems-impossible.md` and is the sole canonical MI-19. The earlier concise reconstruction `MI-19-initiative-after-blocked-proposals.md` is preserved under `docs/archive/reconstructed-dialogues/`; it is not the canonical MI-19 lesson. The canonical original includes the case context, full consultation, professional self-review, limitations, and next-practice target MI-20. No numeric user rating was supplied and no competency-level change was made.
 
 
 ### MI-22 — canonical source confirmation (2026-11-08)
