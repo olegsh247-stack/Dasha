@@ -3,7 +3,7 @@
 **Срез:** 2026-11-12 (Europe/Riga).  
 **Источник статуса:** Learning Log v5.1 и Competency Register v3.1 на ветке PR #7; Library Learning Log пока v5.0.  
 **Проверенная рабочая ветка (источник PR #7):** `docs/update-root-readme-landing-page`.  
-**GitHub main:** `c56dfd7`; PR #7 открыт и не слит, HEAD `6975850`, 391 коммит впереди main, 70 изменённых файлов.
+**GitHub main:** `c56dfd7`; PR #7 открыт и не слит. Текущий HEAD и объём diff следует брать из живых метаданных PR, а не фиксировать в этом snapshot.
 
 ## Активный фокус
 
