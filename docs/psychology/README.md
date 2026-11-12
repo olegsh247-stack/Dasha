@@ -18,6 +18,14 @@ The casebook currently contains structured case summaries, not a complete verbat
 
 - [Integration Practice 1 — The Price of Silence](lessons/INTEGRATION-PRACTICE-01-PRICE-OF-SILENCE.md) — integrated simulated advisory case combining interviewing, authority and status analysis, sustained stress, competing hypotheses, organizational context, and professional boundaries; user rating 10/10.
 
+## Module I — Active listening and professional conversation
+
+**Archive status: complete.** The full user-supplied original is preserved in one 518-line source file. It contains four titled lessons (Lessons 1–4), embedded exercises, and the final control practice.
+
+- [Complete original user-supplied source](lessons/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt)
+
+The third lesson is titled **«Занятие 3 — „Руководитель, который не делегирует“»**; it is a lesson, not a separate case.
+
 ## Module II — Psychodynamics of Personality
 
 **Archive status: complete for all six supplied lesson originals.** Lessons 1–6 are archived in the intended sequence. The files preserve the complete source texts supplied by the user; Lesson 6 was supplied twice with identical content and is stored once.
