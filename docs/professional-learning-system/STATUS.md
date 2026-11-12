@@ -35,7 +35,6 @@
 
 Migration to main completed on 2026-11-12 via PR #11 (merge commit 5ecb8167a41c95cf50d1a8115560339054737637). Manifest fingerprints match the Git tree; Markdown lint and Markdown link checks passed. Risk Management remains Draft. Source archive PR #13 passed repository quality CI; after merge and readback, the source repository can be retired without losing the discovered branch-tip file contents or PR diffs.
 
-
 ## Source archive and retirement
 
 - Archive location: [Dasha_Professional source archive](../archive/dasha-professional-source/README.md).
