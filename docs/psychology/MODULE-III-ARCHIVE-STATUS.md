@@ -13,7 +13,7 @@ MI-17 is now preserved as a complete user-supplied original lesson, including th
 
 ## Historical reconstructed records preserved separately (2026-11-12)
 
-The PR #7 review found that six reconstructed teaching records were being removed from their original paths. Their contents are unique historical learning artifacts, so they were preserved unchanged under `docs/archive/reconstructed-dialogues/` and linked from the Casebook. They must not be presented as canonical full user-supplied lessons. The full original MI-01…MI-33 files remain the canonical lesson set.
+The PR #7 review found that six reconstructed teaching records were being removed and seven more were being overwritten in place. Their contents are unique historical learning artifacts, so all 13 were preserved unchanged under `docs/archive/reconstructed-dialogues/` and linked from the Casebook. They must not be presented as canonical full user-supplied lessons. The full original MI-01…MI-33 files remain the canonical lesson set.
 
 ## Per-session archive map
 
@@ -53,7 +53,7 @@ The PR #7 review found that six reconstructed teaching records were being remove
 | MI-32 | Complete user-supplied original lesson; full consultation, professional self-review, facts/hypotheses/unknowns and skill assessment | Yes — `dialogues/MI-32-professional-independence-under-family-and-investment-council-pressure.md` | Full original; sole canonical standalone file in GitHub and Library; obsolete short duplicate removed |
 | MI-33 | Complete user-supplied original lesson supplied 2026-11-10; full consultation simulation, self-review, conflict map, skill assessment and Module III conclusion | Yes — `dialogues/MI-33-integrated-multi-stakeholder-family-capital-conflict.md` | Full original; sole canonical standalone file in GitHub and Library |
 
-**Important distinction:** “Separate file: Yes” does not by itself establish provenance; each row above records the current source classification. MI-01…MI-33 are complete user-supplied original lesson texts. The six former reconstructed records MI-10, MI-11, MI-12, MI-13, MI-19, and MI-22 were preserved by exact-content rename under `docs/archive/reconstructed-dialogues/` on 2026-11-12. They remain historical reconstructions, not canonical full lessons. The obsolete MI-32 short duplicate remains deleted. Casebook and Learning Log summaries remain navigation/evidence records, not additional standalone lesson copies.
+**Important distinction:** “Separate file: Yes” does not by itself establish provenance; each row above records the current source classification. MI-01…MI-33 are complete user-supplied original lesson texts. Thirteen reconstructed records were preserved unchanged under `docs/archive/reconstructed-dialogues/` on 2026-11-12: six files removed from their former paths (MI-10, MI-11, MI-12, MI-13, MI-19, MI-22) and seven former versions overwritten in place by full originals (MI-14, MI-15, MI-16, MI-18, MI-20, MI-21, MI-26). They remain historical reconstructions, not canonical full lessons. The obsolete MI-32 short duplicate remains deleted. Casebook and Learning Log summaries remain navigation/evidence records, not additional standalone lesson copies.
 
 ## Confirmed recovery findings
 
