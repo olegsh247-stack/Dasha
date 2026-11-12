@@ -22,7 +22,7 @@ The following is the current map. Earlier sections below are retained as dated h
 | Sync Gap Register | `docs/continuity/LIBRARY-SYNC-GAP-REGISTER.md`, PR #7 branch | `/Dasha/Dasha-Sync-Gap-Register.md` | Current GitHub copy; Library attachment remains unchanged. |
 | Archive Index | `docs/continuity/LIBRARY-ARCHIVE-INDEX.md`, PR #7 branch | `/Dasha/Dasha-Archive-Index.md` | Current GitHub copy; Library attachment remains unchanged. |
 
-**Repository state:** `main` remains at `c56dfd7`. PR #7 is open and unmerged; its current head is `6975850`. Do not treat PR-branch files as merged into main.
+**Repository state:** `main` remains at `c56dfd7`. PR #7 is open and unmerged. Consult the live PR metadata for its current head and diff. Do not treat PR-branch files as merged into main.
 
 **Library inventory:** 81 files under `/Dasha/`; Module I 2, Module II 6, Module II-A 13, Module III 33, archive 16. The separate Cyrillic `/Даша/` folder is absent.
 
