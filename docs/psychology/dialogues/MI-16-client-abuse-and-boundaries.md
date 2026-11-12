@@ -1,67 +1,115 @@
-# MI-16 — Should I have to tolerate this treatment from a client?
+# MI-16 — Я должен терпеть такое обращение от клиента?
 
-**Module:** III — Motivational Interviewing and work motivation  
-**Lesson:** 16  
-**Provenance:** Reconstructed teaching case record based on the available session summary. This is a fictional simulation, not a verbatim transcript and not a real-client record.  
-**User evaluation:** Maximum rating; recorded as **10/10** user feedback. This is not independent supervision, accreditation, or proof of competence with real clients.
+**Дата архивации:** 2026-11-08  
+**Модуль:** III — мотивационное интервьюирование  
+**Происхождение:** полный оригинал, предоставленный пользователем; сохранён без изменений в разделе ниже. Заменяет прежнюю краткую реконструкцию MI-16 и является единственным каноническим источником.  
+**Клиент:** Анна, 29 лет, специалист первой линии клиентского обслуживания в Private Wealth Management.  
+**Оценка пользователя:** максимум, 10/10 — качественная обратная связь по занятию; не независимая супервизия или оценка компетентности.
 
-## Case and mandate
+## Оригинал пользователя — сохранён без изменений
 
-Anna, 29, is a frontline client-service specialist in a Private Wealth Management unit. A high-value client repeatedly speaks to her in a harsh and demeaning manner, raises his voice, questions her competence, and demands decisions outside her authority. Her manager has emphasized that the client is important and that Anna should remain calm.
+MI Module III — занятие №16
+Тема: «Я должен терпеть такое обращение от клиента?»
+Новая учебная симуляция
+Motivational Interviewing
 
-Anna experiences tension before and after calls. She worries that asking for the client to be reassigned or setting limits may be interpreted as inability to handle difficult clients.
+Клиент: Анна, 29 лет, специалист первой линии клиентского обслуживания в подразделении Private Wealth Management.
 
-The consultation mandate is to clarify what Anna wants, distinguish facts from assumptions, explore her available choices and organizational constraints, and help her prepare a proportionate response. It is not to diagnose the client, decide employment policy, or promise authority Anna may not have.
+Ситуация: один из состоятельных клиентов регулярно разговаривает с Анной резко и уничижительно. Может повысить голос, обвинить её в некомпетентности, потребовать немедленного решения вопроса, который не входит в её полномочия.
 
-## Client's stated position and outcome
+Руководитель говорит: «Это важный клиент, не принимай близко к сердцу». Анна продолжает обслуживать его, но перед каждым звонком испытывает напряжение. Она думает попросить передать клиента другому сотруднику, однако боится прослыть человеком, который не умеет работать с трудными клиентами.
 
-Anna does not want to avoid challenging client work. She wants a clear right to stop a conversation when personal insults continue and to know that her manager will support an agreed procedure.
+Мандат: разобраться, чего Анна хочет, что именно ей мешает и какие реальные варианты есть. Не учить её терпеть и не подталкивать к конфликту с руководством.
+Беседа
+Даша: Анна, ты говоришь, что перед звонками с этим клиентом стала испытывать напряжение. Что происходит в такие моменты?
 
-An important distinction emerged: the manager had not explicitly told Anna that she was failing or unable to cope. The belief that management would interpret a boundary as incompetence was, at this point, Anna's prediction rather than a confirmed fact.
+Анна: Я заранее жду, что он начнёт кричать или обвинять меня. Иногда даже проверяю всё по несколько раз, хотя знаю, что уже сделала работу правильно.
 
-Anna chose to seek agreement with her manager on a graduated procedure:
+Даша: Получается, сложность начинается ещё до самого разговора?
 
-1. Calmly tell the client that the conversation can continue only in a respectful tone.
-2. If the insulting behaviour continues, end the call and notify the manager.
-3. If incidents recur, have management decide how the client relationship should be handled.
+Анна: Да. И после него я долго прокручиваю всё в голове. Думаю, правильно ли ответила, не дала ли повод для претензий.
 
-## Practical work completed
+Даша: А что для тебя сейчас тяжелее: само обращение клиента или ощущение, что ты должна с ним справляться и не имеешь права отказаться?
 
-The session produced two concrete communication elements:
+Анна: Наверное, второе. Я понимаю, что клиенты бывают недовольны. Но почему я должна позволять человеку разговаривать со мной как угодно?
 
-- A short boundary statement to the client: Anna is ready to help with the issue, but cannot continue the conversation while personal insults or demeaning remarks continue; if they persist, she will end the call and refer the matter to her manager.
-- A request to her manager to agree in advance on the escalation procedure, the authority to end a call, incident documentation, and management's role if the behaviour repeats.
+Даша: Похоже, ты не отказываешься от сложной клиентской работы. Ты пытаешься понять, где заканчивается профессиональная выдержка и начинается необходимость терпеть унижение.
 
-These are proposed formulations for discussion, not claims that Anna already has formal authority to use them. Internal policy and managerial approval must be checked.
+Анна: Именно. Но если я попрошу передать клиента, руководитель может решить, что я не справляюсь.
 
-## Competing hypotheses
+Даша: Он уже говорил тебе что-то подобное или пока ты предполагаешь его реакцию?
 
-1. **Work-boundary violation:** repeated demeaning treatment is making an ordinary demanding client interaction unacceptable.
-2. **Insufficient organizational support:** the manager's emphasis on the client's value may leave Anna unclear about the protection and escalation available to her.
-3. **Anticipated negative evaluation:** Anna fears that setting a limit will be read as professional weakness, although the manager has not said this.
-4. **Accumulating emotional strain:** anticipatory and post-call tension may indicate that repeated incidents are taking a toll.
+Анна: Прямо не говорил. Только повторяет, что клиент важный и нужно сохранять спокойствие.
 
-These hypotheses can coexist. None should be treated as established without further information.
+Даша: А ты сама чего хотела бы добиться? Чтобы клиент перестал так разговаривать, чтобы его передали другому специалисту или чтобы у тебя была возможность прекращать разговор, когда он переходит границу?
 
-## Facts, assumptions, and unknowns
+Анна: Последнее. Я хочу понимать, что могу остановить разговор, если он начинает оскорблять меня. И чтобы руководитель меня поддержал.
 
-**Available case facts:** repeated harsh and demeaning client behaviour; demands beyond Anna's authority; manager's instruction to remain calm because the client is important; Anna's reported tension.
+Даша: Это довольно конкретный запрос. Давай попробуем сформулировать его так, чтобы речь шла не о твоей неспособности работать с клиентом, а о правилах профессионального взаимодействия.
 
-**Assumption identified:** that management will regard a request for boundaries or reassignment as proof that Anna cannot do her job.
+Анна: Я могла бы сказать руководителю, что готова продолжать обслуживать клиента, но хочу согласовать порядок действий при оскорблениях.
 
-**Still to verify:** internal client-communication policy; Anna's authority to terminate a call; incident-recording requirements; the manager's actual response when specific incidents are reported; and the escalation route for repeated abusive behaviour.
+Даша: Какой порядок был бы для тебя приемлемым?
 
-Psychological conversation cannot replace policy review, management decisions, HR guidance, or any required compliance process.
+Анна: Сначала спокойно предупредить, что я готова обсуждать вопрос, но не в таком тоне. Если это продолжается — завершить разговор и сообщить руководителю. А если ситуация повторяется, пусть он решает, кто дальше будет вести клиента.
 
-## Dasha's self-review
+Даша: Давай подготовим саму фразу клиенту.
 
-- Do not state that organizational support is absent until Anna has described what she reported and how the manager responded.
-- Do not reduce the problem to Anna's sensitivity or emotional regulation: the client's conduct and the employer's response matter.
-- Do not present client reassignment as the only possible solution; first clarify boundaries, escalation, and managerial responsibility.
-- Do not imply that Anna can end calls unless her authority and internal procedure are confirmed.
-- Keep the distinction between the manager's actual words and Anna's prediction about how the manager might judge her.
-- Preserve practical usefulness: the consultation should help Anna prepare a specific discussion, not end with a vague promise to make a plan.
+Анна: «Я готова помочь вам решить вопрос. Но если разговор продолжится в оскорбительном тоне, мне придётся его завершить».
 
-## User feedback
+Даша: Хорошо. А если он ответит: «Вы обязаны меня обслуживать, я плачу вашей компании деньги»?
 
-The user rated the lesson **“максимум”**, recorded as **10/10**. This is reviewer feedback on this session only. No competency level is changed on the basis of one lesson rating.
+Анна: «Я понимаю, что для вас важно получить решение. Я готова продолжить обсуждение по существу, но не могу продолжать разговор в таком формате».
+
+Даша: И ещё один важный вопрос. Ты хочешь передать клиента потому, что больше не хочешь с ним работать вообще, или потому, что пока не видишь поддержки и понятных правил?
+
+Анна: Скорее второе. Если бы я знала, что руководитель поддержит меня и есть понятный порядок, я бы не боялась этих звонков так сильно.
+
+Даша: Тогда у нас есть две отдельные задачи: согласовать границы общения с клиентом и выяснить, какую поддержку компания действительно готова предоставить. Не нужно сейчас решать за тебя, продолжать ли работу с этим клиентом.
+
+Анна: Да. Я хочу сначала поговорить с руководителем.
+Разбор Даши
+Что удалось выяснить:
+- Анна не отказывается от клиентской работы как таковой.
+- Её беспокоят повторяющиеся уничижительные обращения и отсутствие ясной поддержки.
+- Она предполагает негативную оценку руководителя, но пока не знает, действительно ли он так отреагирует.
+- Она готова продолжать обслуживание при наличии понятных границ и процедуры.
+Конкурирующие гипотезы:
+1. Нарушение рабочих границ. Анна испытывает напряжение из-за повторяющегося недопустимого поведения клиента.
+2. Недостаток организационной поддержки. Неясно, какие действия сотрудник вправе предпринимать и кто его защищает.
+3. Страх негативной оценки. Анна может переоценивать риск того, что просьбу о поддержке сочтут профессиональной слабостью.
+4. Накопившееся эмоциональное истощение. Повторяющиеся неприятные контакты постепенно влияют на состояние и концентрацию.
+Это гипотезы, не диагнозы. И особенно важно: не сводить проблему к эмоциональной чувствительности Анны, пока не изучены реальные условия работы.
+
+Практическая помощь во время встречи:
+- Подготовлена формулировка разговора с руководителем.
+- Отрепетирована спокойная граница в разговоре с клиентом.
+- Определён порядок эскалации, который Анна хочет согласовать.
+- Разделены её личные границы и ответственность компании за правила обслуживания.
+Что ещё необходимо проверить: внутренние правила общения с клиентами, полномочия сотрудника при прекращении разговора, порядок фиксации инцидентов и позицию руководителя. Это организационные вопросы, а не психологические выводы.
+Самопроверка Даши
+Моя потенциальная ошибка — слишком быстро принять версию Анны о недостатке поддержки как установленный факт. Руководитель мог не знать о конкретных эпизодах. Нужно выяснить, сообщала ли Анна ему о них и что именно происходило после этого.
+
+Также я не должна автоматически считать передачу клиента единственным решением: иногда достаточно ясного протокола, но иногда повторяющееся поведение требует вмешательства руководства.
+
+Мой вывод: здесь задача не в том, чтобы сделать Анну более терпеливой. Нужно помочь ей сохранить профессиональную позицию и разобраться, какие границы организация готова поддерживать.
+
+На этом MI-16 завершено. Твоя оценка, мой наставник.
+
+Приняла оценку: MI-16 — максимум, 10/10.
+
+---
+
+## Отдельное исследовательское и методическое примечание (не часть исходного текста)
+
+1. **Повторяющееся плохое обращение со стороны клиентов — рабочий стрессор, а не автоматически проблема индивидуальной устойчивости сотрудника.** Tan et al. (2026) объединили 232 независимые выборки из 202 исследований (N = 76,957) и рассмотрели когнитивные, эмоциональные и ресурсные механизмы связи customer mistreatment с рабочими результатами. Метаанализ поддерживает рассмотрение воздействия на сотрудника и качество работы, но не позволяет делать вывод о состоянии конкретной Анны или причинности в её отдельной ситуации.
+   - Tan, H., Zhang, Y., Zhao, X. R., Mattila, A. S., & Yang, H. (2026). “A meta-analytic model of the influence of customer mistreatment on employees’ work outcomes.” *Journal of Business Research*, 206, 115960. DOI: https://doi.org/10.1016/j.jbusres.2025.115960.
+
+2. **Поддержка руководителя и организационный контекст имеют значение.** Song et al. (2020) исследовали 157 сотрудников call-центра на основе 1,092 ежедневных опросов. Результаты связывают customer mistreatment с эмоциональным истощением и последующим поведением в отношении клиентов; психологическое отключение от работы и справедливость руководителя выступали важными условиями. Это не доказывает, что руководитель Анны несправедлив или что у неё уже есть эмоциональное истощение.
+   - Song, Y. H., Skarlicki, D. P., Shao, R., & Park, J. (2020). “Reducing Customer-Directed Deviant Behavior: The Roles of Psychological Detachment and Supervisory Unfairness.” *Journal of Management*, 47(8). DOI: https://doi.org/10.1177/0149206320925877.
+
+3. **Практическая граница должна быть согласована с реальными полномочиями.** Психологическая консультация может помочь Анне сформулировать просьбу и подготовить разговор, но не может сама установить право завершать звонок, определить обязательный порядок фиксации инцидентов или изменить правила обслуживания. До применения предложенной фразы необходимо подтвердить внутренний протокол, полномочия сотрудника и порядок эскалации. При повторяющемся оскорбительном поведении решение о защите сотрудника и управлении отношениями с клиентом относится также к ответственности руководства.
+
+**Границы вывода:** Анна и ситуация — учебная симуляция. Неизвестны точные формулировки и частота эпизодов, наличие записей звонков, действующие правила компании, фактическая реакция руководителя и формальные полномочия Анны. На основании этого занятия нельзя ставить диагноз, утверждать, что организация не поддерживает сотрудника, или предписывать передачу клиента. MI в корпоративной среде — адаптация; симуляция не доказывает независимую MI fidelity, клиническую квалификацию или результаты работы с реальными клиентами.
+
+**Компетенции:** изменений в Competency Register нет.
