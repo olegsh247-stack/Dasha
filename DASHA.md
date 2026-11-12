@@ -29,7 +29,7 @@
 - **Module II:** шесть полных оригиналов есть в GitHub `main`; шесть полных оригиналов Lessons 1–6 зеркалированы в Library `/Dasha/Module II/`.
 - **Module II-A:** 13 полных оригиналов есть в GitHub и Library; текст Lesson 13 синхронизирован посимвольно.
 - **Module III:** MI-01…MI-33 — полные оригиналы в GitHub и Library, по одному самостоятельному файлу; выявленные короткие дубли удалены.
-- **Investment psychology:** вводный этап и Lessons 2–7 не сохранены отдельными полными файлами; Lessons 8–12 и Integration Practice 1 есть в GitHub, но пока без Library-зеркал.
+- **Investment psychology:** вводный этап и Lessons 2–7 не сохранены отдельными полными файлами; Lessons 8–12 и Integration Practice 1 есть в GitHub, но пока без Library-зеркал. Для Lessons 8–10 кейсы/диалоги — учебные симуляции; провенанс Lesson 11 не подтверждён; Lesson 12 — реконструированная архивная редакция.
 
 ## Канонические источники
 
