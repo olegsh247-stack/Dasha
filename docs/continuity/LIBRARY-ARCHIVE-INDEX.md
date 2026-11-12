@@ -308,7 +308,7 @@ GitHub remains the canonical repository for the full source archive. The central
 ## Update — 2026-11-11: Module II-A Lesson 9 formatting and pointer reconciliation
 
 - A complete formatted Lesson 9 copy was uploaded to `/Dasha/Module II-A/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md`. The original text was preserved; headings, tables, lists, and dialogue formatting were normalized and the scraper fragment `Annual Reviews+2` was removed.
-- The target Library file was fetched back and compared with the GitHub Lesson 9 file on PR #7 branch `docs/update-root-readme-landing-page`; the full texts match exactly (10,576 characters). The Psychology README on that branch already links to the canonical filename.
+- The target Library file was fetched back and compared with the GitHub Lesson 9 file on PR #7 branch `docs/restore-module-iii-archive-2026-11-06-current`; the full texts match exactly (10,576 characters). The Psychology README on that branch already links to the canonical filename.
 - Historical note (2026-11-11, superseded): at the time of the original formatting update, the old Project-linked Lesson 9 and Lesson 11 records were still present. The user subsequently removed both; neither legacy attachment appears in the current Library inventory.
 - Current count: 12 full lessons in `/Dasha/Module II-A/`; 13/13 unique lesson texts remain available; one redundant Lesson 9 attachment is unresolved.
 - The private Dasha Assistant plugin was updated to v0.3.9 with an explicit pointer to the new Library path and the GitHub PR branch. No GitHub merge was performed.
@@ -316,7 +316,7 @@ GitHub remains the canonical repository for the full source archive. The central
 ## Update — 2026-11-11: Module II-A Lesson 11 formatting and pointer reconciliation
 
 - Uploaded the complete formatted Lesson 11 to `/Dasha/Module II-A/SITUATIONAL-THINKING-LESSON-11-MULTIPLE-SIDES-OF-PRESSURE.md`. The full source was preserved; Markdown headings, dialogue labels and the comparison table were normalized, and the extraction-only fragment `souryokomon.com` was removed.
-- Updated the matching GitHub file on PR #7 head branch `docs/update-root-readme-landing-page`; readback verified exact parity with the Library target file (11,287 characters). No merge or `main` update was performed.
+- Updated the matching GitHub file on PR #7 head branch `docs/restore-module-iii-archive-2026-11-06-current`; readback verified exact parity with the Library target file (11,287 characters). No merge or `main` update was performed.
 - Historical status at the time of the original Lesson 11 update: the old Lesson 9 and Lesson 11 Project-linked records were still present. The user subsequently removed both; neither legacy attachment appears in the current Library inventory.
 - `/Dasha/Module II-A/` now contains all 13 canonical full lesson files.
 
