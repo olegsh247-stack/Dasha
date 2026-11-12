@@ -19,8 +19,9 @@
 - Module II — психодинамика личности: шесть полных оригиналов сохранены в GitHub `main`; шесть полных оригиналов также зеркалированы в Library `/Dasha/Module II/`.
 - Module II-A — ситуационное мышление: 13 полных оригиналов сохранены в GitHub и Library; Lesson 13 сверён после чтения и теперь полностью совпадает с GitHub-оригиналом. Отдельный файл с четырьмя реконструированными диалогами удалён 2026-11-12; ST-02 остаётся дополнительным кейсом, а не нумерованным уроком.
 - Module III — мотивационное интервьюирование MI-01…MI-33: завершён; 33 полных оригинала сохранены по одному каноническому файлу в GitHub и Library. Короткие самостоятельные дубли удалены; симуляции и пользовательские оценки не являются независимой аттестацией.
-- Отдельная последовательность психологии инвестиционной среды — завершены вводный этап и Lessons 2–12 плюс отдельная Integration Practice 1. Полные самостоятельные файлы в GitHub есть для Lessons 8–12 и практики; вводный этап и Lessons 2–7 остаются только в учебной истории. Library-зеркал нет. Следующий номер — Lesson 13; тема ещё не зафиксирована.
-- Компетенции и ограничения доказательств см. в [реестре](docs/learning/COMPETENCY-REGISTER.md).
+- Инвестиционная психология — завершены вводный этап и Lessons 2–12 плюс отдельная Integration Practice 1. Отдельные файлы в GitHub есть для Lessons 8–12 и практики; провенанс Lesson 11 не подтверждён, Lesson 12 — восстановленная архивная редакция, не дословный оригинал. Вводный этап и Lessons 2–7 не имеют самостоятельных полных файлов; Lesson 4 был полностью предоставлен в чате 2026-11-04, но отдельного архивного файла нет. Library-зеркал нет. Следующая точка — инвестиционный Lesson 13, тема не согласована.
+- Полная история программы, практик, исправлений и пробелов: [Psychology Learning History](docs/psychology/LEARNING-HISTORY.md). Структура домена и открытые gaps: [Psychology Domain Architecture](docs/psychology/DOMAIN-ARCHITECTURE.md).
+- Компетенции Psychology: [Psychology Competency Register](docs/psychology/COMPETENCY-REGISTER.md). Общий cross-domain index: [Cross-Domain Competency Index](docs/learning/COMPETENCY-REGISTER.md).
 
 ## Статус архивов
 
@@ -34,8 +35,10 @@
 
 - [Профессиональная идентичность и рабочие правила](docs/dasha-personality-development-and-competencies.md) — единственный источник постоянной профессиональной модели.
 - [Текущее состояние](docs/continuity/CURRENT-STATE.md) — краткий снимок прогресса.
-- [Журнал обучения](docs/learning/LEARNING-LOG.md) — хронология и доказательства.
-- [Реестр компетенций](docs/learning/COMPETENCY-REGISTER.md) — единственный источник уровней компетенций.
+- [История обучения Psychology](docs/psychology/LEARNING-HISTORY.md) — единственная полная хронология домена.
+- [Реестр компетенций Psychology](docs/psychology/COMPETENCY-REGISTER.md) — единственный источник уровней и очереди Psychology.
+- [Cross-Domain Learning Log](docs/learning/LEARNING-LOG.md) — только одобренные междоменные переносы.
+- [Cross-Domain Competency Index](docs/learning/COMPETENCY-REGISTER.md) — указатель доменных реестров и компетенций Core.
 - [Система обучения](docs/learning/LEARNING-SYSTEM.md) — иерархия источников и правила синхронизации.
 - [Casebook](docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md) — индекс кейсов и происхождения диалогов.
 - [Инструкция для межпроектного обучения](docs/plugin-skills/dasha-cross-project-learning.md) — отдельное правило переноса знаний; канонический профиль хранится отдельно.
