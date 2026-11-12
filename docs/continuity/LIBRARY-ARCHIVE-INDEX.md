@@ -16,7 +16,7 @@ The following is the current map. Earlier sections below are retained as dated h
 | Learning Log | `docs/learning/LEARNING-LOG.md`, PR #7 branch, v5.1 | `/Dasha/Dasha-Learning-Log.md`, v5.0 | GitHub log now retains both sources; Library copy still requires a supported update and readback. |
 | Competency Register | `docs/learning/COMPETENCY-REGISTER.md`, PR #7 branch, v3.1 | `/Dasha/Dasha-Competency-Register.md`, v3.1 | Content aligned; no level changes. |
 | Learning System | `docs/learning/LEARNING-SYSTEM.md`, PR #7 branch | `/Dasha/LEARNING-SYSTEM.md` | Content matches apart from terminal newline. |
-| Personality charter | `docs/dasha-personality-development-and-competencies.md`, main | Library root contains legacy v1 | GitHub main v2 is canonical; plugin core skill matches it. The Library v1 copy is preserved as a legacy snapshot pending migration of unique general-development rules and alignment with the separately approved risk-management track. |
+| Personality charter | `docs/dasha-personality-development-and-competencies.md`, PR #7 branch v3; `main` remains v2 | Library root contains legacy v1 | PR branch v3 adds the approved separate risk-management track; until merge, `main` v2 remains canonical. Plugin core skill is v2 and matches `main`, not the proposed v3. Library v1 is preserved as a legacy snapshot pending controlled migration of unique general-development rules. |
 | Casebook | `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md`, PR #7 branch | Library copy moved to trash 2026-11-12 | Unique verbatim fragments and the archive-preservation decision were transferred into the Learning Log; GitHub Casebook is a link-only index. |
 | Sync Gap Register | `docs/continuity/LIBRARY-SYNC-GAP-REGISTER.md`, PR #7 branch | Library copy moved to trash 2026-11-12 | Current GitHub copy is authoritative; historical differences are preserved in its dated sections. |
 | Archive Index | `docs/continuity/LIBRARY-ARCHIVE-INDEX.md`, PR #7 branch | Library copy moved to trash 2026-11-12 | Current GitHub copy is authoritative; dated historical records remain in the index. |
@@ -39,7 +39,7 @@ The following is the current map. Earlier sections below are retained as dated h
 
 ## Source-of-truth hierarchy
 
-1. `dasha-personality-development-and-competencies.md` — canonical charter for identity, professional model, durable principles, and boundaries.
+1. `dasha-personality-development-and-competencies.md` — canonical charter on `main` (v2) until PR #7 is merged; the branch proposes v3 with the approved risk-management track.
 2. `Dasha-Learning-Log.md` — chronological evidence, corrections, and provenance (**Version 5.0**, consolidated).
 3. `Dasha-Competency-Register.md` — current evidence levels and active learning queue (**Version 3.1**, consolidated).
 4. `LEARNING-SYSTEM.md` — rules connecting projects, chats, Library, and plugin.
@@ -51,8 +51,8 @@ GitHub repository: https://github.com/olegsh247-stack/Dasha/tree/docs/update-roo
 ## Current Library records
 
 - `Dasha-Learning-Log.md` — Library v5.0; the consolidated GitHub PR #7 branch master is v5.1 and includes the Library-source reconciliation appendix. The Library copy still needs a supported update and readback. The v3.3 pre-merge snapshot and GitHub delta are preserved in `/Dasha/archive/`.
-- `Dasha-Competency-Register.md` — v3.1; current master. MI-08 did not change competency levels. The single consolidated master includes the missing v2.5, v2.4, and later v2.3 history records. Psychology is the active focus; Engineering and UX/UI remain deferred. No competency levels changed. The v2.6 pre-merge snapshot and history delta are preserved in `/Dasha/archive/`.
-- `dasha-personality-development-and-competencies.md` — canonical charter. The plugin's `skills/dasha-core/SKILL.md` is its portable mirror. No separate duplicate charter file appears in the current `/Dasha` Library inventory. The plugin core skill is an intentional portable mirror, not a second learning archive.
+- `Dasha-Competency-Register.md` — v3.1; current master. MI-08 did not change competency levels. The single consolidated master includes the missing v2.5, v2.4, and later v2.3 history records. Psychology and risk management are the approved separate learning tracks; Engineering and UX/UI remain deferred. No competency levels changed. The v2.6 pre-merge snapshot and history delta are preserved in `/Dasha/archive/`.
+- `dasha-personality-development-and-competencies.md` — charter v2 remains canonical on `main`; PR #7 proposes v3. The Library root file is legacy v1. The plugin's `skills/dasha-core/SKILL.md` is currently v2 and matches `main`; synchronization to proposed v3 is pending. No exact duplicate charter file appears in the current `/Dasha` Library inventory.
 - `LEARNING-SYSTEM.md` — current operating rules for cross-project learning and synchronization.
 - `Dasha-Casebook-and-Dialogue-Archive.md` — obsolete Library case-summary archive moved to trash on 2026-11-12 after its unique verbatim fragments and archive-preservation decision were transferred into the GitHub Learning Log. The current GitHub Casebook is a link-only index.
 - `Module III/MI-19-when-change-seems-impossible.md` — sole canonical complete user-supplied MI-19 consultation and self-review; no numeric rating or competency-level promotion.
