@@ -1,13 +1,13 @@
 # Dasha — Library Synchronization Gap Register
 
-**Date:** 2026-11-12 (current reconciliation pass)  
-**Purpose:** Exact, evidence-based list of differences found when comparing the current Library records with the Dasha GitHub PR #7 branch `docs/update-root-readme-landing-page`.
+**Date:** 2026-11-12 (Psychology domain separation and provenance reconciliation)  
+**Purpose:** Exact, evidence-based list of differences between the Library records and the canonical domain-specific Psychology archive on GitHub PR #7 branch `docs/update-root-readme-landing-page`.
 
 ## Current verified state — 2026-11-12
 
 This section supersedes earlier status statements below where they conflict. Earlier dated entries remain as historical audit records.
 
-- **GitHub baseline:** `main` remains `c56dfd7cd40f4ca5882cb9b841214d43522e6d86`. PR #7 is open and unmerged. Its live head and diff size are intentionally not hardcoded here because this register is maintained on the PR branch. No merge has been performed.
+- **GitHub baseline:** `main` is `dd012ebae56cd6d40ce33041fd71fff322a200b0` at the 2026-11-12 check. PR #7 branch is 499 commits ahead / 17 behind, merge base `c56dfd7cd40f4ca5882cb9b841214d43522e6d86`; it remains open and unmerged. No merge has been performed.
 - **Library inventory:** 78 files under `/Dasha/`; current counts: Module I — 2; Module II — 6; Module II-A — 13; Module III — 33; archive — 16; the separate Cyrillic `/Даша/` folder is absent. A second-pass exact-duplicate screen found one duplicate pair: the two Module I files (same 64,296-byte size and identical 35,021-character extracted text). The `(1)` copy remains because the Library mutation API classifies it as a Project attachment. The two 7,904-byte Learning Log snapshots differed only in the internal Version field (1.1 vs 1.2); the redundant `v1.2-initial` copy was moved to trash on 2026-11-12, retaining the canonical v1.2 snapshot. No other exact duplicate pair was found in the 78-file `/Dasha/` inventory.
 - **Repository duplicate scan:** all 93 GitHub blobs on the current PR head were checked by blob SHA; no exact duplicate blobs remain after removing the redundant charter copy from `docs/plugin-skills/`. The plugin's external `skills/dasha-core/SKILL.md` remains an intentional runtime mirror.
 - **Cross-folder Library image duplicate:** `/Даша: уютная технологичная мастерская.png` and `/Dasha/Photo/PHOTO_DASHA_3.png` were byte-for-byte identical (SHA-256 `fcee8f04a1050459125097eecce7d5501fd30abbfeff324d65d269935e41a569`). The root-level copy was moved to trash; the project-folder copy remains.
@@ -15,8 +15,8 @@ This section supersedes earlier status statements below where they conflict. Ear
 - **Module II:** six complete originals remain in Library and GitHub main.
 - **Module II-A:** all 13 complete originals remain in Library and the PR #7 branch. All 13 were compared: 12 match after normalizing the terminal newline; Lesson 10 differs only in blank-line formatting, with substantive text preserved.
 - **Module III:** all 33 complete originals remain in Library and the PR #7 branch. The current Library folder listing returns 33 items. No short reconstructed standalone file is used as a substitute for a full original.
-- **Learning Log:** Library v5.0 (1,298 lines) was compared block-by-block with the PR branch v5.1. The GitHub branch now contains the union: Library-only MI-26 chronology, the Lesson 5 investment-psychology record, MI-14 practical outcome, MI-32 additional learning and limitations, unique Casebook verbatim fragments, and the archive-preservation decision. All other Library blocks have corresponding GitHub entries; wording/format differences are documented. The Library master remains v5.0 and could not be replaced through the available Project-attachment mutation route. Do not claim Library mirror parity until a supported update and readback are possible.
-- **Competency Register:** Library and PR branch are both v3.1 and match in content. No competency level changed. The plugin's v3.4 register is a compact plugin snapshot, not a replacement for the central register.
+- **Psychology Learning History:** the complete 87-entry GitHub Learning Log v5.2 was moved to `docs/psychology/LEARNING-HISTORY.md` without dropping entries. The global `docs/learning/LEARNING-LOG.md` is now a cross-domain transfer index v1.0. Library `Dasha-Learning-Log.md` remains v5.0 and is a legacy pre-domain-split copy; no domain-specific Psychology mirror exists. Do not claim synchronization.
+- **Psychology Competency Register:** Psychology evidence, queue, and v1.1–v3.2 history are now canonical in `docs/psychology/COMPETENCY-REGISTER.md` v3.2. The global `docs/learning/COMPETENCY-REGISTER.md` is a cross-domain index v1.0. Library `Dasha-Competency-Register.md` remains v3.1 and is a legacy pre-domain-split copy; no domain-specific Psychology mirror exists. No competency level changed.
 - **Casebook:** GitHub Casebook is a link-only index of the 33 complete original MI lessons. The obsolete 300-line Library Casebook summary archive was moved to trash on 2026-11-12 after its unique verbatim fragments and 2026-11-03 archive-preservation decision were transferred into the Learning Log; repeated case summaries were not copied.
 - **Archive snapshots:** the two removed v1.3 snapshot paths were verified to have exactly the same blob content as their v1.4 counterparts. Their removal does not discard unique content.
 - **Index and gap register:** current GitHub copies are authoritative on the PR branch. The stale Library copies of the Casebook, Archive Index, and Sync Gap Register were moved to trash on 2026-11-12 after their unique historical records were verified or transferred into GitHub.
@@ -98,7 +98,7 @@ The competency matrix and active learning queue match in substance. No competenc
 
 ## 5. Verification rule
 
-The central Learning Log and Competency Register synchronization is complete and consolidated. The Casebook index is mirrored. The remaining scope limitation is the standalone lesson/dialogue corpus, which is still held in GitHub and linked from the Library index rather than copied file-by-file. Preserve historical versions and provenance; never silently overwrite unique Library material.
+The former central Learning Log and Competency Register are now domain-separated on the PR #7 branch. The legacy Library v5.0/v3.1 copies are not synchronized with the new domain files. The Psychology Learning History and Psychology Competency Register have no Library mirrors yet. Preserve historical versions and provenance; never silently overwrite unique Library material.
 
 ## 6. Module III / MI-11 — 2026-11-08
 
@@ -372,6 +372,16 @@ The central Learning Log and Competency Register synchronization is complete and
 - **Module II:** all 6 Library originals match their GitHub `main` counterparts exactly.
 - **Module II-A:** all 13 Library originals are present; Lessons 9 and 11 match PR #7 branch files exactly. The user removed both previous Project-linked legacy attachments. PR #7 remains open and unmerged; this is not a `main` synchronization.
 - **Module III:** all 33 canonical originals are present. MI-33 was read through its Library artifact ID and matched GitHub exactly (421 lines; 22,512 extracted characters). The direct folder-list endpoint returned 32 items in one request, but search and full readback confirm MI-33 exists; treat this as a listing inconsistency. MI-31 matches exactly. MI-05 has 100 matching nonblank lines; the only differences are Markdown table boundary pipes in two tables. No substantive lesson text discrepancy remains.
-- **Investment-environment psychology:** standalone GitHub sources exist for Lessons 8–12 and Integration Practice 1, but Library mirrors are not present. The opening item and Lessons 2–7 remain Learning Log records only. Lesson 4's original was previously supplied in chat but is not available as a standalone source file; do not reconstruct it. These gaps remain explicitly open pending recovery or a separately approved import.
+- **Investment-environment psychology:** standalone GitHub files exist for Lessons 8–12 and Integration Practice 1, but Library mirrors are absent. Lesson 11 provenance is unconfirmed; Lesson 12 is a reconstructed archival edition, not a verbatim transcript. The introductory item and Lessons 2–7 have no standalone full-source files. Lesson 4's complete original was supplied in chat on 2026-11-04 but is not present as a standalone archive file; do not reconstruct it.
 - **Casebook:** Library and GitHub copies are not text-identical. The Library copy contains unique historical material. This is a preservation/merge issue, not a reason to overwrite either copy. A controlled merge remains open.
 - **Competencies:** no competency level or professional status changed during reconciliation.
+
+## 2026-11-12 — Psychology domain separation and provenance addendum
+
+- The complete 87-entry Psychology chronology is canonical in `docs/psychology/LEARNING-HISTORY.md` v5.2. The global Learning Log v1.0 is now an index for explicitly accepted cross-domain transfers only.
+- The Psychology competency matrix, evidence, active queue, and complete v1.1–v3.2 history are canonical in `docs/psychology/COMPETENCY-REGISTER.md` v3.2. The global Competency Index v1.0 contains Dasha Core/general competencies and pointers to independent professional domains.
+- Library `Dasha-Learning-Log.md` v5.0 and `Dasha-Competency-Register.md` v3.1 remain legacy copies. They are not mirrors of the new Psychology domain files. A supported upload and readback is still required.
+- Investment Lesson 11 is not source-verified; Lesson 12 is explicitly reconstructed. Neither may be labelled a verbatim user-supplied original until the exact source is found and compared.
+- The full Lesson 4 original was supplied in the 2026-11-04 conversation, but no standalone source file is present in the current archive. Lessons 2–7 and the introductory stage also lack standalone full-source files.
+- Module III recursive Library inventory currently returns 33 files and confirms MI-33. The older 32-item direct-list result is a historical listing inconsistency.
+- A deletion attempt for the exact duplicate Module I `(1)` file returned `project_library_mutation_unsupported`; the canonical file and duplicate remain. No further mutation attempt was made.
