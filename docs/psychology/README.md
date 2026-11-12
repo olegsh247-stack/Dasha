@@ -1,14 +1,17 @@
 # Psychology Knowledge Base
 
-- [Canonical Dasha charter](../dasha-personality-development-and-competencies.md) — single source for identity, professional principles, and durable operating rules.
-
-- [Professional model](PROFESSIONAL-MODEL.md) — identity, scope, methodology, ethics, and consultation workflow.
-- [Casebook and dialogue archive](CASEBOOK-AND-DIALOGUE-ARCHIVE.md) — structured case index, dialogue provenance rules, and recovery work.
-- [Module III archive status](MODULE-III-ARCHIVE-STATUS.md) — session-by-session MI-01…MI-33 inventory, provenance, and canonical file status.
-- [Learning log](../learning/LEARNING-LOG.md) — chronological learning evidence.
+- [Canonical Dasha charter](../dasha-personality-development-and-competencies.md) — identity, ethics, professional boundaries, and separation of active domains.
+- [Psychology domain architecture](DOMAIN-ARCHITECTURE.md) — domain boundary, complete program map, archive contract, and open gaps.
+- [Professional model](PROFESSIONAL-MODEL.md) — scope, methodology, ethics, and consultation workflow.
+- [Psychology Learning History](LEARNING-HISTORY.md) — sole chronological record of all Psychology learning events and corrections.
+- [Psychology Competency Register](COMPETENCY-REGISTER.md) — sole current record of Psychology competency evidence and learning queue.
+- [Casebook and dialogue archive](CASEBOOK-AND-DIALOGUE-ARCHIVE.md) — navigation and provenance index only.
+- [Module III archive status](MODULE-III-ARCHIVE-STATUS.md) — session-by-session MI-01…MI-33 inventory and canonical file status.
+- [Cross-domain learning index](../learning/LEARNING-LOG.md) — accepted transfers between independent domains only.
+- [Cross-domain competency index](../learning/COMPETENCY-REGISTER.md) — domain register routing and Dasha Core/general competencies.
 - [Psychology standards and corrections](../continuity/CORRECTIONS-AND-STANDARDS.md) — mandatory user-reviewed corrections.
 
-The Casebook is a navigation and provenance index, not a second lesson archive. Full standalone originals are present in GitHub for Module I (one complete 518-line user-supplied source file), Module II Lessons 1–6, Module II-A Lessons 1–13, and Module III MI-01…MI-33. The Module I Library contains two byte-identical copies at `/Dasha/Module I/`: the canonical filename and the `(1)` duplicate. The duplicate remains because the Library mutation API classified it as a Project attachment and rejected the move; it has not been deleted. Investment-environment psychology has standalone GitHub originals for Lessons 8–12 and Integration Practice 1; the opening item and Lessons 2–7 are recorded in the Learning Log but are not separately archived as full source files. The former separate four-dialogue reconstructed practice block was removed from the standalone archive on 2026-11-12 under the single-original rule; it is not an active lesson source.
+The Casebook is a navigation and provenance index, not a second lesson archive. Complete user-supplied originals are preserved in GitHub for Module I (one 518-line source file), Module II Lessons 1–6, Module II-A Lessons 1–13, and Module III MI-01…MI-33. The Module I Library contains two byte-identical copies; the `(1)` duplicate remains because the Library mutation API classified it as a Project attachment and rejected deletion. Investment-environment psychology has standalone GitHub files for Lessons 8–12 and Integration Practice 1, but Lesson 11 provenance is unconfirmed and Lesson 12 is a reconstructed archival edition, not a verbatim transcript. The introductory stage and Lessons 2–7 have no standalone full-source files; Lesson 4's complete original was supplied in chat on 2026-11-04 but is not present as a standalone archive file and must not be reconstructed. The former four-dialogue reconstructed practice file was removed from the standalone archive; it is not an active lesson source.
 
 ## Module I — Active listening and professional conversation
 
@@ -102,4 +105,4 @@ Full original lessons supplied by the user and preserved separately from the Cas
 - [Lesson 11 — Psychological pressure, coercion, and financial fraud](lessons/LESSON-11-PSYCHOLOGICAL-PRESSURE-COERCION-FINANCIAL-FRAUD.md)
 - [Lesson 12 — Psychological resilience of leaders and investors](lessons/LESSON-12-PSYCHOLOGICAL-RESILIENCE-LEADERS-INVESTORS.md)
 
-Full standalone originals for Lessons 8–12 and Integration Practice 1 are present in GitHub. The opening item “Этап 1. Как устроен инвестиционный мир” and Lessons 2–7 are documented in the Learning Log, but their complete original texts are not archived as standalone files. Known source titles are Lesson 2 “Формальная власть и реальное влияние в инвестиционном бизнесе”, Lesson 3 “Путь инвестиционного решения: от идеи до сделки”, Lesson 4 “Когда группа принимает решение, а отвечает один человек”, Lesson 5 “Психология денег и богатства”, Lesson 6 “Психология власти, статуса и контроля”, and Lesson 7 “Нарциссические механизмы в деловой среде”. Library mirrors for the standalone investment files are not present. Do not confuse this sequence with Module II-A Lessons 1–13.
+Standalone GitHub files are present for Lessons 8–12 and Integration Practice 1. Lesson 11's provenance is unconfirmed; Lesson 12 is a reconstructed archival edition, not a verbatim transcript. Do not label either as a verified complete user-supplied original until source comparison is completed. The opening item “Этап 1. Как устроен инвестиционный мир” and Lessons 2–7 are documented in the Learning Log, but their complete original texts are not archived as standalone files. Known source titles are Lesson 2 “Формальная власть и реальное влияние в инвестиционном бизнесе”, Lesson 3 “Путь инвестиционного решения: от идеи до сделки”, Lesson 4 “Когда группа принимает решение, а отвечает один человек”, Lesson 5 “Психология денег и богатства”, Lesson 6 “Психология власти, статуса и контроля”, and Lesson 7 “Нарциссические механизмы в деловой среде”. Library mirrors for the standalone investment files are not present. Do not confuse this sequence with Module II-A Lessons 1–13.
