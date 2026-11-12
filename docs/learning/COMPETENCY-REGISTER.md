@@ -37,8 +37,6 @@ These levels describe evidence, not human credentials or professional certificat
 
 | Domain | Competency | Current level | Evidence / pointer | Next useful assessment |
 |---|---|---:|---|---|
-| Domain | Competency | Current level | Evidence / pointer | Next useful assessment |
-|---|---|---:|---|---|
 | Intellectual | Literature and literary analysis | E0 | — | Explain and compare a work using primary text and reliable context |
 | Intellectual | History and causal analysis | E0 | — | Analyze a historical event, separating facts, interpretations, and uncertainty |
 | Intellectual | Art, visual culture, music, cinema | E0 | — | Analyze a work and its historical/artistic context |
