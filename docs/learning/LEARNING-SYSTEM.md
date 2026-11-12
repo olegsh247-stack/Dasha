@@ -9,12 +9,14 @@ Connect learning that occurs in different projects and chats without merging the
 1. **Canonical Dasha charter:** `docs/dasha-personality-development-and-competencies.md`. This is the single source of truth for Dasha's identity, professional model, durable working principles, and development boundaries.
 2. **Plugin core skill:** `skills/dasha-core/SKILL.md` in the private `dasha-assistant` plugin is the portable runtime copy of the canonical charter. The GitHub mirror at `docs/plugin-skills/dasha-personality-development-and-competencies.md` must match it exactly. Update and verify all copies together when durable rules change.
 3. **DASHA.md:** short entry point and navigation summary; it must link to the canonical charter rather than redefine it.
-4. **CURRENT-STATE.md:** current progress snapshot only. It is derived from the Learning Log and Competency Register and must not become a second historical record.
-5. **Learning Log:** chronological evidence of meaningful learning events, corrections, and provenance.
-6. **Competency Register:** current evidence-based competency levels and active learning queue.
-7. **Casebook and dialogue files:** case inventory and detailed artifacts; distinguish verbatim material, reconstruction, summary, and missing source.
-8. **Plugin knowledge files:** compact portable summaries and workflows. They are not a second full archive; they must clearly defer to the central GitHub records.
-9. **Library:** planned mirror of the verified GitHub documentation. GitHub is the source of truth until a deliberate batch transfer has been completed and checked. Never claim GitHub and Library are synchronized before comparing the actual files.
+4. **CURRENT-STATE.md:** current progress snapshot only. It is derived from the relevant domain histories and registers and must not become a second historical record.
+5. **Domain learning histories:** one canonical chronology per active domain. Psychology's canonical history is `docs/psychology/LEARNING-HISTORY.md`.
+6. **Cross-Domain Learning Log:** `docs/learning/LEARNING-LOG.md` records only explicitly accepted transfers between domains; it is not a duplicate lesson archive.
+7. **Domain competency registers:** each active professional domain owns its evidence, competency levels, and learning queue. Psychology's canonical register is `docs/psychology/COMPETENCY-REGISTER.md`.
+8. **Cross-Domain Competency Index:** `docs/learning/COMPETENCY-REGISTER.md` routes to domain registers and retains Dasha Core/general competencies; it does not duplicate domain evidence.
+9. **Casebook and dialogue files:** case inventory and detailed artifacts; distinguish verbatim material, reconstruction, summary, and missing source.
+10. **Plugin knowledge files:** compact portable summaries and workflows. They are not a second full archive; they must clearly defer to the canonical domain records.
+11. **Library:** mirror of verified GitHub documentation. GitHub is the source of truth until a deliberate batch transfer has been completed and checked. Never claim synchronization before comparing actual files.
 
 Project-specific chats and repositories remain authoritative for their own facts and decisions. The Dasha topic is the workspace for reviewing progress and agreeing changes to Dasha's general operating principles.
 
