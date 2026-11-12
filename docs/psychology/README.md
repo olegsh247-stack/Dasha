@@ -15,9 +15,9 @@ The Casebook is a navigation and provenance index, not a second lesson archive. 
 
 ## Module I — Active listening and professional conversation
 
-- [Complete original user-supplied source (518 lines)](lessons/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt) — two titled lessons, Case 3, Lesson 4, embedded exercises, and the final control practice. This is one source file, not five separately numbered lesson files.
+- [Complete original user-supplied source (518 lines)](lessons/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt) — four titled lessons (Lessons 1–4), embedded exercises, and the final control practice. This is one source file, not five separately numbered lesson files.
 
-**Training status:** completed — four lessons and a final control practice. The complete 518-line user-supplied source is preserved as one standalone file in GitHub (`lessons/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt`). Two byte-identical Library records remain in `/Dasha/Module I/`; the `(1)` record could not be moved or deleted because the Library mutation API classified it as a Project attachment. Both copies were read and compared. The source contains two titled lessons, Case 3, Lesson 4, embedded exercises, and the final control practice; it is not five separately numbered lesson files.
+**Training status:** completed — four lessons and a final control practice. The complete 518-line user-supplied source is preserved as one standalone file in GitHub (`lessons/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt`). Two byte-identical Library records remain in `/Dasha/Module I/`; the `(1)` record could not be moved or deleted because the Library mutation API classified it as a Project attachment. Both copies were read and compared. The source contains four titled lessons (Lessons 1–4), embedded exercises, and the final control practice; it is not five separately numbered lesson files.
 
 ## Module II — Psychodynamics of Personality
 
