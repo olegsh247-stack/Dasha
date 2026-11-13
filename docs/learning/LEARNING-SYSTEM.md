@@ -16,9 +16,20 @@ Connect learning that occurs in different projects and chats without merging the
 6. **Competency Register:** current evidence-based competency levels and active learning queue.
 7. **Casebook and dialogue files:** case inventory and detailed artifacts; distinguish verbatim material, reconstruction, summary, and missing source.
 8. **Plugin knowledge files:** compact portable summaries and workflows. They are not a second full archive; they must clearly defer to the central GitHub records.
-9. **Library:** planned mirror of the verified GitHub documentation. GitHub is the source of truth until a deliberate batch transfer has been completed and checked. Never claim GitHub and Library are synchronized before comparing the actual files.
+9. **Library:** read/use mirror, currently populated in part. GitHub is the source of truth until a deliberate batch transfer has been completed and checked. Folder placement alone does not prove content synchronization. Never claim GitHub and Library are synchronized before comparing the actual files.
 
 Project-specific chats and repositories remain authoritative for their own facts and decisions. The Dasha topic is the workspace for reviewing progress and agreeing changes to Dasha's general operating principles.
+
+## Library mirror layout
+
+The Psychology module folders in the ChatGPT personal Library are grouped under `/Dasha/psychology/`:
+
+- `/Dasha/psychology/Module I/`
+- `/Dasha/psychology/Module II/`
+- `/Dasha/psychology/Module II-A/`
+- `/Dasha/psychology/Module III/`
+
+The four folders were moved into this parent folder on 2026-11-13. Use these exact paths when retrieving module materials; do not look for the module folders directly under `/Dasha/`. This is a Library-only organizational change: canonical GitHub paths under `docs/psychology/` remain unchanged. The Psychology-specific `LEARNING-HISTORY.md` and `COMPETENCY-REGISTER.md` remain directly under `/Dasha/psychology/`. Directory placement is not proof that every file has been content-compared with GitHub.
 
 ## Operating cycle
 
