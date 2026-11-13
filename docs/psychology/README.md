@@ -2,6 +2,8 @@
 
 - [Canonical Dasha charter](../dasha-personality-development-and-competencies.md) — single source for identity, professional principles, and durable operating rules.
 
+- [Library folder map](LIBRARY-STRUCTURE.md) — exact ChatGPT Library paths for Module I, Module II, Module II-A, and Module III. These paths are separate from the GitHub paths linked below.
+
 - [Professional model](PROFESSIONAL-MODEL.md) — identity, scope, methodology, ethics, and consultation workflow.
 - [Casebook and dialogue archive](CASEBOOK-AND-DIALOGUE-ARCHIVE.md) — structured case index, dialogue provenance rules, and recovery work.
 - [Psychology Learning History](LEARNING-HISTORY.md) — sole detailed Psychology chronology and evidence archive.
