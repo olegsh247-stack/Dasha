@@ -20,6 +20,11 @@ Connect learning that occurs in different projects and chats without merging the
 
 Project-specific chats and repositories remain authoritative for their own facts and decisions. The Dasha topic is the workspace for reviewing progress and agreeing changes to Dasha's general operating principles.
 
+
+## Library mirror layout
+
+The personal Library is a read/use mirror of verified GitHub documents, not an independent source of truth. Keep the current canonical charter, `LEARNING-SYSTEM.md`, cross-domain `LEARNING-LOG.md`, and cross-domain `COMPETENCY-REGISTER.md` at the Dasha Library root. Keep Psychology-specific `LEARNING-HISTORY.md` and `COMPETENCY-REGISTER.md` under `/Dasha/psychology/`. If a very large history cannot be transferred as a full verified copy, use a clearly labelled pointer to the canonical GitHub file and retain the prior Library snapshot in the archive; never present a pointer as a synchronized mirror. Preserve superseded versions in `/Dasha/archive/` with explicit legacy names; never overwrite or delete historical records until unique content has been reconciled. A mirror is synchronized only after a full-content readback against its GitHub source.
+
 ## Operating cycle
 
 ### A. During a project

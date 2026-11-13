@@ -36,7 +36,7 @@ The canonical lesson archive and six extracted domain records are now present in
 
 | Sequence / block | Scope and contents | Archive status |
 |---|---|---|
-| **Module I — Active listening and professional conversation** | One complete 518-line user-supplied source. It contains four titled lessons (Lessons 1–4), embedded exercises, and a final control practice. | Complete source file in GitHub. One corrected canonical Library copy remains at `/Dasha/Module I/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE-CORRECTED.txt`; the former exact duplicate was removed from the Library on 2026-11-12. |
+| **Module I — Active listening and professional conversation** | One complete 518-line user-supplied source. It contains four titled lessons (Lessons 1–4), embedded exercises, and a final control practice. | Complete source file in GitHub. The corrected canonical Library copy at `/Dasha/Module I/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE-CORRECTED.txt` matches it exactly. Two older, mutually identical 64,296-byte copies remain in `/Dasha/Module I/`: `MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt` and `MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE(1).txt`. The Library mutation API rejected moving these source copies. They remain legacy snapshots in place and must not be described as deleted. |
 | **Module II — Psychodynamics of Personality** | Six lessons, including the integrated case in Lesson 6. Covers internal conflict, defenses, repeating scenarios, transference/countertransference, defensive maturity, and integrated formulation. | Six complete user-supplied originals in GitHub and six standalone Library mirrors. Lesson 6 was supplied twice with identical content and is stored once. |
 | **Module II-A — Situational thinking** | Thirteen lessons on complex, ambiguous human and organizational situations. This is an independent applied block, not a continuation of Module II or Module III. | Thirteen complete user-supplied originals in GitHub and Library. Lesson 10 has a formatting-only blank-line difference. The former separate four-dialogue reconstructed practice file was removed from the standalone archive. ST-02 is an additional case, not a numbered lesson. |
 | **Module III — Motivational Interviewing** | MI-01…MI-33, completed as a 33-session learning sequence. | One complete user-supplied original per session in GitHub and Library. Identified short/reconstructed standalone duplicates were removed. MI-33 was read back and matched exactly. MI-05 has table-boundary formatting differences without substantive text loss; MI-31 has a Library filename difference but matching content. |
@@ -91,7 +91,7 @@ A file's presence does not prove that it is a verbatim original. The current sta
 2. Library Learning Log v5.0 is a legacy pre-domain-split record; the canonical Psychology Learning History is v5.3 and has no Library mirror. They are not synchronized.
 3. Library Competency Register remains v3.1; the canonical Psychology register is based on GitHub v3.3. They are not synchronized.
 4. The Library Casebook contains unique historical material not present in the GitHub Casebook. Do not overwrite it wholesale; a controlled, content-preserving reconciliation is required.
-5. One corrected canonical Module I copy remains in the personal Library. The former exact duplicate was removed on 2026-11-12 and the Library inventory was rechecked.
+5. The corrected canonical Module I copy matches GitHub. Two older, mutually identical copies remain in `/Dasha/Module I/`. The Library mutation API rejected moving these source copies. Do not claim they were deleted; they remain legacy snapshots in place and are not canonical.
 6. The current Library inventory contains the Module I, II, II-A, and III folders, but the `/Dasha/psychology/lessons` and `/Dasha/psychology/dialogues` folders have no standalone investment-psychology mirrors.
 
 ### Non-substantive differences
@@ -120,6 +120,6 @@ A file's presence does not prove that it is a verbatim original. The current sta
 4. Reconcile the Library Casebook without losing unique material.
 5. Update the Library Learning History and Psychology Competency Register mirrors, then read them back and compare.
 6. Import the six standalone investment-psychology files to Library only after the canonical GitHub files and provenance labels are verified.
-7. Keep exactly one corrected canonical Module I copy in the Library; the former exact duplicate has been removed and this item is complete.
+7. Reconcile the two retained legacy Module I copies against the recursive Library inventory. Preserve them until exact locations and content differences are verified; then decide whether to archive or remove them. The corrected canonical copy remains the only active source.
 
 **Completion criterion:** Psychology is structurally represented as an independent domain only when every sequence and practice has a canonical pointer, every artifact has an honest provenance label, every source gap is explicit, the full learning history is preserved, and Library synchronization is verified rather than assumed.
