@@ -26,12 +26,16 @@ The casebook currently contains structured case summaries, not a complete verbat
 
 ## Module I — Active listening and professional conversation
 
-**Archive status: complete.** The full user-supplied original is preserved in one 518-line source file. It contains four titled lessons (Lessons 1–4), embedded exercises, and the final control practice.
+**Archive status: complete.** The complete user-supplied original is preserved in the source archive and published as four separate, full-text lesson files. Each lesson file contains its complete corresponding source segment; no summaries, reconstructions, or shortened substitutes are used.
 
-- [Complete original user-supplied source](lessons/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt)
+- [Lesson 1 — Active listening: listening to understand](lessons/MODULE-I-LESSON-01-ACTIVE-LISTENING.md)
+- [Lesson 2 — Reflecting emotions and implicit meaning](lessons/MODULE-I-LESSON-02-REFLECTING-EMOTIONS-AND-MEANING.md)
+- [Lesson 3 — The leader who does not delegate](lessons/MODULE-I-LESSON-03-LEADER-WHO-DOES-NOT-DELEGATE.md)
+- [Lesson 4 — Working with the interlocutor's resistance](lessons/MODULE-I-LESSON-04-WORKING-WITH-CLIENT-RESISTANCE.md)
 
-The third lesson is titled **«Занятие 3 — „Руководитель, который не делегирует“»**; it is a lesson, not a separate case.
+- [Complete original user-supplied source (master archive)](lessons/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt)
 
+The four standalone lesson files are exact, unabridged segments of the master source. The master archive is retained as the provenance reference. Lesson 3 is a lesson, not a separate case.
 ## Module II — Psychodynamics of Personality
 
 **Archive status: complete for all six supplied lesson originals.** Lessons 1–6 are archived in the intended sequence. The files preserve the complete source texts supplied by the user; Lesson 6 was supplied twice with identical content and is stored once.
