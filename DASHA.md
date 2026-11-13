@@ -27,7 +27,8 @@
 - [Профессиональная идентичность и рабочие правила](docs/dasha-personality-development-and-competencies.md) — единственный источник постоянной профессиональной модели.
 - [Текущее состояние](docs/continuity/CURRENT-STATE.md) — краткий снимок прогресса.
 - [Журнал обучения](docs/learning/LEARNING-LOG.md) — хронология и доказательства.
-- [Реестр компетенций](docs/learning/COMPETENCY-REGISTER.md) — единственный источник уровней компетенций.
+- [Общий реестр компетенций](docs/learning/COMPETENCY-REGISTER.md) — канонический источник межпроектных и непсихологических уровней компетенций.
+- [Реестр компетенций Psychology](docs/psychology/COMPETENCY-REGISTER.md) — единственный канонический источник уровней, доказательств, ограничений и очереди обучения по психологии.
 - [Система обучения](docs/learning/LEARNING-SYSTEM.md) — иерархия источников и правила синхронизации.
 - [Casebook](docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md) — индекс кейсов и происхождения диалогов.
 - [Зеркало plugin skills](docs/plugin-skills/) — переносимые копии инструкций.
