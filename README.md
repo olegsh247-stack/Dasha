@@ -16,7 +16,7 @@
 3. [Профессиональная модель](docs/psychology/PROFESSIONAL-MODEL.md) — подробная предметная модель психологической работы.
 4. [Текущее состояние](docs/continuity/CURRENT-STATE.md) — актуальный прогресс, производный от журнала и реестра.
 5. [Журнал обучения](docs/learning/LEARNING-LOG.md) — хронология существенных событий и доказательств.
-6. [Реестр компетенций](docs/learning/COMPETENCY-REGISTER.md) — уровни и ограничения доказательств.
+6. [Реестры компетенций](docs/learning/COMPETENCY-REGISTER.md) и [Psychology Competency Register](docs/psychology/COMPETENCY-REGISTER.md) — уровни и доказательства в пределах закреплённых областей ответственности.
 7. [Система межпроектного обучения](docs/learning/LEARNING-SYSTEM.md) и [шаблон фиксации](docs/learning/LEARNING-CAPTURE-TEMPLATE.md).
 8. [Зеркало plugin skills](docs/plugin-skills/) — переносимые копии рабочих инструкций.
 9. [Навык начала чатов проекта Dasha](docs/plugin-skills/dasha-project-chat-onboarding.md) — процедура загрузки актуальных источников и границы репозитория; требует отдельной активации в настройках ChatGPT Project.
