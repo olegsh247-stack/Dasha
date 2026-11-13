@@ -122,4 +122,6 @@ A file's presence does not prove that it is a verbatim original. The current sta
 6. Import the six standalone investment-psychology files to Library only after the canonical GitHub files and provenance labels are verified.
 7. Reconcile the two retained legacy Module I copies against the recursive Library inventory. Preserve them until exact locations and content differences are verified; then decide whether to archive or remove them. The corrected canonical copy remains the only active source.
 
+For the exact ChatGPT Library paths and retrieval rules, see [Library folder map](LIBRARY-STRUCTURE.md). GitHub lesson paths in this repository remain unchanged; the Library folder move does not imply a GitHub repository migration.
+
 **Completion criterion:** Psychology is structurally represented as an independent domain only when every sequence and practice has a canonical pointer, every artifact has an honest provenance label, every source gap is explicit, the full learning history is preserved, and Library synchronization is verified rather than assumed.
