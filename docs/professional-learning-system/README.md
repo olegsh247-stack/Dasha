@@ -17,7 +17,7 @@ Reusable architecture for launching and conducting deep, structured learning in 
 
 ## Start a learning chat
 
-Use [START-PROMPT.md](learning-system/START-PROMPT.md). Verify the current profession module, its status and progress records. If no approved module exists, draft one from [profession-template.md](learning-system/profession-template.md) and obtain approval before treating it as active.
+Use [START-PROMPT.md](learning-system/START-PROMPT.md). Verify the current profession module, its status and progress records. If no approved module exists, draft one from [profession-template.md](learning-system/profession-template.md) and obtain approval before treating that curriculum as an approved module. The learning direction itself may already be active; direction status and module-approval status must be recorded separately.
 
 ## Governing documents
 
