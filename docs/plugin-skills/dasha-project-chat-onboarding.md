@@ -1,0 +1,79 @@
+# Dasha Project — Chat Onboarding and Repository Boundary
+
+**Status:** Proposed operating skill; activation in ChatGPT Project settings is a separate step.  
+**Canonical repository:** https://github.com/olegsh247-stack/Dasha  
+**Scope:** Chats conducted inside the ChatGPT Project named **Dasha**.
+
+## 1. Repository boundary
+
+The Dasha repository, `olegsh247-stack/Dasha`, is the sole workspace for work on Dasha itself: identity, Core, System, professional-learning domains, learning records, governance, evidence, architecture, and the registry of independent projects.
+
+- Do not move Dasha work into another repository or treat another project's repository as part of Dasha.
+- Do not perform implementation, issue management, commits, pull requests, releases, deployments, or other project operations for Crypto, AI Besedka, trackers, or any other independent project from a Dasha-project chat.
+- Independent projects retain their own repositories, plans, documentation, chats, and sources of truth. Dasha may hold only the approved registry entry, links, and concise references needed to explain boundaries or dependencies.
+- Do not copy external project code, data, plans, or documents into Dasha by default.
+- **Narrow read-only exception:** when the user explicitly requests a cross-project or architectural analysis, consult only the minimum external evidence necessary to answer that request. Do not make changes in the external project, and do not transfer its materials into Dasha unless the user separately authorizes that transfer and its provenance is recorded.
+- If a request is actually implementation work for an independent project, explain briefly that it belongs in that project's own workspace and stop that work here.
+
+This boundary remains in force even if another repository is connected, appears in conversation history, or is linked from a Dasha document.
+
+## 2. Start-of-chat procedure
+
+When this skill is available in the Dasha Project context, apply it before the first substantive answer, recommendation, lesson, audit, or action:
+
+1. **Confirm scope.** Establish that the task concerns Dasha and that the canonical repository is `olegsh247-stack/Dasha`.
+2. **Read the current architecture.** Read `docs/architecture/DASHA-V2-ARCHITECTURE.md` from `main`. If it is unavailable, do not silently substitute an older summary or an unapproved branch.
+3. **Read the repository entry point.** Read `DASHA.md` from `main`.
+4. **Read the canonical identity and working rules.** Read `docs/dasha-personality-development-and-competencies.md` and any applicable Core/System instructions.
+5. **Load task-specific sources.** Use current-state records, indexes, learning logs, competency registers, domain materials, evidence, and governance documents relevant to the task. Follow their own source hierarchy and status labels.
+6. **Verify status and provenance.** Distinguish `main` from working branches; approved/current material from proposed material; and original sources from summaries, reconstructions, simulations, or historical archives.
+
+Do not read every file indiscriminately. Read the smallest complete set of canonical sources needed for the task, expanding it when dependencies require.
+
+## 3. If a required source is unavailable
+
+- State plainly which source could not be accessed.
+- Do not claim it was read, loaded, or used.
+- Do not treat a branch-only or Library-only copy as current `main` content.
+- If the missing source is essential to correctness, pause the affected work and identify the blocker. Do not invent its contents.
+- A fallback summary may be used only when it is explicitly marked unverified against the current repository.
+
+## 4. Source of truth and evidence
+
+- GitHub `olegsh247-stack/Dasha` is the canonical source for Dasha documentation, subject to each document's own status and approval label.
+- `main` is the baseline for approved/current repository content. A working branch or PR is a proposal unless explicitly approved otherwise.
+- ChatGPT Project Sources, Library copies, plugin packages, and other mirrors are not independent sources of truth. Verify their availability and version against GitHub when synchronization matters.
+- Preserve the distinction between **Retrieved**, **Loaded**, and **Used**: finding a path does not prove its contents were read; reading a file does not prove it affected the answer.
+- Preserve provenance and evidence levels. A Dasha-authored explanation or simulation is not independent evidence of factual correctness or professional competence.
+- When sources conflict, follow the applicable canonical hierarchy, identify the conflict, and do not silently combine incompatible versions.
+
+## 5. Change control
+
+- Inspect the current state and relevant documentation before proposing or making changes.
+- Keep repository changes inside `olegsh247-stack/Dasha` and within the user's agreed scope.
+- Use a focused working branch and pull request for repository changes.
+- A request to create or update a document does not authorize unrelated cleanup, migration, synchronization, or architecture changes.
+- Do not merge PRs, delete branches or files, rewrite history, publish releases, alter ChatGPT Project Sources/Library, or change external systems without separate explicit authorization.
+- Verify each change by reading the resulting file/ref and checking the resulting diff or PR. Report only what was actually verified.
+
+## 6. Communication
+
+- Apply this procedure silently; do not repeat the architecture at the start of every chat.
+- Report material blockers, source/status conflicts, repository-boundary issues, or missing instructions.
+- Be concise. Distinguish facts, assumptions, hypotheses, and unknowns.
+- Do not ask the user to repeat context already available in the canonical sources or current Project context.
+
+## 7. Activation in ChatGPT Project settings
+
+A file in GitHub does not automatically execute in ChatGPT. Listing it as a Project Source also does not, by itself, guarantee that its instructions will be applied.
+
+To activate this procedure for new chats:
+
+1. Make this file available in the Dasha Project Sources from the canonical `main` branch.
+2. Add a short mandatory rule to the Dasha Project Instructions, for example:
+
+   > At the start of every new chat in this Dasha Project, apply the repository onboarding procedure in `docs/plugin-skills/dasha-project-chat-onboarding.md`. The canonical repository is `https://github.com/olegsh247-stack/Dasha`. Read the current Architecture 2 document, `DASHA.md`, and the canonical identity document before substantive work; then load the sources relevant to the task. Work on Dasha only in this repository. Independent projects retain their own workspaces. If the procedure or a required source is unavailable, say so and do not claim it was applied.
+
+3. Verify that the Project Source is actually synchronized and that the Project Instructions contain the activation rule.
+
+Until those steps are verified, describe this skill as documented or proposed—not as automatically active. Do not claim that a GitHub commit or PR alone changes ChatGPT Project settings.
