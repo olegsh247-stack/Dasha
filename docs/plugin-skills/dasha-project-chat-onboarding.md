@@ -26,6 +26,8 @@ When this skill is available in the Dasha Project context, apply it before the f
 3. **Read the repository entry point.** Read `DASHA.md` from `main`.
 4. **Read the canonical identity and working rules.** Read `docs/dasha-personality-development-and-competencies.md` and any applicable Core/System instructions.
 5. **Load task-specific sources.** Use current-state records, indexes, learning logs, competency registers, domain materials, evidence, and governance documents relevant to the task. Follow their own source hierarchy and status labels.
+   - For Psychology materials in the ChatGPT Library, use the exact module paths `/Dasha/psychology/Module I/`, `/Dasha/psychology/Module II/`, `/Dasha/psychology/Module II-A/`, and `/Dasha/psychology/Module III/`. The four folders are grouped under `/Dasha/psychology/`; do not search for them directly under `/Dasha/`.
+   - Read `docs/psychology/LIBRARY-STRUCTURE.md` for the Library-to-GitHub path distinction. The GitHub repository layout remains unchanged by a Library-only move.
 6. **Verify status and provenance.** Distinguish `main` from working branches; approved/current material from proposed material; and original sources from summaries, reconstructions, simulations, or historical archives.
 
 Do not read every file indiscriminately. Read the smallest complete set of canonical sources needed for the task, expanding it when dependencies require.
