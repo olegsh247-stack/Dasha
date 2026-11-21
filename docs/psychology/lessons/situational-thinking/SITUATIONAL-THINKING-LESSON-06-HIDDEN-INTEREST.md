@@ -8,7 +8,7 @@ provenance: user-supplied original lesson; embedded consultation is a fictional 
 source_status: full text supplied in conversation on 2026-11-04
 ---
 
-# Ситуационное мышление · Занятие 6
+# Урок М02-12 — Ситуационное мышление
 
 ## Скрытый интерес: чего человек добивается, не говоря об этом прямо
 
