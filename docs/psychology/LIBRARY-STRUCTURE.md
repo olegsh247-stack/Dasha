@@ -6,25 +6,29 @@
 
 ## Current Library structure
 
-The four Psychology module folders are grouped under the Psychology folder in the Dasha Library:
+The three Psychology module folders are grouped under the Psychology folder in the Dasha Library:
 
 ```text
-/Dasha/
-└── psychology/
-    ├── Module I/
-    ├── Module II/
-    ├── Module II-A/
-    └── Module III/
+/Dasha/psychology/
+├── Модуль 1/
+├── Module 2/
+├── Module 3/
+├── lessons/                  # GitHub-aligned domain archive mirror
+├── dialogues/
+├── LEARNING-HISTORY.md
+└── COMPETENCY-REGISTER.md
 ```
 
 Use these exact paths:
 
 | Module | Library path | Position |
 |---|---|---|
-| Module I | `/Dasha/psychology/Module I/` | Active listening and professional conversation |
-| Module II | `/Dasha/psychology/Module II/` | Psychodynamics of Personality |
-| Module II-A | `/Dasha/psychology/Module II-A/` | Situational Thinking; a separate applied block after Module II and before Module III |
-| Module III | `/Dasha/psychology/Module III/` | Motivational Interviewing (MI-01…MI-33) |
+| Current module | Target Library path | Contents |
+|---|---|---|
+| Модуль 1 | `/Dasha/psychology/Модуль 1/` | М01-01–М01-04 — four lessons; М01-05 — complete original |
+| Module 2 | `/Dasha/psychology/Module 2/` | М02-01–М02-06 — psychodynamics; М02-07–М02-19 — situational thinking |
+| Module 3 | `/Dasha/psychology/Module 3/` | М03-01…М03-33; legacy MI-01…MI-33 retained for source traceability |
+
 
 The folder move was confirmed by a recursive Library listing on 2026-11-13. This verifies the current folder placement, not complete file-by-file synchronization with GitHub.
 
@@ -53,4 +57,4 @@ Do not rewrite GitHub links to imitate Library paths. Use this map when navigati
 2. For Psychology progress and historical chronology, use the domain-specific register and history directly under `/Dasha/psychology/`.
 3. GitHub remains the canonical source for Dasha documentation.
 4. A matching folder name, file name, or file count does not prove that Library content matches GitHub. Claim synchronization only after reading back and comparing the complete relevant files.
-5. Keep Module II-A distinct from Module II and Module III. Its placement between II and III is curricular, not merely alphabetical.
+5. Use current identifiers М01-01–М01-05, М02-01–М02-19, and М03-01–М03-33 in Library navigation. Legacy MI identifiers and source filenames are secondary provenance keys. Module 2 is one 19-lesson sequence. The former Module II-A originals are lessons 7–19; retain their source filenames/identifiers for provenance, but classify them under Module 2. Module 3 follows Module 2.

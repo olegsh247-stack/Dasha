@@ -1,3 +1,5 @@
+**Учебный идентификатор: М02-12**
+
 ---
 track: Situational Thinking
 lesson: 6

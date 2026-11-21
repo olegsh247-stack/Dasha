@@ -1,3 +1,5 @@
+**Учебный идентификатор: М02-13**
+
 ---
 track: Situational Thinking
 lesson: 7
@@ -6,7 +8,7 @@ provenance: user-supplied original lesson; embedded consultation is a fictional 
 source_status: full text supplied in conversation on 2026-11-04
 ---
 
-# Занятие 7. Конфликт интересов и рационализация
+# Урок М02-13. Конфликт интересов и рационализация
 
 **Ситуационное мышление · Практический кейс**
 

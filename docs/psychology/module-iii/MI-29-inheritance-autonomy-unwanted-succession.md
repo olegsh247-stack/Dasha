@@ -1,4 +1,4 @@
-# MI-29. Наследник, который не хочет управлять капиталом
+# М03-29 (legacy MI-29). Наследник, который не хочет управлять капиталом
 
 **Модуль III · Motivational Interviewing and Motivational Psychology**
 

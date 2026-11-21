@@ -25,8 +25,8 @@ Psychology is an independent professional domain of Dasha. It is active and equa
 5. **Psychology Competency Register** — `COMPETENCY-REGISTER.md`. The sole current record of Psychology competency levels, evidence, limitations, and the domain learning queue.
 6. **Canonical lesson and practice files** — complete source artifacts, one canonical standalone file per lesson where a source file exists.
 7. **Casebook** — `CASEBOOK-AND-DIALOGUE-ARCHIVE.md`. Navigation and provenance index only; never a replacement for lesson originals.
-8. **Module III archive status** — `MODULE-III-ARCHIVE-STATUS.md`. Detailed per-session provenance and canonical-file status for MI-01…MI-33.
-9. **Situational-thinking source inventory and recovery note** — `SITUATIONAL-THINKING-SOURCE-INVENTORY.md` and `SITUATIONAL-THINKING-LESSONS-06-07-ARCHIVE.md`; detailed source mapping for Module II-A only.
+8. **Module 3 archive status** — `MODULE-III-ARCHIVE-STATUS.md`. Detailed per-session provenance and canonical-file status for MI-01…MI-33.
+9. **Situational-thinking source inventory and recovery note** — `SITUATIONAL-THINKING-SOURCE-INVENTORY.md` and `SITUATIONAL-THINKING-LESSONS-06-07-ARCHIVE.md`; detailed source mapping for the former Module II-A block, now Module 2 lessons 7–19.
 10. **README** — navigation only.
 11. **Library** — read/use mirror, not an independent source of changes. GitHub remains canonical until a deliberate mirror update has been completed and read back.
 
@@ -34,21 +34,22 @@ The canonical lesson archive and six extracted domain records are now present in
 
 ## 3. Complete program map
 
-| Sequence / block | Scope and contents | Archive status |
+| Current classification | Scope and contents | Archive status |
 |---|---|---|
-| **Module I — Active listening and professional conversation** | One complete 518-line user-supplied source. It contains four titled lessons (Lessons 1–4), embedded exercises, and a final control practice. | Complete source file in GitHub. The corrected canonical Library copy at `/Dasha/psychology/Module I/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE-CORRECTED.txt` matches it exactly. The current recursive Library inventory contains this one canonical Module I source file; the former legacy duplicate paths are no longer present in the current Library tree. |
-| **Module II — Psychodynamics of Personality** | Six lessons, including the integrated case in Lesson 6. Covers internal conflict, defenses, repeating scenarios, transference/countertransference, defensive maturity, and integrated formulation. | Six complete user-supplied originals in GitHub and six standalone Library mirrors. Lesson 6 was supplied twice with identical content and is stored once. |
-| **Module II-A — Situational thinking** | Thirteen lessons on complex, ambiguous human and organizational situations. This is an independent applied block, not a continuation of Module II or Module III. | Thirteen complete user-supplied originals in GitHub and Library. Lesson 10 has a formatting-only blank-line difference. The former separate four-dialogue reconstructed practice file was removed from the standalone archive. ST-02 is an additional case, not a numbered lesson. |
-| **Module III — Motivational Interviewing** | MI-01…MI-33, completed as a 33-session learning sequence. | One complete user-supplied original per session in GitHub and Library. Identified short/reconstructed standalone duplicates were removed. MI-33 was read back and matched exactly. MI-05 has table-boundary formatting differences without substantive text loss; MI-31 has a Library filename difference but matching content. |
-| **Investment-environment psychology** | Introductory stage “Этап 1. Как устроен инвестиционный мир” and Lessons 2–12. Themes include investment roles, authority, decision pathways, money, power, status, narcissistic mechanisms, shame/guilt, rivalry, manipulation, pressure, fraud, and resilience. | Standalone GitHub files exist for Lessons 8–12. Lessons 8–10 preserve supplied teaching material, but their case/dialogue portions are fictional or reconstructed teaching simulations, not real-client transcripts. Lesson 11 provenance is unconfirmed. Lesson 12 is explicitly a reconstructed archival edition, not a verbatim transcript. The introductory stage and Lessons 2–7 have no standalone full-source files. Lesson 4's complete original was supplied in chat on 2026-11-04, but no standalone source file is present. Investment-sequence Library mirrors are absent. |
-| **Integration Practice 1 — “The Price of Silence”** | A separate integrative investment-psychology practice after Lesson 12. It combines interviewing, authority/status, sustained stress, competing hypotheses, organizational context, and professional boundaries. | Standalone GitHub file exists. It is not investment Lesson 13. User feedback 10/10 is qualitative feedback only. |
+| **Модуль 1 — активное слушание и профессиональная беседа** | Пять материалов: М01-01–М01-04 — четыре самостоятельных урока; М01-05 — полный пользовательский оригинал. Встроенные упражнения и итоговая контрольная практика не становятся отдельными материалами. | Полный оригинал и четыре самостоятельных урока присутствуют в GitHub и Library. |
+| **Module 2 — психодинамика и ситуационное мышление** | Единая последовательность из 19 уроков: 1–6 — психодинамика личности; 7–19 — ситуационное мышление (бывший Module II-A, уроки 1–13). | Шесть оригиналов психодинамического блока и тринадцать оригиналов ситуационного блока сохранены в GitHub и Library. Содержание и происхождение не переписываются при объединении классификации. |
+| **Module 3 — Motivational Interviewing** | М03-01…М03-33, завершённая 33-сессионная последовательность; MI-01…MI-33 остаются историческими идентификаторами исходных файлов. | Полные пользовательские оригиналы сохранены в GitHub и Library. MI-идентификаторы остаются стабильными. |
+| **Investment-environment psychology** | Отдельная последовательность: вводный этап и Lessons 2–12; после неё отдельная Integration Practice 1. | Отдельные архивные файлы и ограничения происхождения описаны ниже; эта последовательность не перенумеровывается и не включается в Module 2 или Module 3. |
 
-### Numbering rules
+### 3.1. Numbering and provenance rules
 
-- Module II-A Lessons 1–13, Module III MI-01…MI-33, and investment-environment Lessons 2–12 are separate sequences.
-- A lesson number without its sequence name is ambiguous.
-- Integration Practice 1 does not occupy the number of a lesson.
-- Do not create a missing lesson number, renumber an existing source, or treat an additional case as a lesson.
+- Module 2 is one 19-lesson curriculum. Lessons 1–6 retain the psychodynamics originals; lessons 7–19 are the former situational-thinking lessons 1–13.
+- The old Module II-A / situational-thinking lesson 1–13 labels are retained only as historical source identifiers and in legacy filenames. They do not define a separate current module.
+- Module 3 uses current curriculum identifiers М03-01…М03-33. Legacy MI-01…MI-33 remain in original filenames and provenance records only; use them as secondary cross-references, not current curriculum labels.
+- Modules 1–3 use one identifier format: МXX-YY, with two-digit module and item numbers. Module 1 has five items; its complete original is М01-05.
+- Investment-environment Lessons 2–12 and Integration Practice 1 remain a separate curriculum sequence.
+- Integration Practice 1 does not occupy a numbered lesson.
+- A historical source label may be preserved in provenance notes without implying that it is still a current curriculum classification.
 
 ## 4. Source provenance classes
 
@@ -91,8 +92,8 @@ A file's presence does not prove that it is a verbatim original. The current sta
 2. Library Learning Log v5.0 is a legacy pre-domain-split record; the canonical Psychology Learning History is v5.3 and has no Library mirror. They are not synchronized.
 3. Library Competency Register remains v3.1; the canonical Psychology register is based on GitHub v3.3. They are not synchronized.
 4. The Library Casebook contains unique historical material not present in the GitHub Casebook. Do not overwrite it wholesale; a controlled, content-preserving reconciliation is required.
-5. The corrected canonical Module I copy matches GitHub and is now located at `/Dasha/psychology/Module I/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE-CORRECTED.txt`. The current recursive Library inventory contains this canonical source; the former legacy duplicate paths are not present in the current Library tree.
-6. The four module folders are grouped under `/Dasha/psychology/`: `Module I`, `Module II`, `Module II-A`, and `Module III`. Their placement was verified in the recursive Library inventory on 2026-11-13. This confirms folder organization only; it does not establish full content synchronization against GitHub.
+5. The corrected canonical original was verified against GitHub in the pre-reclassification Library folder `/Dasha/psychology/Module I/`. The target folder name is now `/Dasha/psychology/Модуль 1/`; the physical Library folder rename remains pending until the GitHub change is accepted.
+6. The pre-migration Library inventory (verified 2026-11-13) used four folders: `Module I`, `Module II`, `Module II-A`, and `Module III`. The target organization is three folders: `Модуль 1`, `Module 2`, and `Module 3`. Folder renaming and movement must be verified separately from this documentation update.
 7. The `/Dasha/psychology/lessons` and `/Dasha/psychology/dialogues` folders remain separate organizational areas and do not replace or contain the four canonical module folders.
 
 ### Non-substantive differences

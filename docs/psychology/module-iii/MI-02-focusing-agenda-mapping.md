@@ -1,3 +1,5 @@
+**Учебный идентификатор: М03-02 (legacy MI-02)**
+
 ---
 archive_id: MI-02
 module: III — Motivational Interviewing
