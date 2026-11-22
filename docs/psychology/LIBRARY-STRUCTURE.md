@@ -1,6 +1,6 @@
 # Psychology — ChatGPT Library Folder Map
 
-**Verified:** 2026-11-13  
+**Folder-placement verification:** 2026-11-13 (historical check; content synchronization not yet verified)  
 **Canonical GitHub repository:** `olegsh247-stack/Dasha`  
 **Purpose:** Navigation for Psychology module materials in the ChatGPT personal Library.
 
@@ -21,16 +21,14 @@ The three Psychology module folders are grouped under the Psychology folder in t
 
 Use these exact paths:
 
-| Module | Library path | Position |
-|---|---|---|
-| Current module | Target Library path | Contents |
+| Module | Library path | Contents |
 |---|---|---|
 | Модуль 1 | `/Dasha/psychology/Модуль 1/` | М01-01–М01-04 — four lessons; М01-05 — complete original |
 | Module 2 | `/Dasha/psychology/Module 2/` | М02-01–М02-06 — psychodynamics; М02-07–М02-19 — situational thinking |
 | Module 3 | `/Dasha/psychology/Module 3/` | М03-01…М03-33; legacy MI-01…MI-33 retained for source traceability |
 
 
-The folder move was confirmed by a recursive Library listing on 2026-11-13. This verifies the current folder placement, not complete file-by-file synchronization with GitHub.
+The folder placement was confirmed by a recursive Library listing on 2026-11-13. That historical check confirms only the folder locations at that time; it does not verify that lesson contents, identifiers, indexes, or all 57 materials currently match the GitHub branch. A new recursive read-back and file-by-file comparison is still required after the GitHub classification is accepted.
 
 ## Other Psychology Library records
 
