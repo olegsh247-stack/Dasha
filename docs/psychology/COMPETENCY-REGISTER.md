@@ -1,6 +1,6 @@
 # Dasha — Psychology Competency Register
 
-**Version:** 3.3 — domain-specific canonical register  
+**Version:** 3.4 — domain-specific canonical register  
 **Status:** Evidence-based Psychology register. No independent professional qualification, clinical competence, or real-client outcome is implied.  
 **Purpose:** Sole canonical record of Psychology-specific competency levels, evidence, limitations, and Psychology learning queue.
 
@@ -60,7 +60,7 @@ Historical evidence entries retain the module names and source identifiers used 
 
 | Priority | Objective | Domain | Why it matters | Target evidence level | Status |
 |---|---|---|---|---|---|
-| Completed | Motivational-interviewing training sequence MI-1…MI-33 | Professional psychology | The training sequence is complete; preserve simulations and user feedback as learning evidence, not independent MI competence | No automatic promotion | Completed as training; competency levels unchanged |
+| Completed | Motivational-interviewing training sequence М03-01…М03-33 (legacy source IDs MI-01…MI-33) | Professional psychology | The training sequence is complete; preserve simulations and user feedback as learning evidence, not independent MI competence | No automatic promotion | Completed as training; competency levels unchanged |
 | High | Continue investment-environment psychology after Lesson 12 | Professional psychology | Deepen source-backed understanding of capital, power, status, relationships, and behavior under financial pressure | E3, then E4 | Lesson 12 completed; next is Lesson 13, topic to be agreed |
 | High | Study complex emotions, conflict, and mediation | Professional psychology | Handle difficult interpersonal and organizational situations without overstepping competence | E4, then E5 | Planned |
 | High | Deepen psychodynamic and cognitive psychology in parallel | Professional psychology | Improve personality formulation, cognition, emotion, and decision-process understanding | E2, then E3 | Planned |
@@ -68,6 +68,8 @@ Historical evidence entries retain the module names and source identifiers used 
 | High | Complete a large integration practice | Professional psychology | Test synthesis across interviewing, personality, motivation, emotion, conflict, and organizational context | E4, then E5 | Planned |
 
 ## Change history
+
+- 2026-11-22 — Updated the completed training-sequence label to current curriculum identifiers М03-01…М03-33; legacy MI-01…MI-33 remain source/provenance identifiers. No competency level, evidence, or learning-queue status changed.
 
 - 2026-11-12 — Updated to v3.2 after a residual review of this history. No competency level, evidence row, or queue item changed. Clarification only: the label **v2.1** was used for two different events on 2026-11-03 (the user's 10/10 review of motivational-interviewing lesson 3; and motivational psychology lesson 4 with the new E2 entry), and the label **v2.3** was used for two different events (2026-11-04, after MI-21 and MI-22; and 2026-11-03, after the 10/10 reviews of motivational-interviewing lessons 8 and 9, listed near the end of this history). Entries v1.1–v1.3 appear after v1.4, and the late v2.3 entry is out of chronological order, because earlier restorations appended entries without reordering them. Historical entries were deliberately not edited or renumbered; cite them by date and description, not by version label alone.
 
