@@ -3,6 +3,7 @@
 **Status:** Active independent professional domain under Dasha Core  
 **Architecture baseline:** 1.2  
 **Snapshot:** 2026-11-13  
+**Snapshot scope:** This is a historical archive/Library snapshot from before the 2026-11-21 curriculum reclassification. The current approved classification is Модуль 1 (М01-01…М01-05), Module 2 (М02-01…М02-19), and Module 3 (М03-01…М03-33); the physical Library migration remains pending and must not be inferred from the target paths in `LIBRARY-STRUCTURE.md`.  
 **Canonical repository:** `olegsh247-stack/Dasha`  
 **Archive extraction:** Six unique Psychology records from PR #18 were extracted selectively through PR #21, which is merged into `main`. PR #18 was closed without merge; its duplicate lesson paths and stale navigation were excluded.
 
@@ -30,7 +31,7 @@ Psychology is an independent professional domain of Dasha. It is active and equa
 10. **README** — navigation only.
 11. **Library** — read/use mirror, not an independent source of changes. GitHub remains canonical until a deliberate mirror update has been completed and read back.
 
-The canonical lesson archive and six extracted domain records are now present in `main`. PR #20 removed the 13 reconstructed MI duplicates; PR #21 added the six unique domain records and reconciled the cross-domain indexes. PR #18 remains closed without merge.
+As of the 2026-11-13 archive snapshot, the canonical lesson archive and six extracted domain records were present in `main`. PR #20 removed the 13 reconstructed MI duplicates; PR #21 added the six unique domain records and reconciled the cross-domain indexes. PR #18 remains closed without merge.
 
 ## 3. Complete program map
 
