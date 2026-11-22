@@ -41,7 +41,7 @@ These are explicitly reconstructed teaching simulations based on case conditions
 ## Existing archive facts and separation rules
 
 - `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md` contains case summaries for ST-01 through ST-14. These entries do not constitute the full original lessons or verbatim transcripts of the four reconstructed practice simulations.
-- Module 2 lessons 1–6 are the psychodynamics part; lessons 7–19 are the situational-thinking part. Module 3 MI-1…MI-33 and investment-psychology lessons remain separate sequences.
+- Module 2 lessons 1–6 are the psychodynamics part; lessons 7–19 are the situational-thinking part. Module 3 uses current identifiers М03-01…М03-33; legacy MI-01…MI-33 remain in original filenames and provenance records. Investment-psychology lessons remain a separate sequence.
 - The investment-psychology `LESSON-09-ENVY-RIVALRY-LEADERSHIP-COMPETITION.md` is a different Lesson 9. the source lesson formerly known as Module II-A Lesson 9 must use the `SITUATIONAL-THINKING-LESSON-09-` namespace.
 - The course history records 13 completed items; all 13 full originals are archived in `main` and mirrored as standalone files in Library. Training completion and archive coverage remain distinct records.
 
