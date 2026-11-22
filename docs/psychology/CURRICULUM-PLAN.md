@@ -1,79 +1,92 @@
-# Psychology — approved curriculum plan and lesson identifiers
+# План обучения по психологии — актуальная классификация
 
-**Approved:** 2026-11-21  
-**Status:** Current canonical classification  
-**Scope:** Psychology Modules 1–3. Investment-environment psychology remains a separate sequence.
+**Утверждено:** 2026-11-21  
+**Статус:** действующая классификация  
+**Область действия:** Модули 1–3. Инвестиционно-психологическая последовательность ведётся отдельно.
 
-## Identifier format
+## 1. Единый формат обозначений
 
-All numbered materials in Modules 1–3 use one format: `МXX-YY`.
+Для всех материалов трёх модулей применяется единый формат: `МXX-YY`.
 
-- `МXX` is the module number; `YY` is the sequential two-digit item number.
-- The new identifier is the primary current curriculum name.
-- Legacy identifiers and original filenames may remain for provenance and traceability, but are not current curriculum labels.
-- Current identifiers are displayed in lesson headings/metadata. The substantive body of each source lesson and the full original texts must remain intact.
-- Legacy filenames remain unchanged for provenance. The complete Module 1 source file assigned М01-05 remains an exact original and is not edited.
+- `МXX` — номер модуля: `М01`, `М02` или `М03`.
+- `YY` — порядковый номер материала внутри соответствующего модуля, всегда две цифры.
+- Обозначение `МXX-YY` — основное актуальное имя материала и используется в заголовках, плане, индексах и ссылках на прогресс.
+- Старые номера и названия сохраняются только как исторические идентификаторы происхождения и в именах исходных файлов. Они не являются текущей классификацией.
+- Тексты исходных материалов не переписываются. Изменение заголовка или учебного идентификатора не даёт права менять содержание оригинала.
+- Имена файлов остаются прежними, чтобы сохранить происхождение и не ломать ссылки.
 
-## Module 1 — active listening and professional conversation
+## 2. Модуль 1 — активное слушание и профессиональная беседа
 
-Five items, in this exact order:
+В Модуле 1 пять материалов в следующем порядке:
 
-| Current identifier | Material |
+| Актуальное обозначение | Название материала |
 |---|---|
-| М01-01 | Lesson 1 — active listening |
-| М01-02 | Lesson 2 — reflecting emotions and implicit meaning |
-| М01-03 | Lesson 3 — the leader who does not delegate |
-| М01-04 | Lesson 4 — working with client resistance |
-| М01-05 | Complete user-supplied original |
+| **Урок М01-01** | Активное слушание |
+| **Урок М01-02** | Отражение эмоций и скрытого смысла |
+| **Урок М01-03** | Руководитель, который не делегирует |
+| **Урок М01-04** | Работа с сопротивлением собеседника |
+| **М01-05** | Полный оригинал, предоставленный пользователем |
 
-The original is the fifth item, not an unnumbered attachment. Exercises and the final control practice embedded in the original do not become separate lessons.
+Полный оригинал — пятый материал Модуля 1. Он не является безымянным приложением и не получает отдельного номера вне общей последовательности. При этом его исходный текст сохраняется без изменений. Упражнения и итоговая контрольная практика, встроенные в оригинал, остаются его частями и не считаются отдельными уроками.
 
-## Module 2 — psychodynamics and situational thinking
+## 3. Модуль 2 — психодинамика и ситуационное мышление
 
-One continuous sequence of 19 lessons:
+Модуль 2 — единая последовательность из **19 уроков**. Внутреннее тематическое деление не создаёт отдельных модулей.
 
-| Current identifier | Material | Historical origin |
+| Актуальное обозначение | Название урока | Историческое происхождение |
 |---|---|---|
-| М02-01 | Internal conflict | Former Module II, lesson 1 |
-| М02-02 | Defense mechanisms | Former Module II, lesson 2 |
-| М02-03 | Repeating scenarios | Former Module II, lesson 3 |
-| М02-04 | Transference and countertransference | Former Module II, lesson 4 |
-| М02-05 | Mature and less mature defenses | Former Module II, lesson 5 |
-| М02-06 | Integrative case | Former Module II, lesson 6 |
-| М02-07 | First assessment of a situation | Former Module II-A, lesson 1 |
-| М02-08 | Conflicting accounts | Former Module II-A, lesson 2 |
-| М02-09 | Distorted memory and omission | Former Module II-A, lesson 3 |
-| М02-10 | Ambivalence and role transition | Former Module II-A, lesson 4 |
-| М02-11 | Words and actions | Former Module II-A, lesson 5 |
-| М02-12 | Hidden interest | Former Module II-A, lesson 6 |
-| М02-13 | Conflict of interest | Former Module II-A, lesson 7 |
-| М02-14 | Incompatible versions of one event | Former Module II-A, lesson 8 |
-| М02-15 | Convenient version of events | Former Module II-A, lesson 9 |
-| М02-16 | Truth as a tool of misleading | Former Module II-A, lesson 10 |
-| М02-17 | Pressure from several sides | Former Module II-A, lesson 11 |
-| М02-18 | Irreversible trade-offs | Former Module II-A, lesson 12 |
-| М02-19 | Integrative practice | Former Module II-A, lesson 13 |
+| **Урок М02-01** | Внутренний конфликт | Бывший Module II, урок 1 |
+| **Урок М02-02** | Защитные механизмы | Бывший Module II, урок 2 |
+| **Урок М02-03** | Повторяющиеся сценарии | Бывший Module II, урок 3 |
+| **Урок М02-04** | Перенос и контрперенос | Бывший Module II, урок 4 |
+| **Урок М02-05** | Зрелые и менее зрелые защиты | Бывший Module II, урок 5 |
+| **Урок М02-06** | Интеграционный кейс | Бывший Module II, урок 6 |
+| **Урок М02-07** | Первичная оценка ситуации | Бывший Module II-A, урок 1 |
+| **Урок М02-08** | Противоречивые версии событий | Бывший Module II-A, урок 2 |
+| **Урок М02-09** | Искажённая память и умолчания | Бывший Module II-A, урок 3 |
+| **Урок М02-10** | Амбивалентность и смена роли | Бывший Module II-A, урок 4 |
+| **Урок М02-11** | Слова и действия | Бывший Module II-A, урок 5 |
+| **Урок М02-12** | Скрытый интерес | Бывший Module II-A, урок 6 |
+| **Урок М02-13** | Конфликт интересов | Бывший Module II-A, урок 7 |
+| **Урок М02-14** | Несовместимые версии одного события | Бывший Module II-A, урок 8 |
+| **Урок М02-15** | Удобная версия событий | Бывший Module II-A, урок 9 |
+| **Урок М02-16** | Правда как инструмент введения в заблуждение | Бывший Module II-A, урок 10 |
+| **Урок М02-17** | Давление с нескольких сторон | Бывший Module II-A, урок 11 |
+| **Урок М02-18** | Необратимые компромиссы | Бывший Module II-A, урок 12 |
+| **Урок М02-19** | Интеграционная практика | Бывший Module II-A, урок 13 |
 
-The former Module II-A is not a separate current module. Its old lesson numbers are retained only as historical provenance and in legacy filenames. ST-02 remains an additional case, not a numbered lesson.
+Бывший Module II-A больше не является самостоятельным модулем. Его 13 материалов входят в Модуль 2 и занимают позиции М02-07—М02-19. Обозначение Module II-A допустимо только в исторических записях, provenance и исходных именах файлов.
 
-## Module 3 — motivational interviewing
+ST-02 остаётся дополнительным кейсом, а не отдельным уроком и не получает номера М02-XX.
 
-Thirty-three sessions, numbered М03-01 through М03-33 in their existing order.
+## 4. Модуль 3 — мотивационное интервьюирование
 
-| Current identifier | Legacy source identifier |
-|---|---|
-| М03-01–М03-33 | MI-01–MI-33, respectively |
+Модуль 3 состоит из **33 последовательных сессий**:
 
-Use М03-XX in the current plan, indexes, progress references, and Library navigation. Retain MI-XX in original filenames and provenance notes as a secondary traceability key. The full 33-session mapping and canonical source links are in [the Module 3 index](module-iii/README.md).
+- первая сессия — **М03-01**;
+- последняя сессия — **М03-33**;
+- все промежуточные сессии получают последовательные обозначения М03-02—М03-32 в существующем порядке.
 
-## Separate learning sequence
+Старые обозначения MI-01—MI-33 больше не используются как текущие названия сессий. Они сохраняются только как исторические идентификаторы происхождения и в исходных именах файлов.
 
-Investment-environment psychology (introductory stage, Lessons 2–12, and Integration Practice 1) remains outside Modules 1–3 and receives no М01/М02/М03 identifiers.
+Полная таблица всех 33 сессий и ссылки на канонические оригиналы находятся в [индексе Модуля 3](module-iii/README.md) и [реестре состояния архива](MODULE-III-ARCHIVE-STATUS.md).
 
-## Preservation and control rules
+## 5. Отдельная инвестиционно-психологическая последовательность
 
-1. Keep all 57 items traceable: 5 in Module 1, 19 in Module 2, and 33 in Module 3.
-2. Use the new identifiers as the primary names in current curriculum documentation.
-3. Preserve original lesson texts, wording, and legacy source filenames.
-4. Keep historical learning records labelled as they were at the time; do not rewrite history.
-5. Do not change competency levels or evidence as a side effect of renumbering.
+Инвестиционно-психологическая последовательность — вводный этап, занятия 2–12 и отдельная Интеграционная практика 1 — не входит в Модули 1–3. Она сохраняет собственную нумерацию и не получает обозначений М01-XX, М02-XX или М03-XX.
+
+## 6. Итоговая структура и правила сохранения
+
+| Раздел | Количество материалов | Диапазон |
+|---|---:|---|
+| Модуль 1 | 5 | М01-01—М01-05 |
+| Модуль 2 | 19 | М02-01—М02-19 |
+| Модуль 3 | 33 | М03-01—М03-33 |
+| **Всего** | **57** | |
+
+1. Во всех актуальных заголовках и навигации использовать новые обозначения.
+2. Для уроков Модулей 1 и 2 писать слово «Урок» перед обозначением: «Урок М01-01», «Урок М02-01» и т. д. Полный оригинал М01-05 обозначать как материал, а не как самостоятельный урок.
+3. Для сессий Модуля 3 использовать обозначения «М03-01»—«М03-33»; старые MI-XX указывать только как provenance.
+4. Сохранять исходные тексты, исторические сведения о происхождении и имена файлов.
+5. Не переписывать исторические записи задним числом: старые обозначения допустимы в них как свидетельство прежней классификации.
+6. Не менять уровни компетенций и доказательства в результате одной только перенумерации.
