@@ -4,9 +4,9 @@
 **Canonical GitHub repository:** `olegsh247-stack/Dasha`  
 **Purpose:** Navigation for Psychology module materials in the ChatGPT personal Library.
 
-## Current Library structure
+## Target Library structure — pending physical migration
 
-The three Psychology module folders are grouped under the Psychology folder in the Dasha Library:
+The paths below describe the approved target organization, not a claim that the folders have already been renamed or moved in the ChatGPT Library. The last available recursive inventory (2026-11-13) recorded the pre-migration folders `Module I`, `Module II`, `Module II-A`, and `Module III`. Physical migration and a fresh recursive read-back remain pending acceptance of the GitHub classification.
 
 ```text
 /Dasha/psychology/
