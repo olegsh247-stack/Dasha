@@ -8,6 +8,9 @@
 
 - [Architecture 2](docs/architecture/DASHA-V2-ARCHITECTURE.md) — согласованные архитектурные правила: единый репозиторий, источники истины, изоляция доменов, происхождение и статус материалов.
 - [Источники истины и синхронизация](docs/architecture/SOURCE-OF-TRUTH-AND-SYNC-CONTRACT.md) — GitHub, Library, plugin и внешние проекты.
+- [Dasha Core — Evolutionary Core](docs/architecture/core/DASHA-EVOLUTIONARY-CORE-1.0.0.md) — normative principles and controlled evolution.
+- [Dasha Core — Intellectual Architecture](docs/architecture/core/DASHA-INTELLECTUAL-ARCHITECTURE-1.0.0.md) — functional intellectual capabilities.
+- [Dasha Core — Subjectivity](docs/architecture/core/DASHA-SUBJECTIVITY-1.0.0.md) — self-model, positions, preferences, memory, and subjective experience.
 - [Архитектура профессионального обучения](docs/professional-learning-system/README.md) — Core, универсальный Skill, шаблон модулей и единые правила доказательств.
 - [Реестр профессиональных направлений](docs/professional-learning-system/MODULE-REGISTRY.md) — статусы доменов и модулей.
 
