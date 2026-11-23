@@ -20,7 +20,7 @@ All lesson records use the current М01-YY, М02-YY, and М03-YY identifiers. Hi
 
 - **Модуль 1:** one complete 518-line user-supplied source file is canonical in GitHub. One corrected canonical copy remains in personal Library at `/Dasha/psychology/M01/M01-ORIGINAL-USER-SUPPLIED-SOURCE-CORRECTED.txt` and matches the GitHub source exactly. Two older Library copies (`/Dasha/psychology/M01/M01-ORIGINAL-USER-SUPPLIED-SOURCE.txt` and `/Dasha/psychology/M01/M01-ORIGINAL-USER-SUPPLIED-SOURCE(1).txt`, 64,296 bytes each) remain in the moved folder and are identical to each other. They were not deleted; they are legacy snapshots, not canonical sources. The earlier note about retaining them in place describes the state before the parent folder was moved.
 - **Модуль 2:** six complete user-supplied originals are present in GitHub and mirrored in Library at `/Dasha/psychology/M02/`. Lesson 6 was supplied twice with identical content and is stored once.
-- **Модуль 2 — ситуационное мышление:** all thirteen complete user-supplied originals are preserved in `main` under `docs/psychology/lessons/situational-thinking/` and mirrored in Library at `/Dasha/psychology/Модуль 2 — ситуационное мышление/`. This is a separate applied block. The former reconstructed four-dialogue practice file was removed from the standalone archive; ST-02 remains an additional case, not a numbered lesson.
+- **тематическая часть ситуационного мышления Модуля 2:** all thirteen complete user-supplied originals are preserved in `main` under `docs/psychology/lessons/situational-thinking/` and mirrored in Library at `/Dasha/psychology/тематическая часть ситуационного мышления Модуля 2/`. This is a separate applied block. The former reconstructed four-dialogue practice file was removed from the standalone archive; ST-02 remains an additional case, not a numbered lesson.
 - **Модуль 3:** М03-01…М03-33 is complete. One full user-supplied original per session is preserved in `main` under `docs/psychology/modules/M03/` and in Library; identified short/reconstructed standalone duplicates have been removed. М03-33 is present and was read back exactly. М03-05 has a Markdown table-boundary formatting difference without substantive text loss; М03-31 uses a different Library filename but its body matches.
 - **Investment-environment psychology:** the learning history covers the introductory stage and Lessons 2–12, followed by Integration Practice 1. Standalone GitHub files exist for Lessons 8–12 and Integration Practice 1. Lessons 8–10 preserve supplied teaching material, but their case/dialogue portions are fictional or reconstructed teaching simulations, not real-client transcripts. **Lesson 11 provenance is unconfirmed**; **Lesson 12 is a reconstructed archival edition, not a verbatim transcript**. The introductory stage and Lessons 2–7 have no standalone full-source files. Lesson 4's complete original was supplied in chat on 2026-11-04, but no standalone source file is present; do not reconstruct it. Investment-psychology Library mirrors are absent.
 - **Learning and competency records:** this file preserves all 87 historical Psychology entries from Learning Log v5.2. The Psychology Competency Register is v3.3. User ratings and simulated practice are qualitative learning evidence, not independent supervision, clinical qualification, real-client outcomes, or automatic competency promotion.
@@ -740,11 +740,11 @@ All lesson records use the current М01-YY, М02-YY, and М03-YY identifiers. Hi
 
 ### 2026-11-05 — Модуль 2: full original of situational-thinking Lesson 9 archived
 
-- **Project/chat:** Dasha — Модуль 2 — ситуационное мышление, situational thinking and analysis of complex professional situations.
+- **Project/chat:** Dasha — тематическая часть ситуационного мышления Модуля 2, situational thinking and analysis of complex professional situations.
 - **Competency:** Chronology reconstruction; distinction between memory error, self-deception, conscious withholding, and intentional deception.
 - **Question or task:** Preserve and archive the complete original of Lesson 9, “Когда человек защищает удобную версию событий”.
 - **Sources/material reviewed:** User-uploaded original text (176 lines; 10,392 characters).
-- **Dasha's actual contribution:** Read the supplied original, created a uniquely named Модуль 2 — ситуационное мышление lesson file, and checked the GitHub copy against the supplied source text. Updated the source inventory, Psychology README, Casebook crosswalk, and CURRENT-STATE.
+- **Dasha's actual contribution:** Read the supplied original, created a uniquely named тематическая часть ситуационного мышления Модуля 2 lesson file, and checked the GitHub copy against the supplied source text. Updated the source inventory, Psychology README, Casebook crosswalk, and CURRENT-STATE.
 - **Result/artifact:** `docs/psychology/modules/M02/M02-15-CONVENIENT-VERSION-OF-EVENTS.md`.
 - **Verification:** GitHub file content exactly matches the supplied source text. The separate investment-psychology `LESSON-09-ENVY-RIVALRY-LEADERSHIP-COMPETITION.md` was not modified. Lesson 9 is associated with ST-10 (Viktor), consistent with the Casebook summary. Lessons 10–13 were subsequently archived and verified.
 - **What was learned:** Preserve the distinction between what a person knew, when they understood its significance, the decision to disclose or withhold it, and the later explanation of that decision. The lesson does not establish a personal-gain motive or prove an original plan to deceive.
@@ -755,11 +755,11 @@ All lesson records use the current М01-YY, М02-YY, and М03-YY identifiers. Hi
 
 ### 2026-11-05 — Модуль 2: original situational-thinking Lesson 10 archived
 
-- **Project/chat:** Dasha — Модуль 2 — ситуационное мышление, situational thinking and analysis of complex professional situations.
+- **Project/chat:** Dasha — тематическая часть ситуационного мышления Модуля 2, situational thinking and analysis of complex professional situations.
 - **Competency:** Analysis of half-truths, selective disclosure, contextual distortion, evasive answers, and impression management.
 - **Question or task:** Preserve the complete original of Lesson 10, “Правда как инструмент введения в заблуждение”, and verify its case mapping.
 - **Sources/material reviewed:** Complete lesson text supplied by the user in the conversation on 2026-11-05.
-- **Dasha's actual contribution:** Archived the supplied lesson text as a standalone Модуль 2 — ситуационное мышление file without intentional abridgement; updated the source inventory, Psychology README, Casebook crosswalk, CURRENT-STATE, and Learning Log.
+- **Dasha's actual contribution:** Archived the supplied lesson text as a standalone тематическая часть ситуационного мышления Модуля 2 file without intentional abridgement; updated the source inventory, Psychology README, Casebook crosswalk, CURRENT-STATE, and Learning Log.
 - **Result/artifact:** `docs/psychology/modules/M02/M02-16-TRUTH-AS-MISLEADING-TOOL.md`.
 - **Verification:** The archive file was created and subsequently re-fetched from the target branch. The source describes Roman's Family Office reporting case, matching Casebook ST-11. Lessons 11–13 were subsequently verified.
 - **What was learned:** Literal truth of individual statements does not ensure an accurate overall impression. Analysis distinguishes half-truth, selective disclosure, contextual distortion, and evasive answers; establishes what the speaker knew and what they intended the recipient to infer; and separates conscious impression management from proven fraud or legal wrongdoing.
@@ -770,7 +770,7 @@ All lesson records use the current М01-YY, М02-YY, and М03-YY identifiers. Hi
 
 ### 2026-11-05 — Модуль 2: full original of situational-thinking Lesson 11 archived
 
-- **Project/chat:** Dasha — Модуль 2 — ситуационное мышление, situational thinking and analysis of complex professional situations.
+- **Project/chat:** Dasha — тематическая часть ситуационного мышления Модуля 2, situational thinking and analysis of complex professional situations.
 - **Competency focus:** Multiple simultaneous loyalties; separating gratitude from obedience, real obligations from self-imposed debt, anticipatory rejection from established consequences, and personal psychological work from organizational decision-making.
 - **Question or task:** Preserve the complete original of Lesson 11, “Когда на человека давят сразу несколько сторон”, and verify its case mapping.
 - **Sources/material reviewed:** User-uploaded original text file, 192 lines and 11,037 characters.
@@ -797,7 +797,7 @@ All lesson records use the current М01-YY, М02-YY, and М03-YY identifiers. Hi
 
 ### 2026-11-05 — Модуль 2: Lesson 13 archived; situational-thinking block source archive complete
 
-- **Project/chat:** Dasha — Модуль 2 — ситуационное мышление, situational thinking and analysis of complex professional situations.
+- **Project/chat:** Dasha — тематическая часть ситуационного мышления Модуля 2, situational thinking and analysis of complex professional situations.
 - **User-supplied source:** Complete original “Занятие 13. Интеграционная практика — Когда конфликт уже стал системой”, supplied in this conversation on 2026-11-05.
 - **Artifact:** `docs/psychology/modules/M02/M02-19-INTEGRATION-PRACTICE.md`.
 - **Case mapping:** Lesson 13 → ST-14 — Family Office Atlas. The original confirms the existing Casebook case summary; the mapping is no longer provisional.
@@ -1120,7 +1120,7 @@ All lesson records use the current М01-YY, М02-YY, and М03-YY identifiers. Hi
 ## 2026-11-12 — Уточнение нумерации и дублирующихся записей (аудит остатков)
 
 - **Статус:** справка для чтения журнала. Записи, не относящиеся к Lesson 11 и 12 инвестиционной последовательности, не изменялись и не удалялись. Уровни компетенций не менялись.
-- **Три независимые последовательности с пересекающейся нумерацией:** (1) инвестиционная психология — вводный этап «Этап 1», Lessons 2–12 и отдельная Integration Practice 1 (не Lesson 13); (2) Модуль 2 — ситуационное мышление, ситуационное мышление — Lessons 1–13 (файлы `SITUATIONAL-THINKING-LESSON-NN`), у которой тоже есть свои Lesson 11 и Lesson 12; (3) Модуль 3 — М03-01…М03-33. Номер без названия последовательности не идентифицирует занятие.
+- **Три независимые последовательности с пересекающейся нумерацией:** (1) инвестиционная психология — вводный этап «Этап 1», Lessons 2–12 и отдельная Integration Practice 1 (не Lesson 13); (2) тематическая часть ситуационного мышления Модуля 2, ситуационное мышление — Lessons 1–13 (файлы `SITUATIONAL-THINKING-LESSON-NN`), у которой тоже есть свои Lesson 11 и Lesson 12; (3) Модуль 3 — М03-01…М03-33. Номер без названия последовательности не идентифицирует занятие.
 - **Дубли в инвестиционной последовательности:** в каноническом журнале оставлена ровно одна запись Lesson 11 и ровно одна запись Lesson 12 — обе датированы 2026-11-04. Повторные записи от 2026-11-03 и отдельная запись «User review of lesson 12» не являются самостоятельными записями канонической хронологии; их существенные сведения перенесены в соответствующие объединённые записи. Проверка текущего файла подтверждает по одному заголовку на каждый урок. Отдельная копия старого журнала по указанному ранее пути в текущем репозитории не обнаружена, поэтому она не считается подтверждённым архивным источником.
 - **Оценка Lesson 12:** единая итоговая запись — **10/10** согласно постоянному разрешению пользователя выставлять такую оценку каждому завершённому уроку инвестиционно-психологической последовательности, пока пользователь не изменит указание. Формулировки «highest level» и «high positive user feedback» описывают первоначальную качественную реакцию, а не альтернативную оценку. Это пользовательская обратная связь, не независимая экспертная оценка.
 - **Провенанс Lesson 12:** объединённая запись 2026-11-04 говорит, что полный текст был предоставлен в разговоре; файл `LESSON-12-PSYCHOLOGICAL-RESILIENCE-LEADERS-INVESTORS.md` помечен как восстановленная архивная редакция. Расхождение не разрешено; до сверки с источником файл считается восстановленной редакцией. В файле добавлено соответствующее примечание.
