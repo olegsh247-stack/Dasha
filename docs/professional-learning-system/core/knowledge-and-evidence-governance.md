@@ -15,6 +15,8 @@
 | Проектные факты, решения, код и данные | Репозиторий или система соответствующего внешнего проекта |
 | Полные архивные первоисточники | Канонический архив соответствующего домена с явной маркировкой происхождения |
 | Исполняемая конфигурация Dasha Assistant | Plugin: компактное ядро, маршрутизатор и указатели, не полный архив |
+| Зеркало утверждённых материалов | ChatGPT Library; не конкурирующий канонический источник без отдельного решения |
+| Рабочая сессия | Текущий чат; временный контекст до сохранения результата в назначенный источник |
 
 GitHub `main` — источник истины для принятой документации этого репозитория. Рабочая ветка не является утверждённой версией до принятия изменений. Library и plugin — зеркала/производные пакеты, если отдельное решение не назначает их источником истины.
 
@@ -87,58 +89,58 @@ Log — хронология, Register — актуальный снимок. Н
 
 ## 7. Синхронизация и целостность
 
-Не предполагать автоматическую синхронизацию GitHub, чатов, Library или plugin. Каждое зеркалирование должно указывать точную исходную ревизию и проходить сравнение/readback. Не перезаписывать уникальный материал назначения без сверки. Изменения этого стандарта должны быть версионированы и проверены.
+Автоматическая синхронизация GitHub, чатов, Library и plugin не предполагается. Подробный контракт источников, зеркал, разрешения конфликтов и обязательной проверки readback установлен в разделе 8. Не перезаписывать уникальный материал назначения без предварительной сверки.
 
-## 8. Source-of-truth, mirrors and synchronization
+## 8. Контракт источников истины, зеркал и синхронизации
 
-### GitHub and project sources
+### GitHub и проектные источники
 
-- GitHub `main` is the canonical source for accepted Dasha repository documentation. A working branch is a proposal until its changes are approved and merged.
-- The central Dasha repository stores the shared Core, Learning System, domain registry, common pointers and aggregate state. Psychology and Risk Management remain in their established directories in this repository.
-- Independent project repositories remain canonical for their own project facts, decisions, code, data and artifacts. Project materials are not copied wholesale into Dasha.
-- Physical repository paths and domain boundaries do not change merely because the logical architecture is described in layers.
+- Ветка GitHub `main` — канонический источник принятой документации этого репозитория Dasha. Рабочая ветка содержит предложение до проверки, согласования и слияния.
+- Центральный репозиторий Dasha хранит общий Core, Learning System, реестр доменов, общие указатели и агрегированное состояние. Psychology и Risk Management остаются в существующих каталогах этого репозитория.
+- Независимые проектные репозитории остаются каноническими источниками собственных фактов, решений, кода, данных и артефактов. Материалы проектов не копируются в Dasha целиком.
+- Логическое описание архитектуры по слоям не меняет физические пути и границы доменов в репозитории.
 
-### Library
+### ChatGPT Library
 
-- ChatGPT Library is a mirror for reading and using approved materials, not a competing source of truth unless explicitly designated otherwise.
-- A mirror update must identify the exact source path, revision/version, date and status.
-- Moving or renaming a Library folder is not complete until the actual result is confirmed and files are read back from the new location.
-- Do not overwrite destination-only or historically unique content before comparing it with the canonical source.
-- Do not claim synchronization until the updated mirror has been read back and compared with the source.
+- Library — зеркало утверждённых материалов для чтения и использования, а не конкурирующий источник истины, если отдельное решение явно не назначило её каноническим источником.
+- Для каждого обновлённого зеркала указывать точный исходный путь, ревизию или версию, дату и статус.
+- Перемещение или переименование папки Library не считается завершённым, пока фактический результат не подтверждён и файлы не прочитаны повторно из нового расположения.
+- Перед перезаписью проверять содержимое назначения и сохранять уникальные или исторически значимые материалы.
+- Не объявлять синхронизацию завершённой без повторного чтения зеркала и сравнения с каноническим источником.
 
 ### Dasha Assistant plugin
 
-- The plugin contains only a compact identity/safety core, routing instructions and pointers to canonical sources.
-- It is not the archive for full curricula, lesson materials or professional evidence.
-- Domain pointers should identify the domain, status, scope, canonical path/URI, source revision and loading requirements.
-- A domain task requires loading the relevant authoritative domain materials; a short pointer or a single selected lesson is not a substitute.
-- If a source is unavailable, state that limitation rather than reconstructing its contents from memory.
+- Plugin содержит только компактное ядро идентичности и безопасности, инструкции маршрутизации и указатели на канонические источники.
+- Plugin не является архивом полных учебных программ, уроков или доказательств компетенций.
+- Указатель домена должен содержать домен, статус, область применения, канонический путь или URI, ревизию источника и требования к загрузке материалов.
+- Для работы по домену необходимо загружать соответствующие авторитетные материалы; краткая карточка или один выбранный урок не заменяют их.
+- Если источник недоступен, нужно прямо сообщить об этом, а не восстанавливать его содержание по памяти или предположению.
 
-### Chats
+### Чаты
 
-- A chat is a working session, not a durable source of truth by default.
-- A significant result becomes canonical only after review, approval and saving to the designated source.
-- Text in a chat does not prove that GitHub, Library or plugin copies have been updated.
+- Чат — рабочая сессия, а не долговременный источник истины по умолчанию.
+- Существенный результат становится каноническим только после проверки, согласования и сохранения в назначенный источник.
+- Наличие текста в истории чата не подтверждает обновление GitHub, Library или plugin.
 
-### Minimal update and verification protocol
+### Минимальный протокол обновления и проверки
 
-1. Identify the information layer: Core, Learning System, Domain or Project.
-2. Verify the canonical source and exact current revision.
-3. Check whether the information is already present and whether any unique history would be overwritten.
-4. Prepare the change on a task-specific branch or in a temporary copy.
-5. Check scope, provenance, duplicate content and unsupported claims.
-6. Review the diff and link integrity.
-7. Update only the required mirrors, recording the exact source revision.
-8. Read every updated destination back and compare it with the canonical source.
-9. Record the result, revision/fingerprint, checks and unresolved differences.
-10. Do not declare synchronization complete while a required readback remains unverified.
+1. Определить информационный слой: Core, Learning System, Domain или Project.
+2. Проверить канонический источник и его точную текущую ревизию.
+3. Установить, существует ли уже такая информация и не будет ли утрачена уникальная история.
+4. Подготовить изменение в отдельной рабочей ветке или временной копии.
+5. Проверить границы изменения, происхождение сведений, дублирование и неподтверждённые утверждения.
+6. Просмотреть diff и проверить целостность ссылок.
+7. Обновить только необходимые зеркала, указав точную ревизию источника.
+8. Повторно прочитать каждое обновлённое назначение и сравнить его с каноническим источником.
+9. Зафиксировать результат, ревизию или fingerprint, проверки и оставшиеся расхождения.
+10. Не объявлять синхронизацию завершённой, пока обязательный readback не выполнен и не проверен.
 
-### Prohibited shortcuts
+### Запрещённые упрощения
 
-- Editing the same canonical text independently in GitHub, Library and plugin without identifying the authoritative source.
-- Copying complete domain archives into Core or plugin.
-- Marking a domain active merely because it was mentioned in a chat.
-- Promoting a competency based only on course completion, user rating or one successful case.
-- Mixing numbering systems, curricula or provenance.
-- Deleting unique material merely to remove textual overlap.
-- Claiming a mirror is synchronized without an actual comparison and readback.
+- Независимо редактировать один и тот же канонический текст в GitHub, Library и plugin без определения главного источника.
+- Копировать полные доменные архивы в Core или plugin.
+- Присваивать домену статус active только потому, что он упоминался в чате.
+- Повышать уровень компетенции только на основании завершения курса, пользовательской оценки или одного успешного кейса.
+- Смешивать разные системы нумерации, учебные программы и происхождение материалов.
+- Удалять уникальные материалы только ради устранения текстового сходства.
+- Заявлять о синхронизации без фактического сравнения и повторного чтения обновлённого назначения.
