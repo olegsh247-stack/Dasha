@@ -10,7 +10,7 @@ The paths below describe the approved target organization, not a claim that the 
 
 ```text
 /Dasha/psychology/
-├── Модуль 1/
+├── M01/
 ├── M02/
 ├── M03/
 ├── lessons/                  # GitHub-aligned domain archive mirror
@@ -23,9 +23,9 @@ Use these exact paths:
 
 | Module | Library path | Contents |
 |---|---|---|
-| Модуль 1 | `/Dasha/psychology/M01/` | М01-01–М01-04 — four lessons |
+| M01 | `/Dasha/psychology/M01/` | М01-01–М01-04 — four lessons |
 | M02 | `/Dasha/psychology/M02/` | М02-01–М02-06 — psychodynamics; М02-07–М02-19 — situational thinking |
-| M03 | `/Dasha/psychology/M03/` | М03-01…М03-33; М03-01…М03-33 retained for source traceability |
+| M03 | `/Dasha/psychology/M03/` | М03-01…М03-33 — 33 sessions |
 
 
 The folder placement was confirmed by a recursive Library listing on 2026-11-13. That historical check confirms only the folder locations at that time; it does not verify that lesson contents, identifiers, indexes, or the current module contents match the GitHub branch. A new recursive read-back and file-by-file comparison is still required after the GitHub classification is accepted.
@@ -37,7 +37,7 @@ These records remain directly under `/Dasha/psychology/` and are not module fold
 - `LEARNING-HISTORY.md`
 - `COMPETENCY-REGISTER.md`
 
-The folders `/Dasha/psychology/lessons/` and `/Dasha/psychology/dialogues/` remain separate organizational areas. They are not aliases for the four module folders.
+The folders `/Dasha/psychology/lessons/` and `/Dasha/psychology/dialogues/` remain separate organizational areas. They are not aliases for the three module folders.
 
 ## GitHub paths are separate
 

@@ -2,9 +2,9 @@
 
 ## Psychology curriculum identifiers — approved 2026-11-21
 
-- Module 1: М01-01–М01-04 (four lessons).
-- Module 2: М02-01–М02-19 (psychodynamics 1–6; situational thinking 7–19).
-- Module 3: М03-01–М03-33; М03-01–М03-33 remain in original filenames and provenance only.
+- Модуль 1: М01-01–М01-04 (four lessons).
+- Модуль 2: М02-01–М02-19 (psychodynamics 1–6; situational thinking 7–19).
+- Модуль 3: М03-01–М03-33; М03-01–М03-33 are the only identifiers used in filenames and navigation.
 - Canonical mapping: [Psychology curriculum plan](../psychology/CURRICULUM-PLAN.md).
 - The four Module 1 lesson sources remain unchanged; the redundant combined duplicate has been removed.
 
@@ -23,7 +23,7 @@
 ## Завершённые учебные блоки
 
 - **Модуль 1 — активное слушание и профессиональная беседа:** завершён; четыре урока. Практика симуляционная; пользовательская оценка 5/5 не является независимой аттестацией.
-- **Module 2 — психодинамика и ситуационное мышление:** 19 уроков; уроки 1–6 — психодинамика (E1), уроки 7–19 — ситуационное мышление (E3, ограничено пользовательски проверенными симуляциями). Объединение классификации не повышает уровни компетенций.
+- **Модуль 2 — психодинамика и ситуационное мышление:** 19 уроков; уроки 1–6 — психодинамика (E1), уроки 7–19 — ситуационное мышление (E3, ограничено пользовательски проверенными симуляциями). Объединение классификации не повышает уровни компетенций.
 - **Модуль 3 — мотивационное интервьюирование:** М03-01…М03-33 завершены как учебная программа; М03-01…М03-33 используются как единственные обозначения занятий. Это не подтверждает клиническую квалификацию, валидированную MI fidelity или готовность к самостоятельной практике. Уровни компетенций не повышались только на основании завершения и оценок.
 - **Инвестиционная среда и психология инвестиционного поведения:** завершены вводный этап и занятия 2–12; последнее — Lesson 12, «Психологическая устойчивость руководителей и инвесторов». После него завершена **Интеграционная практика 1 — «Цена молчания»**, оценка пользователя 10/10. Практика не является Lesson 13 и не меняет нумерацию уроков. Lesson 8 включает два кейса. Уровень E3 ограничен симуляционными формулировками.
 
@@ -51,9 +51,9 @@
 
 Уровни описывают доказательства работы модели, а не человеческую лицензию, клиническую квалификацию или независимую профессиональную практику. Пользовательские оценки — обратная связь, не независимая супервизия.
 
-## Module 2 archive status
+## Модуль 2 — состояние материалов
 
-- Module 2 consists of 19 lessons: psychodynamics originals in lessons 1–6 and former situational-thinking originals in lessons 7–19. All full originals are archived and indexed in [Psychology README](../psychology/README.md).
+- Модуль 2 consists of 19 lessons: psychodynamics originals in lessons 1–6 and situational-thinking lessons in lessons 7–19. All full originals are archived and indexed in [Psychology README](../psychology/README.md).
 - Lesson 6 was provided twice with identical content; only one copy is archived.
 - Lesson 2 contains embedded image/search-result captions and source labels from the supplied original. They are preserved as provenance, not treated as verified academic references.
 - Competency evidence remains differentiated by subject: psychodynamics E1; situational thinking E3 with simulation-only limits. Reclassification does not change evidence or establish clinical/professional qualification.

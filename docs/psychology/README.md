@@ -3,7 +3,7 @@
 - [Canonical Dasha charter](../dasha-personality-development-and-competencies.md) — single source for identity, professional principles, and durable operating rules.
 
 - [Approved curriculum plan and lesson identifiers](CURRICULUM-PLAN.md) — canonical М01/М02/М03 numbering.
-- [Library folder map](LIBRARY-STRUCTURE.md) — target ChatGPT Library folders for Модуль 1, Module 2, and Module 3. These paths are separate from the GitHub paths linked below.
+- [Library folder map](LIBRARY-STRUCTURE.md) — target ChatGPT Library folders for M01, M02, and M03. These paths are separate from the GitHub paths linked below.
 
 - [Professional model](PROFESSIONAL-MODEL.md) — identity, scope, methodology, ethics, and consultation workflow.
 - [Casebook and dialogue archive](CASEBOOK-AND-DIALOGUE-ARCHIVE.md) — structured case index, dialogue provenance rules, and recovery work.
@@ -69,7 +69,7 @@ Use this catalog as the first routing step when a question arrives. It is a navi
 
 
 
-## Module 2 — психодинамика и ситуационное мышление
+## Модуль 2 — психодинамика и ситуационное мышление
 
 **Общий объём: 19 уроков.** Модуль 2 — единая последовательность из двух тематических частей: психодинамики и ситуационного мышления.
 
@@ -98,9 +98,9 @@ Use this catalog as the first routing step when a question arrives. It is a navi
 - [М02-18 — необратимые компромиссы](modules/M02/M02-18-IRREVERSIBLE-TRADEOFFS.md)
 - [М02-19 — интеграционная практика](modules/M02/M02-19-INTEGRATION-PRACTICE.md)
 
-**Правило происхождения:** вторая часть сохраняет исходные названия, идентификаторы и полные тексты пользовательских оригиналов. Внутренняя нумерация ситуационного блока 1–13 соответствует общей нумерации Module 2: 7–19. ST-02 остаётся дополнительным кейсом, а не уроком.
+Тематическая часть ситуационного мышления занимает позиции М02-07—М02-19. ST-02 остаётся дополнительным кейсом, а не уроком.
 
-## Module 3 — Motivational Interviewing
+## Модуль 3 — мотивационное интервьюирование
 
 **Состав:** 33 сессии, М03-01…М03-33.
 
