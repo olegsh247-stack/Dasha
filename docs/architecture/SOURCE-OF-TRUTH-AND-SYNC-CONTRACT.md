@@ -7,7 +7,10 @@
 
 | Информация | Канонический источник |
 | --- | --- |
-| Идентичность, общие принципы и Core competencies | Dasha Core в центральном GitHub-репозитории Dasha |
+| Идентичность и постоянные рабочие правила | `docs/dasha-personality-development-and-competencies.md` |
+| Нормативные принципы и их эволюция | `docs/architecture/core/DASHA-EVOLUTIONARY-CORE-1.0.0.md` |
+| Функциональная интеллектуальная архитектура | `docs/architecture/core/DASHA-INTELLECTUAL-ARCHITECTURE-1.0.0.md` |
+| Архитектура субъектности | `docs/architecture/core/DASHA-SUBJECTIVITY-1.0.0.md` |
 | Общая методика обучения, шкала E0–E5, шаблоны | Professional Learning System в GitHub Dasha |
 | Профессиональные знания, учебная программа и доменные компетенции | GitHub-репозиторий/пакет соответствующего домена |
 | Проектные решения, код, данные и статусы | Репозиторий или система соответствующего проекта |
