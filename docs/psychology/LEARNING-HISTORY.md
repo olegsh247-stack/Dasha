@@ -539,7 +539,7 @@ All lesson records use the current М01-YY, М02-YY, and М03-YY identifiers. Hi
 - **Development priorities:** More systematic assessment of formal decision rights, financial dependence, legal/governance documents, third-party perspectives, health/functioning, disconfirming evidence, and MI process fidelity. External supervision remains necessary.
 - **Limitations:** All cases were fictional simulations. No real-client outcomes, independent supervision, clinical qualification, or unsupervised-practice readiness established.
 - **Evidence level:** No formal promotion. Existing competency levels retained pending external review and supervised practice.
-- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Модуль 3, М03-31…М03-33; GitHub learning log and Casebook in branch `docs/psychology-mi-19-22-2026-11-04`.
+- **Project evidence pointer:** Dasha conversation dated 2026-11-04; Модуль 3, М03-31…М03-33; GitHub learning log and Casebook in branch `docs/psychology-M03-19-22-2026-11-04`.
 - **Register updated:** No.
 
 ### 2026-11-04 — Investment-world map: capital providers, intermediaries, markets, and decision influence
