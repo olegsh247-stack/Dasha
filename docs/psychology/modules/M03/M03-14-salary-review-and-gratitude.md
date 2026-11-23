@@ -1,14 +1,14 @@
-# М03-14 (legacy MI-14) — Salary review, gratitude, and felt obligation
+# М03-14 — Salary review, gratitude, and felt obligation
 
 **Date archived:** 2026-11-08
 **Module:** III — Motivational Interviewing
-**Provenance:** Complete user-supplied original lesson, preserved verbatim below. This replaces the earlier reconstructed English dialogue; it is the sole canonical MI-14 source.
+**Provenance:** Complete user-supplied original lesson, preserved verbatim below. This replaces the earlier reconstructed English dialogue; it is the sole canonical М03-14 source.
 **Case:** Андрей, 31, financial-reporting specialist in a family investment office.
 **User evaluation:** 10/10 — qualitative feedback retained separately from the original; not independent supervision or competency assessment.
 
 ## User-supplied original — preserved verbatim
 
-MI Module III — занятие №14
+MI Модуль 3 — занятие №14
 Тема: «Я хочу попросить повышение зарплаты, но чувствую, что обязан компании»
 
 Новая роль — специалист без управленческих полномочий. Исследуем благодарность, чувство долга и право обсуждать собственную ценность, не подталкивая человека к конфликту или ультиматуму.
