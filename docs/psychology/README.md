@@ -23,6 +23,39 @@ The casebook currently contains structured case summaries, not a complete verbat
 - [Lesson 11 — Psychological pressure, coercion, and financial fraud](lessons/LESSON-11-PSYCHOLOGICAL-PRESSURE-COERCION-FINANCIAL-FRAUD.md) — pressure mechanisms, investment-fraud patterns, and protective response.
 - [Lesson 12 — Psychological resilience of leaders and investors](lessons/LESSON-12-PSYCHOLOGICAL-RESILIENCE-LEADERS-INVESTORS.md) — resilience under prolonged pressure, behavioral traps, competing hypotheses, and a four-week recovery plan.
 
+## Thematic retrieval catalog
+
+Use this catalog as the first routing step when a question arrives. It is a navigation aid across the existing curriculum, not a claim that every topic is fully covered or that the listed lesson proves a scientific claim. Open the canonical lesson before applying it. Where a lesson title is broad or the source is incomplete, verify the actual lesson text and its provenance.
+
+| Search theme / user wording | Start with these materials | Expand to |
+|---|---|---|
+| Listening, conversation, resistance, difficult dialogue | М01-01–М01-04 | М03-01–М03-09; relevant casebook entries |
+| Emotions, ambivalence, internal conflict | М01-02; М02-01; М02-06; М02-10 | М02-02–М02-05; М03-01, М03-07–М03-09, М03-19 |
+| Personality, defenses, recurring patterns, transference | М02-01–М02-06 | Professional Model; relevant cases |
+| Memory, conflicting accounts, omissions, interpretation, truth and deception | М02-08–М02-09; М02-14–М02-16 | М02-07, М02-11–М02-13, М02-17–М02-19 |
+| Motivation, change, readiness, intention, disengagement | М03-01–М03-09; М03-19 | М03-14–М03-20; М03-23–М03-25 |
+| Control, delegation, responsibility, status, autonomy | М01-03; М03-17–М03-18; М03-24–М03-25 | М03-21–М03-23; М03-27, М03-32 |
+| Conflict, competing interests, pressure, multiple parties | М02-12–М02-19 | М03-21–М03-25; М03-27–М03-33 |
+| Teams, leadership, organizational behavior, silence, resistance to change | М01-03; М02-11–М02-13; М03-20–М03-25 | М02-17–М02-19; relevant casebook entries |
+| Family capital, succession, inheritance, family office | М03-26–М03-33 | Investment-psychology sequence; Professional Model |
+| Investment environment, money, shame, guilt, envy, rivalry, manipulation, coercion, resilience | Investment Lessons 8–12; Integration Practice 1 | М03-20–М03-33; relevant situational-thinking lessons |
+
+### Search expansion keys
+
+- **Control / delegation:** fear of losing control, indispensability, status, accountability, trust, decision bottleneck, autonomy.
+- **Conflict:** disagreement, power struggle, competing interests, loyalty, pressure, coalition, role conflict, escalation, irreversible trade-off.
+- **Motivation:** ambivalence, readiness, change talk, resistance, exhaustion, disengagement, intention-action gap, autonomy.
+- **Cognitive / situational analysis:** memory distortion, omission, conflicting accounts, interpretation, selective truth, confirmation bias, alternative explanation.
+- **Investment / family systems:** capital, ownership, inheritance, succession, family loyalty, independent manager, investment committee, family office.
+
+### Coverage and source-gap warnings
+
+- Module 1 contains four current lessons: М01-01–М01-04.
+- Module 2 contains 19 current lessons: psychodynamics М02-01–М02-06 and situational thinking М02-07–М02-19.
+- Module 3 contains 33 sessions: М03-01–М03-33. The full session-level index is `module-iii/README.md`.
+- The separate investment-psychology sequence has standalone files for Lessons 8–12 and Integration Practice 1. The introductory stage and Lessons 2–7 do not currently have standalone full-source files. Lesson 11 provenance is unconfirmed; Lesson 12 is a reconstructed archival edition. Do not imply that the catalog can retrieve absent originals.
+- The catalog is a first-pass thematic routing map. It does not yet provide fragment-level search, semantic retrieval, automated ranking, or proof that every relevant passage has been found. Those capabilities require separate implementation and testing.
+
 ## Integration practices
 
 - [Integration Practice 1 — The Price of Silence](lessons/INTEGRATION-PRACTICE-01-PRICE-OF-SILENCE.md) — integrated simulated advisory case combining interviewing, authority and status analysis, sustained stress, competing hypotheses, organizational context, and professional boundaries; user rating 10/10.
