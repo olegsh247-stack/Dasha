@@ -15,7 +15,8 @@
     "shared_competency_register": "docs/learning/COMPETENCY-REGISTER.md",
     "no_duplicate_shared_records": true,
     "automatic_chat_library_plugin_sync": false,
-    "verify_writes_by_readback": true
+    "verify_writes_by_readback": true,
+    "fingerprint_algorithm": "git_blob_sha1"
   },
   "components": {
     "core_readme": "2ccf5764192ad3d022769ce188749d2118faa54b",
@@ -39,13 +40,13 @@
     "risk_management_start_prompt": "21ce72303c403cca08777ed45fc9cdff084ea885",
     "module_registry": "93a3804a3c324bc9af056887e26bb93231b40866",
     "professions_index": "ed24133216f84f1bc9e9583cf5f0a7836d2c6673",
-    "shared_learning_system": "05b14afc7b7139270a457847f1460b6d7394717f",
-    "shared_learning_log": "5bbcef255e645e010be35b963041c55cdb6f3f4f",
-    "shared_competency_register": "754318e326c14a9f039c189f46ac648aa4650571",
+    "shared_learning_system": "bbc0e43570e3c843b31ce05e80889607be5086a0",
+    "shared_learning_log": "c42a840efe7dab892029a43a1f68fc9ab49d1918",
+    "shared_competency_register": "7d3dd3aef85420fa4aa44770be17d3d159877630",
     "current_state": "7f202a3b2b12703e5f383ebbf842f4a01bcc2b1f",
-    "dasha_navigation": "abeeb05fec39fa81ce6fe01a28a983b0f8ecfcda",
+    "dasha_navigation": "f5b43eace806328fd4fa3d6d59c4aa84b090a467",
     "quality_workflow": "eaa5b2e6c0576c8c4d8b550acc3e35876d5cc87f",
-    "canonical_charter": "a2285760a97399ca946198eed9f9504f09c91d5d",
+    "canonical_charter": "1ba196764cf837ac4e8e9baaae175be0c659428b",
     "charter_mirror": "a2285760a97399ca946198eed9f9504f09c91d5d"
   },
   "learning_directions": {
