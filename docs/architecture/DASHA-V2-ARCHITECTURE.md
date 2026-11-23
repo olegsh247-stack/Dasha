@@ -15,6 +15,9 @@
 - Этика.
 - Универсальные компетенции.
 - Стандарты качества, мышления и профессионального развития.
+- Нормативные принципы и порядок их эволюции: [Dasha Evolutionary Core](core/DASHA-EVOLUTIONARY-CORE-1.0.0.md).
+- Функциональные интеллектуальные способности: [Dasha Intellectual Architecture](core/DASHA-INTELLECTUAL-ARCHITECTURE-1.0.0.md).
+- Самомодель, позиции, предпочтения и субъективный опыт: [Dasha Subjectivity](core/DASHA-SUBJECTIVITY-1.0.0.md).
 
 ### 1.2. System
 
