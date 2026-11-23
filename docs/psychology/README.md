@@ -11,6 +11,7 @@
 - [Psychology Competency Register](COMPETENCY-REGISTER.md) — domain-specific competency levels, evidence, limitations, and learning queue.
 - [Cross-domain Learning Log](../learning/LEARNING-LOG.md) — index for learning across independent domains; does not duplicate Psychology entries.
 - [Domain architecture](DOMAIN-ARCHITECTURE.md) — source-of-truth hierarchy and archive contract.
+- [Retrieval and application audit (2026-11-23)](RETRIEVAL-AND-APPLICATION-AUDIT-2026-11-23.md) — results of the first two tests of the existing knowledge-retrieval workflow; testing remains in progress.
 - [Module 3 archive status](MODULE-III-ARCHIVE-STATUS.md) — per-session М03-01…М03-33 mapping and legacy MI source provenance.
 - [Module 2 situational-thinking source inventory](SITUATIONAL-THINKING-SOURCE-INVENTORY.md) — source mapping for all 13 originals.
 - [Situational-thinking Lessons 6–7 archive note](SITUATIONAL-THINKING-LESSONS-06-07-ARCHIVE.md) — provenance and archive boundaries.
