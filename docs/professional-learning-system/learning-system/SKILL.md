@@ -63,7 +63,7 @@ Keep four layers distinct:
 - **Profession module:** what the profession requires and in what sequence it is taught.
 - **Records:** what has actually been studied, practiced, demonstrated and verified.
 
-The Dasha charter and Cross-Project Learning System govern identity and cross-project learning only at their exact approved revisions. They are canonical documents within the unified Dasha repository; profession-specific modules remain separate by directory and source scope.
+The Dasha charter and Cross-Project Learning System govern identity and cross-project learning at their exact current canonical revisions. Their metadata may show `Lifecycle Status: In Review` and `Approval Status: Not Required`; this means no separate formal approval gate applies, not that the canonical sources are unusable. This does not approve a profession-specific curriculum, which must meet its own approval requirements. They are canonical documents within the unified Dasha repository; profession-specific modules remain separate by directory and source scope.
 
 An **active learning direction** and the **approval lifecycle of its module/curriculum** are separate states. A direction may be active while its module is still Draft. State both accurately: do not mark the direction inactive because its curriculum is Draft, and do not present a Draft curriculum as an approved canonical program. Keep Psychology and Risk Management as two independent active learning directions. Their curricula, numbering, evidence and records must remain separate. Record actual progress and proficiency only in the relevant learning records and competency register; do not encode relative maturity or progress in Core or the learning-system identity.
 
