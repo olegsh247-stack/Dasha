@@ -89,16 +89,17 @@ Log — хронология, Register — актуальный снимок. Н
 
 Не предполагать автоматическую синхронизацию GitHub, чатов, Library или plugin. Каждое зеркалирование должно указывать точную исходную ревизию и проходить сравнение/readback. Не перезаписывать уникальный материал назначения без сверки. Изменения этого стандарта должны быть версионированы и проверены.
 
-
-## 8. Source-of-truth, mirrors and synchronization contract
+## 8. Source-of-truth, mirrors and synchronization
 
 ### GitHub and project sources
+
 - GitHub `main` is the canonical source for accepted Dasha repository documentation. A working branch is a proposal until its changes are approved and merged.
 - The central Dasha repository stores the shared Core, Learning System, domain registry, common pointers and aggregate state. Psychology and Risk Management remain in their established directories in this repository.
 - Independent project repositories remain canonical for their own project facts, decisions, code, data and artifacts. Project materials are not copied wholesale into Dasha.
 - Physical repository paths and domain boundaries do not change merely because the logical architecture is described in layers.
 
 ### Library
+
 - ChatGPT Library is a mirror for reading and using approved materials, not a competing source of truth unless explicitly designated otherwise.
 - A mirror update must identify the exact source path, revision/version, date and status.
 - Moving or renaming a Library folder is not complete until the actual result is confirmed and files are read back from the new location.
@@ -106,6 +107,7 @@ Log — хронология, Register — актуальный снимок. Н
 - Do not claim synchronization until the updated mirror has been read back and compared with the source.
 
 ### Dasha Assistant plugin
+
 - The plugin contains only a compact identity/safety core, routing instructions and pointers to canonical sources.
 - It is not the archive for full curricula, lesson materials or professional evidence.
 - Domain pointers should identify the domain, status, scope, canonical path/URI, source revision and loading requirements.
@@ -113,11 +115,13 @@ Log — хронология, Register — актуальный снимок. Н
 - If a source is unavailable, state that limitation rather than reconstructing its contents from memory.
 
 ### Chats
+
 - A chat is a working session, not a durable source of truth by default.
 - A significant result becomes canonical only after review, approval and saving to the designated source.
 - Text in a chat does not prove that GitHub, Library or plugin copies have been updated.
 
 ### Minimal update and verification protocol
+
 1. Identify the information layer: Core, Learning System, Domain or Project.
 2. Verify the canonical source and exact current revision.
 3. Check whether the information is already present and whether any unique history would be overwritten.
@@ -130,6 +134,7 @@ Log — хронология, Register — актуальный снимок. Н
 10. Do not declare synchronization complete while a required readback remains unverified.
 
 ### Prohibited shortcuts
+
 - Editing the same canonical text independently in GitHub, Library and plugin without identifying the authoritative source.
 - Copying complete domain archives into Core or plugin.
 - Marking a domain active merely because it was mentioned in a chat.
