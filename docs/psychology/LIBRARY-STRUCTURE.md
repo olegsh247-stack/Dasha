@@ -4,9 +4,9 @@
 **Canonical GitHub repository:** `olegsh247-stack/Dasha`  
 **Purpose:** Navigation for Psychology module materials in the ChatGPT personal Library.
 
-## Target Library structure — pending physical migration
+## Целевая структура Library — перенос ещё не выполнен
 
-The paths below describe the approved target organization, not a claim that the folders have already been renamed or moved in the ChatGPT Library. The last available recursive inventory (2026-11-13) recorded the pre-migration folders `Модуль 1`, `Модуль 2`, `Модуль 2 — ситуационное мышление`, and `Модуль 3`. Physical migration and a fresh recursive read-back remain pending acceptance of the GitHub classification.
+The paths below describe the approved target organization, not a claim that the folders have already been renamed or moved in the ChatGPT Library. The target layout is exclusively `M01/`, `M02/`, and `M03/`. Any earlier folder arrangement is obsolete and is not part of the current classification. Physical migration and a fresh recursive read-back in Library remain pending.
 
 ```text
 /Dasha/psychology/
@@ -19,16 +19,16 @@ The paths below describe the approved target organization, not a claim that the 
 └── COMPETENCY-REGISTER.md
 ```
 
-Use these exact paths:
+Использовать только эти актуальные пути:
 
-| Module | Library path | Contents |
+| Модуль | Путь Library | Состав |
 |---|---|---|
 | M01 | `/Dasha/psychology/M01/` | М01-01–М01-04 — four lessons |
 | M02 | `/Dasha/psychology/M02/` | М02-01–М02-06 — psychodynamics; М02-07–М02-19 — situational thinking |
 | M03 | `/Dasha/psychology/M03/` | М03-01…М03-33 — 33 sessions |
 
 
-The folder placement was confirmed by a recursive Library listing on 2026-11-13. That historical check confirms only the folder locations at that time; it does not verify that lesson contents, identifiers, indexes, or the current module contents match the GitHub branch. A new recursive read-back and file-by-file comparison is still required after the GitHub classification is accepted.
+A new recursive Library read-back and file-by-file comparison is required after the user migrates the materials. This GitHub change does not modify Library.
 
 ## Other Psychology Library records
 
