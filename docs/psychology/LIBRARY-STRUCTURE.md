@@ -23,7 +23,7 @@ Use these exact paths:
 
 | Module | Library path | Contents |
 |---|---|---|
-| Модуль 1 | `/Dasha/psychology/Модуль 1/` | М01-01–М01-04 — four lessons; М01-05 — complete original |
+| Модуль 1 | `/Dasha/psychology/Модуль 1/` | М01-01–М01-04 — four lessons |
 | Module 2 | `/Dasha/psychology/Module 2/` | М02-01–М02-06 — psychodynamics; М02-07–М02-19 — situational thinking |
 | Module 3 | `/Dasha/psychology/Module 3/` | М03-01…М03-33; legacy MI-01…MI-33 retained for source traceability |
 
