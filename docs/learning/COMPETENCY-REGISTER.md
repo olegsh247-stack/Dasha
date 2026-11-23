@@ -78,9 +78,9 @@ The cross-domain table below contains only cross-project and non-Psychology comp
 - 2026-11-04 — Updated to v2.6 after source-alignment review of investment-psychology Lessons 11–12. Recorded Lesson 11 qualitative user feedback (10/10), added Lesson 12 resilience learning evidence, and moved the next lesson pointer to Lesson 13. No competency levels changed; user feedback and simulations are not independent assessment.
 
 
-- 2026-11-04 — Updated to v2.5 during source-alignment audit. Corrected the active queue: MI-1…MI-33 is completed as a training sequence; investment-environment psychology is recorded through Lesson 10. No competency level changed. Next lesson topic remains unspecified until agreed.
+- 2026-11-04 — Updated to v2.5 during source-alignment audit. Corrected the active queue: М03-01…М03-33 is completed as a training sequence; investment-environment psychology is recorded through Lesson 10. No competency level changed. Next lesson topic remains unspecified until agreed.
 
-- 2026-11-04 — Updated to v2.4 after MI-18–22. Recorded the user's 10/10 qualitative reviews for MI-18, MI-21, and MI-22; MI-19 and MI-20 are recorded without an assumed rating. No competency levels changed. All cases are simulated; no independent MI fidelity assessment, real-client outcomes, or clinical qualification is claimed.
+- 2026-11-04 — Updated to v2.4 after М03-18–22. Recorded the user's 10/10 qualitative reviews for М03-18, М03-21, and М03-22; М03-19 and М03-20 are recorded without an assumed rating. No competency levels changed. All cases are simulated; no independent MI fidelity assessment, real-client outcomes, or clinical qualification is claimed.
 
 - 2026-11-03 — Updated to v2.2 after the user explicitly rated motivational psychology lesson 4 at 10/10. Recorded the rating as qualitative feedback for the simulated family-capital succession case; the narrow autonomous/controlled motivation competency remains E2, with no promotion based on a single simulation or user rating.
 
@@ -98,14 +98,14 @@ The cross-domain table below contains only cross-project and non-Psychology comp
 - 2026-11-03 — Updated to v1.7 after four full situational-thinking dialogue simulations. Situational thinking moved from E1 to E3 (Applied with assistance), narrowly limited to user-reviewed simulated cases. Recorded the correction that a public remark undermining a colleague's professional legitimacy is not a harmless joke merely because malicious intent is unproven. No E4/E5, real-case, independent, clinical, or professional qualification claim.
 
 
-- 2026-11-03 — Updated to v1.6 after Module II. Personality theory/psychodynamic formulation moved from E0 to E1 (introductory exposure only); added situational thinking in non-standard human/organizational cases at E1 and made it an active learning objective. No E2/E3 or clinical competence claim.
+- 2026-11-03 — Updated to v1.6 after Модуль 2. Personality theory/psychodynamic formulation moved from E0 to E1 (introductory exposure only); added situational thinking in non-standard human/organizational cases at E1 and made it an active learning objective. No E2/E3 or clinical competence claim.
 
 - 2026-11-03 — Updated to v1.5 to record the user's 10/10 qualitative review of lesson 11 in the evidence log. No competency level changed; user feedback is not independent expert assessment.
 
 - 2026-11-03 — Updated to v1.4 after lesson 12. Reviewed the new simulated lesson on psychological resilience under sustained pressure. No competency level changed: one simulation and no independent assessment are insufficient to promote a new or existing applied competency.
 
 - 2026-11-02 — Created initial register. No competency levels were promoted based solely on previous project activity; evidence assessment remained to be done.
-- 2026-11-02 — Updated to v1.1 after Module I control practice. Two narrow competencies moved from E0 to E3 (Applied with assistance), explicitly limited to simulated practice and qualitative user review. No clinical, independent-practice, or repeatable-mastery claim is made.
+- 2026-11-02 — Updated to v1.1 after Модуль 1 control practice. Two narrow competencies moved from E0 to E3 (Applied with assistance), explicitly limited to simulated practice and qualitative user review. No clinical, independent-practice, or repeatable-mastery claim is made.
 - 2026-11-03 — Updated to v1.2 after investment-environment lessons 1–10. Investment and financial behaviour psychology moved from E0 to E3, limited to simulated advisory case formulation and qualitative user review. No clinical, independent, or repeatable-mastery claim is made.
 - 2026-11-03 — Updated to v1.3 after lesson 11. Added a narrow E2 entry for explaining and recognizing psychological-pressure/investment-fraud red flags, checked against official regulator guidance. No E3 applied-practice claim or broader competency promotion; one simulation only, with no independent review.
 - 2026-11-03 — Updated to v2.3 after the user rated motivational-interviewing lessons 8 and 9 at 10/10. Recorded both as qualitative feedback for simulated employee-advisory cases (work-related disengagement; formal agreement and organizational silence). No competency level changed: two simulations and user ratings do not establish independent MI competence, real-client effectiveness, or repeatable mastery. The active learning queue was aligned with the user's latest direction: psychology only; engineering and UX/UI/design deferred.

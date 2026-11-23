@@ -3,18 +3,15 @@
 - [Canonical Dasha charter](../dasha-personality-development-and-competencies.md) — single source for identity, professional principles, and durable operating rules.
 
 - [Approved curriculum plan and lesson identifiers](CURRICULUM-PLAN.md) — canonical М01/М02/М03 numbering.
-- [Library folder map](LIBRARY-STRUCTURE.md) — target ChatGPT Library folders for Модуль 1, Module 2, and Module 3. These paths are separate from the GitHub paths linked below.
+- [Library folder map](LIBRARY-STRUCTURE.md) — target ChatGPT Library folders for M01, M02, and M03. These paths are separate from the GitHub paths linked below.
 
 - [Professional model](PROFESSIONAL-MODEL.md) — identity, scope, methodology, ethics, and consultation workflow.
 - [Casebook and dialogue archive](CASEBOOK-AND-DIALOGUE-ARCHIVE.md) — structured case index, dialogue provenance rules, and recovery work.
 - [Psychology Learning History](LEARNING-HISTORY.md) — sole detailed Psychology chronology and evidence archive.
 - [Psychology Competency Register](COMPETENCY-REGISTER.md) — domain-specific competency levels, evidence, limitations, and learning queue.
 - [Cross-domain Learning Log](../learning/LEARNING-LOG.md) — index for learning across independent domains; does not duplicate Psychology entries.
-- [Domain architecture](DOMAIN-ARCHITECTURE.md) — source-of-truth hierarchy and archive contract.
 - [Retrieval and application audit (2026-11-23)](RETRIEVAL-AND-APPLICATION-AUDIT-2026-11-23.md) — results of the first two tests of the existing knowledge-retrieval workflow; testing remains in progress.
-- [Module 3 archive status](MODULE-III-ARCHIVE-STATUS.md) — per-session М03-01…М03-33 mapping and legacy MI source provenance.
 - [Module 2 situational-thinking source inventory](SITUATIONAL-THINKING-SOURCE-INVENTORY.md) — source mapping for all 13 originals.
-- [Situational-thinking Lessons 6–7 archive note](SITUATIONAL-THINKING-LESSONS-06-07-ARCHIVE.md) — provenance and archive boundaries.
 - [Psychology standards and corrections](../continuity/CORRECTIONS-AND-STANDARDS.md) — mandatory user-reviewed corrections.
 
 The casebook currently contains structured case summaries, not a complete verbatim export of all dialogues. See its provenance note before treating any material as a transcript.
@@ -53,7 +50,7 @@ Use this catalog as the first routing step when a question arrives. It is a navi
 
 - Module 1 contains four current lessons: М01-01–М01-04.
 - Module 2 contains 19 current lessons: psychodynamics М02-01–М02-06 and situational thinking М02-07–М02-19.
-- Module 3 contains 33 sessions: М03-01–М03-33. The full session-level index is `module-iii/README.md`.
+- Module 3 contains 33 sessions: М03-01–М03-33. The full session-level index is `modules/M03/README.md`.
 - The separate investment-psychology sequence has standalone files for Lessons 8–12 and Integration Practice 1. The introductory stage and Lessons 2–7 do not currently have standalone full-source files. Lesson 11 provenance is unconfirmed; Lesson 12 is a reconstructed archival edition. Do not imply that the catalog can retrieve absent originals.
 - The catalog is a first-pass thematic routing map. It does not yet provide fragment-level search, semantic retrieval, automated ranking, or proof that every relevant passage has been found. Those capabilities require separate implementation and testing.
 
@@ -65,48 +62,48 @@ Use this catalog as the first routing step when a question arrives. It is a navi
 
 **Состав:** четыре самостоятельных урока. Упражнения и итоговая контрольная практика остаются частями соответствующих уроков и не считаются отдельными уроками.
 
-- [М01-01 — активное слушание](lessons/MODULE-I-LESSON-01-ACTIVE-LISTENING.md)
-- [М01-02 — отражение эмоций и скрытого смысла](lessons/MODULE-I-LESSON-02-REFLECTING-EMOTIONS-AND-MEANING.md)
-- [М01-03 — руководитель, который не делегирует](lessons/MODULE-I-LESSON-03-LEADER-WHO-DOES-NOT-DELEGATE.md)
-- [М01-04 — работа с сопротивлением собеседника](lessons/MODULE-I-LESSON-04-WORKING-WITH-CLIENT-RESISTANCE.md)
+- [М01-01 — активное слушание](modules/M01/M01-01-ACTIVE-LISTENING.md)
+- [М01-02 — отражение эмоций и скрытого смысла](modules/M01/M01-02-REFLECTING-EMOTIONS-AND-MEANING.md)
+- [М01-03 — руководитель, который не делегирует](modules/M01/M01-03-LEADER-WHO-DOES-NOT-DELEGATE.md)
+- [М01-04 — работа с сопротивлением собеседника](modules/M01/M01-04-WORKING-WITH-CLIENT-RESISTANCE.md)
 
-Файловые имена сохраняют исходные архивные идентификаторы MODULE-I; классификация учебного плана — **Модуль 1**.
 
-## Module 2 — психодинамика и ситуационное мышление
 
-**Общий объём: 19 уроков.** Бывший Module II-A включён в Module 2 как уроки 7–19. Это единая последовательность из двух тематических частей; прежнее обозначение II-A остаётся только в историческом происхождении и старых именах файлов.
+## Модуль 2 — психодинамика и ситуационное мышление
+
+**Общий объём: 19 уроков.** Модуль 2 — единая последовательность из двух тематических частей: психодинамики и ситуационного мышления.
 
 ### М02-01–М02-06 — психодинамика личности
 
-- [М02-01 — внутренний конфликт](lessons/MODULE-II-LESSON-01-INTERNAL-CONFLICT.md)
-- [М02-02 — защитные механизмы](lessons/MODULE-II-LESSON-02-DEFENSE-MECHANISMS.md)
-- [М02-03 — повторяющиеся сценарии](lessons/MODULE-II-LESSON-03-REPEATING-SCENARIOS.md)
-- [М02-04 — перенос и контрперенос](lessons/MODULE-II-LESSON-04-TRANSFERENCE-COUNTERTRANSFERENCE.md)
-- [М02-05 — зрелые и менее зрелые защиты](lessons/MODULE-II-LESSON-05-MATURE-DEFENSES.md)
-- [М02-06 — интеграционный кейс](lessons/MODULE-II-LESSON-06-INTEGRATION-CASE.md)
+- [М02-01 — внутренний конфликт](modules/M02/M02-01-INTERNAL-CONFLICT.md)
+- [М02-02 — защитные механизмы](modules/M02/M02-02-DEFENSE-MECHANISMS.md)
+- [М02-03 — повторяющиеся сценарии](modules/M02/M02-03-REPEATING-SCENARIOS.md)
+- [М02-04 — перенос и контрперенос](modules/M02/M02-04-TRANSFERENCE-COUNTERTRANSFERENCE.md)
+- [М02-05 — зрелые и менее зрелые защиты](modules/M02/M02-05-MATURE-DEFENSES.md)
+- [М02-06 — интеграционный кейс](modules/M02/M02-06-INTEGRATION-CASE.md)
 
 ### М02-07–М02-19 — ситуационное мышление
 
-- [М02-07 — первичная оценка ситуации](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-01-FIRST-ASSESSMENT.md)
-- [М02-08 — противоречивые версии событий](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-02-CONFLICTING-ACCOUNTS.md)
-- [М02-09 — искажённая память и умолчания](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-03-DISTORTED-MEMORY-AND-OMISSION.md)
-- [М02-10 — амбивалентность и смена роли](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-04-AMBIVALENCE-AND-ROLE-TRANSITION.md)
-- [М02-11 — слова и действия](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-05-WORDS-AND-ACTIONS.md)
-- [М02-12 — скрытый интерес](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-06-HIDDEN-INTEREST.md)
-- [М02-13 — конфликт интересов](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-07-CONFLICT-OF-INTEREST.md)
-- [М02-14 — несовместимые версии одного события](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-08-INCOMPATIBLE-VERSIONS-OF-ONE-EVENT.md)
-- [М02-15 — удобная версия событий](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-09-CONVENIENT-VERSION-OF-EVENTS.md)
-- [М02-16 — правда как инструмент введения в заблуждение](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-10-TRUTH-AS-MISLEADING-TOOL.md)
-- [М02-17 — давление с нескольких сторон](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-11-MULTIPLE-SIDES-OF-PRESSURE.md)
-- [М02-18 — необратимые компромиссы](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-12-IRREVERSIBLE-TRADEOFFS.md)
-- [М02-19 — интеграционная практика](lessons/situational-thinking/SITUATIONAL-THINKING-LESSON-13-INTEGRATION-PRACTICE.md)
+- [М02-07 — первичная оценка ситуации](modules/M02/M02-07-FIRST-ASSESSMENT.md)
+- [М02-08 — противоречивые версии событий](modules/M02/M02-08-CONFLICTING-ACCOUNTS.md)
+- [М02-09 — искажённая память и умолчания](modules/M02/M02-09-DISTORTED-MEMORY-AND-OMISSION.md)
+- [М02-10 — амбивалентность и смена роли](modules/M02/M02-10-AMBIVALENCE-AND-ROLE-TRANSITION.md)
+- [М02-11 — слова и действия](modules/M02/M02-11-WORDS-AND-ACTIONS.md)
+- [М02-12 — скрытый интерес](modules/M02/M02-12-HIDDEN-INTEREST.md)
+- [М02-13 — конфликт интересов](modules/M02/M02-13-CONFLICT-OF-INTEREST.md)
+- [М02-14 — несовместимые версии одного события](modules/M02/M02-14-INCOMPATIBLE-VERSIONS-OF-ONE-EVENT.md)
+- [М02-15 — удобная версия событий](modules/M02/M02-15-CONVENIENT-VERSION-OF-EVENTS.md)
+- [М02-16 — правда как инструмент введения в заблуждение](modules/M02/M02-16-TRUTH-AS-MISLEADING-TOOL.md)
+- [М02-17 — давление с нескольких сторон](modules/M02/M02-17-MULTIPLE-SIDES-OF-PRESSURE.md)
+- [М02-18 — необратимые компромиссы](modules/M02/M02-18-IRREVERSIBLE-TRADEOFFS.md)
+- [М02-19 — интеграционная практика](modules/M02/M02-19-INTEGRATION-PRACTICE.md)
 
-**Правило происхождения:** вторая часть сохраняет исходные названия, идентификаторы и полные тексты пользовательских оригиналов. Внутренняя нумерация ситуационного блока 1–13 соответствует общей нумерации Module 2: 7–19. ST-02 остаётся дополнительным кейсом, а не уроком.
+Тематическая часть ситуационного мышления занимает позиции М02-07—М02-19. ST-02 остаётся дополнительным кейсом, а не уроком.
 
-## Module 3 — Motivational Interviewing
+## Модуль 3 — мотивационное интервьюирование
 
-**Архивный состав:** 33 сессии, текущие обозначения М03-01…М03-33. Прежние MI-01…MI-33 сохраняются как исторические идентификаторы и в именах исходных файлов.
+**Состав:** 33 сессии, М03-01…М03-33.
 
-- [Module 3 index and all 33 lessons](module-iii/README.md)
+- [Модуль 3 — индекс и все 33 занятия](modules/M03/README.md)
 
 

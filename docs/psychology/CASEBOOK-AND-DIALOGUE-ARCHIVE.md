@@ -47,17 +47,17 @@ The following are **case summaries**, not verbatim transcripts.
 
 These records are **case summaries** unless an original full dialogue is later attached.
 
-| Current identifier (legacy source ID) | Case | Main learning |
+| Current identifier | Case | Main learning |
 |---|---|---|
-| М03-01 (MI-01) | Alexander, managing partner, wants to delegate but fears losing control and significance. | Ambivalence; change talk and sustain talk; do not trigger the fixing reflex. |
-| М03-02 (MI-02) | Larisa, managing partner, brings several competing concerns. | Collaborative focusing and agenda mapping; choose a mutually agreed focus without hiding the organizational mandate. |
-| М03-03 (MI-03) | Alexander, 53, wants a strategic role but continues to control operations. | Elicit personally meaningful motivation; distinguish desire, reasons, ability, and readiness. |
-| М03-04 (MI-04) | Mikhail, 38, family-capital successor facing pressure from his father. | Distinguish external, introjected, identified, and integrated motivation; do not equate autonomy with rejecting family obligations. |
-| М03-05 (MI-05) | Kirill, 51, wants to delegate but fears losing control. | Translate intention into a small self-chosen experiment; distinguish intention, commitment, and implementation. |
-| М03-06 (MI-06) | Artem, 32, overloaded employee fears speaking up because of possible job cuts. | Account for financial vulnerability and limited power; do not imply communication skills can solve structural overload. |
-| М03-07 (MI-07) | Marina, 29, specialist declines unpaid extra responsibilities. | Do not label boundary-setting as lack of motivation; clarify role, pay, workload, and genuine career prospects. |
-| М03-08 (MI-08) | Employee says “I don't care” while behaviour suggests a more complex state. | Distinguish indifference, exhaustion, resentment, and defensive detachment; do not infer one mechanism from a phrase. |
-| М03-09 (MI-09) | Employee formally agrees but privately resists a change. | Explore the person's reasons and constraints; formal agreement is not evidence of genuine commitment. |
+| М03-01 (М03-01) | Alexander, managing partner, wants to delegate but fears losing control and significance. | Ambivalence; change talk and sustain talk; do not trigger the fixing reflex. |
+| М03-02 (М03-02) | Larisa, managing partner, brings several competing concerns. | Collaborative focusing and agenda mapping; choose a mutually agreed focus without hiding the organizational mandate. |
+| М03-03 (М03-03) | Alexander, 53, wants a strategic role but continues to control operations. | Elicit personally meaningful motivation; distinguish desire, reasons, ability, and readiness. |
+| М03-04 (М03-04) | Mikhail, 38, family-capital successor facing pressure from his father. | Distinguish external, introjected, identified, and integrated motivation; do not equate autonomy with rejecting family obligations. |
+| М03-05 (М03-05) | Kirill, 51, wants to delegate but fears losing control. | Translate intention into a small self-chosen experiment; distinguish intention, commitment, and implementation. |
+| М03-06 (М03-06) | Artem, 32, overloaded employee fears speaking up because of possible job cuts. | Account for financial vulnerability and limited power; do not imply communication skills can solve structural overload. |
+| М03-07 (М03-07) | Marina, 29, specialist declines unpaid extra responsibilities. | Do not label boundary-setting as lack of motivation; clarify role, pay, workload, and genuine career prospects. |
+| М03-08 (М03-08) | Employee says “I don't care” while behaviour suggests a more complex state. | Distinguish indifference, exhaustion, resentment, and defensive detachment; do not infer one mechanism from a phrase. |
+| М03-09 (М03-09) | Employee formally agrees but privately resists a change. | Explore the person's reasons and constraints; formal agreement is not evidence of genuine commitment. |
 
 ## C. Corrections that must travel with the cases
 
@@ -85,7 +85,7 @@ To build a true dialogue archive, export original source conversations and compa
 
 The following short passages are preserved exactly as they appear in the available conversation context. They are **verbatim fragments**, not complete session transcripts.
 
-### ST-05 / Module I — challenge about delegation and accountability
+### ST-05 / Модуль 1 — challenge about delegation and accountability
 
 **Dasha's revised question:**
 
@@ -162,117 +162,117 @@ Every future psychology lesson should be captured as soon as practical. Preserve
 Do not wait until the end of a long course to capture material. For older lessons, backfill from source chat text when accessible; otherwise retain the case summary and mark transcript recovery as pending.
 
 
-### MI-10 — When an employee genuinely does not want to change
+### М03-10 — When an employee genuinely does not want to change
 
-The former reconstructed standalone dialogue has been removed from the active archive. The canonical full user-supplied lesson is preserved in [Module 3 — MI-10](module-iii/MI-10-original-user-supplied-lesson.md). The case summary below describes the earlier fictional simulation, not a transcript or substitute for that original. The case follows Denis, an operations specialist who rejects a new workflow because of reported system failures, unclear accountability, and exclusion from the decision. The consultation distinguishes reasoned disagreement from anxiety and distrust, and includes concrete in-session preparation for a conversation with his manager. This is a fictional teaching simulation, not a verbatim real-client transcript. No user rating recorded.
-
-
-### MI-11 — Career growth without becoming a manager
-
-The former reconstructed standalone dialogue has been removed from the active archive. The canonical full user-supplied lesson is preserved in [Module 3 — MI-11](module-iii/MI-11-original-user-supplied-lesson.md). The case summary below describes the earlier fictional simulation, not a transcript or substitute for that original. The fictional case follows Irina, a senior investment-operations specialist offered a team-lead role while wanting more influence but wishing to retain expert work. The consultation distinguishes career growth from people management, explores competing explanations for ambivalence, and prepares concrete questions about authority, accountability, workload, and expert career paths. This is a reconstructed teaching simulation, not a verbatim real-client transcript. User evaluation: **10/10** (feedback on this lesson, not independent competency assessment).
+The former reconstructed standalone dialogue has been removed from the active archive. The canonical full user-supplied lesson is preserved in [Module 3 — М03-10](modules/M03/M03-10-original-user-supplied-lesson.md). The case summary below describes the earlier fictional simulation, not a transcript or substitute for that original. The case follows Denis, an operations specialist who rejects a new workflow because of reported system failures, unclear accountability, and exclusion from the decision. The consultation distinguishes reasoned disagreement from anxiety and distrust, and includes concrete in-session preparation for a conversation with his manager. This is a fictional teaching simulation, not a verbatim real-client transcript. No user rating recorded.
 
 
-### MI-12 — Speaking up after a public mistake
+### М03-11 — Career growth without becoming a manager
 
-The former reconstructed standalone dialogue has been removed from the active archive. The canonical full user-supplied lesson is preserved in [Module 3 — MI-12](module-iii/MI-12-original-user-supplied-lesson.md). The case summary below describes the earlier fictional simulation, not a transcript or substitute for that original. The fictional case follows Maksim, a junior investment analyst who reduced his participation after a public correction concerning a data-provider metric later revised. The consultation distinguishes fear of humiliation, excessive checking, possible team-level psychological-safety concerns, and reasonable professional caution. It includes prepared language for presenting a qualified hypothesis and responding to personal criticism. User evaluation: **10/10** (feedback on this lesson, not independent competency assessment). This is a reconstructed simulation, not a verbatim real-client transcript.
-
-
-### MI-13 — Wanting to leave without feeling that she is abandoning the team
-
-The former reconstructed standalone dialogue has been removed from the active archive. The canonical full user-supplied lesson is preserved in [Module 3 — MI-13](module-iii/MI-13-original-user-supplied-lesson.md). The case summary below describes the earlier fictional simulation, not a transcript or substitute for that original. The fictional case follows Elena, an operations-team coordinator carrying expanded duties without a formal role change. She is considering another job but feels responsible for colleagues who would remain overloaded. The consultation distinguishes genuine care for colleagues, over-assumption of organizational responsibility, uncertainty about a new role, and unclear role boundaries. It includes preparation for a workload conversation, a bounded handover, and a decision to attend an interview before deciding. User evaluation: **10/10** (feedback on this lesson, not independent competency assessment). This is a reconstructed simulation, not a verbatim real-client transcript.
+The former reconstructed standalone dialogue has been removed from the active archive. The canonical full user-supplied lesson is preserved in [Module 3 — М03-11](modules/M03/M03-11-original-user-supplied-lesson.md). The case summary below describes the earlier fictional simulation, not a transcript or substitute for that original. The fictional case follows Irina, a senior investment-operations specialist offered a team-lead role while wanting more influence but wishing to retain expert work. The consultation distinguishes career growth from people management, explores competing explanations for ambivalence, and prepares concrete questions about authority, accountability, workload, and expert career paths. This is a reconstructed teaching simulation, not a verbatim real-client transcript. User evaluation: **10/10** (feedback on this lesson, not independent competency assessment).
 
 
-### MI-14 — Asking for a salary review while feeling indebted to the employer
+### М03-12 — Speaking up after a public mistake
 
-The former reconstructed standalone dialogue has been removed from the active archive. The canonical full user-supplied lesson is preserved in [Module 3 — MI-14](module-iii/MI-14-salary-review-and-gratitude.md). The case summary below describes the earlier fictional simulation, not a transcript or substitute for that original. The fictional case follows Andrey, a financial-reporting specialist whose employer previously accommodated him during family difficulties. His responsibilities later expanded, but he hesitates to request a compensation review because he feels indebted. The consultation separates gratitude from current role evaluation, explores what he knows versus assumes about budget constraints, and prepares a respectful request with criteria and a review date if an immediate change is not possible. User evaluation: **10/10** (feedback on this lesson, not independent competency assessment). This is a reconstructed simulation, not a verbatim real-client transcript.
+The former reconstructed standalone dialogue has been removed from the active archive. The canonical full user-supplied lesson is preserved in [Module 3 — М03-12](modules/M03/M03-12-original-user-supplied-lesson.md). The case summary below describes the earlier fictional simulation, not a transcript or substitute for that original. The fictional case follows Maksim, a junior investment analyst who reduced his participation after a public correction concerning a data-provider metric later revised. The consultation distinguishes fear of humiliation, excessive checking, possible team-level psychological-safety concerns, and reasonable professional caution. It includes prepared language for presenting a qualified hypothesis and responding to personal criticism. User evaluation: **10/10** (feedback on this lesson, not independent competency assessment). This is a reconstructed simulation, not a verbatim real-client transcript.
 
 
-### MI-15 — Promotion offer and uncertainty about readiness
+### М03-13 — Wanting to leave without feeling that she is abandoning the team
 
-The former reconstructed standalone dialogue has been removed from the active archive. The canonical full user-supplied lesson is preserved in [Module 3 — MI-15](module-iii/MI-15-promotion-and-readiness.md). The case summary below describes the earlier fictional simulation, not a transcript or substitute for that original. The fictional case follows Sergey, a 42-year-old client-service team manager in Private Wealth Management offered leadership of a larger division. He is interested in broader influence and developing people, but is uncertain about scale, internal politics, decision authority, resources, and accountability. The consultation avoids reducing his doubts to impostor feelings: it holds skill gap, role ambiguity, identity transition, fear of visible failure, and genuine ambivalence as competing hypotheses. Sergey prepares concrete questions for senior leadership and the outgoing director, and decides to gather role information before accepting or declining. User evaluation: **10/10** (feedback on this lesson, not independent supervision or competency assessment). This is a reconstructed simulation, not a verbatim real-client transcript.
+The former reconstructed standalone dialogue has been removed from the active archive. The canonical full user-supplied lesson is preserved in [Module 3 — М03-13](modules/M03/M03-13-original-user-supplied-lesson.md). The case summary below describes the earlier fictional simulation, not a transcript or substitute for that original. The fictional case follows Elena, an operations-team coordinator carrying expanded duties without a formal role change. She is considering another job but feels responsible for colleagues who would remain overloaded. The consultation distinguishes genuine care for colleagues, over-assumption of organizational responsibility, uncertainty about a new role, and unclear role boundaries. It includes preparation for a workload conversation, a bounded handover, and a decision to attend an interview before deciding. User evaluation: **10/10** (feedback on this lesson, not independent competency assessment). This is a reconstructed simulation, not a verbatim real-client transcript.
+
+
+### М03-14 — Asking for a salary review while feeling indebted to the employer
+
+The former reconstructed standalone dialogue has been removed from the active archive. The canonical full user-supplied lesson is preserved in [Module 3 — М03-14](modules/M03/M03-14-salary-review-and-gratitude.md). The case summary below describes the earlier fictional simulation, not a transcript or substitute for that original. The fictional case follows Andrey, a financial-reporting specialist whose employer previously accommodated him during family difficulties. His responsibilities later expanded, but he hesitates to request a compensation review because he feels indebted. The consultation separates gratitude from current role evaluation, explores what he knows versus assumes about budget constraints, and prepares a respectful request with criteria and a review date if an immediate change is not possible. User evaluation: **10/10** (feedback on this lesson, not independent competency assessment). This is a reconstructed simulation, not a verbatim real-client transcript.
+
+
+### М03-15 — Promotion offer and uncertainty about readiness
+
+The former reconstructed standalone dialogue has been removed from the active archive. The canonical full user-supplied lesson is preserved in [Module 3 — М03-15](modules/M03/M03-15-promotion-and-readiness.md). The case summary below describes the earlier fictional simulation, not a transcript or substitute for that original. The fictional case follows Sergey, a 42-year-old client-service team manager in Private Wealth Management offered leadership of a larger division. He is interested in broader influence and developing people, but is uncertain about scale, internal politics, decision authority, resources, and accountability. The consultation avoids reducing his doubts to impostor feelings: it holds skill gap, role ambiguity, identity transition, fear of visible failure, and genuine ambivalence as competing hypotheses. Sergey prepares concrete questions for senior leadership and the outgoing director, and decides to gather role information before accepting or declining. User evaluation: **10/10** (feedback on this lesson, not independent supervision or competency assessment). This is a reconstructed simulation, not a verbatim real-client transcript.
 
 **User's audience-mix correction:** Future cases should rotate naturally among executives, middle managers, specialists, and frontline employees. Avoid clustering at either extreme (only senior leadership or only frontline staff). The existing durable instruction to vary client populations remains in force; this correction clarifies that the mix should be balanced over time, not merely technically varied.
 
 
-### MI-16 — Should I have to tolerate this treatment from a client?
+### М03-16 — Should I have to tolerate this treatment from a client?
 
-The former reconstructed standalone case record has been removed from the active archive. The canonical full user-supplied lesson is preserved in [Module 3 — MI-16](module-iii/MI-16-client-abuse-and-boundaries.md). The case summary below describes the earlier fictional simulation, not a transcript or substitute for that original. The fictional case follows Anna, a 29-year-old frontline client-service specialist in Private Wealth Management, who faces repeated demeaning treatment from a high-value client and is unsure whether management will support her in setting limits. The consultation distinguishes the client's reported conduct from Anna's unverified prediction that management will see boundary-setting as incompetence. Anna prepares a graduated response: state the boundary, end the call if insults continue (subject to confirmed authority and policy), notify the manager, and agree on escalation for repeated incidents. The record identifies policy, call-termination authority, incident documentation, and actual managerial response as facts still to verify. User evaluation: **maximum / 10/10** (feedback on this lesson, not independent supervision or competency assessment). This is a reconstructed fictional teaching record, not a verbatim transcript.
+The former reconstructed standalone case record has been removed from the active archive. The canonical full user-supplied lesson is preserved in [Module 3 — М03-16](modules/M03/M03-16-client-abuse-and-boundaries.md). The case summary below describes the earlier fictional simulation, not a transcript or substitute for that original. The fictional case follows Anna, a 29-year-old frontline client-service specialist in Private Wealth Management, who faces repeated demeaning treatment from a high-value client and is unsure whether management will support her in setting limits. The consultation distinguishes the client's reported conduct from Anna's unverified prediction that management will see boundary-setting as incompetence. Anna prepares a graduated response: state the boundary, end the call if insults continue (subject to confirmed authority and policy), notify the manager, and agree on escalation for repeated incidents. The record identifies policy, call-termination authority, incident documentation, and actual managerial response as facts still to verify. User evaluation: **maximum / 10/10** (feedback on this lesson, not independent supervision or competency assessment). This is a reconstructed fictional teaching record, not a verbatim transcript.
 
-## Recent Module 3 cases: MI-18–MI-22
+## Recent Module 3 cases: М03-18–М03-22
 
 The following are reconstructed fictional teaching records based on the corresponding Dasha learning sessions. They are concise case records, not verbatim transcript exports or real-client records.
 
-### MI-18 — Control, status, and fear of losing indispensability
+### М03-18 — Control, status, and fear of losing indispensability
 
 Андрей, a managing partner, resists delegation because control is tied to status, professional identity, and fear of losing indispensability. The consultation explores decision rights and inconsistent delegation, then elicits his own aspiration to build a system that can function without constant intervention. The user rated the full learning response **10/10** and designated its end-to-end dialogue plus structured self-review as the standard format for future training. This rating is qualitative feedback, not independent supervision or proof of competence.
 
-### MI-19 — Reduced initiative after blocked proposals
+### М03-19 — Reduced initiative after blocked proposals
 
 Ирина, a senior analyst, has reduced her initiative after repeated rejection of proposals and limited authority. She is also unwilling to accept additional unsupported work. The case tests whether apparent disengagement reflects motivation, organizational constraints, unfair workload, or a combination. The user's correction requires future cases to consider stress, exhaustion, possible burnout, and personal circumstances without diagnosing or reducing structural problems to individual psychology. No numeric rating is recorded.
 
-### MI-20 — Cumulative personal and organizational strain
+### М03-20 — Cumulative personal and organizational strain
 
 Дмитрий, head of portfolio management, formally agrees with organizational changes while participation declines. The case includes reorganization, loss of influence, corporate politics, prolonged poor sleep, irritability, reduced sport and family engagement, and caregiving demands related to his father's illness. The consultation avoids a burnout diagnosis and identifies earlier assessment of sleep, health, functional impact, workplace relationships, and decision rights as areas for improvement. No numeric rating is recorded.
 
-### MI-21 — High performance and deteriorating team relationships
+### М03-21 — High performance and deteriorating team relationships
 
 Алексей, a highly profitable managing partner, believes financial results justify his demanding style. Three strong employees have left and remaining staff increasingly avoid disagreement. The consultation links the cost of dissent to the quality of investment-risk information, explores a concrete missed opportunity to acknowledge a useful challenge, and elicits a limited experiment for the next investment committee. Workload, sleep, and family spillover are considered without excusing harmful behavior. User evaluation: **10/10** (qualitative feedback only).
 
-### MI-22 — Psychological language as managerial pressure
+### М03-22 — Psychological language as managerial pressure
 
 Сергей, head of an investment direction, publicly endorses autonomy and psychological safety but may steer employees toward a predetermined answer through reflective questions and interpretations of their motives. The case examines pseudo-autonomy, hidden career consequences, motive attribution, and the difference between testing an argument and explaining it away psychologically. It preserves uncertainty about intent and employee impact, and calls for appropriately confidential independent feedback. User evaluation: **10/10** (qualitative feedback only).
 
-## Recent Module 3 cases: MI-23–MI-26
+## Recent Module 3 cases: М03-23–М03-26
 
 The following are reconstructed fictional case summaries based on the corresponding Dasha learning sessions. They are not verbatim transcript exports or real-client records.
 
-### MI-23 — Organizational resistance and responsibility without authority
+### М03-23 — Organizational resistance and responsibility without authority
 
 Максим, a 46-year-old managing partner, wants to change investment-decision culture but faces informal vetoes from two influential partners who control capital and appointments. The consultation examines his limited mandate, the gap between autonomy he expects from the team and authority he actually has, and several months of poor sleep and strain. The proposed next steps are a documented map of decision rights and reversals, a mandate discussion with the CEO, and separate attention to health and recovery. The self-review identifies missing exploration of partners' economic interests, allies, sanctions for dissent, family support, and governance documents. Reconstructed teaching case; no independent competency evidence.
 
-### MI-24 — The leader as the team's decision bottleneck
+### М03-24 — The leader as the team's decision bottleneck
 
 Елена, a 39-year-old investment-team leader, has strong results but personally reviews nearly all decisions. The case tests both control and genuine capability gaps among staff, while examining professional identity, incentives that reward individual results, decision limits, and the cost of constant intervention. Елена chooses a bounded delegation experiment with escalation criteria and a discussion of authority and incentives. The dialogue also considers poor sleep, reduced exercise, and family friction without diagnosing burnout. User evaluation: **10/10** (qualitative feedback only).
 
-### MI-25 — Autonomy, dissent, and hidden managerial consequences
+### М03-25 — Autonomy, dissent, and hidden managerial consequences
 
 Виктор, a 44-year-old managing director, publicly promotes independent thinking while employees who challenge him lose access to important meetings or face criticism for decisions made within their stated limits. The case distinguishes stated values, observed behavior, employee impact, and unverified managerial intent. It explores his need for control amid uncertainty about his own position and elicits a limited experiment: clarify decision rights, speak with an excluded analyst, and publicly acknowledge when dissent changes a decision. User evaluation: **10/10** (qualitative feedback only).
 
-### MI-26 — Family succession, loyalty, and professional boundaries
+### М03-26 — Family succession, loyalty, and professional boundaries
 
 Павел, a 51-year-old professional manager of a family investment office, has served the founder for 14 years. The founder's 38-year-old daughter formally assumes leadership, but the founder continues issuing informal instructions. Павел becomes an intermediary between conflicting authority channels and fears losing his professional role and personal bond with the founder. The reconstructed dialogue explores loyalty, professional identity, ambiguity of mandate, family ownership versus operational governance, and Павел's own caregiving responsibilities. The case concludes with a proposed joint governance discussion, written decision-rights matrix, and a boundary against contradictory informal instructions. The self-review identifies unresolved legal, governance, competence, family-dynamic, and financial-dependence questions. User evaluation: **10/10** (qualitative feedback, not independent supervision or competency assessment). This is a reconstructed fictional teaching simulation, not a verbatim transcript or real-client record.
 
 
-### MI-27 — Independent judgment amid family-capital conflicts of interest
+### М03-27 — Independent judgment amid family-capital conflicts of interest
 
 Александр, a 47-year-old independent family-capital manager, faces pressure from the family investment committee chair and an external adviser to support a more aggressive allocation. His accountability for execution is not matched by clearly updated authority, and he feels loyalty to the deceased founder. The simulated consultation separates investment merits, governance, professional identity, loyalty, and health strain. It explores who recommends, decides, executes, monitors risk, and bears accountability. The self-review identifies missing exploration of financial dependence, adviser incentives, prior conflict history, and governance documents. User evaluation: **10/10** (qualitative feedback, not independent supervision or competency assessment). Fictional reconstructed teaching simulation, not a verbatim transcript or real-client record.
 
-### MI-28 — Family-system conflict and family-office governance
+### М03-28 — Family-system conflict and family-office governance
 
 Анна, a 42-year-old family investment committee chair, is caught between her entrepreneurial brother, her spouse, and a long-serving family-office manager after the founder's death. An earlier accelerated review of her spouse's project creates a plausible fairness concern; the manager receives conflicting instructions under an outdated governance framework. The consultation distinguishes family relationships, ownership interests, governance rights, investment decisions, and professional roles. It also considers grief, personal strain, and the chair's expectation that she must hold the family together. The self-review identifies unresolved legal ownership, financial dependencies, investment competence, and safeguards for external experts. User evaluation: **10/10** (qualitative feedback, not independent supervision or competency assessment). Fictional reconstructed teaching simulation, not a verbatim transcript or real-client record.
 
 
-### MI-29 — Inheritance, autonomy, and unwanted succession
+### М03-29 — Inheritance, autonomy, and unwanted succession
 
 Кирилл, 32, an architect and beneficiary of a family investment group, is expected by his mother and uncle to prepare for leadership after his father's death. He prefers his own architectural practice, does not reject responsible ownership, and fears that refusing an executive role will be treated as betrayal. The simulated consultation distinguishes lack of desire from lack of preparation and fear of failure; explores family loyalty, grief, the mother's emotional expectations, possible uncle incentives, ownership versus executive management, and financial/legal dependencies. It recommends independent legal clarification before decisions and medical assessment of persistent sleep and concentration problems. The self-review identifies unresolved ownership documents, governance control, other family interests, financial sustainability of the practice, and the risk that training becomes another form of pressure. User evaluation: **10/10** (qualitative feedback, not independent supervision or competency assessment). Fictional reconstructed teaching simulation, not a verbatim transcript or real-client record.
 
 
-### MI-30 — Family-business sale, legacy, and competing stakeholder interests
+### М03-30 — Family-business sale, legacy, and competing stakeholder interests
 
 Александр, 45, chairs a family-owned industrial group and is considering selling control to a strategic buyer. His sister sees a sale as betrayal of the founder's legacy; his brother fears losing his role and influence; their mother invokes the founder's wishes; the board is divided. The consultation compares sale and independent-development scenarios without presuming which is preferable. It distinguishes symbolic legacy from economic viability and explores employee, shareholder, buyer, governance, and adviser-conflict questions. It considers sleep disruption, irritability, reduced exercise, and family disengagement without diagnosing burnout. The client chooses an independent comparison of both scenarios, separate family conversations, verification of buyer commitments, clearer responsibility allocation, and medical advice. The self-review identifies unresolved legal rights, assets and licenses, buyer capability, employee participation, family financial interests, expert independence, and the client's own incentives. User evaluation: **10/10** (qualitative feedback, not independent supervision or competency assessment). Fictional reconstructed teaching simulation, not a verbatim transcript or real-client record.
 
 
-### MI-31 — Ownership responsibility, family loyalty, and manager independence
+### М03-31 — Ownership responsibility, family loyalty, and manager independence
 
 Артём, 36, inherited a 30% interest in a family investment group but does not want an operational role. The long-serving manager, Сергей, prepares and recommends investments and has professional relationships with some proposed funds. Артём fears that questioning him would betray his late father's trust and alienate his mother, yet worries that the manager has become too influential in setting the decision agenda. The consultation distinguishes ownership responsibility from daily management, governance vulnerability from proven misconduct, and family loyalty from professional accountability. It explores disclosure of relationships, independent review, alternative proposals, committee powers, and the client's prolonged sleep and concentration difficulties. The client chooses a measured discussion with his mother, independent strategy review, greater transparency, clarified committee authority, and medical advice. The self-review identifies missing legal, compensation, governance, financial-dependence, family-retaliation, and health questions. User evaluation: **10/10** (qualitative feedback, not independent supervision or competency assessment). Fictional reconstructed teaching simulation, not a verbatim transcript or real-client record.
 
 
-### MI-32 — Professional independence under family and investment-board pressure
+### М03-32 — Professional independence under family and investment-board pressure
 
 Михаил, 49, manages a family investment office and faces pressure to support a related-party investment promoted by the family matriarch. He believes the project's risk/return profile is weak but fears being branded disloyal and losing his role. The consultation separates his formal advisory mandate from the board's approval authority; examines evidence of exclusion from meetings without assuming motive; tests whether his own caution may partly protect him from responsibility; and explores sleep disruption, concentration problems, and withdrawal from family and sport. The client chooses an evidence-based memo, independent review of the project and related parties, clarification of decision rights, a measured conversation with the family, documented professional dissent where appropriate, and medical assessment. Self-review identifies missing evidence about financial dependence, decision-makers behind exclusion, formal recusal rules, stakeholder effects, and health severity. User rating: maximum / 10/10 (qualitative feedback, not independent supervision). Fictional teaching simulation, not a verbatim transcript or real-client record.
 
 
-### MI-33 — Integrated multi-stakeholder family-capital conflict
+### М03-33 — Integrated multi-stakeholder family-capital conflict
 
 Александр, 41, chairs a family investment council after the founder's death. The family is divided over governance, succession, a proposed €120m infrastructure investment, the long-serving manager's ambiguous mandate, a council member's professional connection to the fund, and the next generation's demand for transparency. The consultation explores the chair's need to prove himself as successor, sibling recognition, family legacy, the manager's loyalty and role, possible conflicts requiring disclosure, and the difference between ownership, governance, and operational authority. It avoids assigning motives to absent participants as facts. The client chooses a governance review, inclusion of his sister and mother, clarification of the manager's mandate, independent analysis of €50m/€80m/€120m scenarios, formal conflict review, better beneficiary information, and medical/psychological support for persistent changes in sleep, appetite, concentration, and activity. Self-review identifies missing family history, legal rights, economic interests, employee departure evidence, and the client's willingness to delegate. User rating: **10/10** (“блестяще”), qualitative feedback rather than independent supervision. Fictional teaching simulation, not a verbatim transcript or real-client record.
 
