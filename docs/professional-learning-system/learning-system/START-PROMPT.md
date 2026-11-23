@@ -13,7 +13,6 @@ Use this prompt in a new learning chat. Replace only the profession name. This p
 Работай с репозиторием `olegsh247-stack/Dasha`, ветка `main`, если пользователь или актуальный Project Status явно не указал другой источник.
 
 Сначала проверь:
-- `../STATUS.md`;
 - `../manifest.json`;
 - `../core/README.md`;
 - `../core/knowledge-and-evidence-governance.md`;
