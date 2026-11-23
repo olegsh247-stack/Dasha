@@ -6,7 +6,7 @@
 - Module 2: М02-01–М02-19 (psychodynamics 1–6; situational thinking 7–19).
 - Module 3: М03-01–М03-33; legacy MI-01–MI-33 remain in original filenames and provenance only.
 - Canonical mapping: [Psychology curriculum plan](../psychology/CURRICULUM-PLAN.md).
-- Lesson source wording and filenames are preserved; this is a classification/identifier change only.
+- The four Module 1 lesson sources remain unchanged; the redundant combined duplicate has been removed.
 
 
 **Срез:** 2026-11-22 (Europe/Riga).  
