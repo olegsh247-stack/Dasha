@@ -61,7 +61,7 @@
 
 Поиск проводился через существующие документы и индексы, без использования нового тематического каталога:
 
-- `CURRICULUM-PLAN.md`;
+- `CURRICULUM-PLAN.md` (the curriculum source used at the time of this audit; it was subsequently removed, and the current classification is now maintained in `docs/psychology/README.md`);
 - `SITUATIONAL-THINKING-SOURCE-INVENTORY.md`;
 - `CASEBOOK-AND-DIALOGUE-ARCHIVE.md`;
 - `modules/M03/README.md`;
@@ -108,9 +108,9 @@
 
 ## 4. Дополнительно обнаруженная несогласованность
 
-В `docs/psychology/COMPETENCY-REGISTER.md` раздел текущей классификации содержит формулировку, согласно которой Модуль 1 включает М01-01—М01-04 и отдельно М01-05 как сохранённый оригинал.
+На момент аудита `docs/psychology/COMPETENCY-REGISTER.md` содержал формулировку, согласно которой Модуль 1 включает М01-01—М01-04 и отдельно М01-05 как сохранённый оригинал. Это противоречило действовавшему тогда `CURRICULUM-PLAN.md`, где Модуль 1 состоял из четырёх уроков.
 
-Это противоречит утверждённому `CURRICULUM-PLAN.md`, где Модуль 1 состоит из четырёх уроков М01-01—М01-04. В ходе аудита несоответствие зафиксировано; файл не исправлялся.
+**Разрешение несоответствия (2026-11-23):** `CURRICULUM-PLAN.md` выведен из эксплуатации; текущая классификация находится в `docs/psychology/README.md`. Psychology Competency Register исправлен: Модуль 1 содержит четыре урока М01-01—М01-04; полный пользовательский источник включает эти четыре урока и упражнения, а не пятый урок.
 
 ## 5. Сводная оценка на текущем этапе
 
