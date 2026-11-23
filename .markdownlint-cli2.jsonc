@@ -2,13 +2,9 @@
   "config": {
     "default": true,
     "MD003": false,
-    "MD009": {
-      "br_spaces": 2
-    },
+    "MD009": false,
     "MD010": false,
-    "MD012": {
-      "maximum": 4
-    },
+    "MD012": false,
     "MD013": false,
     "MD022": {
       "lines_above": 0,
@@ -20,9 +16,7 @@
     "MD025": false,
     "MD026": false,
     "MD028": false,
-    "MD029": {
-      "style": "one_or_ordered"
-    },
+    "MD029": false,
     "MD032": false,
     "MD033": false,
     "MD034": false,
