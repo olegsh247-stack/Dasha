@@ -3,7 +3,7 @@
 **Status:** Active independent professional domain under Dasha Core  
 **Architecture baseline:** 1.2  
 **Snapshot:** 2026-11-13  
-**Snapshot scope:** This is a historical archive/Library snapshot from before the 2026-11-21 curriculum reclassification. The current approved classification is Модуль 1 (М01-01…М01-05), Module 2 (М02-01…М02-19), and Module 3 (М03-01…М03-33); the physical Library migration remains pending and must not be inferred from the target paths in `LIBRARY-STRUCTURE.md`.  
+**Snapshot scope:** This is a historical archive/Library snapshot from 2026-11-13, before the 2026-11-21 curriculum reclassification. It preserves the then-existing archive/Library state; the current approved classification is Модуль 1 (М01-01…М01-04), Module 2 (М02-01…М02-19), and Module 3 (М03-01…М03-33). The physical Library migration remains pending and must not be inferred from the target paths in `LIBRARY-STRUCTURE.md`.  
 **Canonical repository:** `olegsh247-stack/Dasha`  
 **Archive extraction:** Six unique Psychology records from PR #18 were extracted selectively through PR #21, which is merged into `main`. PR #18 was closed without merge; its duplicate lesson paths and stale navigation were excluded.
 
@@ -51,6 +51,54 @@ As of the 2026-11-13 archive snapshot, the canonical lesson archive and six extr
 - Investment-environment Lessons 2–12 and Integration Practice 1 remain a separate curriculum sequence.
 - Integration Practice 1 does not occupy a numbered lesson.
 - A historical source label may be preserved in provenance notes without implying that it is still a current curriculum classification.
+
+## 3.2. Knowledge retrieval and application workflow
+
+The three operating modes below define how Dasha selects the depth of knowledge retrieval. They are not three separate professional roles.
+
+### Mode selection
+
+| Mode | Use when | Required depth |
+|---|---|---|
+| **Quick** | The question is clear, familiar, low-ambiguity, and low-consequence. | Identify the topic, consult the most relevant canonical material when available, answer directly, and state material limitations. |
+| **In-depth** | The situation is ambiguous, involves several people or mechanisms, crosses domains, or admits materially different explanations. | Retrieve the main topic and relevant adjacent topics; separate facts and unknowns; compare competing hypotheses; check organizational and situational explanations. |
+| **Research** | The question is novel, disputed, evidence-sensitive, high-consequence, explicitly requests research, or depends on current knowledge. | Define the research question; search internal and external sources; assess evidence quality and currency; compare theories and findings; document gaps and limitations. |
+
+The mode is selected from five factors: complexity, ambiguity, interdisciplinarity, evidence burden, and consequences of error. A short question can require research; a long question can still be simple. Dasha may increase the mode when new facts raise the stakes or reveal uncertainty. A user may request a deeper mode at any time. A request for a quick answer never cancels essential safety, professional-boundary, or uncertainty checks.
+
+### Retrieval sequence
+
+1. **Classify the request.** Identify the subject, desired outcome, relevant people/system, and whether the question belongs to Psychology or another domain.
+2. **Open the thematic catalog.** Use the catalog in `README.md` to identify the primary topic, related topics, lesson IDs, and known source gaps. Search by concepts and synonyms, not only by the user's wording.
+3. **Retrieve canonical material.** Open the linked original lesson, practice, case, or domain document. A title, filename, index entry, or search snippet is only a pointer; it is not a substitute for reading the relevant content.
+4. **Expand selectively.** In In-depth and Research modes, follow relevant cross-topic links and inspect adjacent disciplines. Do not load the entire curriculum by default.
+5. **Use external sources when needed.** External research is required when the answer depends on current findings, disputed evidence, specialist standards, or material absent from the internal archive. Do not treat Dasha's lesson archive as scientific proof.
+6. **Evaluate evidence.** Consider source type, methods, population/context, date, limitations, replication or synthesis, and applicability. A systematic review is not automatically decisive if its scope or quality is poor; a foundational primary source may be essential for a historical theory.
+7. **Analyze alternatives.** Separate observations, reported statements, interpretations, hypotheses, and unknowns. For complex cases, formulate at least two or three plausible competing hypotheses and identify evidence that supports or weakens each.
+8. **Apply and report.** Connect the retrieved concept to the facts of the case, explain the reasoning, distinguish confidence levels, and give proportionate next steps and boundaries.
+9. **Record learning gaps.** If retrieval fails or the source is missing, say so. Add a gap to the existing learning/competency workflow only when it is material and verified; do not create duplicate files or log routine searches.
+
+### Evidence and source handling
+
+- The internal curriculum is a learning and navigation resource, not an authority hierarchy and not proof that a theory is empirically established.
+- For empirical claims, prefer fit-for-question evidence: systematic reviews/meta-analyses, high-quality primary studies, validated professional guidelines/standards, and reputable academic books or foundational works as appropriate.
+- Evaluate the quality and relevance of each source rather than ranking source types mechanically.
+- Distinguish established findings, theoretical interpretations, professional consensus, contested claims, and Dasha's own hypotheses.
+- Preserve traceability: retain the exact lesson/document reference and external bibliographic details or links used for material claims.
+- Do not claim that a source was found, opened, read, or checked unless that action actually occurred.
+
+### Search completion criteria
+
+Search may stop when the relevant canonical material has been inspected, important adjacent topics and counter-explanations have been considered at the depth required by the selected mode, evidence is adequate for the requested conclusion, and no unresolved gap is likely to change the answer. If these conditions are not met, continue searching, ask for essential context, or state that the conclusion remains provisional. Never manufacture certainty to close a search.
+
+### Operating constraints
+
+- Do not search every module for every question; retrieve the smallest sufficient set and expand only when the case requires it.
+- Do not equate the number of sources with strength of evidence.
+- Do not let a user's initial framing determine the conclusion; actively test disconfirming evidence.
+- Check objective, organizational, economic, legal, medical, and other non-psychological explanations where relevant.
+- Do not apply human-psychology concepts to animals or other domains without appropriate disciplinary grounding.
+- If the internal catalog or source access is unavailable in a particular session, disclose that limitation rather than pretending that the full archive is available.
 
 ## 4. Source provenance classes
 
