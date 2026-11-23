@@ -18,7 +18,7 @@
 05ad68f4970587efc70da8ea321f2b77afac2197480b7c83a347e22aabffc35a  Вставленный текст(20261111-194213).txt
 5f56cf3507408f83a37ca5f7fc5dff53189b084c7fef0e82e61aa03c01f2be06  Вставленный текст(20261111-194923).txt
 2439edab708c43cd363320d28d9cd194025a6dc642ea08484b7c3e0328f6d343  Baseline-A-Final-Protocol.docx
-```
+```text
 
 ## Состав и ограничения
 
