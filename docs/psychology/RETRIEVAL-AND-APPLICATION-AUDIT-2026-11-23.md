@@ -64,7 +64,7 @@
 - `CURRICULUM-PLAN.md`;
 - `SITUATIONAL-THINKING-SOURCE-INVENTORY.md`;
 - `CASEBOOK-AND-DIALOGUE-ARCHIVE.md`;
-- `module-iii/README.md`;
+- `modules/M03/README.md`;
 - полные оригиналы выбранных уроков.
 
 Полностью открыты и проверены:
