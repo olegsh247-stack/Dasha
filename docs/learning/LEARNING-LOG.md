@@ -1,5 +1,9 @@
 # Dasha — Learning and Evidence Log
 
+**Document Type:** Learning and Evidence Log
+**Lifecycle Status:** `Current`
+**Approval Status:** `Not Required`
+
 **Version:** 3.2
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
