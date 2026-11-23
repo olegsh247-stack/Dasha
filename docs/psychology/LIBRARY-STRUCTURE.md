@@ -28,7 +28,7 @@ Use these exact paths:
 | Module 3 | `/Dasha/psychology/Module 3/` | М03-01…М03-33; legacy MI-01…MI-33 retained for source traceability |
 
 
-The folder placement was confirmed by a recursive Library listing on 2026-11-13. That historical check confirms only the folder locations at that time; it does not verify that lesson contents, identifiers, indexes, or all 57 materials currently match the GitHub branch. A new recursive read-back and file-by-file comparison is still required after the GitHub classification is accepted.
+The folder placement was confirmed by a recursive Library listing on 2026-11-13. That historical check confirms only the folder locations at that time; it does not verify that lesson contents, identifiers, indexes, or the current module contents match the GitHub branch. A new recursive read-back and file-by-file comparison is still required after the GitHub classification is accepted.
 
 ## Other Psychology Library records
 
