@@ -37,7 +37,7 @@ As of the 2026-11-13 archive snapshot, the canonical lesson archive and six extr
 
 | Current classification | Scope and contents | Archive status |
 |---|---|---|
-| **Модуль 1 — активное слушание и профессиональная беседа** | Пять материалов: М01-01–М01-04 — четыре самостоятельных урока; М01-05 — полный пользовательский оригинал. Встроенные упражнения и итоговая контрольная практика не становятся отдельными материалами. | Полный оригинал и четыре самостоятельных урока присутствуют в GitHub и Library. |
+| **Модуль 1 — активное слушание и профессиональная беседа** | Четыре самостоятельных урока: М01-01–М01-04. Встроенные упражнения и итоговая контрольная практика остаются частями уроков. | Четыре урока сохранены как единственные учебные источники Модуля 1. |
 | **Module 2 — психодинамика и ситуационное мышление** | Единая последовательность из 19 уроков: 1–6 — психодинамика личности; 7–19 — ситуационное мышление (бывший Module II-A, уроки 1–13). | Шесть оригиналов психодинамического блока и тринадцать оригиналов ситуационного блока сохранены в GitHub и Library. Содержание и происхождение не переписываются при объединении классификации. |
 | **Module 3 — Motivational Interviewing** | М03-01…М03-33, завершённая 33-сессионная последовательность; MI-01…MI-33 остаются историческими идентификаторами исходных файлов. | Полные пользовательские оригиналы сохранены в GitHub и Library. MI-идентификаторы остаются стабильными. |
 | **Investment-environment psychology** | Отдельная последовательность: вводный этап и Lessons 2–12; после неё отдельная Integration Practice 1. | Отдельные архивные файлы и ограничения происхождения описаны ниже; эта последовательность не перенумеровывается и не включается в Module 2 или Module 3. |
@@ -47,7 +47,7 @@ As of the 2026-11-13 archive snapshot, the canonical lesson archive and six extr
 - Module 2 is one 19-lesson curriculum. Lessons 1–6 retain the psychodynamics originals; lessons 7–19 are the former situational-thinking lessons 1–13.
 - The old Module II-A / situational-thinking lesson 1–13 labels are retained only as historical source identifiers and in legacy filenames. They do not define a separate current module.
 - Module 3 uses current curriculum identifiers М03-01…М03-33. Legacy MI-01…MI-33 remain in original filenames and provenance records only; use them as secondary cross-references, not current curriculum labels.
-- Modules 1–3 use one identifier format: МXX-YY, with two-digit module and item numbers. Module 1 has five items; its complete original is М01-05.
+- Modules 1–3 use one identifier format: МXX-YY, with two-digit module and item numbers. Module 1 contains four lessons, М01-01–М01-04.
 - Investment-environment Lessons 2–12 and Integration Practice 1 remain a separate curriculum sequence.
 - Integration Practice 1 does not occupy a numbered lesson.
 - A historical source label may be preserved in provenance notes without implying that it is still a current curriculum classification.
