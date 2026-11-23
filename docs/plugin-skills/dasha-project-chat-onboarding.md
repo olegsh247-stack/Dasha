@@ -26,8 +26,8 @@ When this skill is available in the Dasha Project context, apply it before the f
 3. **Read the repository entry point.** Read `DASHA.md` from `main`.
 4. **Read the canonical identity and working rules.** Read `docs/dasha-personality-development-and-competencies.md` and any applicable Core/System instructions.
 5. **Load task-specific sources.** Use current-state records, indexes, learning logs, competency registers, domain materials, evidence, and governance documents relevant to the task. Follow their own source hierarchy and status labels.
-   - For Psychology materials in the ChatGPT Library, use the exact module paths `/Dasha/psychology/Module I/`, `/Dasha/psychology/Module II/`, `/Dasha/psychology/Module II-A/`, and `/Dasha/psychology/Module III/`. The four folders are grouped under `/Dasha/psychology/`; do not search for them directly under `/Dasha/`.
-   - Read `docs/psychology/LIBRARY-STRUCTURE.md` for the Library-to-GitHub path distinction. The GitHub repository layout remains unchanged by a Library-only move.
+   - For Psychology materials in the ChatGPT Library, use the three current module paths `/Dasha/psychology/Модуль 1/`, `/Dasha/psychology/Module 2/`, and `/Dasha/psychology/Module 3/`. All three folders are grouped under `/Dasha/psychology/`; do not search for them directly under `/Dasha/`. Module 2 is one 19-lesson sequence (psychodynamics М02-01–М02-06, situational thinking М02-07–М02-19); the former Module II-A is historical provenance only. Module 3 uses current identifiers М03-01–М03-33, with MI-01–MI-33 retained only as provenance and original filenames. Read `docs/psychology/LIBRARY-STRUCTURE.md` for the full mapping, synchronization rules, and distinction between Library paths and unchanged GitHub paths.
+
 6. **Verify status and provenance.** Distinguish `main` from working branches; approved/current material from proposed material; and original sources from summaries, reconstructions, simulations, or historical archives.
 
 Do not read every file indiscriminately. Read the smallest complete set of canonical sources needed for the task, expanding it when dependencies require.

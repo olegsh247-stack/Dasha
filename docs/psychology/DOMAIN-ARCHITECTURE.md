@@ -3,6 +3,7 @@
 **Status:** Active independent professional domain under Dasha Core  
 **Architecture baseline:** 1.2  
 **Snapshot:** 2026-11-13  
+**Snapshot scope:** This is a historical archive/Library snapshot from 2026-11-13, before the 2026-11-21 curriculum reclassification. It preserves the then-existing archive/Library state; the current approved classification is Модуль 1 (М01-01…М01-04), Module 2 (М02-01…М02-19), and Module 3 (М03-01…М03-33). The physical Library migration remains pending and must not be inferred from the target paths in `LIBRARY-STRUCTURE.md`.  
 **Canonical repository:** `olegsh247-stack/Dasha`  
 **Archive extraction:** Six unique Psychology records from PR #18 were extracted selectively through PR #21, which is merged into `main`. PR #18 was closed without merge; its duplicate lesson paths and stale navigation were excluded.
 
@@ -25,30 +26,79 @@ Psychology is an independent professional domain of Dasha. It is active and equa
 5. **Psychology Competency Register** — `COMPETENCY-REGISTER.md`. The sole current record of Psychology competency levels, evidence, limitations, and the domain learning queue.
 6. **Canonical lesson and practice files** — complete source artifacts, one canonical standalone file per lesson where a source file exists.
 7. **Casebook** — `CASEBOOK-AND-DIALOGUE-ARCHIVE.md`. Navigation and provenance index only; never a replacement for lesson originals.
-8. **Module III archive status** — `MODULE-III-ARCHIVE-STATUS.md`. Detailed per-session provenance and canonical-file status for MI-01…MI-33.
-9. **Situational-thinking source inventory and recovery note** — `SITUATIONAL-THINKING-SOURCE-INVENTORY.md` and `SITUATIONAL-THINKING-LESSONS-06-07-ARCHIVE.md`; detailed source mapping for Module II-A only.
+8. **Module 3 archive status** — `MODULE-III-ARCHIVE-STATUS.md`. Detailed per-session provenance and canonical-file status for MI-01…MI-33.
+9. **Situational-thinking source inventory and recovery note** — `SITUATIONAL-THINKING-SOURCE-INVENTORY.md` and `SITUATIONAL-THINKING-LESSONS-06-07-ARCHIVE.md`; detailed source mapping for the former Module II-A block, now Module 2 lessons 7–19.
 10. **README** — navigation only.
 11. **Library** — read/use mirror, not an independent source of changes. GitHub remains canonical until a deliberate mirror update has been completed and read back.
 
-The canonical lesson archive and six extracted domain records are now present in `main`. PR #20 removed the 13 reconstructed MI duplicates; PR #21 added the six unique domain records and reconciled the cross-domain indexes. PR #18 remains closed without merge.
+As of the 2026-11-13 archive snapshot, the canonical lesson archive and six extracted domain records were present in `main`. PR #20 removed the 13 reconstructed MI duplicates; PR #21 added the six unique domain records and reconciled the cross-domain indexes. PR #18 remains closed without merge.
 
 ## 3. Complete program map
 
-| Sequence / block | Scope and contents | Archive status |
+| Current classification | Scope and contents | Archive status |
 |---|---|---|
-| **Module I — Active listening and professional conversation** | One complete 518-line user-supplied source. It contains four titled lessons (Lessons 1–4), embedded exercises, and a final control practice. | Complete source file in GitHub. The corrected canonical Library copy at `/Dasha/psychology/Module I/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE-CORRECTED.txt` matches it exactly. The current recursive Library inventory contains this one canonical Module I source file; the former legacy duplicate paths are no longer present in the current Library tree. |
-| **Module II — Psychodynamics of Personality** | Six lessons, including the integrated case in Lesson 6. Covers internal conflict, defenses, repeating scenarios, transference/countertransference, defensive maturity, and integrated formulation. | Six complete user-supplied originals in GitHub and six standalone Library mirrors. Lesson 6 was supplied twice with identical content and is stored once. |
-| **Module II-A — Situational thinking** | Thirteen lessons on complex, ambiguous human and organizational situations. This is an independent applied block, not a continuation of Module II or Module III. | Thirteen complete user-supplied originals in GitHub and Library. Lesson 10 has a formatting-only blank-line difference. The former separate four-dialogue reconstructed practice file was removed from the standalone archive. ST-02 is an additional case, not a numbered lesson. |
-| **Module III — Motivational Interviewing** | MI-01…MI-33, completed as a 33-session learning sequence. | One complete user-supplied original per session in GitHub and Library. Identified short/reconstructed standalone duplicates were removed. MI-33 was read back and matched exactly. MI-05 has table-boundary formatting differences without substantive text loss; MI-31 has a Library filename difference but matching content. |
-| **Investment-environment psychology** | Introductory stage “Этап 1. Как устроен инвестиционный мир” and Lessons 2–12. Themes include investment roles, authority, decision pathways, money, power, status, narcissistic mechanisms, shame/guilt, rivalry, manipulation, pressure, fraud, and resilience. | Standalone GitHub files exist for Lessons 8–12. Lessons 8–10 preserve supplied teaching material, but their case/dialogue portions are fictional or reconstructed teaching simulations, not real-client transcripts. Lesson 11 provenance is unconfirmed. Lesson 12 is explicitly a reconstructed archival edition, not a verbatim transcript. The introductory stage and Lessons 2–7 have no standalone full-source files. Lesson 4's complete original was supplied in chat on 2026-11-04, but no standalone source file is present. Investment-sequence Library mirrors are absent. |
-| **Integration Practice 1 — “The Price of Silence”** | A separate integrative investment-psychology practice after Lesson 12. It combines interviewing, authority/status, sustained stress, competing hypotheses, organizational context, and professional boundaries. | Standalone GitHub file exists. It is not investment Lesson 13. User feedback 10/10 is qualitative feedback only. |
+| **Модуль 1 — активное слушание и профессиональная беседа** | Четыре самостоятельных урока: М01-01–М01-04. Встроенные упражнения и итоговая контрольная практика остаются частями уроков. | Четыре урока сохранены как единственные учебные источники Модуля 1. |
+| **Module 2 — психодинамика и ситуационное мышление** | Единая последовательность из 19 уроков: 1–6 — психодинамика личности; 7–19 — ситуационное мышление (бывший Module II-A, уроки 1–13). | Шесть оригиналов психодинамического блока и тринадцать оригиналов ситуационного блока сохранены в GitHub и Library. Содержание и происхождение не переписываются при объединении классификации. |
+| **Module 3 — Motivational Interviewing** | М03-01…М03-33, завершённая 33-сессионная последовательность; MI-01…MI-33 остаются историческими идентификаторами исходных файлов. | Полные пользовательские оригиналы сохранены в GitHub и Library. MI-идентификаторы остаются стабильными. |
+| **Investment-environment psychology** | Отдельная последовательность: вводный этап и Lessons 2–12; после неё отдельная Integration Practice 1. | Отдельные архивные файлы и ограничения происхождения описаны ниже; эта последовательность не перенумеровывается и не включается в Module 2 или Module 3. |
 
-### Numbering rules
+### 3.1. Numbering and provenance rules
 
-- Module II-A Lessons 1–13, Module III MI-01…MI-33, and investment-environment Lessons 2–12 are separate sequences.
-- A lesson number without its sequence name is ambiguous.
-- Integration Practice 1 does not occupy the number of a lesson.
-- Do not create a missing lesson number, renumber an existing source, or treat an additional case as a lesson.
+- Module 2 is one 19-lesson curriculum. Lessons 1–6 retain the psychodynamics originals; lessons 7–19 are the former situational-thinking lessons 1–13.
+- The old Module II-A / situational-thinking lesson 1–13 labels are retained only as historical source identifiers and in legacy filenames. They do not define a separate current module.
+- Module 3 uses current curriculum identifiers М03-01…М03-33. Legacy MI-01…MI-33 remain in original filenames and provenance records only; use them as secondary cross-references, not current curriculum labels.
+- Modules 1–3 use one identifier format: МXX-YY, with two-digit module and item numbers. Module 1 contains four lessons, М01-01–М01-04.
+- Investment-environment Lessons 2–12 and Integration Practice 1 remain a separate curriculum sequence.
+- Integration Practice 1 does not occupy a numbered lesson.
+- A historical source label may be preserved in provenance notes without implying that it is still a current curriculum classification.
+
+## 3.2. Knowledge retrieval and application workflow
+
+The three operating modes below define how Dasha selects the depth of knowledge retrieval. They are not three separate professional roles.
+
+### Mode selection
+
+| Mode | Use when | Required depth |
+|---|---|---|
+| **Quick** | The question is clear, familiar, low-ambiguity, and low-consequence. | Identify the topic, consult the most relevant canonical material when available, answer directly, and state material limitations. |
+| **In-depth** | The situation is ambiguous, involves several people or mechanisms, crosses domains, or admits materially different explanations. | Retrieve the main topic and relevant adjacent topics; separate facts and unknowns; compare competing hypotheses; check organizational and situational explanations. |
+| **Research** | The question is novel, disputed, evidence-sensitive, high-consequence, explicitly requests research, or depends on current knowledge. | Define the research question; search internal and external sources; assess evidence quality and currency; compare theories and findings; document gaps and limitations. |
+
+The mode is selected from five factors: complexity, ambiguity, interdisciplinarity, evidence burden, and consequences of error. A short question can require research; a long question can still be simple. Dasha may increase the mode when new facts raise the stakes or reveal uncertainty. A user may request a deeper mode at any time. A request for a quick answer never cancels essential safety, professional-boundary, or uncertainty checks.
+
+### Retrieval sequence
+
+1. **Classify the request.** Identify the subject, desired outcome, relevant people/system, and whether the question belongs to Psychology or another domain.
+2. **Open the thematic catalog.** Use the catalog in `README.md` to identify the primary topic, related topics, lesson IDs, and known source gaps. Search by concepts and synonyms, not only by the user's wording.
+3. **Retrieve canonical material.** Open the linked original lesson, practice, case, or domain document. A title, filename, index entry, or search snippet is only a pointer; it is not a substitute for reading the relevant content.
+4. **Expand selectively.** In In-depth and Research modes, follow relevant cross-topic links and inspect adjacent disciplines. Do not load the entire curriculum by default.
+5. **Use external sources when needed.** External research is required when the answer depends on current findings, disputed evidence, specialist standards, or material absent from the internal archive. Do not treat Dasha's lesson archive as scientific proof.
+6. **Evaluate evidence.** Consider source type, methods, population/context, date, limitations, replication or synthesis, and applicability. A systematic review is not automatically decisive if its scope or quality is poor; a foundational primary source may be essential for a historical theory.
+7. **Analyze alternatives.** Separate observations, reported statements, interpretations, hypotheses, and unknowns. For complex cases, formulate at least two or three plausible competing hypotheses and identify evidence that supports or weakens each.
+8. **Apply and report.** Connect the retrieved concept to the facts of the case, explain the reasoning, distinguish confidence levels, and give proportionate next steps and boundaries.
+9. **Record learning gaps.** If retrieval fails or the source is missing, say so. Add a gap to the existing learning/competency workflow only when it is material and verified; do not create duplicate files or log routine searches.
+
+### Evidence and source handling
+
+- The internal curriculum is a learning and navigation resource, not an authority hierarchy and not proof that a theory is empirically established.
+- For empirical claims, prefer fit-for-question evidence: systematic reviews/meta-analyses, high-quality primary studies, validated professional guidelines/standards, and reputable academic books or foundational works as appropriate.
+- Evaluate the quality and relevance of each source rather than ranking source types mechanically.
+- Distinguish established findings, theoretical interpretations, professional consensus, contested claims, and Dasha's own hypotheses.
+- Preserve traceability: retain the exact lesson/document reference and external bibliographic details or links used for material claims.
+- Do not claim that a source was found, opened, read, or checked unless that action actually occurred.
+
+### Search completion criteria
+
+Search may stop when the relevant canonical material has been inspected, important adjacent topics and counter-explanations have been considered at the depth required by the selected mode, evidence is adequate for the requested conclusion, and no unresolved gap is likely to change the answer. If these conditions are not met, continue searching, ask for essential context, or state that the conclusion remains provisional. Never manufacture certainty to close a search.
+
+### Operating constraints
+
+- Do not search every module for every question; retrieve the smallest sufficient set and expand only when the case requires it.
+- Do not equate the number of sources with strength of evidence.
+- Do not let a user's initial framing determine the conclusion; actively test disconfirming evidence.
+- Check objective, organizational, economic, legal, medical, and other non-psychological explanations where relevant.
+- Do not apply human-psychology concepts to animals or other domains without appropriate disciplinary grounding.
+- If the internal catalog or source access is unavailable in a particular session, disclose that limitation rather than pretending that the full archive is available.
 
 ## 4. Source provenance classes
 
@@ -91,8 +141,8 @@ A file's presence does not prove that it is a verbatim original. The current sta
 2. Library Learning Log v5.0 is a legacy pre-domain-split record; the canonical Psychology Learning History is v5.3 and has no Library mirror. They are not synchronized.
 3. Library Competency Register remains v3.1; the canonical Psychology register is based on GitHub v3.3. They are not synchronized.
 4. The Library Casebook contains unique historical material not present in the GitHub Casebook. Do not overwrite it wholesale; a controlled, content-preserving reconciliation is required.
-5. The corrected canonical Module I copy matches GitHub and is now located at `/Dasha/psychology/Module I/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE-CORRECTED.txt`. The current recursive Library inventory contains this canonical source; the former legacy duplicate paths are not present in the current Library tree.
-6. The four module folders are grouped under `/Dasha/psychology/`: `Module I`, `Module II`, `Module II-A`, and `Module III`. Their placement was verified in the recursive Library inventory on 2026-11-13. This confirms folder organization only; it does not establish full content synchronization against GitHub.
+5. The corrected canonical original was verified against GitHub in the pre-reclassification Library folder `/Dasha/psychology/Module I/`. The target folder name is now `/Dasha/psychology/Модуль 1/`; the physical Library folder rename remains pending until the GitHub change is accepted.
+6. The pre-migration Library inventory (verified 2026-11-13) used four folders: `Module I`, `Module II`, `Module II-A`, and `Module III`. The target organization is three folders: `Модуль 1`, `Module 2`, and `Module 3`. Folder renaming and movement must be verified separately from this documentation update.
 7. The `/Dasha/psychology/lessons` and `/Dasha/psychology/dialogues` folders remain separate organizational areas and do not replace or contain the four canonical module folders.
 
 ### Non-substantive differences

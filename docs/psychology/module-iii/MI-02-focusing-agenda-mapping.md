@@ -1,3 +1,5 @@
+**Учебный идентификатор: М03-02 (legacy MI-02)**
+
 ---
 archive_id: MI-02
 module: III — Motivational Interviewing
@@ -6,7 +8,7 @@ provenance: user-supplied original; no reconstructed dialogue
 case: Larisa, 44, managing partner
 ---
 
-# MI-02. Фокус: как определить, что именно человек хочет изменить
+# М03-02. Фокус: как определить, что именно человек хочет изменить
 
 **Модуль III — мотивационное интервьюирование**
 

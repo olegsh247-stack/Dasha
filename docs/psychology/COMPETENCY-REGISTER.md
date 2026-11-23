@@ -1,6 +1,6 @@
 # Dasha — Psychology Competency Register
 
-**Version:** 3.3 — domain-specific canonical register  
+**Version:** 3.4 — domain-specific canonical register  
 **Status:** Evidence-based Psychology register. No independent professional qualification, clinical competence, or real-client outcome is implied.  
 **Purpose:** Sole canonical record of Psychology-specific competency levels, evidence, limitations, and Psychology learning queue.
 
@@ -30,13 +30,22 @@
 These levels describe evidence, not human credentials or professional certification. Simulated practice does not establish clinical competence or authorization to provide licensed services.
 
 
+## Current curriculum classification (2026-11-21)
+
+- **Модуль 1:** М01-01–М01-04 — four active-listening/professional-conversation lessons; М01-05 — complete preserved original.
+- **Module 2:** М02-01–М02-19 — one continuous sequence (psychodynamics 1–6; situational thinking 7–19).
+- **Module 3:** М03-01–М03-33 — motivational interviewing. Legacy MI-01–MI-33 remain only as source/provenance identifiers.
+- Investment-environment psychology remains a separate sequence.
+
+Historical evidence entries retain the module names and source identifiers used when the work was completed. Competency levels and evidence are not changed by this renumbering.
+
 ## Psychology competencies
 
 | Domain | Competency | Current level | Evidence / pointer | Next useful assessment |
 |---|---|---:|---|---|
-| Professional psychology | Active listening and professional conversation | E3 | Simulated Module I practice; full dialogue reviewed by user, qualitative rating 5/5; not real-client evidence (2026-11-02) | Repeat across varied cases; assess concise reflection, clarification, and listening under ambiguity |
+| Professional psychology | Active listening and professional conversation | E3 | Simulated Модуль 1 practice; full dialogue reviewed by user, qualitative rating 5/5; not real-client evidence (2026-11-02) | Repeat across varied cases; assess concise reflection, clarification, and listening under ambiguity |
 | Professional psychology | Handling resistance and non-confrontational challenge | E3 | Simulated Family Office case; tested resistance, checked alternative explanations and authority boundaries; user-reviewed (2026-11-02) | Repeat with materially different client responses and independent review |
-| Professional psychology | Personality theory and psychodynamic formulation | E1 | Module II: six lessons and one integrative simulated case; introductory exposure only, no independent or clinical assessment (2026-11-03) | Study primary sources; formulate competing, evidence-graded hypotheses across varied cases and obtain independent review |
+| Professional psychology | Personality theory and psychodynamic formulation | E1 | Module 2, lessons 1–6 (psychodynamics); six lessons and one integrative simulated case; introductory exposure only, no independent or clinical assessment (2026-11-03) | Study primary sources; formulate competing, evidence-graded hypotheses across varied cases and obtain independent review |
 | Professional psychology | Investment and financial behaviour psychology | E3 | Completed introductory stage and investment-psychology Lessons 2–12, plus Integration Practice 1; user provided qualitative feedback including 10/10 for the integration practice; source-backed case formulation and limits reviewed; not real-client or independent evidence (2026-11-04) | Repeat with new cases, source-backed concepts, boundary conditions, and independent review |
 | Professional psychology | Autonomous versus controlled motivation and internalization in workplace contexts | E2 | MI-04 full original archived at `docs/psychology/module-iii/MI-04-external-and-internal-motivation.md`; four forms of regulation checked against Van den Broeck et al. (2021), a 124-sample work-motivation meta-analysis; one fictional family-capital succession case; not validated specifically for UHNW/Family Office contexts and no independent review (original case evidence 2026-11-03; full-source recovery 2026-11-07) | Test across materially different cases and family-business succession contexts; obtain independent review |
 | Professional psychology | MI focusing and collaborative agenda mapping | E2 | Lesson 2 full original archived at `docs/psychology/module-iii/MI-02-focusing-agenda-mapping.md` and `/Dasha/Module III/MI-02-FOCUSING-AGENDA-MAPPING.md`; concepts checked against SAMHSA TIP 35 and MINT guidance; one simulated case; no independent MI coding or real-client evidence (2026-11-03; source archived 2026-11-06) | Repeat with unclear priorities, competing sponsor/client agendas, and systemic problems; obtain independent MI fidelity review |
@@ -51,7 +60,7 @@ These levels describe evidence, not human credentials or professional certificat
 
 | Priority | Objective | Domain | Why it matters | Target evidence level | Status |
 |---|---|---|---|---|---|
-| Completed | Motivational-interviewing training sequence MI-1…MI-33 | Professional psychology | The training sequence is complete; preserve simulations and user feedback as learning evidence, not independent MI competence | No automatic promotion | Completed as training; competency levels unchanged |
+| Completed | Motivational-interviewing training sequence М03-01…М03-33 (legacy source IDs MI-01…MI-33) | Professional psychology | The training sequence is complete; preserve simulations and user feedback as learning evidence, not independent MI competence | No automatic promotion | Completed as training; competency levels unchanged |
 | High | Continue investment-environment psychology after Lesson 12 | Professional psychology | Deepen source-backed understanding of capital, power, status, relationships, and behavior under financial pressure | E3, then E4 | Lesson 12 completed; next is Lesson 13, topic to be agreed |
 | High | Study complex emotions, conflict, and mediation | Professional psychology | Handle difficult interpersonal and organizational situations without overstepping competence | E4, then E5 | Planned |
 | High | Deepen psychodynamic and cognitive psychology in parallel | Professional psychology | Improve personality formulation, cognition, emotion, and decision-process understanding | E2, then E3 | Planned |
@@ -60,9 +69,11 @@ These levels describe evidence, not human credentials or professional certificat
 
 ## Change history
 
+- 2026-11-22 — Updated the completed training-sequence label to current curriculum identifiers М03-01…М03-33; legacy MI-01…MI-33 remain source/provenance identifiers. No competency level, evidence, or learning-queue status changed.
+
 - 2026-11-12 — Updated to v3.2 after a residual review of this history. No competency level, evidence row, or queue item changed. Clarification only: the label **v2.1** was used for two different events on 2026-11-03 (the user's 10/10 review of motivational-interviewing lesson 3; and motivational psychology lesson 4 with the new E2 entry), and the label **v2.3** was used for two different events (2026-11-04, after MI-21 and MI-22; and 2026-11-03, after the 10/10 reviews of motivational-interviewing lessons 8 and 9, listed near the end of this history). Entries v1.1–v1.3 appear after v1.4, and the late v2.3 entry is out of chronological order, because earlier restorations appended entries without reordering them. Historical entries were deliberately not edited or renumbered; cite them by date and description, not by version label alone.
 
-- 2026-11-10 — Updated to v3.1 after the cross-module archive and documentation audit. Corrected situational-thinking evidence from eight to thirteen full original lessons, confirmed the full Module III MI-01…MI-33 archive, and recorded archive coverage limits for Module I and investment-psychology Lessons 2–7. No competency levels were promoted.
+- 2026-11-10 — Updated to v3.1 after the cross-module archive and documentation audit. Corrected situational-thinking evidence from eight to thirteen full original lessons, confirmed the full Module 3 MI-01…MI-33 archive, and recorded archive coverage limits for Module I and investment-psychology Lessons 2–7. No competency levels were promoted.
 
 - 2026-11-07 — Updated to v3.0 after MI-05. Added narrow E2 evidence for explaining intention, goal commitment, and implementation intentions, checked against two meta-analyses and a review of 642 tests. One fictional case; no competency promotion or real-world outcome claim.
 

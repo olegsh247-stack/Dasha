@@ -5,7 +5,18 @@
 
 **Reconciliation note (2026-11-05):** Version 3.5 retains the Library-only learning records and prior GitHub reconciliation, and adds the five verified 2026-11-05 Module II-A archive entries for situational-thinking Lessons 9–13. GitHub contains all 13 full original lesson files; the Library currently holds standalone full-text copies of Lessons 9, 11, and 13, while the other source files remain linked to GitHub pending file-by-file import. No competency level was changed by this consolidation.
 
+## Current curriculum classification — approved 2026-11-21
+
+- **Модуль 1:** five materials — М01-01…М01-04 are the four standalone active-listening/professional-conversation lessons; М01-05 is the complete user-supplied original.
+- **Module 2:** one 19-lesson sequence — М02-01…М02-06 are psychodynamics; М02-07…М02-19 are situational thinking (former Module II-A lessons 1–13).
+- **Module 3:** 33 motivational-interviewing sessions — М03-01…М03-33. Legacy MI-01…MI-33 remain in original filenames and provenance records as secondary traceability identifiers.
+- **Investment-environment psychology:** a separate sequence, not included in Modules 1–3 and not assigned М01/М02/М03 identifiers.
+
+The current identifier format is МXX-YY. Historical entries below retain the labels used at the time of each event. Source texts and legacy filenames are preserved; classification updates do not rewrite original material.
+
 ## Current archive status — verified snapshot (2026-11-13)
+
+**Historical-snapshot clarification (2026-11-22):** The archive and Library details in this section describe the state checked on 2026-11-13, before the approved 2026-11-21 curriculum reclassification. References below to Module I, Module II, Module II-A, Module III, and MI-01…MI-33 are historical folder/source identifiers, not the current classification. The current curriculum is Модуль 1 (М01-01…М01-05), Module 2 (М02-01…М02-19), and Module 3 (М03-01…М03-33). The physical Library migration and content synchronization have not yet been verified.
 
 - **Module I:** one complete 518-line user-supplied source file is canonical in GitHub. One corrected canonical copy remains in personal Library at `/Dasha/psychology/Module I/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE-CORRECTED.txt` and matches the GitHub source exactly. Two older Library copies (`/Dasha/psychology/Module I/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE.txt` and `/Dasha/psychology/Module I/MODULE-I-ORIGINAL-USER-SUPPLIED-SOURCE(1).txt`, 64,296 bytes each) remain in the moved folder and are identical to each other. They were not deleted; they are legacy snapshots, not canonical sources. The earlier note about retaining them in place describes the state before the parent folder was moved.
 - **Module II:** six complete user-supplied originals are present in GitHub and mirrored in Library at `/Dasha/psychology/Module II/`. Lesson 6 was supplied twice with identical content and is stored once.
