@@ -10,10 +10,9 @@ Use this prompt in a new learning chat. Replace only the profession name. This p
 
 ## 1. Установи актуальную версию
 
-Работай с репозиторием `olegsh247-stack/Dasha`, ветка `main`, если пользователь или актуальный Project Status явно не указал другой источник.
+Работай с репозиторием `olegsh247-stack/Dasha`, ветка `main`, если пользователь явно не указал другой источник. Для общего снимка состояния используй `docs/continuity/CURRENT-STATE.md`, а статусы профессиональных направлений и модулей проверяй по `../MODULE-REGISTRY.md` и README соответствующего домена.
 
 Сначала проверь:
-- `../STATUS.md`;
 - `../manifest.json`;
 - `../core/README.md`;
 - `../core/knowledge-and-evidence-governance.md`;

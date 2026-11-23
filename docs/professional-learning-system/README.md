@@ -26,7 +26,6 @@ Use [START-PROMPT.md](learning-system/START-PROMPT.md). Verify the current profe
 - [Universal Skill](learning-system/SKILL.md)
 - [Progress Protocol](learning-system/progress-protocol.md)
 - [Profession template](learning-system/profession-template.md)
-- [Current status](STATUS.md)
 - [Manifest](manifest.json)
 
 ## Shared records
@@ -35,6 +34,10 @@ Use [START-PROMPT.md](learning-system/START-PROMPT.md). Verify the current profe
 - [Competency Register](../learning/COMPETENCY-REGISTER.md) — current evidence-based snapshot.
 
 These shared records are authoritative. This subsystem does not create duplicate local learning-log or competency-register files.
+
+## Status and synchronization
+
+The authoritative status of each learning direction and module is maintained in [MODULE-REGISTRY.md](MODULE-REGISTRY.md) and in the relevant profession's own README. Direction status and module-approval status are separate.
 
 ## Synchronization and permissions
 
