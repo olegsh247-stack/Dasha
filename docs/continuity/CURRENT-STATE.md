@@ -5,8 +5,8 @@
 - Модуль 1: М01-01–М01-04 (four lessons).
 - Модуль 2: М02-01–М02-19 (psychodynamics 1–6; situational thinking 7–19).
 - Модуль 3: М03-01–М03-33; М03-01–М03-33 are the only identifiers used in filenames and navigation.
-- Canonical mapping: [Psychology curriculum plan](../psychology/CURRICULUM-PLAN.md).
-- The four Module 1 lesson sources remain unchanged; the redundant combined duplicate has been removed.
+- Единственный источник классификации: [Psychology README](../psychology/README.md).
+- The four M01 lesson sources remain unchanged; the redundant combined duplicate has been removed.
 
 
 **Срез:** 2026-11-22 (Europe/Riga).  
@@ -62,7 +62,7 @@
 
 - Learning Log — хронология значимых занятий и изменений.
 - Casebook — структурированный индекс и краткие описания; это не полный дословный экспорт переписок.
-- Отдельные материалы Модуля 3 (исторические М03-01…М03-33) и инвестиционные уроки имеют разные индексы. Не смешивать М03-01…М03-33 (исторические исходники М03-01…М03-33) с инвестиционными Lesson 1…12.
+- Занятия Модуля 3 используют только идентификаторы М03-01…М03-33. Инвестиционные уроки имеют отдельную нумерацию; последовательности не смешивать.
 - Для реконструкций и симуляций сохранять точную маркировку происхождения. Не выдавать реконструкцию за стенограмму и не восстанавливать отсутствующий текст по догадке.
 
 ## Единая иерархия документов

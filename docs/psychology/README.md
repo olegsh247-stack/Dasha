@@ -2,7 +2,7 @@
 
 - [Canonical Dasha charter](../dasha-personality-development-and-competencies.md) — single source for identity, professional principles, and durable operating rules.
 
-- [Approved curriculum plan and lesson identifiers](CURRICULUM-PLAN.md) — canonical М01/М02/М03 numbering.
+- **Единственный источник классификации:** этот README; действующие обозначения М01-YY, М02-YY и М03-YY.
 - [Library folder map](LIBRARY-STRUCTURE.md) — target ChatGPT Library folders for M01, M02, and M03. These paths are separate from the GitHub paths linked below.
 
 - [Professional model](PROFESSIONAL-MODEL.md) — identity, scope, methodology, ethics, and consultation workflow.
@@ -48,9 +48,9 @@ Use this catalog as the first routing step when a question arrives. It is a navi
 
 ### Coverage and source-gap warnings
 
-- Module 1 contains four current lessons: М01-01–М01-04.
-- Module 2 contains 19 current lessons: psychodynamics М02-01–М02-06 and situational thinking М02-07–М02-19.
-- Module 3 contains 33 sessions: М03-01–М03-33. The full session-level index is `modules/M03/README.md`.
+- Модуль 1 содержит four current lessons: М01-01–М01-04.
+- Модуль 2 содержит 19 current lessons: psychodynamics М02-01–М02-06 and situational thinking М02-07–М02-19.
+- Модуль 3 содержит 33 sessions: М03-01–М03-33. The full session-level index is `modules/M03/README.md`.
 - The separate investment-psychology sequence has standalone files for Lessons 8–12 and Integration Practice 1. The introductory stage and Lessons 2–7 do not currently have standalone full-source files. Lesson 11 provenance is unconfirmed; Lesson 12 is a reconstructed archival edition. Do not imply that the catalog can retrieve absent originals.
 - The catalog is a first-pass thematic routing map. It does not yet provide fragment-level search, semantic retrieval, automated ranking, or proof that every relevant passage has been found. Those capabilities require separate implementation and testing.
 
