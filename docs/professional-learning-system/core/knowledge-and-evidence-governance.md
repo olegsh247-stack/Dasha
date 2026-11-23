@@ -11,11 +11,19 @@
 | Хронология событий | `docs/learning/LEARNING-LOG.md` |
 | Текущий снимок компетенций | `docs/learning/COMPETENCY-REGISTER.md` |
 | Текущий статус | `docs/continuity/CURRENT-STATE.md` |
-| Предметная программа и доказательства | Соответствующий каталог домена/профессии |
+| Предметная программа и доказательства | Соответствующий канонический каталог домена/профессии в репозитории Dasha |
+| Проектные факты, решения, код и данные | Репозиторий или система соответствующего внешнего проекта |
+| Полные архивные первоисточники | Канонический архив соответствующего домена с явной маркировкой происхождения |
+| Исполняемая конфигурация Dasha Assistant | Plugin: компактное ядро, маршрутизатор и указатели, не полный архив |
 
 GitHub `main` — источник истины для принятой документации этого репозитория. Рабочая ветка не является утверждённой версией до принятия изменений. Library и plugin — зеркала/производные пакеты, если отдельное решение не назначает их источником истины.
 
-Если источники конфликтуют, зафиксировать точные refs, версии и fingerprints, сохранить обе стороны и не разрешать конфликт догадкой. Остановить только действие, зависящее от спорного положения.
+Если источники конфликтуют:
+1. Определить тип информации и назначенный канонический источник.
+2. Проверить repository/system, branch/ref, commit, версию, дату и fingerprint.
+3. Сравнить содержимое и установить происхождение отличающихся фрагментов.
+4. Сохранить уникальные исторические данные; не выбирать источник только по дате, длине или имени.
+5. Зафиксировать конфликт, решение и остаточные расхождения. Остановить только действие, зависящее от спорного положения.
 
 ## 2. Разные типы истины
 
@@ -80,3 +88,52 @@ Log — хронология, Register — актуальный снимок. Н
 ## 7. Синхронизация и целостность
 
 Не предполагать автоматическую синхронизацию GitHub, чатов, Library или plugin. Каждое зеркалирование должно указывать точную исходную ревизию и проходить сравнение/readback. Не перезаписывать уникальный материал назначения без сверки. Изменения этого стандарта должны быть версионированы и проверены.
+
+
+## 8. Source-of-truth, mirrors and synchronization contract
+
+### GitHub and project sources
+- GitHub `main` is the canonical source for accepted Dasha repository documentation. A working branch is a proposal until its changes are approved and merged.
+- The central Dasha repository stores the shared Core, Learning System, domain registry, common pointers and aggregate state. Psychology and Risk Management remain in their established directories in this repository.
+- Independent project repositories remain canonical for their own project facts, decisions, code, data and artifacts. Project materials are not copied wholesale into Dasha.
+- Physical repository paths and domain boundaries do not change merely because the logical architecture is described in layers.
+
+### Library
+- ChatGPT Library is a mirror for reading and using approved materials, not a competing source of truth unless explicitly designated otherwise.
+- A mirror update must identify the exact source path, revision/version, date and status.
+- Moving or renaming a Library folder is not complete until the actual result is confirmed and files are read back from the new location.
+- Do not overwrite destination-only or historically unique content before comparing it with the canonical source.
+- Do not claim synchronization until the updated mirror has been read back and compared with the source.
+
+### Dasha Assistant plugin
+- The plugin contains only a compact identity/safety core, routing instructions and pointers to canonical sources.
+- It is not the archive for full curricula, lesson materials or professional evidence.
+- Domain pointers should identify the domain, status, scope, canonical path/URI, source revision and loading requirements.
+- A domain task requires loading the relevant authoritative domain materials; a short pointer or a single selected lesson is not a substitute.
+- If a source is unavailable, state that limitation rather than reconstructing its contents from memory.
+
+### Chats
+- A chat is a working session, not a durable source of truth by default.
+- A significant result becomes canonical only after review, approval and saving to the designated source.
+- Text in a chat does not prove that GitHub, Library or plugin copies have been updated.
+
+### Minimal update and verification protocol
+1. Identify the information layer: Core, Learning System, Domain or Project.
+2. Verify the canonical source and exact current revision.
+3. Check whether the information is already present and whether any unique history would be overwritten.
+4. Prepare the change on a task-specific branch or in a temporary copy.
+5. Check scope, provenance, duplicate content and unsupported claims.
+6. Review the diff and link integrity.
+7. Update only the required mirrors, recording the exact source revision.
+8. Read every updated destination back and compare it with the canonical source.
+9. Record the result, revision/fingerprint, checks and unresolved differences.
+10. Do not declare synchronization complete while a required readback remains unverified.
+
+### Prohibited shortcuts
+- Editing the same canonical text independently in GitHub, Library and plugin without identifying the authoritative source.
+- Copying complete domain archives into Core or plugin.
+- Marking a domain active merely because it was mentioned in a chat.
+- Promoting a competency based only on course completion, user rating or one successful case.
+- Mixing numbering systems, curricula or provenance.
+- Deleting unique material merely to remove textual overlap.
+- Claiming a mirror is synchronized without an actual comparison and readback.
