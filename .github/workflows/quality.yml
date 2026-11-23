@@ -108,7 +108,7 @@ jobs:
                   errors.append(f"{component}: missing file {relative_path}")
                   continue
               data = path.read_bytes()
-              blob = b"blob " + str(len(data)).encode("ascii") + b"\\0" + data
+              blob = b"blob " + str(len(data)).encode("ascii") + b"\0" + data
               actual = hashlib.sha1(blob).hexdigest()
               expected = components[component]
               if actual != expected:
@@ -127,7 +127,7 @@ jobs:
                   errors.append(f"{module}: expected lesson IDs 1..{expected_count}, got {sorted(ids)}")
 
           if errors:
-              print("\\n".join(errors))
+              print("\n".join(errors))
               sys.exit(1)
           print("Manifest fingerprints and Psychology lesson sequences are consistent.")
           PY
