@@ -30,9 +30,9 @@
     "governance": "5ccd5c0dd4addf40568827529cd5f6e8b1ee1b86",
     "knowledge_evidence_governance": "a1c8291e6ba3cd6b2f62d6e1a46926cd6196cbf2",
     "universal_learning_system": "bac62be27742ae186bc24d152812a91b811c0657",
-    "universal_skill": "b9dd7530ea950ba4738cb0286f93f33157494dd6",
+    "universal_skill": "321ee2fac30b283fcfdc001410518ea4e5702c48",
     "startup_prompt": "6c0895191b1876e224b7826216054c2cb7e73496",
-    "profession_template": "e1f256ea2db114ea6119313efa3fcbd814eb2cb6",
+    "profession_template": "9f7dae50033582a22e59ee4a1183ea94cf0bf01a",
     "progress_protocol": "0b585eb15cc1703482a91a95f1cf6c054106078b",
     "risk_management_readme": "e2ff2d1962b28fcd9711d7ffb77a3731b4d472ce",
     "risk_management_skill": "5393f25a78d043ecf9b8a928fab1f1ad2e883dfb",
@@ -48,7 +48,7 @@
     "quality_workflow": "33a06a5b76d89c1f75d880f106ee2efd77923c47",
     "canonical_charter": "1ba196764cf837ac4e8e9baaae175be0c659428b",
     "charter_mirror": "a2285760a97399ca946198eed9f9504f09c91d5d",
-    "lesson_template": "2278da83aefd2d272c6c17862ba1e99d88aad0c6"
+    "lesson_template": "b6f0685eb688291fa4f91399d12d19aab5370c4b"
   },
   "learning_directions": {
     "psychology": {
