@@ -54,7 +54,7 @@ Create a sequenced curriculum with stages, modules and lessons. For each lesson 
 - expected evidence;
 - links to other competencies.
 
-Explain why the sequence is appropriate. Include both foundational and advanced/integrative work.
+Explain why the sequence is appropriate. Include both foundational and advanced/integrative work. These entries are curriculum-level lesson specifications, not full lesson plans. When developing an individual lesson, expand its specification using the canonical [Universal Lesson Template](lesson-template.md).
 
 ## 6. Professional frameworks and jurisdictions
 
