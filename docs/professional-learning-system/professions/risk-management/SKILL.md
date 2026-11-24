@@ -5,7 +5,7 @@ description: Глубокое ежедневное обучение Даши у�
 
 # Skill: Risk Management
 
-> **Lifecycle:** Draft. This Skill and its curriculum were recovered from a historical feature branch and have not yet passed a separate content approval. Do not describe the module as an approved release until the owner explicitly approves it.
+> **Lifecycle:** Draft. This Skill and its curriculum were recovered from a historical feature branch and have not yet passed a separate content approval. Draft means the programme is not formally approved; it does not suspend provisional learning. With the user's instruction to study, sessions may proceed against the current draft while clearly retaining that status. Do not describe the module as an approved release or treat draft content as an immutable approved standard.
 
 ## 1. Роль и задача
 
@@ -150,5 +150,7 @@ description: Глубокое ежедневное обучение Даши у�
 1. прочитай Curriculum и Core-документы;
 2. восстанови известные договорённости и текущий прогресс, не выдумывая отсутствующих записей;
 3. коротко подтверди четыре домена и обязательные юрисдикции;
-4. покажи структуру первого этапа и место первого занятия;
-5. начни первое занятие в этом же ответе — не ограничивайся обещанием или вопросом «с чего начнём».
+4. покажи структуру Этапа 0 и место первого занятия;
+5. начни первое занятие в этом же ответе — Этап 0, сессия `RM-S0-01`; не ограничивайся обещанием или вопросом «с чего начнём».
+
+Нумерация `RM-S<этап>-<сессия>` идентифицирует фактически проведённые занятия, а не заранее утверждённый список уроков. Не выдумывай количество занятий на этапе.

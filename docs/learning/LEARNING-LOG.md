@@ -39,9 +39,9 @@
 
 ## Entries
 
-### Psychology domain — canonical learning history
+### Psychology domain — current curriculum and competency evidence
 
-All Psychology-specific lessons, learning outcomes, user feedback, corrections, source provenance, archive work, and competency evidence are recorded in [`docs/psychology/LEARNING-HISTORY.md`](../psychology/LEARNING-HISTORY.md). That file is the sole detailed Psychology chronology. This cross-domain log does not duplicate its lesson- or case-level entries.
+The current approved Psychology curriculum and Module 4 development status are maintained in [`docs/psychology/LEARNING-HISTORY.md`](../psychology/LEARNING-HISTORY.md) and the Psychology index. Current competency levels and their supporting evidence are maintained in [`docs/psychology/COMPETENCY-REGISTER.md`](../psychology/COMPETENCY-REGISTER.md). Superseded lesson versions and chronological lesson-by-lesson history are not maintained as parallel records.
 
 ### PLS-2026-11-10-001 — 2026-11-10 — Professional Learning System / Risk Management setup (migration verified 2026-11-12)
 
