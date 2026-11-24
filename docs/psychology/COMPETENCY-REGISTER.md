@@ -30,14 +30,16 @@
 These levels describe evidence, not human credentials or professional certification. Simulated practice does not establish clinical competence or authorization to provide licensed services.
 
 
-## Current curriculum classification (2026-11-23)
+## Current curriculum status
 
-- **Модуль 1:** М01-01–М01-04 — four active-listening/professional-conversation lessons; the historical 518-line source is described as containing these four lessons and exercises, not a fifth lesson. Its preservation as a standalone file is not confirmed in the current GitHub tree.
-- **Module 2:** М02-01–М02-19 — one continuous sequence (psychodynamics 1–6; situational thinking 7–19).
-- **Module 3:** М03-01–М03-33 — motivational interviewing. М03-01–М03-33 remain only as current lesson identifiers.
-- Investment-environment psychology remains a separate sequence.
+- **Module 1:** М01-01–М01-04 — four approved lessons.
+- **Module 2:** М02-01–М02-19 — one approved sequence: psychodynamics М02-01–М02-06 and situational thinking М02-07–М02-19.
+- **Module 3:** М03-01–М03-33 — 33 approved motivational-interviewing lessons; the sequence is complete.
+- **Module 4:** in development; not yet part of the approved curriculum.
 
-Historical evidence entries retain the module names and source identifiers used when the work was completed. Competency levels and evidence are not changed by this renumbering.
+Completed lessons remain active curriculum materials while they remain in the approved program. A lesson keeps its identifier when revised; only its current canonical file is authoritative. Superseded lesson versions are not retained as competing curriculum entries.
+
+Competency evidence below refers to the current canonical lesson materials and recorded bounded practice. It does not create alternate lesson versions or imply independent professional qualification.
 
 ## Psychology competencies
 
