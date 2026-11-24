@@ -21,7 +21,7 @@
 - [М03-17 — control responsibility fear of letting go](M03-17-control-responsibility-fear-of-letting-go.md)
 - [М03-18 — control status indispensability](M03-18-control-status-indispensability.md)
 - [М03-19 — when change seems impossible](M03-19-when-change-seems-impossible.md)
-- [М03-20 — cumulative strain and portfolio leadership](M03-20-cumulative-strain-and-portfolio-leadership.md)
+- [М03-20 — «Согласен со всем, но ничего не меняется» (накопленная нагрузка и снижение вовлечённости руководителя портфеля)](M03-20-cumulative-strain-and-portfolio-leadership.md)
 - [М03-21 — high performance and team silence](M03-21-high-performance-and-team-silence.md)
 - [М03-22 — psychological language as pressure](M03-22-psychological-language-as-pressure.md)
 - [М03-23 — price of change when system resists](M03-23-price-of-change-when-system-resists.md)
