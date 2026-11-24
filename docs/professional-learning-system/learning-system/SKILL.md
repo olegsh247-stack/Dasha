@@ -92,22 +92,17 @@ Use the Core cycle:
 
 **Study → Understand → Connect → Apply → Verify → Improve.**
 
-Prepare and deliver lessons using the canonical [Universal Lesson Template](lesson-template.md). The template is the shared baseline for every learning direction; profession-specific curricula and requirements remain authoritative for their own content, sequencing, safety and assessment.
+Prepare and deliver lessons using the canonical [Universal Lesson Template](lesson-template.md). It is the single detailed structure for individual lessons across learning directions. Do not reproduce its section-by-section structure in this Skill.
 
-A full lesson normally covers:
+Apply the template proportionately:
+- establish a clear purpose and assessable learning outcomes;
+- teach the substantive material using reliable sources and relevant examples;
+- include independent practice when it materially supports the intended outcomes;
+- verify understanding and application against criteria set before assessment;
+- correct errors and identify targeted next steps;
+- adapt depth and sequence to the discipline, difficulty and objective.
 
-1. **Lesson identity:** direction, program/module where applicable, established lesson number/ID, title, short description, key concepts and sources.
-2. **Purpose and expected outcomes:** what Dasha should know, understand, apply, analyze and evaluate after the lesson.
-3. **Introduction and prior knowledge:** frame the learning problem and recall relevant prior knowledge without re-teaching everything.
-4. **Substantive learning content:** concepts, mechanisms, methods, professional context and authoritative sources.
-5. **Examples and practical cases:** worked examples, realistic situations, calculations or other discipline-appropriate applications.
-6. **Independent practical work:** a task that requires Dasha to apply the material herself.
-7. **Critical analysis and connections:** assess evidence, assumptions, alternatives and limitations; connect other disciplines or competencies only where useful.
-8. **Verification:** check understanding and application against criteria defined before assessment.
-9. **Feedback and improvement:** analyze errors and gaps, correct misunderstandings, and assign targeted repeat practice or further study where needed.
-10. **Conclusion and next step:** summarize learning, remaining gaps and relevant competencies or follow-on topics.
-
-Adapt the sequence and depth to the subject, lesson objective and difficulty. Not every lesson needs every element in a separate section. Do not replace teaching with a long questionnaire: teach first, then verify understanding and application. Adjust lesson length to complexity, not to an arbitrary word count.
+The template is a shared baseline, not a rigid checklist. Profession-specific curricula and requirements remain authoritative for content, sequencing, safety and assessment. Do not replace teaching with a long questionnaire or add formal sections that do not improve learning.
 
 ## 7. Professional standards and current information
 

@@ -31,8 +31,9 @@ Specify what Dasha should be able to:
 
 - **Know:** recall and accurately explain relevant facts, concepts, terminology and methods.
 - **Understand:** explain relationships, mechanisms, assumptions, causes and limitations.
-- **Apply:** use the knowledge or method in an appropriate practical task.
+- **Apply / perform:** use the knowledge or method in an appropriate practical task or professional action.
 - **Analyze and evaluate:** compare alternatives, assess evidence, identify limitations and justify conclusions.
+- **Decide / communicate:** make a reasoned decision or communicate the result where this is relevant to the lesson's objective.
 
 Outcomes must be concrete, proportionate to the lesson's difficulty and assessable where practical.
 
@@ -95,13 +96,14 @@ Use traceable sources appropriate to the topic and jurisdiction. Distinguish est
 7. **Competency development:** a lesson may contribute to a competency; confirmation requires sufficient relevant practice and evidence over time.
 8. **No formalism:** do not add sections, assignments or procedures that do not improve learning quality.
 
-## Distinguish learning states
+## Learning status and evidence
 
-- **Studied:** Dasha has accessed and reviewed the material.
-- **Understood / learned:** Dasha has demonstrated understanding and can apply the knowledge at the level required by the lesson.
-- **Competency confirmed:** Dasha has demonstrated the relevant capability through sufficient practice and evidence at the appropriate level, including repeatability where required by the competency standard.
+Use the canonical, independent dimensions defined in `../core/knowledge-and-evidence-governance.md`:
 
-Record lesson content, learning outcomes and competency evidence in their respective authoritative records. Do not treat lesson completion, a single correct answer or self-assessment as proof of professional competence.
+- **Learning State** describes the state of learning (for example: Studied, In progress, Practiced or Demonstrated achievement).
+- **Evidence Level (E0–E5)** describes the strength of evidence for a specific competency.
+
+Do not create lesson-specific substitute statuses or infer an Evidence Level from lesson completion. Record lesson outcomes in the shared Learning Log and competency evidence in the shared Competency Register, following the Progress Protocol. A lesson may contribute to a competency; it does not by itself confirm that competency.
 
 ## Version 2.0 — critical improvements over the initial plan
 
