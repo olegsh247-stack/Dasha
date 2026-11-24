@@ -26,6 +26,10 @@ This document is a current-state index, not a chronological archive. Superseded 
 5. Exercises, cases, dialogue examples, and integration practices are not separate numbered lessons unless they are explicitly approved and assigned their own identifier.
 6. New identifiers are assigned only to genuinely new lessons in an approved sequence, never to repackage an existing lesson revision.
 
+## Separate learning sequence
+
+- **Investment-environment psychology:** a separate learning sequence, not part of Modules 1–4 and not assigned М01/М02/М03 identifiers. The current index lists Lessons 8–12 and Integration Practice 1. The next lesson is Lesson 13; its topic has not yet been agreed. See the [Psychology index](README.md).
+
 ## Learning evidence
 
 Psychology competency levels and their current evidence are maintained in the [Psychology Competency Register](COMPETENCY-REGISTER.md). This document does not duplicate lesson-by-lesson historical logs, old ratings, source-recovery details, or prior document versions.
