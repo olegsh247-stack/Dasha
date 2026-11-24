@@ -29,8 +29,8 @@
     "knowledge_management": "6a1cf5c75d3ec9d9486ee9a3cb80ba9e8d458c21",
     "governance": "5ccd5c0dd4addf40568827529cd5f6e8b1ee1b86",
     "knowledge_evidence_governance": "a1c8291e6ba3cd6b2f62d6e1a46926cd6196cbf2",
-    "universal_learning_system": "52e2e76a5cfcecb0681ba3995c664d093bc0c45c",
-    "universal_skill": "7a0f8ac480007d763b5b268feebb14e4aacce176",
+    "universal_learning_system": "bac62be27742ae186bc24d152812a91b811c0657",
+    "universal_skill": "b9dd7530ea950ba4738cb0286f93f33157494dd6",
     "startup_prompt": "6c0895191b1876e224b7826216054c2cb7e73496",
     "profession_template": "e1f256ea2db114ea6119313efa3fcbd814eb2cb6",
     "progress_protocol": "0b585eb15cc1703482a91a95f1cf6c054106078b",
@@ -45,9 +45,10 @@
     "shared_competency_register": "7d3dd3aef85420fa4aa44770be17d3d159877630",
     "current_state": "7f202a3b2b12703e5f383ebbf842f4a01bcc2b1f",
     "dasha_navigation": "f5b43eace806328fd4fa3d6d59c4aa84b090a467",
-    "quality_workflow": "ab259c5655e0c2fde0ab37d37e3fec6dcd988fb3",
+    "quality_workflow": "33a06a5b76d89c1f75d880f106ee2efd77923c47",
     "canonical_charter": "1ba196764cf837ac4e8e9baaae175be0c659428b",
-    "charter_mirror": "a2285760a97399ca946198eed9f9504f09c91d5d"
+    "charter_mirror": "a2285760a97399ca946198eed9f9504f09c91d5d",
+    "lesson_template": "2278da83aefd2d272c6c17862ba1e99d88aad0c6"
   },
   "learning_directions": {
     "psychology": {

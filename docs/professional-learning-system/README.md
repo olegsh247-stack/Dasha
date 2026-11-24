@@ -26,6 +26,7 @@ Use [START-PROMPT.md](learning-system/START-PROMPT.md). Verify the current profe
 - [Universal Skill](learning-system/SKILL.md)
 - [Progress Protocol](learning-system/progress-protocol.md)
 - [Profession template](learning-system/profession-template.md)
+- [Universal Lesson Template](learning-system/lesson-template.md) — approved baseline for individual lessons across learning directions.
 - [Manifest](manifest.json)
 
 ## Shared records
