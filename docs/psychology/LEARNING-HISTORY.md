@@ -1,9 +1,13 @@
 # Dasha — Psychology Learning and Evidence History
 
 **Version:** 5.3 — domain-specific history  
-**Purpose:** Canonical chronological record of the Psychology domain: curriculum, lessons, practices, user corrections, source provenance, learning outcomes, and evidence.
+**Purpose:** Canonical historical record of the Psychology domain: curriculum, lessons, practices, user corrections, source provenance, learning outcomes, and evidence. It preserves recorded learning dates and later archive/recovery events; entries are not assumed to be strictly sortable by one date when those dates describe different events.
 
 **Reconciliation note (2026-11-05):** Version 3.5 retains the Library-only learning records and prior GitHub reconciliation, and adds the five verified 2026-11-05 тематическая часть ситуационного мышления Модуля 2 archive entries for situational-thinking Lessons 9–13. GitHub contains all 13 full original lesson files; the Library currently holds standalone full-text copies of Lessons 9, 11, and 13, while the other source files remain linked to GitHub pending file-by-file import. No competency level was changed by this consolidation.
+
+
+
+**Chronology and archive-date rule (2026-11-24):** Dates in entry headings are retained as originally recorded learning/event dates. A later date in the body may describe when a full source was supplied, restored, or archived. These are different events and must not be silently substituted for one another. Where the source does not establish both dates, preserve the known date and state the uncertainty; do not reorder or red-date an entry merely to make the file appear strictly chronological.
 
 ## Current curriculum classification — approved 2026-11-21
 
@@ -343,7 +347,7 @@ All lesson records use the current М01-YY, М02-YY, and М03-YY identifiers. Hi
 - **Canonical full source:** `docs/psychology/modules/M03/M03-19-when-change-seems-impossible.md` — complete user-supplied original consultation and self-review; this is the sole canonical М03-19 source.
 - **Archive correction:** The earlier reconstructed record and the superseded reconstructed М03-19 record (deleted in PR #20) is retained only as historical provenance, not as a second active case. The original is preserved in full; no numeric user rating or competency-level promotion is recorded.
 
-### 2026-11-04 — М03-20: cumulative personal and organizational strain in a portfolio leader
+### 2026-11-04 — М03-20: agreement without change amid cumulative strain in a portfolio leader
 
 - **Project/chat:** Dasha — professional development; Модуль 3, MI applied simulation, Dmitry, head of portfolio management.
 - **Competency:** Integrating motivational interviewing with a broader, non-diagnostic assessment of sustained stress, sleep, family caregiving, organizational change, and loss of influence.
