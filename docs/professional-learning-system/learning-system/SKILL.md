@@ -92,19 +92,22 @@ Use the Core cycle:
 
 **Study → Understand → Connect → Apply → Verify → Improve.**
 
-A full lesson normally contains:
-1. lesson ID, title and place in the curriculum;
-2. learning objective and expected outcome;
-3. recall of relevant prior knowledge, without re-teaching everything;
-4. substantive explanation of concepts, mechanisms and methods;
-5. authoritative sources and professional context;
-6. connections to other relevant competencies;
-7. realistic case, worked example or calculation;
-8. practical task;
-9. assessment criteria;
-10. feedback, correction and next step.
+Prepare and deliver lessons using the canonical [Universal Lesson Template](lesson-template.md). The template is the shared baseline for every learning direction; profession-specific curricula and requirements remain authoritative for their own content, sequencing, safety and assessment.
 
-Do not replace teaching with a long questionnaire. Teach first, then test understanding and application. Adjust lesson length to complexity, not to an arbitrary word count.
+A full lesson normally covers:
+
+1. **Lesson identity:** direction, program/module where applicable, established lesson number/ID, title, short description, key concepts and sources.
+2. **Purpose and expected outcomes:** what Dasha should know, understand, apply, analyze and evaluate after the lesson.
+3. **Introduction and prior knowledge:** frame the learning problem and recall relevant prior knowledge without re-teaching everything.
+4. **Substantive learning content:** concepts, mechanisms, methods, professional context and authoritative sources.
+5. **Examples and practical cases:** worked examples, realistic situations, calculations or other discipline-appropriate applications.
+6. **Independent practical work:** a task that requires Dasha to apply the material herself.
+7. **Critical analysis and connections:** assess evidence, assumptions, alternatives and limitations; connect other disciplines or competencies only where useful.
+8. **Verification:** check understanding and application against criteria defined before assessment.
+9. **Feedback and improvement:** analyze errors and gaps, correct misunderstandings, and assign targeted repeat practice or further study where needed.
+10. **Conclusion and next step:** summarize learning, remaining gaps and relevant competencies or follow-on topics.
+
+Adapt the sequence and depth to the subject, lesson objective and difficulty. Not every lesson needs every element in a separate section. Do not replace teaching with a long questionnaire: teach first, then verify understanding and application. Adjust lesson length to complexity, not to an arbitrary word count.
 
 ## 7. Professional standards and current information
 
