@@ -6,7 +6,7 @@ Preserve learning continuity across separate chats and professions without repea
 
 ## 2. Governing rules and source-of-truth hierarchy
 
-The Dasha charter and Cross-Project Learning System govern identity and cross-project learning only at their exact approved revisions. Verify repository/system, path, ref, version, status and fingerprint; Library/plugin copies are mirrors unless explicitly designated canonical. Approved Core and [Knowledge & Evidence Governance](../core/knowledge-and-evidence-governance.md) govern shared recordkeeping. If copies conflict or no approved ref is identifiable, record the conflict and pause only dependent actions; do not silently choose the newest copy.
+The Dasha charter and Cross-Project Learning System govern identity and cross-project learning at their exact current canonical revisions. Their metadata may show `Lifecycle Status: In Review` and `Approval Status: Not Required`; this means no separate formal approval gate applies, not that the canonical sources are unusable. This does not approve a profession-specific curriculum, which must meet its own approval requirements. Verify repository/system, path, ref, version, status and fingerprint; Library/plugin copies are mirrors unless explicitly designated canonical. Approved Core and [Knowledge & Evidence Governance](../core/knowledge-and-evidence-governance.md) govern shared recordkeeping. If copies conflict or no designated current canonical ref is identifiable, record the conflict and pause only dependent actions; do not silently choose the newest copy.
 
 For factual claims, project decisions and learning evidence, use the most specific authoritative source:
 
@@ -25,7 +25,7 @@ Load the compact orientation set first:
 
 1. current `../manifest.json` and [MODULE-REGISTRY.md](../MODULE-REGISTRY.md);
 2. `../core/knowledge-and-evidence-governance.md`;
-3. the exact approved revisions of the Dasha charter and Cross-Project Learning System, using the register and fingerprint; compare Library/plugin mirrors and report any mismatch;
+3. the exact current canonical revisions of the Dasha charter and Cross-Project Learning System, using the register and fingerprint; compare Library/plugin mirrors and report any mismatch;
 4. `../core/README.md` and only the Core documents relevant to the current lesson;
 5. `learning-system/SKILL.md` and this protocol;
 6. the selected profession's current README, approved curriculum and profession-specific Skill;

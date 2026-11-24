@@ -30,9 +30,9 @@
 These levels describe evidence, not human credentials or professional certification. Simulated practice does not establish clinical competence or authorization to provide licensed services.
 
 
-## Current curriculum classification (2026-11-21)
+## Current curriculum classification (2026-11-23)
 
-- **Модуль 1:** М01-01–М01-04 — four active-listening/professional-conversation lessons; М01-05 — complete preserved original.
+- **Модуль 1:** М01-01–М01-04 — four active-listening/professional-conversation lessons; the historical 518-line source is described as containing these four lessons and exercises, not a fifth lesson. Its preservation as a standalone file is not confirmed in the current GitHub tree.
 - **Module 2:** М02-01–М02-19 — one continuous sequence (psychodynamics 1–6; situational thinking 7–19).
 - **Module 3:** М03-01–М03-33 — motivational interviewing. М03-01–М03-33 remain only as current lesson identifiers.
 - Investment-environment psychology remains a separate sequence.
