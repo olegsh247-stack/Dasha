@@ -11,7 +11,6 @@
 - [Psychology Competency Register](COMPETENCY-REGISTER.md) — domain-specific competency levels, evidence, limitations, and learning queue.
 - [Cross-domain Learning Log](../learning/LEARNING-LOG.md) — index for learning across independent domains; does not duplicate Psychology entries.
 - [Retrieval and application audit (2026-11-23)](RETRIEVAL-AND-APPLICATION-AUDIT-2026-11-23.md) — results of four checks of the existing knowledge-retrieval workflow; a separate blind test in a new chat remains outstanding.
-- [Module 2 situational-thinking source inventory](SITUATIONAL-THINKING-SOURCE-INVENTORY.md) — source mapping for all 13 originals.
 - [Psychology standards and corrections](../continuity/CORRECTIONS-AND-STANDARDS.md) — mandatory user-reviewed corrections.
 
 The casebook currently contains structured case summaries, not a complete verbatim export of all dialogues. See its provenance note before treating any material as a transcript.
@@ -51,7 +50,7 @@ Use this catalog as the first routing step when a question arrives. It is a navi
 - Модуль 1 содержит four current lessons: М01-01–М01-04.
 - Модуль 2 содержит 19 current lessons: psychodynamics М02-01–М02-06 and situational thinking М02-07–М02-19.
 - Модуль 3 содержит 33 sessions: М03-01–М03-33. The full session-level index is `modules/M03/README.md`.
-- The separate investment-psychology sequence has standalone files for Lessons 8–12 and Integration Practice 1. The introductory stage and Lessons 2–7 do not currently have standalone full-source files. Lesson 11 provenance is unconfirmed; Lesson 12 is a reconstructed archival edition. Do not imply that the catalog can retrieve absent originals.
+- Investment-environment psychology is a separate learning sequence, not part of Modules 1–4. The current index lists Lessons 8–12 and Integration Practice 1; the next lesson is Lesson 13, with its topic not yet agreed. Keep its lesson numbering separate from М01/М02/М03.
 - The catalog is a first-pass thematic routing map. It does not yet provide fragment-level search, semantic retrieval, automated ranking, or proof that every relevant passage has been found. Those capabilities require separate implementation and testing.
 - Module 4 is in development and is not part of the approved curriculum until its scope and lesson sequence are approved.
 
