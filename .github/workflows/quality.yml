@@ -76,6 +76,7 @@ jobs:
               "knowledge_evidence_governance": "docs/professional-learning-system/core/knowledge-and-evidence-governance.md",
               "universal_learning_system": "docs/professional-learning-system/README.md",
               "universal_skill": "docs/professional-learning-system/learning-system/SKILL.md",
+              "lesson_template": "docs/professional-learning-system/learning-system/lesson-template.md",
               "startup_prompt": "docs/professional-learning-system/learning-system/START-PROMPT.md",
               "profession_template": "docs/professional-learning-system/learning-system/profession-template.md",
               "progress_protocol": "docs/professional-learning-system/learning-system/progress-protocol.md",
