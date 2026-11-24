@@ -10,7 +10,7 @@
 - [Psychology Learning History](LEARNING-HISTORY.md) — sole detailed Psychology chronology and evidence archive.
 - [Psychology Competency Register](COMPETENCY-REGISTER.md) — domain-specific competency levels, evidence, limitations, and learning queue.
 - [Cross-domain Learning Log](../learning/LEARNING-LOG.md) — index for learning across independent domains; does not duplicate Psychology entries.
-- [Retrieval and application audit (2026-11-23)](RETRIEVAL-AND-APPLICATION-AUDIT-2026-11-23.md) — results of the first two tests of the existing knowledge-retrieval workflow; testing remains in progress.
+- [Retrieval and application audit (2026-11-23)](RETRIEVAL-AND-APPLICATION-AUDIT-2026-11-23.md) — results of four checks of the existing knowledge-retrieval workflow; a separate blind test in a new chat remains outstanding.
 - [Module 2 situational-thinking source inventory](SITUATIONAL-THINKING-SOURCE-INVENTORY.md) — source mapping for all 13 originals.
 - [Psychology standards and corrections](../continuity/CORRECTIONS-AND-STANDARDS.md) — mandatory user-reviewed corrections.
 
