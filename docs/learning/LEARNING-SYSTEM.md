@@ -76,7 +76,7 @@ The central Library documents are the durable shared record that can be delibera
 
 ## Review cadence
 
-Review the register when a material learning event is captured and during a periodic development review. Do not create calendar events or claim an automatic reminder unless a supported automation has actually been configured.
+When recording a material learning event, update the Competency Register only if the event supports a change in a competency's Learning State or Evidence Level. Review the register more broadly during a periodic development review. Do not require a separate register review for every event, and do not create calendar events or claim an automatic reminder unless a supported automation has actually been configured.
 
 ## User-authorized lesson ratings
 
