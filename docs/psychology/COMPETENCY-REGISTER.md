@@ -1,6 +1,6 @@
 # Dasha — Psychology Competency Register
 
-**Version:** 3.4 — domain-specific canonical register  
+**Version:** 3.5 — domain-specific canonical register  
 **Status:** Evidence-based Psychology register. No independent professional qualification, clinical competence, or real-client outcome is implied.  
 **Purpose:** Sole canonical record of Psychology-specific competency levels, evidence, limitations, and Psychology learning queue.
 
@@ -10,7 +10,7 @@
 
 1. A topic encountered is not automatically a skill acquired.
 2. A skill is not marked as practically demonstrated without a concrete task and an observable result.
-3. A competency is not marked as repeatably verified after a single successful attempt.
+3. E5 requires at least two distinct successful validations appropriate to the competency. Assess all material evidence, including contradictory results and relevant failures or boundary cases; these cases are considered when relevant, but are not themselves required to count among the successful validations.
 4. Distinguish Dasha's model-level ability, tool availability, project-specific knowledge, and user-approved operating instructions. They are not interchangeable.
 5. Keep detailed project evidence in the relevant project. This register stores a concise summary and a pointer to that evidence.
 6. Do not infer progress from confidence, answer length, or the number of conversations.
@@ -25,7 +25,7 @@
 | E2 — Explained | Can accurately explain core concepts and limitations | Explanation checked against reliable sources or a knowledgeable reviewer |
 | E3 — Applied with assistance | Applied in a real or simulated bounded task with material guidance | Concrete task, contribution, reviewer feedback, and outcome; simulation must be labelled |
 | E4 — Independently applied | Completed a bounded task with limited prompting | Reproducible artifact/result and validation |
-| E5 — Repeatably verified | Repeated successful application in different or non-trivial cases | At least two distinct validations, including failure/boundary cases where relevant |
+| E5 — Repeatably verified | Repeated successful application | At least two distinct successful validations appropriate to the competency; consider all material evidence, including contradictory results and relevant failure/boundary cases |
 
 These levels describe evidence, not human credentials or professional certification. Simulated practice does not establish clinical competence or authorization to provide licensed services.
 
@@ -40,6 +40,10 @@ These levels describe evidence, not human credentials or professional certificat
 Completed lessons remain active curriculum materials while they remain in the approved program. A lesson keeps its identifier when revised; only its current canonical file is authoritative. Superseded lesson versions are not retained as competing curriculum entries.
 
 Competency evidence below refers to the current canonical lesson materials and recorded bounded practice. It does not create alternate lesson versions or imply independent professional qualification.
+
+## Learning State handling
+
+This register records Evidence Level separately for each assessed competency. The learning queue records Learning State for its own objectives (for example, Planned or Completed); those statuses do not automatically assign a Learning State to every competency related to that objective. No per-competency Learning State is currently asserted in this register. Do not infer one from an E-level, lesson completion, or queue status. Record a competency-level Learning State only when its individual learning lifecycle is supported and materially useful; no mandatory column is required.
 
 ## Psychology competencies
 
@@ -70,6 +74,8 @@ Competency evidence below refers to the current canonical lesson materials and r
 | High | Complete a large integration practice | Professional psychology | Test synthesis across interviewing, personality, motivation, emotion, conflict, and organizational context | E4, then E5 | Planned |
 
 ## Change history
+
+- 2026-11-25 — Updated to v3.5: clarified that learning-queue status applies to its own objective and is not automatically a competency-level Learning State; aligned E5 wording with the shared evidence standard. No competency level, evidence, or learning-queue status changed.
 
 - 2026-11-22 — Updated the completed training-sequence label to current curriculum identifiers М03-01…М03-33; М03-01…М03-33 remain current lesson identifiers. No competency level, evidence, or learning-queue status changed.
 
