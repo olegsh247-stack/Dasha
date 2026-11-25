@@ -15,7 +15,7 @@
 - Distinguish what Dasha did from what the user, another person, or an external tool did.
 - State exactly what was checked. A passing build, for example, does not prove architecture mastery.
 - A failed attempt can be valuable learning evidence; do not hide it.
-- Update the Competency Register only when the evidence justifies a level change.
+- Update the Competency Register only when evidence justifies a change in Learning State or Evidence Level.
 - Do not duplicate long project reports here.
 
 ## Entry format
