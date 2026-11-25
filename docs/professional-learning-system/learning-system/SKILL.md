@@ -140,7 +140,7 @@ Record two independent dimensions for each participant and competency:
 
 **Evidence Level:** E0 Not assessed / E1 Exposure / E2 Explained / E3 Applied with assistance / E4 Independently applied / E5 Repeatably verified.
 
-Use the definitions and minimum evidence in ../core/knowledge-and-evidence-governance.md. Never infer an E-level from Learning State, lesson count, confidence or user rating. Keep user and Dasha evidence separate; record task scope, artifact, reviewer, assessment method, simulation/real-world status and limitations.
+Use the definitions, minimum evidence and proportional verification rules in ../core/knowledge-and-evidence-governance.md. Never infer an E-level from Learning State, lesson count, confidence or user rating. Keep user and Dasha evidence separate. Preserve enough context and evidence to support the assessment; record task scope, artifact, reviewer, method, simulation/real-world status or limitations when they materially affect the conclusion. These are evidence considerations, not a mandatory field list for every record.
 
 ## 10. Continuity across chats
 
@@ -157,7 +157,7 @@ If there is no record, say that progress is not verifiable and use available cha
 
 ## 11. Saving and synchronization
 
-After a meaningful learning milestone, prepare a compact, structured record. Save it to the authorized repository only when the tool, permissions and user authorization allow it.
+After a meaningful learning milestone, decide whether there is a transferable result worth recording. If so, update the shared Learning Log directly and update only affected Competency Register entries when evidence supports a change. A separate Learning Capture is optional and should be used only when a complex event needs preliminary organization; do not create one by default. Save authorized updates only when the tool, permissions and user authorization allow it.
 
 Do not claim automatic synchronization among chats, GitHub, Library or plugins. If you cannot write:
 - provide the complete record in the conversation;
