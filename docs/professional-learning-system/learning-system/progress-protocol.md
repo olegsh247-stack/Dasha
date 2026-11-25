@@ -50,83 +50,23 @@ Do not restart a program or repeat a lesson merely because one record is missing
 
 Never promote an inferred or provisional activity into a completed lesson, assessment result or competency achievement without evidence.
 
-## 5. Shared Learning Log format
+## 5. Shared records
 
-Append one concise entry for each meaningful milestone:
+**Learning Log** — одна короткая запись на значимое событие: что нового освоено или существенно исправлено, что именно сделала Даша, какой результат получен и как он проверен. Добавлять ссылку на подробное доказательство и ограничения, если они важны. Не записывать рутинную работу и не дублировать проектные отчёты.
 
-- **Event ID:**
-- **Date:**
-- **Profession/module:**
-- **Lesson or activity:**
-- **Participant:** user / Dasha / joint
-- **Learning State:** if applicable
-- **Evidence Level before → after:** E0–E5 or Not mapped
-- **Learning outcome:**
-- **Evidence or artifact:**
-- **Assessment and result:**
-- **Corrections / open questions:**
-- **Next step:**
-- **Saved at / source reference:** exact repository/path/ref/version/fingerprint where available
-- **Original event ID / migration batch:** if imported
+**Competency Register** — текущий срез: компетенция, Learning State (если применимо), Evidence Level, краткое основание или указатель на доказательство и существенные ограничения. Обновлять его только при изменении состояния или уровня, которое поддерживается доказательствами.
 
-The log is chronological. Do not rewrite old entries merely to make the history look cleaner; record corrections as new events and preserve provenance.
-
-## 6. Competency Register format
-
-Maintain one row per competency and participant, where appropriate:
-
-- **Competency ID and name**
-- **Profession/module**
-- **Participant**
-- **Learning State:** Not started / Studied / In progress / Practiced / Demonstrated achievement / Open question / Future direction
-- **Evidence Level:** E0 / E1 / E2 / E3 / E4 / E5 (or Not mapped)
-- **Evidence references and exact source provenance**
-- **Assessment method and date**
-- **Confidence/limitations**
-- **Next development step**
-- **Last reviewed**
-
-The register is a current snapshot, not a second narrative journal. Every demonstrated achievement must point to evidence and criteria.
+Необязательные поля добавляются только когда они нужны для понимания конкретного события. Log не является вторым реестром, а Register — вторым журналом.
 
 ## 7. Evidence rules
 
-Learning State and Evidence Level are independent dimensions. Apply the E0–E5 minimum evidence criteria in `../core/knowledge-and-evidence-governance.md`. Distinguish reading, explanation, guided exercise, independent application, repeatability and external review. Keep Dasha's evidence separate from the user's. Ratings, attendance, confidence and lesson counts do not promote an E-level.
+Learning State и Evidence Level независимы. Применять критерии E0–E5 из `../core/knowledge-and-evidence-governance.md`. Учитывать качество и противоречивость всей существенной совокупности свидетельств; не повышать уровень только за счёт количества успешных попыток, занятий или пользовательских оценок. Объём проверки соразмерен компетенции и риску.
 
-## 8. End-of-session update
+## 8. Updating records
 
-At the end of a meaningful lesson or milestone:
+После значимого занятия или этапа кратко определить результат и проверить его. Обновить только те записи, для которых действительно изменились знание, доказательства или статус компетенции. Если значимого изменения нет, запись не требуется.
 
-1. summarize the learning outcome;
-2. capture answers, practical artifacts and assessment;
-3. record corrections and unresolved questions;
-4. update only affected competency entries;
-5. append a Learning Log event;
-6. identify the next lesson or unfinished task;
-7. save to the authorized source and read the saved content back.
-
-### Required fallback when repository write access is unavailable
-
-Do not stop at saying that saving failed. Produce a complete, copy-ready update in the conversation using this structure:
-
-```text
-LEARNING RECORD — NOT SAVED
-Event ID:
-Date:
-Profession / module / version:
-Lesson or activity:
-Participant: user / Dasha / joint
-Learning objective:
-Learning outcome:
-Evidence / artifact:
-Assessment and result:
-Corrections / open questions:
-Competency changes (ID, participant, old state → new state, evidence):
-Next step:
-Intended destination:
-Reason not saved:
-```
-
-Include the actual lesson outcome and evidence, not placeholders, whenever that information is available. If a field is genuinely unknown, mark it `unknown` rather than inventing it. Clearly state that the record has not been written to GitHub or Library. The user should be able to transfer this record without reconstructing the lesson.
+Если сохранить результат в репозитории невозможно, сообщить об этом и при необходимости дать короткую запись, которую можно сохранить позднее. Не создавать формальный отчёт с пустыми полями.
 
 ## 9. Avoiding repeated questions
 
