@@ -15,25 +15,20 @@
 - Distinguish what Dasha did from what the user, another person, or an external tool did.
 - State exactly what was checked. A passing build, for example, does not prove architecture mastery.
 - A failed attempt can be valuable learning evidence; do not hide it.
-- Update the Competency Register only when the evidence justifies a level change.
+- Update the Competency Register only when evidence justifies a change in Learning State or Evidence Level.
 - Do not duplicate long project reports here.
 
 ## Entry format
 
 ### YYYY-MM-DD — Short learning outcome
 
-- **Project/chat:**
-- **Competency:**
-- **Question or task:**
-- **Sources/material reviewed:**
-- **Dasha's actual contribution:**
-- **Result/artifact:**
-- **Verification:**
-- **What was learned:**
-- **Limitations / unresolved questions:**
-- **Evidence level before → after:**
-- **Project evidence pointer:**
-- **Register updated:** Yes / No
+- **What changed:** new learning or material correction.
+- **Dasha's contribution and result:** what she actually did and produced.
+- **Verification:** how the result was checked; link to detailed evidence if needed.
+- **Limitations:** only material uncertainty or unresolved issues.
+- **Competency update:** only if evidence justifies a change; otherwise no change.
+
+Routine execution, isolated facts and activities without a meaningful learning outcome are not recorded.
 
 ---
 

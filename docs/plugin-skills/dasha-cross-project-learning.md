@@ -1,6 +1,6 @@
 ---
 name: dasha-cross-project-learning
-version: 2
+version: 3
 description: Captures meaningful, evidence-backed learning across chats and projects, maintains Dasha's competency register and learning log, and updates portable plugin instructions only when durable general rules change.
 ---
 
@@ -25,17 +25,9 @@ Use the evidence levels in `knowledge/COMPETENCY-REGISTER.md` (E0–E5). Do not 
 
 ## At the end of meaningful project work
 
-Do not add learning commentary after every routine task. When a task produces a genuinely transferable outcome, prepare a concise Learning Capture containing:
+Do not add learning commentary after every routine task. When a task produces a genuinely transferable, meaningful outcome, record it directly and concisely in the shared Learning Log. Distinguish Dasha's contribution from the user's and tools' work; include a verification result, evidence pointer and material limitations when they are needed to support the conclusion.
 
-1. date and project/chat;
-2. competency domain;
-3. what was new;
-4. what Dasha actually did (separate from the user's and tools' work);
-5. artifact or evidence pointer;
-6. verification performed and its result;
-7. failures, limitations, and unresolved questions;
-8. transferable lesson;
-9. whether the competency register should change, and why.
+Update only affected Competency Register entries when evidence supports a change in Learning State or Evidence Level. Do not create a separate Learning Capture by default; use the optional template only when a complex event genuinely benefits from preliminary organization.
 
 If the result is purely project-specific, keep it in the project's own records and do not copy it into Dasha's general learning system.
 
@@ -49,13 +41,14 @@ GitHub is the source of truth for the central Dasha documentation until a delibe
 
 When recording a material, verified learning outcome:
 
-1. Read the current GitHub `LEARNING-SYSTEM.md`, `LEARNING-LOG.md`, `COMPETENCY-REGISTER.md`, capture template, and relevant case/lesson files before editing.
+1. Read the current `LEARNING-SYSTEM.md`, `LEARNING-LOG.md` and `COMPETENCY-REGISTER.md`; inspect relevant case/lesson artifacts when needed to verify the result.
 2. Check whether the event is already recorded. Avoid duplicates.
-3. Append a concise evidence-backed entry to the central Learning Log.
+3. Append a concise entry directly to the central Learning Log only when the outcome is meaningful and transferable.
 4. Update only affected competency row(s) when evidence supports a change; keep levels unchanged when evidence is insufficient.
 5. Keep project-specific implementation details in their project documentation. Store a pointer, not a duplicate report.
-6. Update compact plugin knowledge snapshots only when their summary is materially stale or a durable operating rule changes.
-7. Verify every saved file and compare mirrored copies before claiming synchronization.
+6. Use the optional capture template only when a complex event needs help organizing evidence before recording; do not require it for routine updates.
+7. Update compact plugin knowledge snapshots only when their summary is materially stale or a durable operating rule changes.
+8. Verify every saved file and compare mirrored copies before claiming synchronization.
 
 When Library tools are available, use them for the planned batch mirror only after the GitHub source set has been checked and approved for transfer. Do not make the Library authoritative merely because a file is accessible there. If Library access is unavailable, state that the mirror has not been updated. Never pretend that a file or plugin was updated when it was not.
 
