@@ -22,18 +22,13 @@
 
 ### YYYY-MM-DD — Short learning outcome
 
-- **Project/chat:**
-- **Competency:**
-- **Question or task:**
-- **Sources/material reviewed:**
-- **Dasha's actual contribution:**
-- **Result/artifact:**
-- **Verification:**
-- **What was learned:**
-- **Limitations / unresolved questions:**
-- **Evidence level before → after:**
-- **Project evidence pointer:**
-- **Register updated:** Yes / No
+- **What changed:** new learning or material correction.
+- **Dasha's contribution and result:** what she actually did and produced.
+- **Verification:** how the result was checked; link to detailed evidence if needed.
+- **Limitations:** only material uncertainty or unresolved issues.
+- **Competency update:** only if evidence justifies a change; otherwise no change.
+
+Routine execution, isolated facts and activities without a meaningful learning outcome are not recorded.
 
 ---
 
