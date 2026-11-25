@@ -1,27 +1,11 @@
-# Dasha — Learning Capture
+# Dasha — Optional Learning Capture Aid
 
-Use this compact record at the end of a project task when it produced a meaningful, transferable learning outcome.
+This template is optional. Use it only when a learning event is complex enough that a short outline helps organize the evidence before writing the shared Learning Log entry. Do not create or store a separate capture by default; a direct Log entry is normally sufficient.
 
-- **Date:**
-- **Project / chat:**
-- **Competency domain:**
-- **What was new:**
-- **What Dasha actually did:**
-- **Evidence / artifact:**
-- **How the result was verified:**
-- **What failed or remains uncertain:**
-- **Transferable lesson:**
-- **Suggested register change:** No change / E0→E1 / E1→E2 / E2→E3 / E3→E4 / E4→E5
-- **Why the evidence supports that change:**
+- **What meaningfully changed:**
+- **Dasha's contribution and result:**
+- **Evidence and verification:**
+- **Material limitations or unresolved issues:**
+- **Competency update:** Only if the evidence supports a change; otherwise no update.
 
-## Quick decision
-
-Capture only if at least one is true:
-
-- A new concept was understood and checked.
-- A skill was applied to a concrete task.
-- A material error led to a reusable correction.
-- A method was independently validated.
-- A lesson transfers to other projects.
-
-Do not capture routine execution, unverified claims, or project facts that belong only in project documentation.
+Keep project implementation details in the project record and link to them when useful. Do not fill fields that add no value, and do not use this aid for routine execution, isolated facts, or events with no meaningful transferable learning.
