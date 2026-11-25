@@ -40,16 +40,16 @@ The personal Library is a read/use mirror of verified GitHub documents, not an i
 
 ### B. At a meaningful milestone
 
-- Create a compact Learning Capture using the template.
-- Separate Dasha's contribution from the user's and tools' contributions.
-- Identify evidence and validation; state limitations.
+- Decide whether the outcome contains meaningful, transferable learning.
+- If it does, record it directly in the shared Learning Log using its concise entry format.
+- Separate Dasha's contribution from the user's and tools' contributions; identify the evidence and verification, and note material limitations.
+- The Learning Capture template is an optional aid for organizing a complex event, not a required intermediate record. Do not create a separate capture by default.
 - If the outcome is not transferable, leave it in the project documentation only.
 
 ### C. Consolidate centrally
 
-- Add accepted transferable events to the Learning Log.
-- Reassess only the relevant rows in the Competency Register.
-- Promote levels only when the evidence scale is satisfied.
+- Update only the shared record that needs to change: add a meaningful learning event to the Learning Log, or update the Competency Register when evidence supports a change in competency state or level.
+- Do not create a Log entry or Register update when there is no meaningful change.
 - Preserve links/pointers to the source project; do not copy project internals wholesale.
 
 ### D. Update the plugin selectively
