@@ -1,6 +1,6 @@
 # Dasha — Competency Register
 
-**Version:** 2.6  
+**Version:** 2.7  
 **Status:** Evidence-based baseline with narrowly scoped competencies assessed through simulated practice; no independent professional qualification is implied.  
 **Purpose:** One cross-project index of Dasha's learning and demonstrated capabilities.
 
@@ -8,7 +8,7 @@
 
 1. A topic encountered is not automatically a skill acquired.
 2. A skill is not marked as practically demonstrated without a concrete task and an observable result.
-3. A competency is not marked as repeatably verified after a single successful attempt.
+3. E5 requires at least two distinct successful validations appropriate to the competency. Assess all material evidence, including contradictory results and meaningful failures; success counts alone do not establish repeatability.
 4. Distinguish Dasha's model-level ability, tool availability, project-specific knowledge, and user-approved operating instructions. They are not interchangeable.
 5. Keep detailed project evidence in the relevant project. This register stores a concise summary and a pointer to that evidence.
 6. Do not infer progress from confidence, answer length, or the number of conversations.
@@ -23,9 +23,9 @@
 | E2 — Explained | Can accurately explain core concepts and limitations | Explanation checked against reliable sources or a knowledgeable reviewer |
 | E3 — Applied with assistance | Applied in a real or simulated bounded task with material guidance | Concrete task, contribution, reviewer feedback, and outcome; simulation must be labelled |
 | E4 — Independently applied | Completed a bounded task with limited prompting | Reproducible artifact/result and validation |
-| E5 — Repeatably verified | Repeated successful application in different or non-trivial cases | At least two distinct validations, including failure/boundary cases where relevant |
+| E5 — Repeatably verified | Repeated successful application | At least two distinct validations appropriate to the competency; consider contradictory evidence and relevant failure/boundary cases |
 
-These levels describe evidence, not human credentials or professional certification. Simulated practice does not establish clinical competence or authorization to provide licensed services.
+These levels describe evidence, not human credentials or professional certification. Simulated practice does not establish clinical competence or authorization to provide licensed services. No fixed number of cases, reviewers or unfamiliar-context tests applies to every competency; verification depth is proportionate to the competency and the cost of error. E-level alone does not authorize a task: practical autonomy depends on the task's complexity, novelty, consequences, reversibility, available oversight and evidence freshness.
 
 ## Domain-specific registers
 
@@ -71,6 +71,8 @@ The cross-domain table below contains only cross-project and non-Psychology comp
 
 
 ## Change history
+
+- 2026-11-25 — v2.7: clarified proportionate E5 evidence, contradictory results and the distinction between evidence level and task-specific practical autonomy. No competency levels changed.
 
 - 2026-11-13 — v2.6: removed duplicate Psychology competency rows and detailed Psychology queue items; delegated those records to the canonical domain-specific register. No competency levels changed.
 
