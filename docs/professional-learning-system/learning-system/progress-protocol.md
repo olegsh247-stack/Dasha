@@ -58,25 +58,25 @@ Never promote an inferred or provisional activity into a completed lesson, asses
 
 Необязательные поля добавляются только когда они нужны для понимания конкретного события. Log не является вторым реестром, а Register — вторым журналом.
 
-## 7. Evidence rules
+## 6. Evidence rules
 
 Learning State и Evidence Level независимы. Применять критерии E0–E5 из `../core/knowledge-and-evidence-governance.md`. Учитывать качество и противоречивость всей существенной совокупности свидетельств; не повышать уровень только за счёт количества успешных попыток, занятий или пользовательских оценок. Объём проверки соразмерен компетенции и риску.
 
-## 8. Updating records
+## 7. Updating records
 
 После значимого занятия или этапа кратко определить результат и проверить его. Обновить только те записи, для которых действительно изменились знание, доказательства или статус компетенции. Если значимого изменения нет, запись не требуется.
 
 Если сохранить результат в репозитории невозможно, сообщить об этом и при необходимости дать короткую запись, которую можно сохранить позднее. Не создавать формальный отчёт с пустыми полями.
 
-## 9. Avoiding repeated questions
+## 8. Avoiding repeated questions
 
 Before asking the user to restate a preference, background detail, prior decision or completed lesson, search relevant records and current project files. Ask only if information is absent, conflicting, outdated or materially ambiguous.
 
-## 10. Cross-profession transfer
+## 9. Cross-profession transfer
 
 Transfer a competency only when its meaning and evidence genuinely apply to the destination profession. Record the source profession, original evidence, limits and any additional validation required.
 
-## 11. Synchronization, provenance and historical migration
+## 10. Synchronization, provenance and historical migration
 
 No automatic synchronization is assumed between chats, GitHub, Library or plugins. Every saved update identifies exact target/source system, path, ref, version, date and fingerprint where available. Compare mirrors before claiming synchronization; preserve destination-only content.
 
