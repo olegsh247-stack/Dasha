@@ -90,7 +90,6 @@ jobs:
               "shared_learning_log": "learning/LEARNING-LOG.md",
               "shared_competency_register": "learning/COMPETENCY-REGISTER.md",
               "current_state": "continuity/CURRENT-STATE.md",
-              "dasha_navigation": "DASHA.md",
               "quality_workflow": ".github/workflows/quality.yml",
               "canonical_charter": "dasha-personality-development-and-competencies.md",
               "charter_mirror": "plugin-skills/dasha-personality-development-and-competencies.md",
