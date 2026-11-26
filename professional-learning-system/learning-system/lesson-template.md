@@ -98,7 +98,7 @@ Use traceable sources appropriate to the topic and jurisdiction. Distinguish est
 
 ## Learning status and evidence
 
-Use the canonical, independent dimensions defined in `../core/knowledge-and-evidence-governance.md`:
+Use the canonical, independent dimensions defined in `../core/knowledge-management.md`:
 
 - **Learning State** describes the state of learning (for example: Studied, In progress, Practiced or Demonstrated achievement).
 - **Evidence Level (E0–E5)** describes the strength of evidence for a specific competency.
