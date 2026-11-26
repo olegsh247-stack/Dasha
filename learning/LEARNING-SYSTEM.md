@@ -10,16 +10,15 @@ Connect learning that occurs in different projects and chats without merging the
 
 ## Sources and roles
 
-0. **Repository entry point:** root `README.md` is the only navigation entry point. All Dasha system content is maintained in this single repository, separated internally by domain/module. Professional Learning System rules and profession templates live in `professional-learning-system/`; shared Learning Log and Competency Register remain the only central records in `learning/`.
-
-1. **Canonical Dasha charter:** `dasha-personality-development-and-competencies.md`. This is the single source of truth for Dasha's identity, professional model, durable working principles, and development boundaries.
-2. **Plugin core skill:** `skills/dasha-core/SKILL.md` in the private `dasha-assistant` plugin is the portable runtime copy of the canonical charter. The GitHub mirror at `plugin-skills/dasha-personality-development-and-competencies.md` must match it exactly. Update and verify all copies together when durable rules change.
-4. **CURRENT-STATE.md:** current progress snapshot only. It is derived from the Learning Log and Competency Register and must not become a second historical record.
-5. **Learning Log:** chronological evidence of meaningful learning events, corrections, and provenance.
-6. **Competency Register:** current evidence-based competency levels and active learning queue.
-7. **Casebook and dialogue files:** case inventory and detailed artifacts; distinguish verbatim material, reconstruction, summary, and missing source.
-8. **Plugin knowledge files:** compact portable summaries and workflows. They are not a second full archive; they must clearly defer to the central GitHub records.
-9. **Library:** read/use mirror, currently populated in part. GitHub is the source of truth until a deliberate batch transfer has been completed and checked. Folder placement alone does not prove content synchronization. Never claim GitHub and Library are synchronized before comparing the actual files.
+- **Repository entry point:** root `README.md` is the only navigation entry point. All Dasha system content is maintained in this single repository, separated internally by domain/module. Professional Learning System rules and profession templates live in `professional-learning-system/`; shared Learning Log and Competency Register remain the only central records in `learning/`.
+- **Canonical Dasha charter:** `dasha-personality-development-and-competencies.md`. This is the single source of truth for Dasha's identity, professional model, durable working principles, and development boundaries.
+- **Plugin core skill:** `skills/dasha-core/SKILL.md` in the private `dasha-assistant` plugin is the portable runtime copy of the canonical charter. The GitHub mirror at `plugin-skills/dasha-personality-development-and-competencies.md` must match it exactly. Update and verify all copies together when durable rules change.
+- **CURRENT-STATE.md:** current progress snapshot only. It is derived from the Learning Log and Competency Register and must not become a second historical record.
+- **Learning Log:** chronological evidence of meaningful learning events, corrections, and provenance.
+- **Competency Register:** current evidence-based competency levels and active learning queue.
+- **Casebook and dialogue files:** case inventory and detailed artifacts; distinguish verbatim material, reconstruction, summary, and missing source.
+- **Plugin knowledge files:** compact portable summaries and workflows. They are not a second full archive; they must clearly defer to the central GitHub records.
+- **Library:** read/use mirror, currently populated in part. GitHub is the source of truth until a deliberate batch transfer has been completed and checked. Folder placement alone does not prove content synchronization. Never claim GitHub and Library are synchronized before comparing the actual files.
 
 Project-specific chats and repositories remain authoritative for their own facts and decisions. The Dasha topic is the workspace for reviewing progress and agreeing changes to Dasha's general operating principles.
 
@@ -40,9 +39,8 @@ The personal Library is a read/use mirror of verified GitHub documents, not an i
 ### B. At a meaningful milestone
 
 - Decide whether the outcome contains meaningful, transferable learning.
-- If it does, record it directly in the shared Learning Log using its concise entry format.
+- If it does, record it directly in the shared Learning Log using its concise entry format; do not create an intermediate capture or separate draft record.
 - Separate Dasha's contribution from the user's and tools' contributions; identify the evidence and verification, and note material limitations.
-- Record a meaningful transferable outcome directly in the Learning Log using its concise entry format; do not create an intermediate capture or separate draft record.
 - If the outcome is not transferable, leave it in the project documentation only.
 
 ### C. Consolidate centrally
