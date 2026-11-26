@@ -28,8 +28,10 @@ jobs:
               });
               core.info(`Deleted merged branch: ${branch}`);
             } catch (error) {
-              if (error.status === 404 || error.status === 422) {
+              if (error.status === 404) {
                 core.info(`Branch already deleted or no longer exists: ${branch}`);
+              } else if (error.status === 422) {
+                core.warning(`Could not delete merged branch '${branch}'. It may be protected or otherwise unavailable.`);
               } else {
                 throw error;
               }
