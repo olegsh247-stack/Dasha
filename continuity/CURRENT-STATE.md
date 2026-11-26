@@ -22,7 +22,7 @@
 
 ## Консолидация Knowledge Management
 
-- Постоянный канонический документ: [Knowledge Management & Evidence Governance](../professional-learning-system/core/knowledge-management.md); это не временный файл консолидации.
+- Постоянный канонический документ: [Knowledge Management](../professional-learning-system/core/knowledge-management.md); это не временный файл консолидации.
 - В нём объединены управление источниками истины, типы информации, размещение файлов, Retrieval, Learning State, Evidence Level, атрибуция, общие записи, миграция и синхронизация.
 - Retrieval из AA000 сохранён дословно; обновлена только нумерация раздела с §8 на §4.
 - Прежний отдельный путь Knowledge & Evidence Governance удалён в рабочей ветке после переноса правил и обновления найденных внутренних ссылок; самостоятельного Governance-документа знаний больше нет.
