@@ -73,7 +73,6 @@ jobs:
               "quality": "professional-learning-system/core/quality.md",
               "knowledge_management": "professional-learning-system/core/knowledge-management.md",
               "governance": "professional-learning-system/core/governance.md",
-              "knowledge_evidence_governance": "professional-learning-system/core/knowledge-and-evidence-governance.md",
               "universal_learning_system": "professional-learning-system/README.md",
               "universal_skill": "professional-learning-system/learning-system/SKILL.md",
               "lesson_template": "professional-learning-system/learning-system/lesson-template.md",
