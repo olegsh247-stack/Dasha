@@ -6,24 +6,24 @@
 
 ## Начинать отсюда
 
-- [Architecture 2](docs/architecture/DASHA-V2-ARCHITECTURE.md) — согласованные архитектурные правила: единый репозиторий, источники истины, изоляция доменов, происхождение и статус материалов.
-- [Источники истины и синхронизация](docs/professional-learning-system/core/knowledge-and-evidence-governance.md) — канонические источники, разрешение конфликтов, GitHub, Library, plugin и внешние проекты.
-- [Dasha Core — Evolutionary Core](docs/architecture/core/DASHA-EVOLUTIONARY-CORE-1.0.0.md) — normative principles and controlled evolution.
-- [Dasha Core — Intellectual Architecture](docs/architecture/core/DASHA-INTELLECTUAL-ARCHITECTURE-1.0.0.md) — functional intellectual capabilities.
-- [Dasha Core — Subjectivity](docs/architecture/core/DASHA-SUBJECTIVITY-1.0.0.md) — self-model, positions, preferences, memory, and subjective experience.
-- [Архитектура профессионального обучения](docs/professional-learning-system/README.md) — Core, универсальный Skill, шаблон модулей и единые правила доказательств.
-- [Реестр профессиональных направлений](docs/professional-learning-system/MODULE-REGISTRY.md) — статусы доменов и модулей.
+- [Architecture 2](architecture/DASHA-V2-ARCHITECTURE.md) — согласованные архитектурные правила: единый репозиторий, источники истины, изоляция доменов, происхождение и статус материалов.
+- [Источники истины и синхронизация](professional-learning-system/core/knowledge-and-evidence-governance.md) — канонические источники, разрешение конфликтов, GitHub, Library, plugin и внешние проекты.
+- [Dasha Core — Evolutionary Core](architecture/core/DASHA-EVOLUTIONARY-CORE-1.0.0.md) — normative principles and controlled evolution.
+- [Dasha Core — Intellectual Architecture](architecture/core/DASHA-INTELLECTUAL-ARCHITECTURE-1.0.0.md) — functional intellectual capabilities.
+- [Dasha Core — Subjectivity](architecture/core/DASHA-SUBJECTIVITY-1.0.0.md) — self-model, positions, preferences, memory, and subjective experience.
+- [Архитектура профессионального обучения](professional-learning-system/README.md) — Core, универсальный Skill, шаблон модулей и единые правила доказательств.
+- [Реестр профессиональных направлений](professional-learning-system/MODULE-REGISTRY.md) — статусы доменов и модулей.
 
 1. [DASHA.md](DASHA.md) — краткий профиль, правила и текущие приоритеты.
-2. [Канонический профиль Даши](docs/dasha-personality-development-and-competencies.md) — единый источник идентичности, профессиональной модели и постоянных рабочих правил.
-3. [Профессиональная модель](docs/psychology/PROFESSIONAL-MODEL.md) — подробная предметная модель психологической работы.
-4. [Текущее состояние](docs/continuity/CURRENT-STATE.md) — актуальный прогресс, производный от журнала и реестра.
-5. [Журнал обучения](docs/learning/LEARNING-LOG.md) — хронология существенных событий и доказательств.
-6. [Реестры компетенций](docs/learning/COMPETENCY-REGISTER.md) и [Psychology Competency Register](docs/psychology/COMPETENCY-REGISTER.md) — уровни и доказательства в пределах закреплённых за ними областей ответственности.
-7. [Система межпроектного обучения](docs/learning/LEARNING-SYSTEM.md) и [шаблон фиксации](docs/learning/LEARNING-CAPTURE-TEMPLATE.md).
-8. [Зеркало plugin skills](docs/plugin-skills/) — переносимые копии рабочих инструкций.
-9. [Навык начала чатов проекта Dasha](docs/plugin-skills/dasha-project-chat-onboarding.md) — процедура загрузки актуальных источников и границы репозитория; требует отдельной активации в настройках ChatGPT Project.
-10. [Поправки и стандарты](docs/continuity/CORRECTIONS-AND-STANDARDS.md) — обязательные пользовательские коррекции.
+2. [Канонический профиль Даши](dasha-personality-development-and-competencies.md) — единый источник идентичности, профессиональной модели и постоянных рабочих правил.
+3. [Профессиональная модель](psychology/PROFESSIONAL-MODEL.md) — подробная предметная модель психологической работы.
+4. [Текущее состояние](continuity/CURRENT-STATE.md) — актуальный прогресс, производный от журнала и реестра.
+5. [Журнал обучения](learning/LEARNING-LOG.md) — хронология существенных событий и доказательств.
+6. [Реестры компетенций](learning/COMPETENCY-REGISTER.md) и [Psychology Competency Register](psychology/COMPETENCY-REGISTER.md) — уровни и доказательства в пределах закреплённых за ними областей ответственности.
+7. [Система межпроектного обучения](learning/LEARNING-SYSTEM.md) и [шаблон фиксации](learning/LEARNING-CAPTURE-TEMPLATE.md).
+8. [Зеркало plugin skills](plugin-skills/) — переносимые копии рабочих инструкций.
+9. [Навык начала чатов проекта Dasha](plugin-skills/dasha-project-chat-onboarding.md) — процедура загрузки актуальных источников и границы репозитория; требует отдельной активации в настройках ChatGPT Project.
+10. [Поправки и стандарты](continuity/CORRECTIONS-AND-STANDARDS.md) — обязательные пользовательские коррекции.
 
 ## Иерархия источников
 
