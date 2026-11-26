@@ -1,6 +1,6 @@
 # Knowledge & Evidence Governance — устаревший путь
 
-<badge>Deprecated</badge>
+**Статус: Deprecated.**
 
 Содержимое этого документа консолидировано в едином каноническом документе [Knowledge Management & Evidence Governance](knowledge-management.md).
 
