@@ -19,7 +19,7 @@
     "fingerprint_algorithm": "git_blob_sha1"
   },
   "components": {
-    "core_readme": "042ba237f7d787dafab1c8f256b3a2d08dec8c01",
+    "core_readme": "491d57146f8ac155e148ca4f8a4660f019a861bc",
     "principles": "fd639a27c2ce893f745a828096eebea923442b80",
     "methodology": "61df04b9cde84036300bd2eac6c957ee3316acfa",
     "communication": "9c6dbdd4386b2a243bb8b250cf4a8aa14a4a4144",
@@ -40,7 +40,7 @@
     "module_registry": "a1ab85bc254580e1505fdfe4cb0d6e23380215f9",
     "professions_index": "ed24133216f84f1bc9e9583cf5f0a7836d2c6673",
     "shared_learning_system": "793ae986cb2f4b9d6674da21ca08ab9d81af39f6",
-    "shared_learning_log": "fd67d297053c205f5e8b736f2af8f27ad84f65cd",
+    "shared_learning_log": "a7d498bdcacc6c307fdbe29ceedb1fba5c0bc1bf",
     "shared_competency_register": "673aefeb7eb869670460e99429805c09ca3b0206",
     "current_state": "72f4bf5c07d3261feccf490996bb81fe803d125d",
     "quality_workflow": "5f9245105f183792de4764bf7f8b4a607e642c2b",
