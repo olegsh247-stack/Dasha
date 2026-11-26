@@ -1,0 +1,50 @@
+name: Delete merged branches after main updates
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 3 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: delete-merged-branches
+  cancel-in-progress: false
+
+jobs:
+  delete-merged-branches:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Delete branches fully merged into main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          git fetch --prune origin '+refs/heads/*:refs/remotes/origin/*'
+
+          while IFS= read -r branch; do
+            [[ -z "$branch" ]] && continue
+            [[ "$branch" == "main" ]] && continue
+
+            echo "Deleting fully merged branch: $branch"
+            if gh api --method DELETE "repos/${GITHUB_REPOSITORY}/git/refs/heads/${branch}"; then
+              echo "Deleted: $branch"
+            else
+              echo "::warning::Could not delete '$branch'. It may be protected or the token may lack permission."
+            fi
+          done < <(
+            git for-each-ref \
+              --merged=refs/remotes/origin/main \
+              --format='%(refname:strip=3)' \
+              refs/remotes/origin/
+          )
