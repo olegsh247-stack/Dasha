@@ -9,9 +9,9 @@
 - The four M01 lesson sources remain unchanged; the redundant combined duplicate has been removed.
 
 
-**Срез:** 2026-11-23 (Europe/Riga).  
+**Срез:** 2026-11-26.  
 **Источники статуса:** Psychology Learning History и Psychology Competency Register; межпроектный Learning Log используется как индекс.  
-**Состояние репозитория:** изменения классификации Psychology из PR [#35](https://github.com/olegsh247-stack/Dasha/pull/35) уже слиты в `main`; временная рабочая ветка не является текущей точкой продолжения.
+**Состояние репозитория:** текущая точка работы — ветка `governance/file-placement-and-reporting`. Изменения этой ветки ещё не слиты в `main`; PR не создавался. `main` не изменялась. Продолжать работу с указанной ветки, пока пользователь не согласует иной порядок.
 
 ## Активный фокус
 
