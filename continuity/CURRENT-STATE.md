@@ -22,10 +22,10 @@
 
 ## Консолидация Knowledge Management
 
-- Канонический документ: [Knowledge Management & Evidence Governance](../professional-learning-system/core/knowledge-management.md).
+- Постоянный канонический документ: [Knowledge Management & Evidence Governance](../professional-learning-system/core/knowledge-management.md); это не временный файл консолидации.
 - В нём объединены управление источниками истины, типы информации, размещение файлов, Retrieval, Learning State, Evidence Level, атрибуция, общие записи, миграция и синхронизация.
 - Retrieval из AA000 сохранён дословно; обновлена только нумерация раздела с §8 на §4.
-- [Старый путь Knowledge & Evidence Governance](../professional-learning-system/core/knowledge-and-evidence-governance.md) оставлен как Deprecated-указатель для совместимости, не является отдельным источником и исключён из активных компонентов Manifest.
+- Прежний отдельный путь Knowledge & Evidence Governance выведен из эксплуатации после переноса правил; самостоятельного Governance-документа знаний больше нет.
 - Manifest fingerprints, Markdown lint, Markdown links и repository invariants проверены на commit `5f61795b94921230c4b0778d168eee6413150c5c`: все три проверки успешны.
 
 
