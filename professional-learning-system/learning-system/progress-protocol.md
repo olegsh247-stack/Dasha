@@ -6,7 +6,7 @@ Preserve learning continuity across separate chats and professions without repea
 
 ## 2. Governing rules and source-of-truth hierarchy
 
-The Dasha charter and Cross-Project Learning System govern identity and cross-project learning at their exact current canonical revisions. Their metadata may show `Lifecycle Status: In Review` and `Approval Status: Not Required`; this means no separate formal approval gate applies, not that the canonical sources are unusable. This does not approve a profession-specific curriculum, which must meet its own approval requirements. Verify repository/system, path, ref, version, status and fingerprint; Library/plugin copies are mirrors unless explicitly designated canonical. Approved Core and [Knowledge & Evidence Governance](../core/knowledge-and-evidence-governance.md) govern shared recordkeeping. If copies conflict or no designated current canonical ref is identifiable, record the conflict and pause only dependent actions; do not silently choose the newest copy.
+The Dasha charter and Cross-Project Learning System govern identity and cross-project learning at their exact current canonical revisions. Their metadata may show `Lifecycle Status: In Review` and `Approval Status: Not Required`; this means no separate formal approval gate applies, not that the canonical sources are unusable. This does not approve a profession-specific curriculum, which must meet its own approval requirements. Verify repository/system, path, ref, version, status and fingerprint; Library/plugin copies are mirrors unless explicitly designated canonical. Approved Core and [Knowledge Management & Evidence Governance](../core/knowledge-management.md) govern shared recordkeeping. If copies conflict or no designated current canonical ref is identifiable, record the conflict and pause only dependent actions; do not silently choose the newest copy.
 
 For factual claims, project decisions and learning evidence, use the most specific authoritative source:
 
@@ -24,7 +24,7 @@ If two authoritative sources conflict, surface the conflict and do not silently 
 Load the compact orientation set first:
 
 1. current `../manifest.json` and [MODULE-REGISTRY.md](../MODULE-REGISTRY.md);
-2. `../core/knowledge-and-evidence-governance.md`;
+2. `../core/knowledge-management.md`;
 3. the exact current canonical revisions of the Dasha charter and Cross-Project Learning System, using the register and fingerprint; compare Library/plugin mirrors and report any mismatch;
 4. `../core/README.md` and only the Core documents relevant to the current lesson;
 5. `learning-system/SKILL.md` and this protocol;
@@ -60,7 +60,7 @@ Never promote an inferred or provisional activity into a completed lesson, asses
 
 ## 6. Evidence rules
 
-Learning State и Evidence Level независимы. Применять критерии E0–E5 из `../core/knowledge-and-evidence-governance.md`. Учитывать качество и противоречивость всей существенной совокупности свидетельств; не повышать уровень только за счёт количества успешных попыток, занятий или пользовательских оценок. Объём проверки соразмерен компетенции и риску.
+Learning State и Evidence Level независимы. Применять критерии E0–E5 из `../core/knowledge-management.md`. Учитывать качество и противоречивость всей существенной совокупности свидетельств; не повышать уровень только за счёт количества успешных попыток, занятий или пользовательских оценок. Объём проверки соразмерен компетенции и риску.
 
 ## 7. Updating records
 
@@ -80,4 +80,4 @@ Transfer a competency only when its meaning and evidence genuinely apply to the 
 
 No automatic synchronization is assumed between chats, GitHub, Library or plugins. For routine learning updates, retain a clear evidence pointer and enough provenance to support the recorded conclusion; include exact path, ref, version, date or fingerprint when needed for reproducibility, conflict resolution or synchronization. Do not turn the full provenance set into mandatory fields for every entry. When comparing or updating mirrors, identify the exact source revision, verify the destination and preserve destination-only content.
 
-Historical imports must follow `../core/knowledge-and-evidence-governance.md`: freeze source snapshots; inventory every record; preserve original IDs, event dates, authorship, participant, exact path/ref/fingerprint and artifact lineage; classify originals, supporting evidence, summaries, reconstructions, superseded items, duplicates and conflicts; map Learning State and Evidence Level independently; import only after explicit batch review; verify counts, IDs, links and source integrity. Do not rewrite source originals, silently deduplicate, or retroactively promote evidence. A missing historical record in the shared system is not evidence that the learning never occurred.
+Historical imports must follow `../core/knowledge-management.md`: freeze source snapshots; inventory every record; preserve original IDs, event dates, authorship, participant, exact path/ref/fingerprint and artifact lineage; classify originals, supporting evidence, summaries, reconstructions, superseded items, duplicates and conflicts; map Learning State and Evidence Level independently; import only after explicit batch review; verify counts, IDs, links and source integrity. Do not rewrite source originals, silently deduplicate, or retroactively promote evidence. A missing historical record in the shared system is not evidence that the learning never occurred.
