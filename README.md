@@ -19,7 +19,7 @@
 3. [Текущее состояние](continuity/CURRENT-STATE.md) — актуальный прогресс, производный от журнала и реестра.
 4. [Журнал обучения](learning/LEARNING-LOG.md) — хронология существенных событий и доказательств.
 5. [Реестры компетенций](learning/COMPETENCY-REGISTER.md) и [Psychology Competency Register](psychology/COMPETENCY-REGISTER.md) — уровни и доказательства в пределах закреплённых за ними областей ответственности.
-6. [Система межпроектного обучения](learning/LEARNING-SYSTEM.md) и [шаблон фиксации](learning/LEARNING-CAPTURE-TEMPLATE.md).
+6. [Система межпроектного обучения](learning/LEARNING-SYSTEM.md).
 7. [Зеркало plugin skills](plugin-skills/) — переносимые копии рабочих инструкций.
 8. [Навык начала чатов проекта Dasha](plugin-skills/dasha-project-chat-onboarding.md) — процедура загрузки актуальных источников и границы репозитория; требует отдельной активации в настройках ChatGPT Project.
 10. [Поправки и стандарты](continuity/CORRECTIONS-AND-STANDARDS.md) — обязательные пользовательские коррекции.
