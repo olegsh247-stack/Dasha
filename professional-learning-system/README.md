@@ -8,11 +8,11 @@ Reusable architecture for launching and conducting deep, structured learning in 
 
 ## Unified architecture
 
-1. **Dasha Core** — common identity, principles, methodology, quality and governance. The canonical Dasha profile remains at docs/dasha-personality-development-and-competencies.md.
-2. **Cross-project learning rules** — docs/learning/LEARNING-SYSTEM.md.
+1. **Dasha Core** — common identity, principles, methodology, quality and governance. The canonical Dasha profile remains at dasha-personality-development-and-competencies.md.
+2. **Cross-project learning rules** — learning/LEARNING-SYSTEM.md.
 3. **Professional Learning System** — this directory: universal Skill, startup prompt, profession template and progress protocol.
-4. **Profession/domain modules** — separate directories under docs/professional-learning-system/professions/. Each module owns its curriculum, methods, sources, cases and detailed artifacts.
-5. **Shared records** — the single Learning Log and Competency Register at docs/learning/. Do not create local duplicates.
+4. **Profession/domain modules** — separate directories under professional-learning-system/professions/. Each module owns its curriculum, methods, sources, cases and detailed artifacts.
+5. **Shared records** — the single Learning Log and Competency Register at learning/. Do not create local duplicates.
 6. **Domain archives** — psychology/MI and other learning archives remain in their own domain directories; keep their contents and numbering separate.
 
 ## Start a learning chat

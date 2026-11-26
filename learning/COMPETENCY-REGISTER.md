@@ -29,7 +29,7 @@ These levels describe evidence, not human credentials or professional certificat
 
 ## Domain-specific registers
 
-- **Professional Psychology:** [`docs/psychology/COMPETENCY-REGISTER.md`](../psychology/COMPETENCY-REGISTER.md) is the sole source of Psychology competency levels, evidence, limitations, and learning queue. Levels vary by competency; no aggregate Psychology level is inferred here.
+- **Professional Psychology:** [`psychology/COMPETENCY-REGISTER.md`](../psychology/COMPETENCY-REGISTER.md) is the sole source of Psychology competency levels, evidence, limitations, and learning queue. Levels vary by competency; no aggregate Psychology level is inferred here.
 
 The cross-domain table below contains only cross-project and non-Psychology competency records. Do not copy Psychology-specific rows into this register; update the domain register instead.
 

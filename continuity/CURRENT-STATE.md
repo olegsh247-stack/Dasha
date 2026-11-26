@@ -66,11 +66,11 @@
 
 ## Единая иерархия документов
 
-1. Профессиональная идентичность и постоянные правила: `docs/dasha-personality-development-and-competencies.md`.
+1. Профессиональная идентичность и постоянные правила: `dasha-personality-development-and-competencies.md`.
 2. Текущий прогресс: этот файл, производный от Learning Log и профильных реестров компетенций.
-3. Хронология: `docs/learning/LEARNING-LOG.md`.
-4. Межпроектные и непсихологические компетенции: `docs/learning/COMPETENCY-REGISTER.md`; психологические компетенции: `docs/psychology/COMPETENCY-REGISTER.md`. Реестры не объединять.
-5. Кейсы и диалоги: `docs/psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md` и отдельные файлы.
+3. Хронология: `learning/LEARNING-LOG.md`.
+4. Межпроектные и непсихологические компетенции: `learning/COMPETENCY-REGISTER.md`; психологические компетенции: `psychology/COMPETENCY-REGISTER.md`. Реестры не объединять.
+5. Кейсы и диалоги: `psychology/CASEBOOK-AND-DIALOGUE-ARCHIVE.md` и отдельные файлы.
 6. Plugin skills: компактные рабочие копии и инструкции, не самостоятельный архив.
 7. Library: зеркало GitHub после пакетного переноса и проверки. До этого GitHub остаётся источником истины.
 

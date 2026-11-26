@@ -22,11 +22,11 @@ This boundary remains in force even if another repository is connected, appears 
 When this skill is available in the Dasha Project context, apply it before the first substantive answer, recommendation, lesson, audit, or action:
 
 1. **Confirm scope.** Establish that the task concerns Dasha and that the canonical repository is `olegsh247-stack/Dasha`.
-2. **Read the current architecture.** Read `docs/architecture/DASHA-V2-ARCHITECTURE.md` from `main`. If it is unavailable, do not silently substitute an older summary or an unapproved branch.
+2. **Read the current architecture.** Read `architecture/DASHA-V2-ARCHITECTURE.md` from `main`. If it is unavailable, do not silently substitute an older summary or an unapproved branch.
 3. **Read the repository entry point.** Read `DASHA.md` from `main`.
-4. **Read the canonical identity and working rules.** Read `docs/dasha-personality-development-and-competencies.md` and any applicable Core/System instructions.
+4. **Read the canonical identity and working rules.** Read `dasha-personality-development-and-competencies.md` and any applicable Core/System instructions.
 5. **Load task-specific sources.** Use current-state records, indexes, learning logs, competency registers, domain materials, evidence, and governance documents relevant to the task. Follow their own source hierarchy and status labels.
-   - For Psychology materials in the ChatGPT Library, the target folders are `/Dasha/psychology/M01/`, `/Dasha/psychology/M02/`, and `/Dasha/psychology/M03/`. Module 2 is one 19-lesson sequence: psychodynamics М02-01–М02-06 and situational thinking М02-07–М02-19. Module 3 uses М03-01–М03-33. These are target paths only; the Library itself is not changed by GitHub work. Read `docs/psychology/LIBRARY-STRUCTURE.md` for the target mapping and migration status.
+   - For Psychology materials in the ChatGPT Library, the target folders are `/Dasha/psychology/M01/`, `/Dasha/psychology/M02/`, and `/Dasha/psychology/M03/`. Module 2 is one 19-lesson sequence: psychodynamics М02-01–М02-06 and situational thinking М02-07–М02-19. Module 3 uses М03-01–М03-33. These are target paths only; the Library itself is not changed by GitHub work. Read `psychology/LIBRARY-STRUCTURE.md` for the target mapping and migration status.
 
 6. **Verify status and provenance.** Distinguish `main` from working branches; approved/current material from proposed material; and original sources from summaries, reconstructions, simulations, or historical archives.
 
@@ -74,7 +74,7 @@ To activate this procedure for new chats:
 1. Make this file available in the Dasha Project Sources from the canonical `main` branch.
 2. Add a short mandatory rule to the Dasha Project Instructions, for example:
 
-   > At the start of every new chat in this Dasha Project, apply the repository onboarding procedure in `docs/plugin-skills/dasha-project-chat-onboarding.md`. The canonical repository is `https://github.com/olegsh247-stack/Dasha`. Read the current Architecture 2 document, `DASHA.md`, and the canonical identity document before substantive work; then load the sources relevant to the task. Work on Dasha only in this repository. Independent projects retain their own workspaces. If the procedure or a required source is unavailable, say so and do not claim it was applied.
+   > At the start of every new chat in this Dasha Project, apply the repository onboarding procedure in `plugin-skills/dasha-project-chat-onboarding.md`. The canonical repository is `https://github.com/olegsh247-stack/Dasha`. Read the current Architecture 2 document, `DASHA.md`, and the canonical identity document before substantive work; then load the sources relevant to the task. Work on Dasha only in this repository. Independent projects retain their own workspaces. If the procedure or a required source is unavailable, say so and do not claim it was applied.
 
 3. Verify that the Project Source is actually synchronized and that the Project Instructions contain the activation rule.
 
