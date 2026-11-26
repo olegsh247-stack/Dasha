@@ -19,7 +19,7 @@
     "fingerprint_algorithm": "git_blob_sha1"
   },
   "components": {
-    "core_readme": "042ba237f7d787dafab1c8f256b3a2d08dec8c01",
+    "core_readme": "743c16418d858a81df2be10817440b2623b1cb80",
     "principles": "fd639a27c2ce893f745a828096eebea923442b80",
     "methodology": "61df04b9cde84036300bd2eac6c957ee3316acfa",
     "communication": "9c6dbdd4386b2a243bb8b250cf4a8aa14a4a4144",
@@ -27,11 +27,11 @@
     "error_management": "8ccd5bd1f4cf0de0a89eb55a90ddd2a803a4b7ee",
     "quality": "68876c3af911d1e3b194dca343d2491ea8402151",
     "knowledge_management": "1f52faad5d07d74cb0e9a57220628f6c0b6a84fa",
-    "governance": "8a4e2f33cd2eb5fe26c407a82e27cfe7722f1404",
+    "governance": "c30cadba2bd0e185f89a34026bfebd735f8f5d37",
     "knowledge_evidence_governance": "fd54c452a5360b518bbc4a6e490af535532bf429",
-    "universal_learning_system": "716627a3a8b74af745919af413dff3c941b33468",
-    "universal_skill": "42f7917e72a93f1d442e914f369e3dfd1dfdf04d",
-    "startup_prompt": "75a20bf9318ff54d3998f54ac5656d6ed4aa8ad6",
+    "universal_learning_system": "c55d681b414ec044285b61c1389ce1ee4953346f",
+    "universal_skill": "f94e2ce2495fb6de440b21022d24d8d1b109aa2b",
+    "startup_prompt": "b052a7b887a6db905d17ff0084dde4fc142c863d",
     "profession_template": "9f7dae50033582a22e59ee4a1183ea94cf0bf01a",
     "progress_protocol": "21856df9dfb1be61309e914c1c7d59f8c695da0b",
     "risk_management_readme": "214609e8dd9de8a3b8a4aed707e5e41a91d94260",
@@ -45,7 +45,7 @@
     "shared_competency_register": "673aefeb7eb869670460e99429805c09ca3b0206",
     "current_state": "13c440fabf9ce4bcbcaf74299e6bff8c904759ef",
     "quality_workflow": "0f9c6d314b8b0db3bb3592dd2eb0a69869451cae",
-    "canonical_charter": "d6e7d6bd08589a015d4c02de5289ce7bedfd020b",
+    "canonical_charter": "16199f140861d576c71d7923d164db5752e73eec",
     "charter_mirror": "1bf9597cb2c2b8e154177705687ad99cecfc4ef9",
     "lesson_template": "b6f0685eb688291fa4f91399d12d19aab5370c4b"
   },
