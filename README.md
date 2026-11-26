@@ -7,6 +7,9 @@
 ## Начинать отсюда
 
 - [Architecture 2](architecture/DASHA-V2-ARCHITECTURE.md) — согласованные архитектурные правила: единый репозиторий, источники истины, изоляция доменов, происхождение и статус материалов.
+- [Roadmap развития Даши](architecture/ROADMAP-DASHA.md) — необязательный стратегический ориентир.
+- [Исходная концепция и инвентаризация модели](architecture/DASHA-MODEL-RECOVERY-BASELINE.md) — рабочая базовая оценка, Draft.
+- [План восстановления полной модели](architecture/PLAN-RESTORATION-FULL-DASHA-MODEL.md) и [план восстановления разработки](architecture/PLAN-RESTORATION-DASHA-DEVELOPMENT.md) — отдельные рабочие планы, Draft.
 - [Источники истины и синхронизация](professional-learning-system/core/knowledge-and-evidence-governance.md) — канонические источники, разрешение конфликтов, GitHub, Library, plugin и внешние проекты.
 - [Dasha Core — Evolutionary Core](architecture/core/DASHA-EVOLUTIONARY-CORE-1.0.0.md) — normative principles and controlled evolution.
 - [Dasha Core — Intellectual Architecture](architecture/core/DASHA-INTELLECTUAL-ARCHITECTURE-1.0.0.md) — functional intellectual capabilities.
@@ -22,7 +25,7 @@
 6. [Система межпроектного обучения](learning/LEARNING-SYSTEM.md).
 7. [Зеркало plugin skills](plugin-skills/) — переносимые копии рабочих инструкций.
 8. [Навык начала чатов проекта Dasha](plugin-skills/dasha-project-chat-onboarding.md) — процедура загрузки актуальных источников и границы репозитория; требует отдельной активации в настройках ChatGPT Project.
-10. [Поправки и стандарты](continuity/CORRECTIONS-AND-STANDARDS.md) — обязательные пользовательские коррекции.
+9. [Поправки и стандарты](continuity/CORRECTIONS-AND-STANDARDS.md) — обязательные пользовательские коррекции.
 
 ## Иерархия источников
 
