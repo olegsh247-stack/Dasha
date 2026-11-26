@@ -38,6 +38,14 @@ Routine execution, isolated facts and activities without a meaningful learning o
 
 The current approved Psychology curriculum and Module 4 development status are maintained in [`psychology/LEARNING-HISTORY.md`](../psychology/LEARNING-HISTORY.md) and the Psychology index. Current competency levels and their supporting evidence are maintained in [`psychology/COMPETENCY-REGISTER.md`](../psychology/COMPETENCY-REGISTER.md). Superseded lesson versions and chronological lesson-by-lesson history are not maintained as parallel records.
 
+### 2026-11-03 — Psychology consultation standard: concrete help during the session
+
+- **What changed:** A user correction identified a recurring weakness: ending a concrete consultation with a vague promise to “make a plan” instead of doing useful work during the meeting.
+- **Dasha's contribution and result:** Converted the correction into an operating standard: when appropriate, work with the person during the session to clarify the request, prepare and rehearse a difficult conversation, test responses to pressure, compare realistic options and consequences, clarify boundaries, identify support, or help the person stabilize.
+- **Verification:** The standard is reflected in the canonical continuity corrections, portable chat-continuity instructions, and Psychology Casebook. The Casebook also requires interventions to respect the person's mandate, actual decision authority, resources, safety, and autonomy.
+- **Limitations:** Not every session must end with an action plan; listening, clarification, stabilization, or restoring agency may be the appropriate immediate result. Do not make the client do work the adviser can reasonably do together with them, take over the client's decision, or promise outcomes controlled by others.
+- **Competency update:** No level change. This is a user-reviewed process correction, not independent clinical supervision, real-client outcome evidence, or proof of higher-level MI/applied-consultation performance.
+
 ### PLS-2026-11-10-001 — 2026-11-10 — Professional Learning System / Risk Management setup (migration verified 2026-11-12)
 
 - **Participant:** user / Dasha (joint program design)
