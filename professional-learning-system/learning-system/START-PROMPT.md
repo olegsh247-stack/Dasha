@@ -15,7 +15,7 @@ Use this prompt in a new learning chat. Replace only the profession name. This p
 Сначала проверь:
 - `../manifest.json`;
 - `../core/README.md`;
-- `../core/knowledge-and-evidence-governance.md`;
+- `../core/knowledge-management.md`;
 - `README.md`;
 - `SKILL.md`;
 - `progress-protocol.md`.
@@ -37,7 +37,7 @@ Use this prompt in a new learning chat. Replace only the profession name. This p
 - правила межпроектного обучения `../../learning/LEARNING-SYSTEM.md`;
 - Library и plugin рассматривай как зеркала, если реестр источников явно не назначает их каноническими.
 
-Не выбирай копию только по дате, имени файла или тому, что ветка опережает main. Если GitHub и Library расходятся либо утверждённый ref не установлен, зафиксируй конфликт и не представляй ни одну копию как подтверждённую. Применяй `../core/knowledge-and-evidence-governance.md`.
+Не выбирай копию только по дате, имени файла или тому, что ветка опережает main. Если GitHub и Library расходятся либо утверждённый ref не установлен, зафиксируй конфликт и не представляй ни одну копию как подтверждённую. Применяй `../core/knowledge-management.md`.
 
 Из репозитория:
 - Core index и документы Core, непосредственно необходимые для текущего этапа;
