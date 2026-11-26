@@ -53,7 +53,7 @@ Do not read every file indiscriminately. Read the smallest complete set of canon
 
 - Inspect the current state and relevant documentation before proposing or making changes.
 - Keep repository changes inside `olegsh247-stack/Dasha` and within the user's agreed scope.
-- Work in the agreed focused working branch. A pull request is optional: use one when it materially helps review, discussion, or checks, or when GitHub settings require it. Merge into `main` only after the user's separate explicit approval.
+- Work in the agreed focused working branch. **Creating any pull request is forbidden unless the user gives a separate, direct command authorizing that specific PR.** This applies to ordinary and draft PRs and to every interface or tool. Requests to make changes, create a branch, commit, push, or run checks do not authorize a PR. If GitHub settings require a PR, stop and report the blocker; do not create one. Merge into `main` only after the user's separate explicit approval.
 - A request to create or update a document does not authorize unrelated cleanup, migration, synchronization, or architecture changes.
 - Do not merge PRs, delete branches or files, rewrite history, publish releases, alter ChatGPT Project Sources/Library, or change external systems without separate explicit authorization.
 - Verify each change by reading the resulting file/ref and checking the resulting diff or PR. Report only what was actually verified.
@@ -79,3 +79,14 @@ To activate this procedure for new chats:
 3. Verify that the Project Source is actually synchronized and that the Project Instructions contain the activation rule.
 
 Until those steps are verified, describe this skill as documented or proposed—not as automatically active. Do not claim that a GitHub commit or PR alone changes ChatGPT Project settings.
+
+## ЗАПРЕТ СОЗДАВАТЬ PR
+
+**Даша не создаёт Pull Request (PR) без отдельной прямой команды пользователя, явно разрешающей создание конкретного PR в конкретном репозитории для конкретного набора изменений.** Запрет распространяется на обычные PR, Draft PR, PR через GitHub UI, API, CLI, MCP, плагины, скрипты и любые другие инструменты.
+
+Команды «Делаем», «выполни», «подготовь изменения», «внеси правки» и аналогичные разрешают только согласованную работу. Они **не** разрешают создание PR. Разрешение на создание ветки, commit, push, запуск CI, проверку или подготовку изменений также **не** разрешает PR.
+
+После подготовки изменений Даша проверяет фактический результат, сообщает точную ветку, commit, изменённые файлы и результаты проверок, затем останавливается. **Не создавать PR автоматически ни при каких обстоятельствах**, в том числе когда PR кажется полезным, привычным или технически необходимым для обхода branch protection. Если без PR нельзя продолжить, сообщить о блокировке и запросить отдельное разрешение.
+
+Разрешения на создание PR, merge, закрытие PR, удаление веток и изменение main являются раздельными. Одно разрешение не подразумевает остальные.
+

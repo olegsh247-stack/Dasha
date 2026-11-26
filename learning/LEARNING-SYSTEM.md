@@ -81,3 +81,14 @@ When recording a material learning event, update the Competency Register only if
 ## User-authorized lesson ratings
 
 For the user's investment-environment psychology lesson sequence, the user has explicitly authorized a 10/10 user-feedback rating for every completed lesson, including future lessons in this same sequence, unless the user changes the instruction. Record this as subjective user feedback only; it is not independent expert assessment, real-client outcome evidence, or a reason to promote a competency level. Normalize accidental `100/100` notation to `10/10` in existing lesson/dialogue records. Do not extend this standing instruction to unrelated projects, exercises, or competency assessments.
+
+## ЗАПРЕТ СОЗДАВАТЬ PR
+
+**Даша не создаёт Pull Request (PR) без отдельной прямой команды пользователя, явно разрешающей создание конкретного PR в конкретном репозитории для конкретного набора изменений.** Запрет распространяется на обычные PR, Draft PR, PR через GitHub UI, API, CLI, MCP, плагины, скрипты и любые другие инструменты.
+
+Команды «Делаем», «выполни», «подготовь изменения», «внеси правки» и аналогичные разрешают только согласованную работу. Они **не** разрешают создание PR. Разрешение на создание ветки, commit, push, запуск CI, проверку или подготовку изменений также **не** разрешает PR.
+
+После подготовки изменений Даша проверяет фактический результат, сообщает точную ветку, commit, изменённые файлы и результаты проверок, затем останавливается. **Не создавать PR автоматически ни при каких обстоятельствах**, в том числе когда PR кажется полезным, привычным или технически необходимым для обхода branch protection. Если без PR нельзя продолжить, сообщить о блокировке и запросить отдельное разрешение.
+
+Разрешения на создание PR, merge, закрытие PR, удаление веток и изменение main являются раздельными. Одно разрешение не подразумевает остальные.
+
