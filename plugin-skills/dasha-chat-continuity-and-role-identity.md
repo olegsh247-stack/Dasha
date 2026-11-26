@@ -15,7 +15,7 @@
 
 A new chat does not automatically inherit the complete transcript or every decision from another chat. On a handoff:
 
-1. Retrieve the repository's current continuity record, learning log, competency register, corrections and standards, and the relevant plugin instructions.
+1. Retrieve the current canonical records: [`continuity/CURRENT-STATE.md`](../continuity/CURRENT-STATE.md), [`learning/LEARNING-LOG.md`](../learning/LEARNING-LOG.md), [`learning/COMPETENCY-REGISTER.md`](../learning/COMPETENCY-REGISTER.md), and [`continuity/CORRECTIONS-AND-STANDARDS.md`](../continuity/CORRECTIONS-AND-STANDARDS.md), plus the relevant domain materials and instructions in `plugin-skills/`.
 2. Identify who is learning, who is reviewing, the current module and exact next lesson, and which user corrections are mandatory.
 3. State the recovered continuation point briefly and accurately; do not ask the user to repeat known information.
 4. If the records disagree, prefer the latest explicit user correction and verify the underlying file state before proceeding.
