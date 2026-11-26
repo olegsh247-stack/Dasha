@@ -10,11 +10,10 @@ Connect learning that occurs in different projects and chats without merging the
 
 ## Sources and roles
 
-0. **Unified professional-learning architecture:** `professional-learning-system/README.md`. All Dasha system content is maintained in this single repository, separated internally by domain/module. Professional Learning System rules and profession templates live there; shared Learning Log and Competency Register remain the only central records in `learning/`.
+0. **Repository entry point:** root `README.md` is the only navigation entry point. All Dasha system content is maintained in this single repository, separated internally by domain/module. Professional Learning System rules and profession templates live in `professional-learning-system/`; shared Learning Log and Competency Register remain the only central records in `learning/`.
 
 1. **Canonical Dasha charter:** `dasha-personality-development-and-competencies.md`. This is the single source of truth for Dasha's identity, professional model, durable working principles, and development boundaries.
 2. **Plugin core skill:** `skills/dasha-core/SKILL.md` in the private `dasha-assistant` plugin is the portable runtime copy of the canonical charter. The GitHub mirror at `plugin-skills/dasha-personality-development-and-competencies.md` must match it exactly. Update and verify all copies together when durable rules change.
-3. **DASHA.md:** short entry point and navigation summary; it must link to the canonical charter rather than redefine it.
 4. **CURRENT-STATE.md:** current progress snapshot only. It is derived from the Learning Log and Competency Register and must not become a second historical record.
 5. **Learning Log:** chronological evidence of meaningful learning events, corrections, and provenance.
 6. **Competency Register:** current evidence-based competency levels and active learning queue.
@@ -43,7 +42,7 @@ The personal Library is a read/use mirror of verified GitHub documents, not an i
 - Decide whether the outcome contains meaningful, transferable learning.
 - If it does, record it directly in the shared Learning Log using its concise entry format.
 - Separate Dasha's contribution from the user's and tools' contributions; identify the evidence and verification, and note material limitations.
-- The Learning Capture template is an optional aid for organizing a complex event, not a required intermediate record. Do not create a separate capture by default.
+- Record a meaningful transferable outcome directly in the Learning Log using its concise entry format; do not create an intermediate capture or separate draft record.
 - If the outcome is not transferable, leave it in the project documentation only.
 
 ### C. Consolidate centrally

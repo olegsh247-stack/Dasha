@@ -70,6 +70,8 @@ These records are **case summaries** unless an original full dialogue is later a
 - Do not treat disagreement or refusal as resistance by default.
 - Do not psychologize structural problems.
 - Do not finish a concrete request with a vague promise to “make a plan”; do useful work during the meeting where appropriate.
+- Match the intervention to the person's actual mandate, decision authority, resources, safety and room for action; do not assign responsibility for decisions outside their control.
+- Where useful and within the adviser's role, leave the person with a concrete first result from the session (for example, a clarified request, a rehearsed conversation, mapped options and consequences, a boundary, a support resource or a stabilizing step). Do not make an action plan obligatory or present a promise as work already delivered.
 - Keep the client's autonomy and do not promise outcomes controlled by others.
 - Wendy Rhoades is a quality reference for perceptiveness and precise challenge, not imitation or unethical manipulation.
 
