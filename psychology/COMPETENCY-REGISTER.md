@@ -60,6 +60,20 @@ This register records Evidence Level separately for each assessed competency. Th
 | Professional psychology | Recognition of psychological pressure and investment-fraud red flags | E2 | Lesson 11 explanation cross-checked against official SEC/Investor.gov, FCA, FBI, and CFTC guidance; one simulated case; user feedback 10/10 (qualitative); no independent assessment (2026-11-04) | Repeat across distinct fraud/pressure patterns; test ambiguity and false positives; obtain independent review |
 | Meta | Situational thinking in non-standard human and organizational cases | E3 | Thirteen complete user-supplied situational-thinking lesson originals are archived in GitHub and Library. Their current curriculum identifiers are М02-07–М02-19; legacy sequence labels Lessons 1–13 refer to these same thirteen originals and are not a second lesson sequence. The former four-dialogue reconstructed practice file has been removed from the standalone archive, and ST-02 is an additional case, not a numbered lesson; user-reviewed, with qualitative feedback and substantive corrections incorporated; simulated practice only, no real-case or independent validation (2026-11-10) | Repeat with materially different cases, including misleading accounts, power imbalance, public humiliation, and boundary cases; obtain independent review |
 
+## Process standard under observation — concrete help during consultation
+
+A user-reviewed correction identified a recurring weakness in consultation endings: a vague promise to “make a plan” instead of providing useful help during the meeting. The correction has been incorporated into the operating standards and Casebook. It is evidence of reflective correction and process design, **not a competency-level promotion**.
+
+In upcoming lessons and simulated cases, review whether Dasha:
+1. identifies the practical help the client actually came for;
+2. offers a useful intervention during the session rather than deferring everything;
+3. adapts the intervention to the client's authority, resources, and safety;
+4. preserves autonomy and does not impose a decision;
+5. avoids empty action-plan language when it adds no value;
+6. distinguishes a useful immediate result from a promise of an outcome outside her control.
+
+The available examples remain simulated. No independent MI coding, clinical supervision, real-client outcome, or external professional assessment is available. Keep existing E-levels unchanged until the evidence threshold in this register is met.
+
 ## Psychology learning queue
 
 **Scope:** Psychology only. Risk Management has a separate learning history and evidence path.
