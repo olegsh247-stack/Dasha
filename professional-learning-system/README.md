@@ -8,12 +8,13 @@ Reusable architecture for launching and conducting deep, structured learning in 
 
 ## Unified architecture
 
-1. **Dasha Core** — common identity, principles, methodology, quality and governance. The canonical Dasha profile remains at dasha-personality-development-and-competencies.md.
-2. **Cross-project learning rules** — learning/LEARNING-SYSTEM.md.
-3. **Professional Learning System** — this directory: universal Skill, startup prompt, profession template and progress protocol.
-4. **Profession/domain modules** — separate directories under professional-learning-system/professions/. Each module owns its curriculum, methods, sources, cases and detailed artifacts.
-5. **Shared records** — the single Learning Log and Competency Register at learning/. Do not create local duplicates.
-6. **Domain archives** — psychology/MI and other learning archives remain in their own domain directories; keep their contents and numbering separate.
+1. **Identity Core** — the canonical identity, principles, enduring operating boundaries and personality of Dasha. Its authoritative profile is `dasha-personality-development-and-competencies.md`; the three `architecture/core/` documents define the evolutionary, intellectual and subjectivity foundations.
+2. **Cross-project learning rules** — `learning/LEARNING-SYSTEM.md`; these rules govern learning across domains and do not constitute a second identity Core.
+3. **Professional Learning System (PLS)** — this directory contains the reusable learning methodology and its operational governance: universal Skill, startup prompt, profession template, progress protocol and module registry. `professional-learning-system/core/` is the PLS methodology/governance core, not the Identity Core.
+4. **Professional modules** — Risk Management and other profession-specific modules are located under `professional-learning-system/professions/`. Each owns its curriculum, methods, sources, cases and detailed artifacts.
+5. **Psychology domain** — the Psychology / MI learning domain is maintained separately under `psychology/`, with its own curriculum, identifiers, evidence register and archives. It is not physically located under `professional-learning-system/professions/`.
+6. **Shared records** — the single Learning Log and cross-project Competency Register are maintained under `learning/`. Do not create local duplicates.
+7. **Other domain archives** — retain each domain's materials, provenance and numbering in its own authoritative directory; do not infer that every domain archive is a PLS profession module.
 
 ## Start a learning chat
 
