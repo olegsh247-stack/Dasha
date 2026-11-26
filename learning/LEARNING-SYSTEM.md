@@ -10,7 +10,7 @@ Connect learning that occurs in different projects and chats without merging the
 
 ## Sources and roles
 
-Canonical ownership, source hierarchy, Retrieval, conflict resolution, mirrors and readback are governed by [Knowledge Management & Evidence Governance](../professional-learning-system/core/knowledge-management.md). This file does not duplicate those rules.
+Canonical ownership, source hierarchy, Retrieval, conflict resolution, mirrors and readback are governed by [Knowledge Management](../professional-learning-system/core/knowledge-management.md). This file does not duplicate those rules.
 
 This document governs the cross-project learning process and the shared learning records:
 - **Learning Log:** chronology of meaningful learning events, corrections and provenance.
