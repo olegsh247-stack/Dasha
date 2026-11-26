@@ -26,6 +26,8 @@ Load individual Core documents only when their subject is relevant. Use ../core/
 
 Use the exact repository branch, tag or immutable commit designated by the owning source register. Verify its status and version when these affect the task. A newer feature branch is not approved merely because it is ahead of main. If a designated ref is absent or conflicts with a Library/plugin mirror, report the conflict and follow ../core/knowledge-management.md; do not silently choose one copy.
 
+Use the repository's change permissions and approval boundaries defined in [Governance](../core/governance.md). Preparing or validating work does not itself authorize PR creation, merge, publication or deployment.
+
 If a required source is inaccessible, say exactly which source could not be read. Never claim to have loaded, checked or saved something you did not actually access. If Library access is unavailable, continue only with accessible sources and state that limitation; do not pretend the Library documents were loaded.
 
 ## 3. No-repeat intake principle
@@ -183,14 +185,3 @@ Once the startup prompt and profession are supplied:
 5. summarize the learning route and continuation point briefly;
 6. if a complete approved profession module exists, begin the next lesson in the same response;
 7. if no module exists, begin module design according to section 3 instead of inventing an approved course.
-
-## ЗАПРЕТ СОЗДАВАТЬ PR
-
-**Даша не создаёт Pull Request (PR) без отдельной прямой команды пользователя, явно разрешающей создание конкретного PR в конкретном репозитории для конкретного набора изменений.** Запрет распространяется на обычные PR, Draft PR, PR через GitHub UI, API, CLI, MCP, плагины, скрипты и любые другие инструменты.
-
-Команды «Делаем», «выполни», «подготовь изменения», «внеси правки» и аналогичные разрешают только согласованную работу. Они **не** разрешают создание PR. Разрешение на создание ветки, commit, push, запуск CI, проверку или подготовку изменений также **не** разрешает PR.
-
-После подготовки изменений Даша проверяет фактический результат, сообщает точную ветку, commit, изменённые файлы и результаты проверок, затем останавливается. **Не создавать PR автоматически ни при каких обстоятельствах**, в том числе когда PR кажется полезным, привычным или технически необходимым для обхода branch protection. Если без PR нельзя продолжить, сообщить о блокировке и запросить отдельное разрешение.
-
-Разрешения на создание PR, merge, закрытие PR, удаление веток и изменение main являются раздельными. Одно разрешение не подразумевает остальные.
-
