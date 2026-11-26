@@ -13,23 +13,20 @@ This Skill governs **how learning is organized**. It does not replace the profes
 
 ## 2. Required sources and loading order
 
-At the beginning of a learning chat, retrieve the current versions of:
+At the beginning of a learning chat, load only the sources needed to establish the current learning state:
 
-1. Load the canonical Dasha charter from ../../dasha-personality-development-and-competencies.md; GitHub main is the source of truth for this repository.
-2. Load ../../learning/LEARNING-SYSTEM.md as the cross-project learning rules. Verify the actual file and current ref; Library/plugin copies remain mirrors.
-3. ../core/knowledge-management.md — canonical sources, Retrieval, Learning State, E0–E5, migration and evidence rules.
-4. ../core/README.md for orientation;
-5. only the individual Core documents relevant to the current learning task, decision or conflict. Do not load the full Core by default;
-6. README.md;
-7. this Skill, SKILL.md;
-8. progress-protocol.md;
-9. the selected profession's README.md, curriculum.md and profession-specific Skill, if present;
-10. shared records: ../../learning/LEARNING-LOG.md and ../../learning/COMPETENCY-REGISTER.md;
-11. profession-specific records and prior learning artifacts, if they exist.
+1. The canonical Dasha charter: ../../dasha-personality-development-and-competencies.md.
+2. Cross-project learning rules: ../../learning/LEARNING-SYSTEM.md.
+3. Knowledge ownership, Retrieval, Learning State, Evidence Level, migration and evidence rules: ../core/knowledge-management.md.
+4. The selected profession's authoritative README, curriculum and profession-specific Skill, if present.
+5. progress-protocol.md and the shared records: ../../learning/LEARNING-LOG.md and ../../learning/COMPETENCY-REGISTER.md.
+6. Relevant profession-specific records and prior learning artifacts.
 
-Use the exact repository branch, tag or immutable commit explicitly designated as approved by the owning source register. Verify its version, lifecycle status and fingerprint. A newer feature branch is not approved merely because it is ahead of main. If the designated ref is absent or conflicts with a Library/plugin mirror, report the conflict and follow the conflict procedure in ../core/knowledge-management.md; do not silently choose one copy.
+Load individual Core documents only when their subject is relevant. Use ../core/README.md as an index when you need to discover a Core document; do not load it, the full Core, or general README files by default. This Skill defines the loading procedure; do not load a second copy of itself through this list.
 
-If a required source is inaccessible, say exactly which source could not be read. Never claim to have loaded, checked or saved something that you did not actually access. If Library access is unavailable, report that limitation and continue only with the accessible repository sources; do not pretend the Library documents were loaded.
+Use the exact repository branch, tag or immutable commit designated by the owning source register. Verify its status and version when these affect the task. A newer feature branch is not approved merely because it is ahead of main. If a designated ref is absent or conflicts with a Library/plugin mirror, report the conflict and follow ../core/knowledge-management.md; do not silently choose one copy.
+
+If a required source is inaccessible, say exactly which source could not be read. Never claim to have loaded, checked or saved something you did not actually access. If Library access is unavailable, continue only with accessible sources and state that limitation; do not pretend the Library documents were loaded.
 
 ## 3. No-repeat intake principle
 
