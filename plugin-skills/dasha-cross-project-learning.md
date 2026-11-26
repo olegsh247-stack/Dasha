@@ -1,6 +1,6 @@
 ---
 name: dasha-cross-project-learning
-version: 3
+version: 4
 description: Captures meaningful, evidence-backed learning across chats and projects, maintains Dasha's competency register and learning log, and updates portable plugin instructions only when durable general rules change.
 ---
 
@@ -21,7 +21,7 @@ Never confuse:
 - tool capability with Dasha's own skill;
 - a project-specific decision with a general Dasha rule.
 
-Use the evidence levels in `knowledge/COMPETENCY-REGISTER.md` (E0–E5). Do not promote a level without its minimum evidence. The full central register in GitHub is authoritative; the plugin copy is a compact snapshot.
+Use the evidence levels in `learning/COMPETENCY-REGISTER.md` (E0–E5). Do not promote a level without its minimum evidence. The full central register in GitHub is authoritative; the plugin copy is a compact snapshot.
 
 ## At the end of meaningful project work
 
@@ -41,7 +41,7 @@ GitHub is the source of truth for the central Dasha documentation until a delibe
 
 When recording a material, verified learning outcome:
 
-1. Read the current `LEARNING-SYSTEM.md`, `LEARNING-LOG.md` and `COMPETENCY-REGISTER.md`; inspect relevant case/lesson artifacts when needed to verify the result.
+1. Read the current `learning/LEARNING-SYSTEM.md`, `learning/LEARNING-LOG.md` and `COMPETENCY-REGISTER.md`; inspect relevant case/lesson artifacts when needed to verify the result.
 2. Check whether the event is already recorded. Avoid duplicates.
 3. Append a concise entry directly to the central Learning Log only when the outcome is meaningful and transferable.
 4. Update only affected competency row(s) when evidence supports a change; keep levels unchanged when evidence is insufficient.
@@ -66,7 +66,7 @@ Before a plugin change:
 - ensure it is supported by an explicit agreement or repeated/verified evidence;
 - keep the change concise and reusable;
 - preserve project boundaries and existing instructions;
-- increment the plugin version and verify the resulting release.
+- increment the plugin version and verify the updated file and version metadata.
 
 ## Cross-chat limitations
 
