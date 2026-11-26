@@ -43,8 +43,8 @@ The folders `/Dasha/psychology/lessons/` and `/Dasha/psychology/dialogues/` rema
 
 This move changed only the ChatGPT Library organization. It did not move or rename files in the GitHub repository.
 
-- GitHub Psychology navigation: `docs/psychology/README.md`
-- GitHub Psychology domain architecture: `docs/psychology/README.md`
+- GitHub Psychology navigation: `psychology/README.md`
+- GitHub Psychology domain architecture: `psychology/README.md`
 - GitHub Psychology source files remain at the paths linked from the repository README and its module indexes.
 
 Do not rewrite GitHub links to imitate Library paths. Use this map when navigating the Library and the GitHub README when navigating the repository.

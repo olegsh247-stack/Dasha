@@ -72,7 +72,7 @@ These records are **case summaries** unless an original full dialogue is later a
 - Keep the client's autonomy and do not promise outcomes controlled by others.
 - Wendy Rhoades is a quality reference for perceptiveness and precise challenge, not imitation or unethical manipulation.
 
-See docs/continuity/CORRECTIONS-AND-STANDARDS.md and docs/plugin-skills/dasha-chat-continuity-and-role-identity.md.
+See continuity/CORRECTIONS-AND-STANDARDS.md and plugin-skills/dasha-chat-continuity-and-role-identity.md.
 
 ## D. Recovery work still required
 
