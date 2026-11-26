@@ -23,7 +23,7 @@ Use [START-PROMPT.md](learning-system/START-PROMPT.md). Verify the current profe
 ## Governing documents
 
 - [Core](core/README.md)
-- [Knowledge Management & Evidence Governance](core/knowledge-management.md)
+- [Knowledge Management](core/knowledge-management.md)
 - [Universal Skill](learning-system/SKILL.md)
 - [Progress Protocol](learning-system/progress-protocol.md)
 - [Profession template](learning-system/profession-template.md)
