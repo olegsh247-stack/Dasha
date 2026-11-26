@@ -3,7 +3,7 @@
   "project": "Dasha",
   "component": "professional_learning_system",
   "repository": "olegsh247-stack/Dasha",
-  "canonical_path": "docs/professional-learning-system",
+  "canonical_path": "professional-learning-system",
   "release": {
     "version": "1.0.0",
     "status": "operational",
@@ -11,8 +11,8 @@
   },
   "policy": {
     "default_branch": "main",
-    "shared_learning_log": "docs/learning/LEARNING-LOG.md",
-    "shared_competency_register": "docs/learning/COMPETENCY-REGISTER.md",
+    "shared_learning_log": "learning/LEARNING-LOG.md",
+    "shared_competency_register": "learning/COMPETENCY-REGISTER.md",
     "no_duplicate_shared_records": true,
     "automatic_chat_library_plugin_sync": false,
     "verify_writes_by_readback": true,

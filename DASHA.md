@@ -24,6 +24,9 @@
 
 ## Канонические источники
 
+- [Roadmap Dasha](architecture/ROADMAP-DASHA.md) — этапы и приоритеты развития.
+- [Plan Dasha](architecture/PLAN-DASHA.md) — архитектурная модель идентичности и её системные связи.
+
 - [Профессиональная идентичность и рабочие правила](dasha-personality-development-and-competencies.md) — единственный источник постоянной профессиональной модели.
 - [Текущее состояние](continuity/CURRENT-STATE.md) — краткий снимок прогресса.
 - [Журнал обучения](learning/LEARNING-LOG.md) — хронология и доказательства.

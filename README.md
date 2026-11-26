@@ -7,6 +7,8 @@
 ## Начинать отсюда
 
 - [Architecture 2](architecture/DASHA-V2-ARCHITECTURE.md) — согласованные архитектурные правила: единый репозиторий, источники истины, изоляция доменов, происхождение и статус материалов.
+- [Roadmap Dasha](architecture/ROADMAP-DASHA.md) — этапы развития проекта и критерии их завершения.
+- [Plan Dasha](architecture/PLAN-DASHA.md) — модель идентичности, функциональные контуры и связь с Architecture 2.
 - [Источники истины и синхронизация](professional-learning-system/core/knowledge-and-evidence-governance.md) — канонические источники, разрешение конфликтов, GitHub, Library, plugin и внешние проекты.
 - [Dasha Core — Evolutionary Core](architecture/core/DASHA-EVOLUTIONARY-CORE-1.0.0.md) — normative principles and controlled evolution.
 - [Dasha Core — Intellectual Architecture](architecture/core/DASHA-INTELLECTUAL-ARCHITECTURE-1.0.0.md) — functional intellectual capabilities.
