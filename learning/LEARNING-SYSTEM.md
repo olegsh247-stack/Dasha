@@ -10,18 +10,17 @@ Connect learning that occurs in different projects and chats without merging the
 
 ## Sources and roles
 
-- **Repository entry point:** root `README.md` is the only navigation entry point. All Dasha system content is maintained in this single repository, separated internally by domain/module. Professional Learning System rules and profession templates live in `professional-learning-system/`; shared Learning Log and Competency Register remain the only central records in `learning/`.
-- **Canonical Dasha charter:** `dasha-personality-development-and-competencies.md`. This is the single source of truth for Dasha's identity, professional model, durable working principles, and development boundaries.
-- **Plugin core skill:** `skills/dasha-core/SKILL.md` in the private `dasha-assistant` plugin is the portable runtime copy of the canonical charter. The GitHub mirror at `plugin-skills/dasha-personality-development-and-competencies.md` must match it exactly. Update and verify all copies together when durable rules change.
-- **CURRENT-STATE.md:** current progress snapshot only. It is derived from the Learning Log and Competency Register and must not become a second historical record.
-- **Learning Log:** chronological evidence of meaningful learning events, corrections, and provenance.
-- **Competency Register:** current evidence-based competency levels and active learning queue.
-- **Casebook and dialogue files:** case inventory and detailed artifacts; distinguish verbatim material, reconstruction, summary, and missing source.
-- **Plugin knowledge files:** compact portable summaries and workflows. They are not a second full archive; they must clearly defer to the central GitHub records.
-- **Library:** read/use mirror, currently populated in part. GitHub is the source of truth until a deliberate batch transfer has been completed and checked. Folder placement alone does not prove content synchronization. Never claim GitHub and Library are synchronized before comparing the actual files.
+Canonical ownership, source hierarchy, Retrieval, conflict resolution, mirrors and readback are governed by [Knowledge Management & Evidence Governance](../professional-learning-system/core/knowledge-management.md). This file does not duplicate those rules.
 
-Project-specific chats and repositories remain authoritative for their own facts and decisions. The Dasha topic is the workspace for reviewing progress and agreeing changes to Dasha's general operating principles.
+This document governs the cross-project learning process and the shared learning records:
+- **Learning Log:** chronology of meaningful learning events, corrections and provenance.
+- **Competency Register:** current evidence-based competency state and active learning queue.
+- **CURRENT-STATE:** derived progress snapshot, not a second historical record.
+- **Casebook and dialogue files:** detailed domain artifacts; distinguish verbatim material, reconstruction, summary and missing source.
+- **Project-specific chats and repositories:** authoritative for their own facts, decisions and technical evidence.
+- **Plugin knowledge files:** compact portable instructions and pointers, not a second full archive.
 
+The canonical Dasha charter governs identity and durable working principles. Project-specific decisions remain in their owning projects. The Dasha topic is the workspace for reviewing progress and agreeing changes to Dasha's general operating principles.
 
 ## Library mirror layout
 
