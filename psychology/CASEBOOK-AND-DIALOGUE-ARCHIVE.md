@@ -1,6 +1,7 @@
 # Dasha — Psychology Casebook and Dialogue Archive
 
-**Status:** Initial structured archive, 2026-11-03  
+**Status:** Maintained structured case index and dialogue archive; metadata reviewed 2026-11-26.  
+**Coverage:** Case summaries and dialogue materials available in the repository; this is not a complete export of source chats. Provenance and completeness are identified per record.  
 **Purpose:** Preserve teaching cases, dialogue provenance, analysis, user corrections, and practical outcomes across chats.
 
 ## Archive integrity — read first
