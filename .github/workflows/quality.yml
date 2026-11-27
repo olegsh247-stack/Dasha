@@ -125,6 +125,19 @@ jobs:
               if sorted(ids) != expected_ids:
                   errors.append(f"{module}: expected lesson IDs 1..{expected_count}, got {sorted(ids)}")
 
+          # Branch deletion is always a separately authorized user action.
+          # CI rejects workflows that invoke GitHub's branch-ref deletion API.
+          workflow_dir = Path(".github/workflows")
+          deletion_patterns = [
+              re.compile(r"(?is)(?:--method(?:=|\s+)DELETE|-X\s+DELETE|method:\s*DELETE)[\s\S]{0,500}(?:git/refs/heads|refs/heads)"),
+              re.compile(r"(?is)(?:git/refs/heads|refs/heads)[\s\S]{0,500}(?:--method(?:=|\s+)DELETE|-X\s+DELETE|method:\s*DELETE)"),
+              re.compile(r"(?is)\b(?:github\.rest\.git\.deleteRef|git\.deleteRef)\s*\("),
+          ]
+          for workflow_path in sorted((*workflow_dir.glob("*.yml"), *workflow_dir.glob("*.yaml"))):
+              workflow_text = workflow_path.read_text(encoding="utf-8")
+              if any(pattern.search(workflow_text) for pattern in deletion_patterns):
+                  errors.append(f"{workflow_path}: automated Git branch deletion is forbidden; require explicit user authorization")
+
           if errors:
               print("\n".join(errors))
               sys.exit(1)
