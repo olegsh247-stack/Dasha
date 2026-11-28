@@ -125,18 +125,34 @@ jobs:
               if sorted(ids) != expected_ids:
                   errors.append(f"{module}: expected lesson IDs 1..{expected_count}, got {sorted(ids)}")
 
-          # Direct workflow-driven branch-ref deletion remains forbidden.
-          # GitHub's repository delete_branch_on_merge setting handles merged PR source branches.
+          # The single approved cleanup workflow may delete only temporary branches
+          # whose tip is exactly the commit just integrated into the default branch.
           workflow_dir = Path(".github/workflows")
+          cleanup_path = workflow_dir / "cleanup-integrated-branch.yml"
+          if not cleanup_path.is_file():
+              errors.append("Missing mandatory cleanup-integrated-branch workflow")
+          else:
+              cleanup_text = cleanup_path.read_text(encoding="utf-8")
+              required_cleanup_guards = [
+                  "branch == default_branch",
+                  'branch_sha" == "$GITHUB_SHA"',
+                  "permissions:",
+                  "contents: write",
+              ]
+              for guard in required_cleanup_guards:
+                  if guard not in cleanup_text:
+                      errors.append(f"cleanup-integrated-branch.yml: missing required safety guard {guard}")
           deletion_patterns = [
-              re.compile(r"(?is)(?:--method(?:=|\s+)DELETE|-X\s+DELETE|method:\s*DELETE)[\s\S]{0,500}(?:git/refs/heads|refs/heads)"),
-              re.compile(r"(?is)(?:git/refs/heads|refs/heads)[\s\S]{0,500}(?:--method(?:=|\s+)DELETE|-X\s+DELETE|method:\s*DELETE)"),
-              re.compile(r"(?is)\b(?:github\.rest\.git\.deleteRef|git\.deleteRef)\s*\("),
+              re.compile(r"(?is)(?:--method(?:=|\\s+)DELETE|-X\\s+DELETE|method:\\s*DELETE)[\\s\\S]{0,500}(?:git/refs/heads|refs/heads)"),
+              re.compile(r"(?is)(?:git/refs/heads|refs/heads)[\\s\\S]{0,500}(?:--method(?:=|\\s+)DELETE|-X\\s+DELETE|method:\\s*DELETE)"),
+              re.compile(r"(?is)\\b(?:github\\.rest\\.git\\.deleteRef|git\\.deleteRef)\\s*\\("),
           ]
           for workflow_path in sorted((*workflow_dir.glob("*.yml"), *workflow_dir.glob("*.yaml"))):
+              if workflow_path.name == "cleanup-integrated-branch.yml":
+                  continue
               workflow_text = workflow_path.read_text(encoding="utf-8")
               if any(pattern.search(workflow_text) for pattern in deletion_patterns):
-                  errors.append(f"{workflow_path}: direct automated Git branch-ref deletion is forbidden; use the repository delete_branch_on_merge policy")
+                  errors.append(f"{workflow_path}: branch-ref deletion is allowed only in cleanup-integrated-branch.yml")
 
           if errors:
               print("\n".join(errors))
