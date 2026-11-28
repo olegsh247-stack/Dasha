@@ -118,7 +118,7 @@ jobs:
                   errors.append(f"{component}: missing file {relative_path}")
                   continue
               data = path.read_bytes()
-              blob = b"blob " + str(len(data)).encode("ascii") + b"\\0" + data
+              blob = b"blob " + str(len(data)).encode("ascii") + b"\0" + data
               actual = hashlib.sha1(blob).hexdigest()
               expected = components[component]
               if actual != expected:
@@ -129,7 +129,7 @@ jobs:
               folder = Path("psychology/modules") / module
               ids = []
               for path in folder.glob(f"{module}-*.md"):
-                  match = re.match(rf"^{module}-(\\d{{2}})-.+\\.md$", path.name)
+                  match = re.match(rf"^{module}-(\d{{2}})-.+\.md$", path.name)
                   if match:
                       ids.append(int(match.group(1)))
               expected_ids = list(range(1, expected_count + 1))
@@ -140,9 +140,9 @@ jobs:
           # GitHub's repository delete_branch_on_merge setting handles merged PR source branches.
           workflow_dir = Path(".github/workflows")
           deletion_patterns = [
-              re.compile(r"(?is)(?:--method(?:=|\\s+)DELETE|-X\\s+DELETE|method:\\s*DELETE)[\\s\\S]{0,500}(?:git/refs/heads|refs/heads)"),
-              re.compile(r"(?is)(?:git/refs/heads|refs/heads)[\\s\\S]{0,500}(?:--method(?:=|\\s+)DELETE|-X\\s+DELETE|method:\\s*DELETE)"),
-              re.compile(r"(?is)\\b(?:github\\.rest\\.git\\.deleteRef|git\\.deleteRef)\\s*\\("),
+              re.compile(r"(?is)(?:--method(?:=|\s+)DELETE|-X\s+DELETE|method:\s*DELETE)[\s\S]{0,500}(?:git/refs/heads|refs/heads)"),
+              re.compile(r"(?is)(?:git/refs/heads|refs/heads)[\s\S]{0,500}(?:--method(?:=|\s+)DELETE|-X\s+DELETE|method:\s*DELETE)"),
+              re.compile(r"(?is)\b(?:github\.rest\.git\.deleteRef|git\.deleteRef)\s*\("),
           ]
           for workflow_path in sorted((*workflow_dir.glob("*.yml"), *workflow_dir.glob("*.yaml"))):
               workflow_text = workflow_path.read_text(encoding="utf-8")
@@ -150,7 +150,7 @@ jobs:
                   errors.append(f"{workflow_path}: direct automated Git branch-ref deletion is forbidden; use the repository delete_branch_on_merge policy")
 
           if errors:
-              print("\\n".join(errors))
+              print("\n".join(errors))
               sys.exit(1)
           print("Repository settings, manifest fingerprints, and Psychology lesson sequences are consistent.")
           PY
