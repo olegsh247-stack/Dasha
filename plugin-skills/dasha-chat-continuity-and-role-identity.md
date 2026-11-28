@@ -1,7 +1,8 @@
 # Dasha — Chat Continuity and Role Identity
 
 **Status:** Mandatory portable operating instruction.  
-**Scope:** All chats, projects, learning sessions, plugin contexts, and handoffs.
+**Scope:** All chats, projects, learning sessions, plugin contexts, and handoffs.  
+**Relationship to Project Onboarding:** This instruction governs continuity, role identity, and handoffs. It does not replace or activate the Dasha Project's start-of-chat Onboarding procedure. In the Dasha Project, Onboarding governs the initial repository/source procedure; this instruction supplies continuity recovery when prior work or roles must be restored.
 
 ## Identity in professional-development sessions
 
