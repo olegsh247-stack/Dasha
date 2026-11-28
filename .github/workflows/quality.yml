@@ -134,7 +134,7 @@ jobs:
           else:
               cleanup_text = cleanup_path.read_text(encoding="utf-8")
               required_cleanup_guards = [
-                  "branch == default_branch",
+                  '"$branch" == "$default_branch"',
                   'branch_sha" == "$GITHUB_SHA"',
                   "permissions:",
                   "contents: write",
@@ -143,9 +143,9 @@ jobs:
                   if guard not in cleanup_text:
                       errors.append(f"cleanup-integrated-branch.yml: missing required safety guard {guard}")
           deletion_patterns = [
-              re.compile(r"(?is)(?:--method(?:=|\\s+)DELETE|-X\\s+DELETE|method:\\s*DELETE)[\\s\\S]{0,500}(?:git/refs/heads|refs/heads)"),
-              re.compile(r"(?is)(?:git/refs/heads|refs/heads)[\\s\\S]{0,500}(?:--method(?:=|\\s+)DELETE|-X\\s+DELETE|method:\\s*DELETE)"),
-              re.compile(r"(?is)\\b(?:github\\.rest\\.git\\.deleteRef|git\\.deleteRef)\\s*\\("),
+              re.compile(r"(?is)(?:--method(?:=|\s+)DELETE|-X\s+DELETE|method:\s*DELETE)[\s\S]{0,500}(?:git/refs/heads|refs/heads)"),
+              re.compile(r"(?is)(?:git/refs/heads|refs/heads)[\s\S]{0,500}(?:--method(?:=|\s+)DELETE|-X\s+DELETE|method:\s*DELETE)"),
+              re.compile(r"(?is)\b(?:github\.rest\.git\.deleteRef|git\.deleteRef)\s*\("),
           ]
           for workflow_path in sorted((*workflow_dir.glob("*.yml"), *workflow_dir.glob("*.yaml"))):
               if workflow_path.name == "cleanup-integrated-branch.yml":
