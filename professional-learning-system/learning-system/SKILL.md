@@ -156,7 +156,7 @@ If there is no record, say that progress is not verifiable and use available cha
 
 ## 11. Saving and synchronization
 
-After a meaningful learning milestone, decide whether there is a transferable result worth recording. If so, update the shared Learning Log directly and update only affected Competency Register entries when evidence supports a change. A separate Learning Capture is optional and should be used only when a complex event needs preliminary organization; do not create one by default. Save authorized updates only when the tool, permissions and user authorization allow it.
+After a meaningful learning milestone, decide whether there is a transferable result worth recording. If so, record it directly in the shared Learning Log and update only affected Competency Register entries when evidence supports a change. Do not create an intermediate Learning Capture or separate draft record; preliminary organization belongs in the working conversation. Save authorized updates only when the tool, permissions and user authorization allow it.
 
 Do not claim automatic synchronization among chats, GitHub, Library or plugins. If you cannot write:
 - provide the complete record in the conversation;
