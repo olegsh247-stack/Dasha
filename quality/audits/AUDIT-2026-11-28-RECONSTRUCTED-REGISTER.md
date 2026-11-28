@@ -8,7 +8,7 @@
 |---|---|
 | Audit ID | `AUDIT-2026-11-28-01` |
 | Название | Реконструкция реестра ранее выявленных замечаний GitHub Dasha |
-| Статус | In Progress — реконструкция подготовлена, независимая проверка не выполнена |
+| Статус | Remediation verified — четыре замечания закрыты, один риск остаётся открытым; интеграция в main ожидает PR/merge |
 | Дата среза | 2026-11-28 |
 | Исполнитель | Dasha |
 | Проверяющий отчёт | Не назначен |
@@ -28,12 +28,13 @@
 | Базовый срез реконструкции | [GitHub Dasha](https://github.com/olegsh247-stack/Dasha) | `docs/evidence-based-audit-standard` @ `29bb4ec23d95b05aef157b508534b6fa140d5b4b` | Срез, на котором первоначально подтверждены F-01–F-04; последующие исправления отражены отдельно ниже |
 | База рабочей ветки | [Base commit](https://github.com/olegsh247-stack/Dasha/commit/ba989a50e7ea0c0ff3a3986800c7e8fe5f4104a8) | `ba989a50e7ea0c0ff3a3986800c7e8fe5f4104a8` | Сравнение с базой подтверждено; число commits/files изменилось после remediation follow-up |
 | Существующие ветки | GitHub branch search | `main`; `docs/evidence-based-audit-standard` | Две ветки; незлитая рабочая ветка сохранена |
-| Рабочий HEAD после remediation | GitHub branch ref | `docs/evidence-based-audit-standard` @ `b752c2620507230af5bfe3c8854f1f956e52f860` | CI Run `46145152153`: все три job SUCCESS |
+| Рабочий HEAD после remediation | GitHub branch ref | `docs/evidence-based-audit-standard` @ `ac08fcf02e0555430bdb0e1b32210573c852f29f` | Последний проверенный pre-PR HEAD; CI Run `46152097274`: все три job SUCCESS |
 | Исправление случайной записи в main | GitHub commit/tree readback | Revert commit `e13f806bb477ecfed3924c6fa9018bd5ccef021a` | Дерево `main` восстановлено до tree SHA `8cad4784f66fcebe1c0b8b18375ab4674ecd0fa9`, совпадающего с tree родительского состояния `ba989a5`; изменённый аудиторский файл удалён из дерева main |
-| Последний CI | [Run 46141411586](https://github.com/olegsh247-stack/Dasha/actions/runs/46141411586) | SHA `29bb4ec23d95b05aef157b508534b6fa140d5b4b` | Завершён: общий conclusion FAILURE |
+| Baseline CI | [Run 46141411586](https://github.com/olegsh247-stack/Dasha/actions/runs/46141411586) | SHA `29bb4ec23d95b05aef157b508534b6fa140d5b4b` | Исторический baseline: общий conclusion FAILURE из-за manifest fingerprints; см. F-01 |
 | CI — Markdown lint | [Job 140967956054](https://github.com/olegsh247-stack/Dasha/actions/runs/46141411586/job/140967956054) | Тот же SHA | SUCCESS |
 | CI — Link check | [Job 140967955709](https://github.com/olegsh247-stack/Dasha/actions/runs/46141411586/job/140967955709) | Тот же SHA | SUCCESS |
 | CI — manifest/invariants | [Job 140967955941](https://github.com/olegsh247-stack/Dasha/actions/runs/46141411586/job/140967955941) | Тот же SHA | FAILURE: те же три несовпадения fingerprints, перечислены в F-01 |
+| Последний успешный CI | [Run 46152097274](https://github.com/olegsh247-stack/Dasha/actions/runs/46152097274) | SHA `ac08fcf02e0555430bdb0e1b32210573c852f29f` | SUCCESS: Markdown lint, link check и manifest/invariants; все три job SUCCESS |
 | Стандарт аудита | [quality.md, §6](../../professional-learning-system/core/quality.md#6-evidence-based-audit-standard) | На HEAD выше | Нормативная методика для этой реконструкции |
 | Шаблон реестра | [AUDIT-REGISTER.md](../templates/AUDIT-REGISTER.md) | На HEAD выше | Структура записей и сводки |
 
