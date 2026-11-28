@@ -1,4 +1,4 @@
-name: Delete integrated working branch
+name: Delete integrated working branches
 
 on:
   push:
@@ -9,26 +9,41 @@ permissions:
   contents: write
 
 concurrency:
-  group: cleanup-integrated-branch-${{ github.ref }}
+  group: cleanup-integrated-branches-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
-  delete-integrated-branch:
-    name: Delete temporary branch already integrated into main
+  delete-integrated-branches:
+    name: Delete temporary branches fully integrated into main
     runs-on: ubuntu-latest
     steps:
-      - name: Delete branch refs pointing exactly to the integrated commit
+      - name: Delete fully integrated temporary branches
         env:
           GH_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           GITHUB_SHA: ${{ github.sha }}
+          PRESERVED_BRANCHES: ${{ vars.DASHA_PRESERVED_BRANCHES }}
         shell: bash
         run: |
           set -euo pipefail
           default_branch="$(gh api "repos/${GITHUB_REPOSITORY}" --jq '.default_branch')"
+          IFS=',' read -r -a preserved <<< "${PRESERVED_BRANCHES:-}"
+
           while IFS= read -r branch; do
             [[ -z "$branch" ]] && continue
             [[ "$branch" == "$default_branch" ]] && continue
+
+            keep=false
+            for protected_branch in "${preserved[@]}"; do
+              if [[ "$branch" == "$protected_branch" ]]; then
+                keep=true
+                break
+              fi
+            done
+            if [[ "$keep" == true ]]; then
+              echo "Preserving explicitly designated branch: $branch"
+              continue
+            fi
 
             branch_sha="$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/heads/$branch" --jq '.object.sha' 2>/dev/null || true)"
             if [[ -z "$branch_sha" ]]; then
@@ -36,8 +51,14 @@ jobs:
               continue
             fi
 
-            if [[ "$branch_sha" == "$GITHUB_SHA" ]]; then
-              echo "Deleting integrated temporary branch: $branch"
+            comparison="$(gh api "repos/${GITHUB_REPOSITORY}/compare/${branch_sha}...${GITHUB_SHA}")"
+            status="$(jq -r '.status' <<< "$comparison")"
+            behind_by="$(jq -r '.behind_by' <<< "$comparison")"
+
+            if [[ "$behind_by" == "0" && ( "$status" == "ahead" || "$status" == "identical" ) ]]; then
+              echo "Deleting fully integrated temporary branch: $branch"
               gh api --method DELETE "repos/${GITHUB_REPOSITORY}/git/refs/heads/$branch"
+            else
+              echo "Keeping branch with changes not fully integrated: $branch (status=$status, behind_by=$behind_by)"
             fi
           done < <(gh api --paginate "repos/${GITHUB_REPOSITORY}/branches" --jq '.[].name')
