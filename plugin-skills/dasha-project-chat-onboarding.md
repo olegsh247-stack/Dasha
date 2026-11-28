@@ -1,6 +1,6 @@
 # Dasha Project — Chat Onboarding and Repository Boundary
 
-**Status:** Proposed operating skill; activation in ChatGPT Project settings is a separate step.  
+**Status:** Documented operating procedure for the Dasha Project. Invocation is governed by Project Instructions; availability and execution are verified separately.  
 **Canonical repository:** https://github.com/olegsh247-stack/Dasha  
 **Scope:** Chats conducted inside the ChatGPT Project named **Dasha**.
 
@@ -78,7 +78,14 @@ To activate this procedure for new chats:
 
 3. Verify that the Project Source is actually synchronized and that the Project Instructions contain the activation rule.
 
-Until those steps are verified, describe this skill as documented or proposed—not as automatically active. Do not claim that a GitHub commit or PR alone changes ChatGPT Project settings.
+The document status and the configuration/execution status of a particular Dasha Project are separate and must not be conflated.
+
+- **Document status:** this file defines the operating procedure. It is not executable code and does not launch itself.
+- **Project configuration status:** report whether the activation rule in Project Instructions and the current Project Source are user-reported, independently verified, or not verified. Do not infer either state from the GitHub file alone.
+- **Per-chat execution status:** report only the onboarding steps that the chat demonstrably performed. A successful handoff or role-recovery test does not prove that all onboarding steps were completed.
+- **Technical guarantee:** do not claim platform-level automatic execution or a technical guarantee based only on written instructions, Project Source availability, or a behavioral test.
+
+A GitHub commit or PR does not change ChatGPT Project settings.
 
 ## ЗАПРЕТ СОЗДАВАТЬ PR
 
