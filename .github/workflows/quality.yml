@@ -135,8 +135,11 @@ jobs:
               cleanup_text = cleanup_path.read_text(encoding="utf-8")
               required_cleanup_guards = [
                   '"$branch" == "$default_branch"',
-                  'branch_sha" == "$GITHUB_SHA"',
-                  "permissions:",
+                  'branch_sha="$(gh api',
+                  'compare/\${branch_sha}...\${GITHUB_SHA}',
+                  'behind_by" == "0"',
+                  'status" == "ahead"',
+                  'PRESERVED_BRANCHES',
                   "contents: write",
               ]
               for guard in required_cleanup_guards:
