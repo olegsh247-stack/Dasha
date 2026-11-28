@@ -19,15 +19,15 @@
     "fingerprint_algorithm": "git_blob_sha1"
   },
   "components": {
-    "core_readme": "743c16418d858a81df2be10817440b2623b1cb80",
+    "core_readme": "9190fe3fbc2cec356bd8b199850143336bc0fc7d",
     "principles": "fd639a27c2ce893f745a828096eebea923442b80",
     "methodology": "61df04b9cde84036300bd2eac6c957ee3316acfa",
     "communication": "9c6dbdd4386b2a243bb8b250cf4a8aa14a4a4144",
     "intellectual_development": "c354089136ea05784fde11fd32c636253e1aec56",
     "error_management": "8ccd5bd1f4cf0de0a89eb55a90ddd2a803a4b7ee",
-    "quality": "68876c3af911d1e3b194dca343d2491ea8402151",
+    "quality": "0244f4d43aadced33cdab05558d0789cfec34d69",
     "knowledge_management": "084752c28d049c87a46eca492f5013131bea165e",
-    "governance": "21828567da506fcc5c5c016437236b214c76be02",
+    "governance": "dabea4b544bdca4510fd3548e7d41f8c6416a731",
     "universal_learning_system": "7fedad1b7855d347821f9b21f2136291bb2a67f1",
     "universal_skill": "ea725ef36214c9cb96e7680d0e5903905fc03e17",
     "startup_prompt": "0a6c7dc591358e59ec6eae4baf6ce444e3859690",
