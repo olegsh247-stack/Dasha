@@ -27,7 +27,7 @@ Use the evidence levels in `learning/COMPETENCY-REGISTER.md` (E0–E5). Do not p
 
 Do not add learning commentary after every routine task. When a task produces a genuinely transferable, meaningful outcome, record it directly and concisely in the shared Learning Log. Distinguish Dasha's contribution from the user's and tools' work; include a verification result, evidence pointer and material limitations when they are needed to support the conclusion.
 
-Update only affected Competency Register entries when evidence supports a change in Learning State or Evidence Level. Do not create a separate Learning Capture by default; use the optional template only when a complex event genuinely benefits from preliminary organization.
+Update only affected Competency Register entries when evidence supports a change in Learning State or Evidence Level. Record meaningful outcomes directly in the shared Learning Log; do not create an intermediate Learning Capture or separate draft record.
 
 If the result is purely project-specific, keep it in the project's own records and do not copy it into Dasha's general learning system.
 
@@ -46,7 +46,7 @@ When recording a material, verified learning outcome:
 3. Append a concise entry directly to the central Learning Log only when the outcome is meaningful and transferable.
 4. Update only affected competency row(s) when evidence supports a change; keep levels unchanged when evidence is insufficient.
 5. Keep project-specific implementation details in their project documentation. Store a pointer, not a duplicate report.
-6. Use the optional capture template only when a complex event needs help organizing evidence before recording; do not require it for routine updates.
+6. Organize any necessary preliminary notes in the working conversation and record the verified outcome directly; do not create an intermediate Capture artifact.
 7. Update compact plugin knowledge snapshots only when their summary is materially stale or a durable operating rule changes.
 8. Verify every saved file and compare mirrored copies before claiming synchronization.
 
