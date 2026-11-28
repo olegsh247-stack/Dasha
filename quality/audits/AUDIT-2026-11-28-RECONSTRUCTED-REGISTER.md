@@ -31,7 +31,7 @@
 | CI — Markdown lint | [Job 140957801869](https://github.com/olegsh247-stack/Dasha/actions/runs/46137847235/job/140957801869) | Тот же SHA | SUCCESS |
 | CI — Link check | [Job 140957802065](https://github.com/olegsh247-stack/Dasha/actions/runs/46137847235/job/140957802065) | Тот же SHA | SUCCESS |
 | CI — manifest/invariants | [Job 140957802034](https://github.com/olegsh247-stack/Dasha/actions/runs/46137847235/job/140957802034) | Тот же SHA | FAILURE: три несовпадения fingerprints, перечислены в F-01 |
-| Стандарт аудита | [quality.md, §6](../professional-learning-system/core/quality.md#6-evidence-based-audit-standard) | На HEAD выше | Нормативная методика для этой реконструкции |
+| Стандарт аудита | [quality.md, §6](../../professional-learning-system/core/quality.md#6-evidence-based-audit-standard) | На HEAD выше | Нормативная методика для этой реконструкции |
 | Шаблон реестра | [AUDIT-REGISTER.md](../templates/AUDIT-REGISTER.md) | На HEAD выше | Структура записей и сводки |
 
 **Ограничение среза:** это восстановление не является новым аудитом всех файлов и настроек. Результаты, полученные на более ранних SHA или из истории чата, отмечены как исторические и не выдаются за повторно проверенные на HEAD 2e095f1.
@@ -40,13 +40,13 @@
 
 | ID | Критерий | Источник | Применение |
 |---|---|---|---|
-| CR-01 | Доказательность, маркировка фактов/выводов/неизвестного | [Core Quality §§1–4](../professional-learning-system/core/quality.md) | Основание, актуальность и пределы каждого вывода |
-| CR-02 | Scope, точный срез, история решений, прослеживаемость, полнота | [Evidence-Based Audit Standard §6.1–6.5](../professional-learning-system/core/quality.md#6-evidence-based-audit-standard) | Не допускать выводов шире проверенной выборки |
-| CR-03 | Раздельные Type / Verification / Lifecycle / Regression / Severity / Confidence | [Standard §6.6](../professional-learning-system/core/quality.md#6-evidence-based-audit-standard) | Независимые атрибуты каждого Finding |
-| CR-04 | Приоритет канонических источников и разрешение конфликтов | [Knowledge Management](../professional-learning-system/core/knowledge-management.md) | Проверка противоречия Learning Capture |
+| CR-01 | Доказательность, маркировка фактов/выводов/неизвестного | [Core Quality §§1–4](../../professional-learning-system/core/quality.md) | Основание, актуальность и пределы каждого вывода |
+| CR-02 | Scope, точный срез, история решений, прослеживаемость, полнота | [Evidence-Based Audit Standard §6.1–6.5](../../professional-learning-system/core/quality.md#6-evidence-based-audit-standard) | Не допускать выводов шире проверенной выборки |
+| CR-03 | Раздельные Type / Verification / Lifecycle / Regression / Severity / Confidence | [Standard §6.6](../../professional-learning-system/core/quality.md#6-evidence-based-audit-standard) | Независимые атрибуты каждого Finding |
+| CR-04 | Приоритет канонических источников и разрешение конфликтов | [Knowledge Management](../../professional-learning-system/core/knowledge-management.md) | Проверка противоречия Learning Capture |
 | CR-05 | Принцип прямой записи и отсутствие промежуточного Capture | [LEARNING-SYSTEM.md, Operating Cycle B](../../learning/LEARNING-SYSTEM.md) | Сопоставление с нижестоящими инструкциями |
-| CR-06 | Разделение аудита и изменений; запрет PR/merge без отдельного разрешения | [Governance §6](../professional-learning-system/core/governance.md#6-управление-изменениями) | Аудит не является разрешением на исправление |
-| CR-07 | Целостность fingerprints и последовательности учебных модулей | [quality.yml](../../.github/workflows/quality.yml) и [manifest.json](../../professional-learning-system/manifest.json) | Проверка результата CI |
+| CR-06 | Разделение аудита и изменений; запрет PR/merge без отдельного разрешения | [Governance §6](../../professional-learning-system/core/governance.md#6-управление-изменениями) | Аудит не является разрешением на исправление |
+| CR-07 | Целостность fingerprints и последовательности учебных модулей | [quality.yml](../../.github/workflows/quality.yml) и [manifest.json](../../../professional-learning-system/manifest.json) | Проверка результата CI |
 
 ## 4. Покрытие проверки
 
@@ -104,7 +104,7 @@
 | Последняя проверка | 2026-11-28, SHA `2e095f1feb62771c3360a0728e5ed40bb50ce68f` |
 | Требование | CR-04 / CR-05: инструкции должны соответствовать каноническому процессу и установленной иерархии |
 | Фактическое состояние | `learning/LEARNING-SYSTEM.md`, Operating Cycle B, запрещает промежуточный Capture и требует прямой записи в Learning Log. `professional-learning-system/learning-system/SKILL.md` и `plugin-skills/dasha-cross-project-learning.md` допускают optional capture template |
-| Доказательства | [Canonical Learning System](../../learning/LEARNING-SYSTEM.md); [Universal Skill](../../professional-learning-system/learning-system/SKILL.md); [Plugin instruction](../../plugin-skills/dasha-cross-project-learning.md) |
+| Доказательства | [Canonical Learning System](../../learning/LEARNING-SYSTEM.md); [Universal Skill](../../../professional-learning-system/learning-system/SKILL.md); [Plugin instruction](../../plugin-skills/dasha-cross-project-learning.md) |
 | Объяснение | Нижестоящие инструкции допускают workflow, который канонический документ запрещает как стандартный промежуточный этап. Приоритет канонического источника известен, но противоречие в документах остаётся |
 | Влияние | Возможны разные трактовки одного рабочего процесса в разных точках загрузки инструкций |
 | История | В настоящем аудите подтверждено чтением всех трёх документов; исправлений не выполнялось |
@@ -129,7 +129,7 @@
 | Последняя проверка | Историческое наблюдение `protected:false`; повторная проверка прав записи и rulesets на текущем срезе не выполнена |
 | Требование | Отдельное действующее требование обязательно включать branch protection не найдено |
 | Фактическое состояние | Ранее API показывал `protected:false`. Это само по себе не доказывает нарушение Governance и не исключает иных контролей |
-| Доказательства | Исторический результат чтения branch state; [Governance §6](../professional-learning-system/core/governance.md#6-управление-изменениями) не устанавливает обязательное требование branch protection |
+| Доказательства | Исторический результат чтения branch state; [Governance §6](../../professional-learning-system/core/governance.md#6-управление-изменениями) не устанавливает обязательное требование branch protection |
 | Объяснение | Возможный риск прямой записи или обхода review существует как сценарий, но фактические права, rulesets и дополнительные контроли не установлены |
 | Влияние / последствия | Потенциально — попадание непроверенного изменения в main; наступивший ущерб не установлен |
 | История | Ранее ошибочно трактовать `protected:false` как подтверждённый дефект нельзя; текущая классификация — риск, не нарушение |
