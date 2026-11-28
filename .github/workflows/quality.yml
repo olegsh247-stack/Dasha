@@ -139,7 +139,7 @@ jobs:
                   "PR_HEAD_BRANCH",
                   "PR_HEAD_REPO",
                   "target_sha",
-                  'compare/\${branch_sha}...\${target_sha}',
+                  'compare/${branch_sha}...${target_sha}',
                   'behind_by" == "0"',
                   'status" == "ahead"',
                   'status" == "identical"',
