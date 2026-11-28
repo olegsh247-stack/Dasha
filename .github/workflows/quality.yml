@@ -136,9 +136,10 @@ jobs:
               required_cleanup_guards = [
                   '"$branch" == "$default_branch"',
                   'branch_sha="$(gh api',
-                  'compare/\${branch_sha}...\${GITHUB_SHA}',
+                  'compare/${branch_sha}...${GITHUB_SHA}',
                   'behind_by" == "0"',
                   'status" == "ahead"',
+                  'status" == "identical"',
                   'PRESERVED_BRANCHES',
                   "contents: write",
               ]
