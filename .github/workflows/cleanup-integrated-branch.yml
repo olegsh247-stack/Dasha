@@ -1,0 +1,43 @@
+name: Delete integrated working branch
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cleanup-integrated-branch-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  delete-integrated-branch:
+    name: Delete temporary branch already integrated into main
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete branch refs pointing exactly to the integrated commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_SHA: ${{ github.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          default_branch="$(gh api "repos/${GITHUB_REPOSITORY}" --jq '.default_branch')"
+          while IFS= read -r branch; do
+            [[ -z "$branch" ]] && continue
+            [[ "$branch" == "$default_branch" ]] && continue
+
+            branch_sha="$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/heads/$branch" --jq '.object.sha' 2>/dev/null || true)"
+            if [[ -z "$branch_sha" ]]; then
+              echo "Branch no longer exists: $branch"
+              continue
+            fi
+
+            if [[ "$branch_sha" == "$GITHUB_SHA" ]]; then
+              echo "Deleting integrated temporary branch: $branch"
+              gh api --method DELETE "repos/${GITHUB_REPOSITORY}/git/refs/heads/$branch"
+            fi
+          done < <(gh api --paginate "repos/${GITHUB_REPOSITORY}/branches" --jq '.[].name')
