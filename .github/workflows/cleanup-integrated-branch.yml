@@ -4,54 +4,75 @@ on:
   push:
     branches:
       - main
+  pull_request:
+    types:
+      - closed
 
 permissions:
   contents: write
 
 concurrency:
-  group: cleanup-integrated-branches-${{ github.ref }}
+  group: cleanup-integrated-branches-${{ github.repository }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: false
 
 jobs:
   delete-integrated-branches:
-    name: Delete temporary branches fully integrated into main
+    if: github.event_name == 'push' || (github.event_name == 'pull_request' && github.event.pull_request.merged == true)
+    name: Delete temporary branches after successful integration
     runs-on: ubuntu-latest
     steps:
-      - name: Delete fully integrated temporary branches
+      - name: Delete merged PR source branch and other fully integrated branches
         env:
           GH_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-          GITHUB_SHA: ${{ github.sha }}
+          PR_MERGED: ${{ github.event.pull_request.merged }}
+          PR_HEAD_BRANCH: ${{ github.event.pull_request.head.ref || '' }}
+          PR_HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name || '' }}
           PRESERVED_BRANCHES: ${{ vars.DASHA_PRESERVED_BRANCHES }}
         shell: bash
         run: |
           set -euo pipefail
           default_branch="$(gh api "repos/${GITHUB_REPOSITORY}" --jq '.default_branch')"
+          target_sha="$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/heads/${default_branch}" --jq '.object.sha')"
           IFS=',' read -r -a preserved <<< "${PRESERVED_BRANCHES:-}"
 
+          is_preserved() {
+            local candidate="$1"
+            for protected_branch in "${preserved[@]}"; do
+              if [[ "$candidate" == "$protected_branch" ]]; then
+                return 0
+              fi
+            done
+            return 1
+          }
+
+          # A merged PR is authoritative evidence that its same-repository source branch
+          # is no longer needed, including squash and rebase merges.
+          if [[ "$PR_MERGED" == "true" && "$PR_HEAD_REPO" == "$GITHUB_REPOSITORY" &&
+                -n "$PR_HEAD_BRANCH" && "$PR_HEAD_BRANCH" != "$default_branch" ]] &&
+                ! is_preserved "$PR_HEAD_BRANCH"; then
+            pr_branch_sha="$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/heads/${PR_HEAD_BRANCH}" --jq '.object.sha' 2>/dev/null || true)"
+            if [[ -n "$pr_branch_sha" ]]; then
+              echo "Deleting merged PR source branch: $PR_HEAD_BRANCH"
+              gh api --method DELETE "repos/${GITHUB_REPOSITORY}/git/refs/heads/${PR_HEAD_BRANCH}"
+            fi
+          fi
+
+          # Also remove branches fully integrated by direct fast-forward or merge commits.
           while IFS= read -r branch; do
             [[ -z "$branch" ]] && continue
             [[ "$branch" == "$default_branch" ]] && continue
-
-            keep=false
-            for protected_branch in "${preserved[@]}"; do
-              if [[ "$branch" == "$protected_branch" ]]; then
-                keep=true
-                break
-              fi
-            done
-            if [[ "$keep" == true ]]; then
+            if is_preserved "$branch"; then
               echo "Preserving explicitly designated branch: $branch"
               continue
             fi
 
             branch_sha="$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/heads/$branch" --jq '.object.sha' 2>/dev/null || true)"
             if [[ -z "$branch_sha" ]]; then
-              echo "Branch no longer exists: $branch"
               continue
             fi
 
-            comparison="$(gh api "repos/${GITHUB_REPOSITORY}/compare/${branch_sha}...${GITHUB_SHA}")"
+            comparison="$(gh api "repos/${GITHUB_REPOSITORY}/compare/${branch_sha}...${target_sha}")"
             status="$(jq -r '.status' <<< "$comparison")"
             behind_by="$(jq -r '.behind_by' <<< "$comparison")"
 
