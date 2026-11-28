@@ -46,7 +46,7 @@
 | CR-04 | Приоритет канонических источников и разрешение конфликтов | [Knowledge Management](../../professional-learning-system/core/knowledge-management.md) | Проверка противоречия Learning Capture |
 | CR-05 | Принцип прямой записи и отсутствие промежуточного Capture | [LEARNING-SYSTEM.md, Operating Cycle B](../../learning/LEARNING-SYSTEM.md) | Сопоставление с нижестоящими инструкциями |
 | CR-06 | Разделение аудита и изменений; запрет PR/merge без отдельного разрешения | [Governance §6](../../professional-learning-system/core/governance.md#6-управление-изменениями) | Аудит не является разрешением на исправление |
-| CR-07 | Целостность fingerprints и последовательности учебных модулей | [quality.yml](../../.github/workflows/quality.yml) и [manifest.json](../../../professional-learning-system/manifest.json) | Проверка результата CI |
+| CR-07 | Целостность fingerprints и последовательности учебных модулей | [quality.yml](../../.github/workflows/quality.yml) и [manifest.json](../../professional-learning-system/manifest.json) | Проверка результата CI |
 
 ## 4. Покрытие проверки
 
@@ -104,7 +104,7 @@
 | Последняя проверка | 2026-11-28, SHA `2e095f1feb62771c3360a0728e5ed40bb50ce68f` |
 | Требование | CR-04 / CR-05: инструкции должны соответствовать каноническому процессу и установленной иерархии |
 | Фактическое состояние | `learning/LEARNING-SYSTEM.md`, Operating Cycle B, запрещает промежуточный Capture и требует прямой записи в Learning Log. `professional-learning-system/learning-system/SKILL.md` и `plugin-skills/dasha-cross-project-learning.md` допускают optional capture template |
-| Доказательства | [Canonical Learning System](../../learning/LEARNING-SYSTEM.md); [Universal Skill](../../../professional-learning-system/learning-system/SKILL.md); [Plugin instruction](../../plugin-skills/dasha-cross-project-learning.md) |
+| Доказательства | [Canonical Learning System](../../learning/LEARNING-SYSTEM.md); [Universal Skill](../../professional-learning-system/learning-system/SKILL.md); [Plugin instruction](../../plugin-skills/dasha-cross-project-learning.md) |
 | Объяснение | Нижестоящие инструкции допускают workflow, который канонический документ запрещает как стандартный промежуточный этап. Приоритет канонического источника известен, но противоречие в документах остаётся |
 | Влияние | Возможны разные трактовки одного рабочего процесса в разных точках загрузки инструкций |
 | История | В настоящем аудите подтверждено чтением всех трёх документов; исправлений не выполнялось |
