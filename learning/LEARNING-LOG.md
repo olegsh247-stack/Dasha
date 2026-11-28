@@ -36,7 +36,7 @@ Routine execution, isolated facts and activities without a meaningful learning o
 
 ### Psychology domain — current curriculum and competency evidence
 
-The current approved Psychology curriculum and Module 4 development status are maintained in [`psychology/LEARNING-HISTORY.md`](../psychology/LEARNING-HISTORY.md) and the Psychology index. Current competency levels and their supporting evidence are maintained in [`psychology/COMPETENCY-REGISTER.md`](../psychology/COMPETENCY-REGISTER.md). Superseded lesson versions and chronological lesson-by-lesson history are not maintained as parallel records.
+The approved Psychology curriculum and stable lesson identifiers are maintained in [`psychology/LEARNING-HISTORY.md`](../psychology/LEARNING-HISTORY.md) and the Psychology index. Current competency levels and their supporting evidence are maintained in [`psychology/COMPETENCY-REGISTER.md`](../psychology/COMPETENCY-REGISTER.md). Superseded lesson versions and chronological lesson-by-lesson history are not maintained as parallel records.
 
 ### 2026-11-03 — Psychology consultation standard: concrete help during the session
 

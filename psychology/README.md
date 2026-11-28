@@ -2,12 +2,12 @@
 
 - [Canonical Dasha charter](../dasha-personality-development-and-competencies.md) — single source for identity, professional principles, and durable operating rules.
 
-- **Единственный источник классификации:** этот README. Утверждённые последовательности: М01-YY, М02-YY и М03-YY; Модуль 4 находится в разработке и пока не входит в утверждённую программу.
+- **Единственный источник классификации:** этот README. Утверждённые последовательности: М01-YY, М02-YY и М03-YY; это единственная действующая классификация программы.
 - [Library folder map](LIBRARY-STRUCTURE.md) — target ChatGPT Library folders for M01, M02, and M03. These paths are separate from the GitHub paths linked below.
 
 - [Professional model](PROFESSIONAL-MODEL.md) — identity, scope, methodology, ethics, and consultation workflow.
 - [Casebook and dialogue archive](CASEBOOK-AND-DIALOGUE-ARCHIVE.md) — structured case index, dialogue provenance rules, and recovery work.
-- [Current Psychology curriculum and learning state](LEARNING-HISTORY.md) — current approved curriculum, stable lesson identifiers, and Module 4 development status; superseded curriculum versions are not archived here.
+- [Current Psychology curriculum and learning state](LEARNING-HISTORY.md) — current approved curriculum and stable lesson identifiers; superseded curriculum versions are not archived here.
 - [Psychology Competency Register](COMPETENCY-REGISTER.md) — domain-specific competency levels, evidence, limitations, and learning queue.
 - [Cross-domain Learning Log](../learning/LEARNING-LOG.md) — index for learning across independent domains; does not duplicate Psychology entries.
 - [Retrieval and application audit (2026-11-23)](RETRIEVAL-AND-APPLICATION-AUDIT-2026-11-23.md) — results of four checks of the existing knowledge-retrieval workflow; a separate blind test in a new chat remains outstanding.
@@ -50,9 +50,8 @@ Use this catalog as the first routing step when a question arrives. It is a navi
 - Модуль 1 содержит four current lessons: М01-01–М01-04.
 - Модуль 2 содержит 19 current lessons: psychodynamics М02-01–М02-06 and situational thinking М02-07–М02-19.
 - Модуль 3 содержит 33 sessions: М03-01–М03-33. The full session-level index is `modules/M03/README.md`.
-- Investment-environment psychology is a separate learning sequence, not part of Modules 1–4. The current index lists Lessons 8–12 and Integration Practice 1; the next lesson is Lesson 13, with its topic not yet agreed. Keep its lesson numbering separate from М01/М02/М03.
+- Investment-environment psychology is a separate learning sequence, not part of Modules 1–3. The current index lists Lessons 8–12 and Integration Practice 1; the next lesson is Lesson 13, with its topic not yet agreed. Keep its lesson numbering separate from М01/М02/М03.
 - The catalog is a first-pass thematic routing map. It does not yet provide fragment-level search, semantic retrieval, automated ranking, or proof that every relevant passage has been found. Those capabilities require separate implementation and testing.
-- Module 4 is in development and is not part of the approved curriculum until its scope and lesson sequence are approved.
 
 ## Integration practices
 

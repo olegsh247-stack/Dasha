@@ -35,7 +35,6 @@ These levels describe evidence, not human credentials or professional certificat
 - **Module 1:** М01-01–М01-04 — four approved lessons.
 - **Module 2:** М02-01–М02-19 — one approved sequence: psychodynamics М02-01–М02-06 and situational thinking М02-07–М02-19.
 - **Module 3:** М03-01–М03-33 — 33 approved motivational-interviewing lessons; the sequence is complete.
-- **Module 4:** in development; not yet part of the approved curriculum.
 
 Completed lessons remain active curriculum materials while they remain in the approved program. A lesson keeps its identifier when revised; only its current canonical file is authoritative. Superseded lesson versions are not retained as competing curriculum entries.
 

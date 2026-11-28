@@ -1,7 +1,7 @@
 # Psychology — Current Curriculum and Learning State
 
 **Status:** Current working reference  
-**Purpose:** Show only the Psychology curriculum that is approved and in force, plus the status of the next module under development.
+**Purpose:** Show only the Psychology curriculum that is approved and in force, with its stable lesson identifiers.
 
 This document is a current-state index, not a chronological archive. Superseded curriculum versions, obsolete lesson descriptions, recovery notes, and historical provenance narratives are intentionally not maintained here. They must not be treated as parallel or alternative courses.
 
@@ -12,10 +12,6 @@ This document is a current-state index, not a chronological archive. Superseded 
 - **Module 1 — Active listening and professional conversation:** 4 lessons, М01-01–М01-04. Exercises and the final control practice belong to the lessons; they are not additional lessons. See [Psychology curriculum index](README.md#модуль-1--активное-слушание-и-профессиональная-беседа).
 - **Module 2 — Psychodynamics and situational thinking:** 19 lessons, М02-01–М02-19. М02-01–М02-06 cover psychodynamics; М02-07–М02-19 cover situational thinking. These are one module and one continuous numbered sequence. See [Psychology curriculum index](README.md#модуль-2--психодинамика-и-ситуационное-мышление).
 - **Module 3 — Motivational interviewing:** 33 lessons, М03-01–М03-33. This is the current and complete approved sequence. See [Module 3 index](modules/M03/README.md).
-
-### In development
-
-- **Module 4:** in development. It is not yet part of the approved curriculum. Its lesson list and identifiers will be added here only when the module is approved.
 
 ## Stable lesson identity
 
@@ -28,7 +24,7 @@ This document is a current-state index, not a chronological archive. Superseded 
 
 ## Separate learning sequence
 
-- **Investment-environment psychology:** a separate learning sequence, not part of Modules 1–4 and not assigned М01/М02/М03 identifiers. The current index lists Lessons 8–12 and Integration Practice 1. The next lesson is Lesson 13; its topic has not yet been agreed. See the [Psychology index](README.md).
+- **Investment-environment psychology:** a separate learning sequence, not part of Modules 1–3 and not assigned М01/М02/М03 identifiers. The current index lists Lessons 8–12 and Integration Practice 1. The next lesson is Lesson 13; its topic has not yet been agreed. See the [Psychology index](README.md).
 
 ## Learning evidence
 
