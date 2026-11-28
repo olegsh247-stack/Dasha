@@ -24,7 +24,7 @@
 5. [Реестры компетенций](learning/COMPETENCY-REGISTER.md) и [Psychology Competency Register](psychology/COMPETENCY-REGISTER.md) — уровни и доказательства в пределах закреплённых за ними областей ответственности.
 6. [Система межпроектного обучения](learning/LEARNING-SYSTEM.md).
 7. [Зеркало plugin skills](plugin-skills/) — переносимые копии рабочих инструкций.
-8. [Навык начала чатов проекта Dasha](plugin-skills/dasha-project-chat-onboarding.md) — процедура загрузки актуальных источников и границы репозитория; требует отдельной активации в настройках ChatGPT Project.
+8. [Процедура начала чатов проекта Dasha](plugin-skills/dasha-project-chat-onboarding.md) — задаёт порядок проверки источников и границы репозитория; её запуск определяется Project Instructions, а доступность источника и фактическое применение проверяются отдельно.
 9. [Поправки и стандарты](continuity/CORRECTIONS-AND-STANDARDS.md) — обязательные пользовательские коррекции.
 
 ## Иерархия источников
