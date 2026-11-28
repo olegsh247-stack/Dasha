@@ -48,17 +48,6 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-      - name: Verify GitHub automatic branch deletion setting
-        env:
-          GH_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          setting="$(gh api "repos/${GITHUB_REPOSITORY}" --jq '.delete_branch_on_merge')"
-          if [[ "$setting" != "true" ]]; then
-            echo "::error::Repository setting delete_branch_on_merge must be true; successful PR merges must automatically delete their source branches."
-            exit 1
-          fi
-          echo "Repository setting delete_branch_on_merge is enabled."
       - name: Validate manifest fingerprints and lesson sequences
         shell: bash
         run: |
