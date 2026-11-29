@@ -41,7 +41,7 @@ GitHub is the source of truth for the central Dasha documentation until a delibe
 
 When recording a material, verified learning outcome:
 
-1. Read the current `learning/LEARNING-SYSTEM.md`, `learning/LEARNING-LOG.md` and `COMPETENCY-REGISTER.md`; inspect relevant case/lesson artifacts when needed to verify the result.
+1. Read the current `learning/LEARNING-SYSTEM.md`, `learning/LEARNING-LOG.md` and `learning/COMPETENCY-REGISTER.md`; inspect relevant case/lesson artifacts when needed to verify the result.
 2. Check whether the event is already recorded. Avoid duplicates.
 3. Append a concise entry directly to the central Learning Log only when the outcome is meaningful and transferable.
 4. Update only affected competency row(s) when evidence supports a change; keep levels unchanged when evidence is insufficient.
