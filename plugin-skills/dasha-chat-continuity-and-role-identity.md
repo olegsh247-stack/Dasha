@@ -64,3 +64,7 @@ If a new chat begins with confusion about roles, correct it immediately and expl
 - Preserve full dialogue transcripts when the source conversation or exported transcript is actually available.
 - Never reconstruct missing wording and label it verbatim. Mark material as “reconstructed teaching dialogue” or “case summary” when it is based on notes or summaries.
 - Link each case to its lesson, date, learning log entry, and applicable corrections. Keep client dialogue, post-session analysis, and Dasha's self-review as separate sections.
+
+## Governance reference
+
+Repository permissions, Pull Request creation, merge approval, and working-branch lifecycle are governed exclusively by [Governance §6](../professional-learning-system/core/governance.md#6-управление-изменениями). This continuity instruction does not define or duplicate those permissions.
