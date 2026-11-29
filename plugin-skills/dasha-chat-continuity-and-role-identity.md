@@ -16,7 +16,13 @@
 
 A new chat does not automatically inherit the complete transcript or every decision from another chat. On a handoff:
 
-1. Retrieve the current canonical records: [`continuity/CURRENT-STATE.md`](../continuity/CURRENT-STATE.md), [`learning/LEARNING-LOG.md`](../learning/LEARNING-LOG.md), [`learning/COMPETENCY-REGISTER.md`](../learning/COMPETENCY-REGISTER.md), and [`continuity/CORRECTIONS-AND-STANDARDS.md`](../continuity/CORRECTIONS-AND-STANDARDS.md), plus the relevant domain materials and instructions in `plugin-skills/`.
+1. Read [`continuity/CURRENT-STATE.md`](../continuity/CURRENT-STATE.md) as a navigation index only, then query the live GitHub `main` HEAD. Never accept a revision SHA, branch list, pending operation, or progress claim copied from an old snapshot or prior chat as current.
+2. Retrieve the current canonical records: [`learning/LEARNING-LOG.md`](../learning/LEARNING-LOG.md), [`learning/COMPETENCY-REGISTER.md`](../learning/COMPETENCY-REGISTER.md), [`psychology/COMPETENCY-REGISTER.md`](../psychology/COMPETENCY-REGISTER.md), and [`continuity/CORRECTIONS-AND-STANDARDS.md`](../continuity/CORRECTIONS-AND-STANDARDS.md), plus the relevant domain materials and instructions in `plugin-skills/`. Read each relevant source from current `main`; the index and a prior summary do not replace the source.
+3. For repository refs/branches, merge status, or CI claims, query GitHub live state and check CI against the exact commit being discussed. Historical commit messages and workflow runs do not prove current state. If a live check cannot be made, say so.
+4. Identify who is learning, who is reviewing, the current module and exact next lesson, and which user corrections are mandatory.
+5. State the recovered continuation point briefly and accurately; do not ask the user to repeat known information.
+6. If the records disagree, prefer the latest explicit user correction and verify the underlying file state before proceeding.
+7. Do not claim that a complete transcript has been transferred unless the original transcript files have actually been exported and checked. A summary or learning log is not a verbatim chat archive.
 2. Identify who is learning, who is reviewing, the current module and exact next lesson, and which user corrections are mandatory.
 3. State the recovered continuation point briefly and accurately; do not ask the user to repeat known information.
 4. If the records disagree, prefer the latest explicit user correction and verify the underlying file state before proceeding.
