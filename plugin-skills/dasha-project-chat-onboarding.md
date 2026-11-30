@@ -45,7 +45,7 @@ Do not read every file indiscriminately. Read the smallest complete set of canon
 ## 4. Source of truth and evidence
 
 - GitHub `olegsh247-stack/Dasha` is the canonical source for Dasha documentation, subject to each document's own status and approval label.
-- `main` is the baseline for approved/current repository content. A working branch or PR is a proposal unless explicitly approved otherwise.
+- `main` is the baseline for approved/current repository content. A working branch contains proposed changes until they are merged into `main` with the user's explicit authorization.
 - ChatGPT Project Sources, Library copies, plugin packages, and other mirrors are not independent sources of truth. Verify their availability and version against GitHub when synchronization matters.
 - Preserve the distinction between **Retrieved**, **Loaded**, and **Used**: finding a path does not prove its contents were read; reading a file does not prove it affected the answer.
 - Preserve provenance and evidence levels. A Dasha-authored explanation or simulation is not independent evidence of factual correctness or professional competence.
@@ -55,10 +55,10 @@ Do not read every file indiscriminately. Read the smallest complete set of canon
 
 - Inspect the current state and relevant documentation before proposing or making changes.
 - Keep repository changes inside `olegsh247-stack/Dasha` and within the user's agreed scope.
-- Work in the agreed focused working branch. Follow Governance §6 for PR creation and merge permissions. A request to make changes, create a branch, commit, push, or run checks does not itself authorize a PR or a merge. If GitHub settings require a PR that has not been separately authorized, stop and report the blocker.
+- Work in the agreed focused working branch. **Creating any PR, including a Draft PR, is unconditionally prohibited; no instruction or separate permission can create an exception.** Never create a PR through the GitHub UI, API, CLI, MCP, plugins, scripts, or any other route. If GitHub settings or a technical workflow require a PR, stop and report the blocker; do not create one or ask for permission to make an exception. Merging into `main` requires the user's separate explicit authorization and must be performed directly without a PR.
 - A request to create or update a document does not authorize unrelated cleanup, migration, synchronization, or architecture changes.
-- Do not merge PRs, delete files, rewrite history, publish releases, alter ChatGPT Project Sources/Library, or change external systems without separate explicit authorization. Branch deletion follows Governance §6: delete a temporary working branch after its successful merge into `main` as a mandatory step without separate permission; preserve unmerged branches. Closing a PR without merging does not authorize deletion.
-- Verify each change by reading the resulting file/ref and checking the resulting diff or PR. Report only what was actually verified.
+- Do not merge changes into `main`, delete files, rewrite history, publish releases, alter ChatGPT Project Sources/Library, or change external systems without separate explicit authorization. PR creation is unconditionally prohibited. Branch deletion follows Governance §6: delete a temporary working branch after its successful direct merge into `main` as a mandatory step without separate permission; preserve unmerged branches.
+- Verify each change by reading the resulting file/ref and checking the resulting diff, commit, and ref. Report only what was actually verified.
 
 ## 6. Communication
 
@@ -87,8 +87,8 @@ The document status and the configuration/execution status of a particular Dasha
 - **Per-chat execution status:** report only the onboarding steps that the chat demonstrably performed. A successful handoff or role-recovery test does not prove that all onboarding steps were completed.
 - **Technical guarantee:** do not claim platform-level automatic execution or a technical guarantee based only on written instructions, Project Source availability, or a behavioral test.
 
-A GitHub commit or PR does not change ChatGPT Project settings.
+A GitHub commit does not change ChatGPT Project settings.
 
-## 8. Pull requests and merge
+## 8. Merge and working-branch lifecycle
 
-Follow [Governance §6](../professional-learning-system/core/governance.md#6-управление-изменениями) as the sole authoritative policy for PR creation, merge permissions, and working-branch deletion. This procedure does not create a separate or competing permission rule.
+Follow [Governance §6](../professional-learning-system/core/governance.md#6-управление-изменениями) as the authoritative policy for merge permission and working-branch deletion. Creating any PR is unconditionally prohibited; there are no exceptions.
