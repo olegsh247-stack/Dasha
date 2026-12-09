@@ -1,0 +1,336 @@
+# Dasha — Implementation & Verification Map
+
+**Status:** Draft 1.0  
+**Type:** implementation maturity and verification map  
+**Repository snapshot reviewed:** `olegsh247-stack/Dasha`, `main` @ `1f35c2f904383dd6d2d08d5571c31b59341f60d9`.  
+**Purpose:** distinguish what is conceptually defined, documented, implemented, integrated and verified.
+
+## 1. Method
+
+### 1.1. Maturity scale
+
+| Level | Status | Required evidence |
+|---|---|---|
+| M0 | Conceptually defined | Purpose, responsibilities and boundaries are described |
+| M1 | Documented | Current normative or operational documentation exists |
+| M2 | Implemented | A working technical or operational mechanism exists and has been exercised |
+| M3 | Integrated | The mechanism is connected to the relevant workflows and dependencies |
+| M4 | Verified | Repeatable tests or independent evidence confirm operation within a stated scope |
+
+A maturity level is assigned to a specific function or component, not automatically to Dasha as a whole. A document alone supports M1, not M2. A configuration file alone does not prove a successful run. A successful run does not by itself prove system-wide behavior.
+
+### 1.2. Evidence types
+
+- **DOC** — canonical documentation.
+- **CODE** — executable code or technical configuration.
+- **RUN** — actual execution record.
+- **TEST** — functional or technical test result.
+- **BASELINE** — comparable behavioral evaluation.
+- **TRACE** — inspectable execution trace.
+- **REVIEW** — independent review of a result.
+
+Self-report is not a substitute for technical evidence.
+
+### 1.3. Scope limitation
+
+This map assesses the inspected GitHub repository and documented procedures. It cannot establish the presence or absence of capabilities inside the ChatGPT platform runtime that are not exposed in the repository.
+
+## 2. Repository-level findings
+
+At the reviewed snapshot:
+
+- Architecture 2 exists as a conceptual and logical specification.
+- Core operational functions are documented.
+- Learning materials, logs and competency registers exist.
+- Selected repository automation is configured through GitHub Actions.
+- An executable Knowledge Router and Knowledge Index were not confirmed.
+- A separate Evidence Engine and Evaluation Engine were not confirmed.
+- A general automated integration bus was not confirmed.
+- Full automatic synchronization across GitHub, Library and Plugin was not confirmed.
+
+The repository is primarily a canonical documentation and knowledge base with selected automation.
+
+## 3. Function maturity map
+
+### 3.1. Knowledge
+
+**Canonical source:** `professional-learning-system/core/knowledge-management.md`.
+
+**Documented capabilities:** source authority and ownership, information types, retrieval, provenance, Learning State, Evidence Level, attribution, migration, synchronization and integrity controls.
+
+**Current assessment:**
+- Conceptually defined: yes.
+- Documented: yes.
+- Implemented: partially, through documented operational procedures and repository practices.
+- Integrated: partially, through use in work sessions.
+- Verified: limited evidence from historical retrieval and baseline exercises.
+
+**Not confirmed:** a separate executable Knowledge Router, technical Knowledge Index, automated curation lifecycle, or complete machine-verifiable tracing of loaded and used material.
+
+**Assessment:** M1, with partial operational realization. Do not claim M2 for an independent software component without execution evidence.
+
+**Next verification:** test source discovery, retrieval relevance, project separation, source conflict handling, missing-source recognition, and the distinction between Retrieved, Loaded and Used.
+
+### 3.2. Learning
+
+**Canonical sources:** `professional-learning-system/learning-system/SKILL.md`, `learning/LEARNING-SYSTEM.md`, and `learning/COMPETENCY-REGISTER.md`.
+
+**Documented capabilities:** learning methodology, objectives, curricula, practice, feedback, Learning Log, competency registers and evidence requirements.
+
+**Current assessment:**
+- Conceptually defined: yes.
+- Documented: yes.
+- Implemented: partially, through operational learning processes and records.
+- Integrated: partially, through learning sessions and competency records.
+- Verified: limited to specific learning outcomes and evidence records.
+
+**Gap:** normative E0–E5 definitions are currently in Knowledge Management. The target model assigns normative ownership to Learning.
+
+**Not confirmed:** a standalone Learning Engine, automated progress management, independent automated competency assessment, or full integration of learning results with all System mechanisms.
+
+**Assessment:** M1, with active documented operating procedures.
+
+**Next verification:** align E0–E5 definitions, the Universal Learning Skill and competency registers; test that evidence is sufficient before any competency-level change.
+
+### 3.3. Evidence
+
+**Current sources:** Knowledge Management and Quality.
+
+**Documented capabilities:** provenance, attribution, source relevance, evidence levels, uncertainty and audit evidence requirements.
+
+**Current assessment:**
+- Conceptually defined: partially.
+- Documented: yes, but distributed.
+- Implemented as a separate mechanism: not confirmed.
+- Integrated: partially through Knowledge and Quality procedures.
+- Verified: selected evidence checks occur in specific audit and learning tasks.
+
+**Gap:** no single bounded generic Evidence specification was confirmed in the reviewed snapshot.
+
+**Assessment:** M1, distributed across existing documents.
+
+**Next verification:** test claim classification, essential premises, source relevance, sufficiency, corroboration, contradictions, scope, uncertainty and revision triggers.
+
+### 3.4. Governance
+
+**Canonical source:** `professional-learning-system/core/governance.md`.
+
+**Documented capabilities:** authority, permissions, prohibitions, external-change control, project boundaries, GitHub rules and pre-action authorization checks.
+
+**Current assessment:**
+- Conceptually defined: yes.
+- Documented: yes.
+- Implemented: partially as operational procedures.
+- Integrated: partially in work involving external systems.
+- Verified: limited to individual action checks and change-control cases.
+
+**Not confirmed:** a universal technical enforcement mechanism for every operation or a centralized machine-verifiable log of every authorization decision.
+
+**Assessment:** M1, with documented operating procedures.
+
+**Next verification:** test unauthorized actions, incomplete permissions, side effects, scope mismatches and separation of permissions between branch creation, file writes, commits, pushes, merges and other operations.
+
+### 3.5. Evaluation
+
+**Current sources:** Architecture 2, Baseline A protocol and Quality materials.
+
+**Documented capabilities:** baseline planning, criteria and historical evaluation.
+
+**Current assessment:**
+- Conceptually defined: partially.
+- Documented: partially.
+- Implemented: separate evaluation exercises have been performed.
+- Integrated as a permanent system: not confirmed.
+- Verified: Baseline A is historical evidence within its limited scope.
+
+**Baseline A:** completed 11.11.2026; three evaluated reports; 478/480 points (99.58%); PASS. It is a historical control point and does not establish full Architecture 2 implementation or current system-wide performance.
+
+**Baseline B:** not conducted; conditional.
+
+**Baseline C:** planned; not conducted. It cannot be marked complete before relevant implementation and verification.
+
+**Not confirmed:** a permanent Evaluation Engine, unified benchmark suite, independent assessment workflow, automated behavioral regression system or central Evaluation results registry.
+
+**Assessment:** M1 for the documented model; historical evaluation cycles exist, but a complete Evaluation system is not confirmed.
+
+**Next verification:** define an Evaluation Protocol with test cases, rubrics, independence requirements, reproducibility rules and regression criteria before the next baseline.
+
+### 3.6. Quality
+
+**Canonical source:** `professional-learning-system/core/quality.md`; technical workflow: `.github/workflows/quality.yml`.
+
+**Documented capabilities:** Quality Standard, Evidence-Based Audit Standard, review criteria and repository checks.
+
+**Configured automation includes:** Markdown lint, Markdown link checks, manifest fingerprint checks and learning-sequence checks.
+
+**Current assessment:**
+- Conceptually defined: yes.
+- Documented: yes.
+- Implemented: yes, for selected repository checks.
+- Integrated: yes, through configured GitHub Actions workflows.
+- Verified: current run evidence for the reviewed commit must be checked before assigning M4.
+
+**Boundary:** repository automation verifies selected repository properties. It does not evaluate the entire Dasha system or prove behavioral quality.
+
+**Assessment:** M2 for limited repository automation; M3 for configured workflow integration; M4 is not assigned without successful run evidence for the relevant commit.
+
+**Next verification:** inspect workflow runs for the exact target SHA, verify each job outcome and confirm expected failure behavior using controlled test cases where safe.
+
+### 3.7. Communication
+
+**Canonical source:** `professional-learning-system/core/communication.md`.
+
+**Documented capabilities:** dialogue rules, feedback, reporting, status communication, limitations and uncertainty disclosure.
+
+**Current assessment:**
+- Conceptually defined: yes.
+- Documented: yes.
+- Implemented: partially through dialog interaction.
+- Integrated: interaction through the ChatGPT conversation platform is present.
+- Verified: a comprehensive cross-mechanism test suite was not confirmed.
+
+**Not confirmed:** a universal technical transport between mechanisms, automated completeness checks for all internal handoffs or a separate message-routing service.
+
+**Assessment:** M1 with partial operational realization through the dialog platform.
+
+**Next verification:** test status handoffs, error communication, uncertainty disclosure, user-facing reporting and escalation of blocked actions.
+
+### 3.8. Error Management
+
+**Canonical source:** `professional-learning-system/core/error-management.md`.
+
+**Documented capabilities:** error registration, impact assessment, causal analysis, corrective actions, repeat checks and prevention.
+
+**Current assessment:**
+- Conceptually defined: yes.
+- Documented: yes.
+- Implemented: partially as a manual operating process.
+- Integrated: partially through audits and corrective work.
+- Verified: individual corrections have been checked in specific cases; a complete systematic test was not confirmed.
+
+**Not confirmed:** a unified technical error-management system, automated routing, recurrence statistics or automatic closure control.
+
+**Assessment:** M1 with documented operating procedures.
+
+**Next verification:** trace several cases through detection → impact → cause → correction → recheck → closure evidence → prevention.
+
+### 3.9. Continuity
+
+**Canonical sources:** `continuity/CURRENT-STATE.md` and `plugin-skills/dasha-chat-continuity-and-role-identity.md`.
+
+**Documented capabilities:** canonical-source navigation, live repository recovery, decision continuity, context restoration and next-step preservation.
+
+**Current assessment:**
+- Conceptually defined: yes.
+- Documented: yes.
+- Implemented: partially as a recovery procedure.
+- Integrated: partially in work sessions.
+- Verified: individual recovery exercises exist; a systematic independent test was not confirmed.
+
+**Not confirmed:** guaranteed automatic transfer of complete context between chats or automatic synchronization of every external source.
+
+**Assessment:** M1 with manual operating procedures.
+
+**Next verification:** conduct a fresh-chat recovery test and check sources, decisions, constraints, project boundaries and the correct next step against live primary sources.
+
+### 3.10. Implementation Layer
+
+**Confirmed technical artifacts:** GitHub Actions workflows, repository manifest and fingerprints, documentation checks and learning-sequence checks.
+
+**Not confirmed in the inspected repository tree:** a standalone executable Dasha application, Knowledge Router, Knowledge Index, Evidence Engine, Evaluation Engine or general mechanism integration bus.
+
+**Assessment:** M2–M3 for selected repository automation only. The overall implementation of Architecture 2 mechanisms is not confirmed.
+
+**Next verification:** prepare a component map with responsibilities, inputs, outputs, dependencies, execution environment, ownership, tests and recovery behavior. Do not begin development solely to satisfy an architectural diagram.
+
+## 4. Maturity summary
+
+| Function | Documented | Implemented | Integrated | Verified |
+|---|---|---|---|---|
+| Knowledge | Yes | Partial, operational | Partial | Limited |
+| Learning | Yes | Partial, operational | Partial | Limited |
+| Evidence | Yes, distributed | Separate mechanism not confirmed | Partial | Limited |
+| Governance | Yes | Partial, procedural | Partial | Limited |
+| Evaluation | Partial | Separate exercises | Permanent integration not confirmed | Baseline A, historical scope |
+| Quality | Yes | Yes, selected repository checks | Yes, configured workflows | Requires live run evidence |
+| Communication | Yes | Partial, dialog operation | Through dialog platform | Comprehensive test not confirmed |
+| Error Management | Yes | Partial, procedural | Partial | Individual cases |
+| Continuity | Yes | Partial, procedural | Partial | Individual cases |
+| Implementation Layer | Partial | Selected automation | Selected workflows | Requires live run evidence |
+
+This table is not a numerical rating of Dasha as a whole. It separates the kinds of evidence available for each function.
+
+## 5. Priority gaps
+
+### P1 — Architecture and ownership
+
+- Separate Knowledge, Evidence, Quality and Evaluation responsibilities.
+- Transfer normative E0–E5 ownership to Learning.
+- Represent Evaluation as a distinct logical System function.
+- Represent Communication, Error Management and Continuity explicitly.
+- Separate Implementation Layer from functional mechanisms.
+- Resolve the canonical Project Registry source.
+
+### P2 — Evidence of operation
+
+- Verify actual GitHub Actions runs for a specific commit.
+- Build repeatable Retrieval tests.
+- Define an independent Evaluation Protocol.
+- Test fresh-chat context recovery.
+- Test the full Error Management lifecycle.
+- Test Governance permission boundaries.
+
+### P3 — Technical implementation
+
+- Clarify requirements for Router and Index.
+- Define minimum interfaces between functions.
+- Establish whether current documented procedures are insufficient.
+- Avoid adding infrastructure without a demonstrated operational need.
+
+## 6. Criteria before technical implementation
+
+A separate technical component should be considered only when:
+
+1. Its functional responsibility is defined.
+2. Its normative owner is assigned.
+3. Inputs and outputs are specified.
+4. Dependencies and constraints are known.
+5. A measurable outcome is established.
+6. The insufficiency of the existing procedure is demonstrated.
+7. Tests and acceptance criteria are defined.
+8. Security and authorization requirements are specified.
+9. Verification and recovery methods are defined.
+
+If existing documentation and procedures reliably solve the problem, a new software component is not required.
+
+## 7. Proposed verification sequence
+
+| Stage | Work | Expected result |
+|---|---|---|
+| V1 | Inspect GitHub Actions for the target commit | Confirmed automation status |
+| V2 | Test Knowledge / Retrieval | Measured search and context behavior |
+| V3 | Test Evidence | Claim-substantiation behavior |
+| V4 | Test Governance | Permission and prohibition compliance |
+| V5 | Test Learning | Correct E0–E5 ownership and evidence handling |
+| V6 | Define Evaluation Protocol | Reproducible evaluation method |
+| V7 | Test Communication / Continuity | Reliable handoffs and context recovery |
+| V8 | Test Error Management | Complete correction lifecycle |
+
+This sequence is a planning proposal. It does not itself authorize external actions or repository changes.
+
+## 8. Overall assessment
+
+Dasha has a developed documented architecture, normative rules, learning processes, registers, operating procedures and selected repository automation.
+
+However, full executable implementation of the Architecture 2 system mechanisms is not confirmed by the inspected repository.
+
+The principal gap is between:
+
+- normative architecture;
+- operational procedures;
+- technical implementation;
+- independent evidence of results.
+
+The rational next step is to complete architectural alignment and verify existing technical capabilities before deciding whether to implement individual components.
+
+**Do not build infrastructure for its own sake. Every new component must close a specific, demonstrated gap and have a verifiable benefit.**
