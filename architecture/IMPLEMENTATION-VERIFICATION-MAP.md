@@ -1,6 +1,6 @@
 # Dasha — Implementation & Verification Map
 
-**Status:** Draft 1.0  
+**Status:** Draft 1.1 — assessment draft; taxonomy remains proposed  
 **Type:** implementation maturity and verification map  
 **Repository snapshot reviewed:** `olegsh247-stack/Dasha`, `main` @ `1f35c2f904383dd6d2d08d5571c31b59341f60d9`.  
 **Purpose:** distinguish what is conceptually defined, documented, implemented, integrated and verified.
@@ -48,9 +48,11 @@ At the reviewed snapshot:
 - A general automated integration bus was not confirmed.
 - Full automatic synchronization across GitHub, Library and Plugin was not confirmed.
 
-The repository is primarily a canonical documentation and knowledge base with selected automation.
+The repository is primarily a canonical documentation and knowledge base with selected automation. The maturity assessments below are scoped to the inspected repository snapshot and do not claim access to unexposed ChatGPT platform runtime capabilities.
 
 ## 3. Function maturity map
+
+For this assessment, the proposed classification is: Knowledge, Learning, Evidence, Governance and Evaluation as **System mechanisms**; Quality, Communication, Error Management and Continuity as **cross-cutting functions**; and Implementation as a separate **realization layer**. This classification is not yet an approved amendment to canonical Architecture 2.
 
 ### 3.1. Knowledge
 
@@ -84,13 +86,13 @@ The repository is primarily a canonical documentation and knowledge base with se
 - Integrated: partially, through learning sessions and competency records.
 - Verified: limited to specific learning outcomes and evidence records.
 
-**Gap:** normative E0–E5 definitions are currently in Knowledge Management. The target model assigns normative ownership to Learning.
+**Gap:** normative E0–E5 definitions are currently in Knowledge Management. The proposed model assigns normative ownership to Learning, but that transfer has not been approved or completed. Until canonical documents are changed, Knowledge Management remains the current documented source.
 
 **Not confirmed:** a standalone Learning Engine, automated progress management, independent automated competency assessment, or full integration of learning results with all System mechanisms.
 
 **Assessment:** M1, with active documented operating procedures.
 
-**Next verification:** align E0–E5 definitions, the Universal Learning Skill and competency registers; test that evidence is sufficient before any competency-level change.
+**Next alignment step (pending decision):** if the ownership proposal is approved, align E0–E5 definitions, the Universal Learning Skill and competency registers; then test that evidence is sufficient before any competency-level change.
 
 ### 3.3. Evidence
 
@@ -168,13 +170,15 @@ The repository is primarily a canonical documentation and knowledge base with se
 - Documented: yes.
 - Implemented: yes, for selected repository checks.
 - Integrated: yes, through configured GitHub Actions workflows.
-- Verified: current run evidence for the reviewed commit must be checked before assigning M4.
+- Verified: the latest inspected run for the reviewed `main` commit is mixed and does not establish a successful full workflow.
+
+**Latest inspected run:** GitHub Actions run `48378935410` for `main` commit `1f35c2f904383dd6d2d08d5571c31b59341f60d9`: Markdown lint job — cancelled; Markdown link check — successful; manifest and curriculum invariant validation — failed. The failure cause was not established in this review and is not inferred here.
 
 **Boundary:** repository automation verifies selected repository properties. It does not evaluate the entire Dasha system or prove behavioral quality.
 
-**Assessment:** M2 for limited repository automation; M3 for configured workflow integration; M4 is not assigned without successful run evidence for the relevant commit.
+**Assessment:** M2 for the existence and execution of selected repository checks; M3 for their configured workflow integration. The latest run is not a successful full pass, so M4 is not assigned.
 
-**Next verification:** inspect workflow runs for the exact target SHA, verify each job outcome and confirm expected failure behavior using controlled test cases where safe.
+**Next verification:** inspect the failed validation job logs, correct the underlying issue under separate authorization if needed, then verify every job on the exact target SHA.
 
 ### 3.7. Communication
 
@@ -252,7 +256,7 @@ The repository is primarily a canonical documentation and knowledge base with se
 | Evidence | Yes, distributed | Separate mechanism not confirmed | Partial | Limited |
 | Governance | Yes | Partial, procedural | Partial | Limited |
 | Evaluation | Partial | Separate exercises | Permanent integration not confirmed | Baseline A, historical scope |
-| Quality | Yes | Yes, selected repository checks | Yes, configured workflows | Requires live run evidence |
+| Quality | Yes | Yes, selected repository checks | Yes, configured workflows | Latest inspected run mixed: one check passed, one failed, one cancelled; no M4 |
 | Communication | Yes | Partial, dialog operation | Through dialog platform | Comprehensive test not confirmed |
 | Error Management | Yes | Partial, procedural | Partial | Individual cases |
 | Continuity | Yes | Partial, procedural | Partial | Individual cases |
@@ -265,7 +269,7 @@ This table is not a numerical rating of Dasha as a whole. It separates the kinds
 ### P1 — Architecture and ownership
 
 - Separate Knowledge, Evidence, Quality and Evaluation responsibilities.
-- Transfer normative E0–E5 ownership to Learning.
+- Decide whether to transfer normative E0–E5 ownership to Learning; if approved, complete and verify the migration.
 - Represent Evaluation as a distinct logical System function.
 - Represent Communication, Error Management and Continuity explicitly.
 - Separate Implementation Layer from functional mechanisms.

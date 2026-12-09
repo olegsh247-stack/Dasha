@@ -1,27 +1,32 @@
 # Dasha — Architecture Reconciliation
 
-**Status:** Draft 1.0  
+**Status:** Draft 1.1 — proposed reconciliation; approval not recorded  
 **Purpose:** reconcile the current Architecture 2 model with the documented functions, ownership boundaries, and implementation evidence.  
 **Repository snapshot reviewed:** `olegsh247-stack/Dasha`, `main` @ `1f35c2f904383dd6d2d08d5571c31b59341f60d9`.  
 **Scope:** documentation and repository state visible at the stated commit. This is not an audit of the entire ChatGPT platform or any unexposed runtime.
 
 ## 1. Executive conclusion
 
+**Decision status:** the reviewed canonical materials do not record approval of the revised function taxonomy in this document. The reconciliation is therefore a proposal for review, not a replacement for the current Architecture 2 specification.
+
 Architecture 2 provides a coherent high-level structure, but its current System list does not fully represent the documented operating functions. Several responsibilities are distributed across documents, some ownership boundaries are inconsistent, and the architecture does not consistently distinguish functional mechanisms from implementation components.
 
-The agreed target model retains the existing structural blocks and clarifies the System mechanisms:
+The proposed target model, pending an explicit architecture decision, retains the existing structural blocks and distinguishes five System mechanisms from four cross-cutting functions:
 
+**System mechanisms**
 - Knowledge
 - Learning
 - Evidence
 - Governance
 - Evaluation
+
+**Cross-cutting functions**
 - Quality
 - Communication
 - Error Management
 - Continuity
 
-Implementation is represented as a separate realization layer rather than a peer System mechanism.
+**Implementation Layer** is a separate realization layer, not a peer System mechanism. This taxonomy is a proposal in this draft; it must not be described as adopted Architecture 2 until approved.
 
 The repository contains a substantial documented operating model and selected automation for repository checks. The inspected tree does not confirm executable implementations of a Knowledge Router, Knowledge Index, Evidence Engine, Evaluation Engine, or a general integration bus. Documentation must not be represented as proof that these components run.
 
@@ -189,7 +194,7 @@ The current architecture groups retrieval and quality control together. This gro
 
 | ID | Finding | Required resolution | Priority |
 |---|---|---|---|
-| AR-01 | Architecture 2 function list does not fully match the documented operating functions | Align architecture with the agreed function model | High |
+| AR-01 | Architecture 2 function list does not fully match the documented operating functions | Review and, if approved, align architecture with the proposed function model | High |
 | AR-02 | Normative E0–E5 definitions are located in Knowledge Management | Transfer normative ownership to Learning; retain references in Knowledge | High |
 | AR-03 | Evidence responsibilities are distributed | Define a distinct Evidence responsibility and interface | High |
 | AR-04 | Evaluation is not a distinct System mechanism | Add Evaluation as a logical System function | High |
@@ -201,7 +206,7 @@ The current architecture groups retrieval and quality control together. This gro
 | AR-10 | Dedicated external Project Registry source was not identified | Decide canonical location or designation | Medium |
 | AR-11 | Retrieval & Quality Control overlaps several functional responsibilities | Assign component responsibilities to their owning functions | Medium |
 
-## 7. Agreed target architecture
+## 7. Proposed target architecture (pending approval)
 
 ### Structural layers
 
@@ -228,7 +233,7 @@ The current architecture groups retrieval and quality control together. This gro
 
 Quality remains a distinct function with its own standards and interfaces. Its cross-cutting application does not make it an authority over Evidence or Evaluation.
 
-The exact placement of cross-cutting functions in the Architecture 2 diagram is a presentation decision; their responsibility boundaries are not optional.
+The exact placement of cross-cutting functions in the Architecture 2 diagram is a presentation decision. The classification and responsibility boundaries remain proposals until the architecture decision is approved.
 
 ## 8. Required documentation alignment
 
@@ -271,8 +276,8 @@ These are logical contracts; they do not assert the existence of automated APIs 
 
 ## 11. Conclusion and next phase
 
-The agreed architecture separates functional responsibility from structural organization and technical realization. The most important corrections are the Learning ownership of E0–E5, a distinct Evidence function, explicit Evaluation, explicit cross-cutting functions, and a separate Implementation Layer.
+The proposed architecture separates functional responsibility from structural organization and technical realization. Its proposed changes include Learning ownership of E0–E5, a distinct Evidence function, explicit Evaluation, explicit cross-cutting functions, and a separate Implementation Layer. None of these changes should be treated as adopted solely on the basis of this draft.
 
-The next planning artifact is [Implementation & Verification Map](IMPLEMENTATION-VERIFICATION-MAP.md), which assesses maturity and evidence for each mechanism. It does not authorize technical implementation.
+The next planning artifact is [Implementation & Verification Map](IMPLEMENTATION-VERIFICATION-MAP.md), which assesses maturity and evidence against the proposed taxonomy. It does not approve the taxonomy or authorize technical implementation.
 
 **Architecture is a model of responsibilities and boundaries. A documented component is not a running component; a running component is not an integrated component; and integration is not proof of verified performance.**
