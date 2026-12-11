@@ -9,15 +9,15 @@
 
 ### 1.1. Maturity scale
 
-| Level | Status | Required evidence |
+| Level | Status | Minimum supporting evidence |
 |---|---|---|
-| M0 | Conceptually defined | Purpose, responsibilities and boundaries are described |
-| M1 | Documented | Current normative or operational documentation exists |
-| M2 | Implemented | A working technical or operational mechanism exists and has been exercised |
-| M3 | Integrated | The mechanism is connected to the relevant workflows and dependencies |
-| M4 | Verified | Repeatable tests or independent evidence confirm operation within a stated scope |
+| M0 | Conceptually defined | DOC showing purpose, accountable responsibility/owner, and functional boundaries |
+| M1 | Documented | Current normative or operational DOC with exact path, lifecycle status, owner, and version/ref |
+| M2 | Implemented | Actual technical or operational artifact/procedure exercised in a real RUN and/or TEST |
+| M3 | Integrated | Defined interface contracts and end-to-end RUN, TRACE, and/or TEST showing operation with relevant dependencies and workflows |
+| M4 | Verified | Repeatable TEST and/or BASELINE results within a stated scope, with regression evidence and REVIEW |
 
-A maturity level is assigned to a specific function or component, not automatically to Dasha as a whole. A document alone supports M1, not M2. A configuration file alone does not prove a successful run. A successful run does not by itself prove system-wide behavior.
+The levels are cumulative: each higher level requires the criteria and supporting evidence of every preceding level, not merely one additional artifact. A maturity level is assigned to a specific function or component, not automatically to Dasha as a whole. Evidence types are not sufficient by label alone; their content, scope, quality, and traceability must support the claim. For manual procedures, CODE is not mandatory; for software components, code/configuration and execution evidence are required. A document, configuration file, or single successful run cannot by itself justify a higher maturity level.
 
 ### 1.2. Evidence types
 
