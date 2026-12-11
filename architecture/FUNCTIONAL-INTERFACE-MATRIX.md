@@ -587,13 +587,39 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 
 **Completion evidence:** accepted substantiation package linked to the relevant claim and competency context, with source/version references, Evidence assessment date and reviewer status, plus a Learning disposition such as accepted for interpretation, returned for clarification, or excluded with reason.
 
+### INT-16 — Evidence → Evaluation: bounded substantiation context
+
+**Owner:** Evidence for substantiation findings; Evaluation for deciding whether and how the supplied context is relevant to a specific evaluation  \
+**Producer:** Evidence  \
+**Consumer:** Evaluation  \
+**Purpose and scope:** provide Evaluation with a bounded, traceable substantiation context when a specific evaluation depends on claims or supporting material already assessed by Evidence. The transfer helps Evaluation understand the claim's scope, source basis, substantiation status and limitations. It does not transfer Evidence's decision authority, make Evidence responsible for measurement, or allow Evaluation to replace the substantiation verdict.
+
+**Transfer trigger:** Evaluation requests substantiation context for a claim used in a defined evaluation; Evidence completes or materially revises an assessment relevant to an active evaluation; or a material change to the claim, source set, scope or limitations affects that evaluation.
+
+**Required input:**
+- evaluation/test identifier, subject and intended use;
+- stable claim identifier and exact claim wording/scope;
+- Evidence assessment identifier, date/version and substantiation status;
+- supporting source/artifact references, versions and provenance;
+- relevant findings on relevance, sufficiency, completeness and corroboration;
+- known counterevidence, contradictions, uncertainty, exclusions and limitations;
+- explicit statement of what was not assessed or remains inconclusive.
+
+**Expected output:** a source-linked evidence-context package tied to the evaluation and claim identifiers. Evaluation acknowledges whether the package is relevant and accepted for context, excluded with a reason, or pending clarification. Evaluation continues to apply criteria supplied by Learning and Quality and reports measured performance independently; it does not convert an Evidence status into a performance result or competency level.
+
+**Validation:** Evaluation checks that the claim and evidence scope match the intended evaluation, that source references and limitations are traceable, and that substantiation status is not mistaken for a measured result. Evidence checks that the transferred package faithfully represents its assessment and does not imply a performance conclusion. Learning receives Evidence and Evaluation findings as distinct inputs for any competency decision.
+
+**Error / incomplete / conflict handling:** return mismatched identifiers, unclear claim scope, missing source references or material provenance gaps for clarification. Preserve conflicting evidence and competing assessments. A pending, disputed or inconclusive Evidence status must remain explicit; Evaluation must not silently treat it as substantiated or unsupported, and must not infer a measurement result from it.
+
+**Completion evidence:** acknowledged evidence-context package linked to the evaluation/test and claim IDs, with Evaluation's disposition (accepted for context, excluded with reason, or pending clarification) and any follow-up owner.
+
 ## 5. Cross-functional rules
 
 1. Governance applies to every System mechanism, cross-cutting function, and external or state-changing action. Technical access does not grant authority.
 2. Knowledge records where information comes from and how it is retrieved; Evidence assesses whether a claim is substantiated.
 3. Learning owns the competency model and normative E0–E5 definitions. Competency registers record actual levels and supporting evidence within their domain.
 4. Quality defines standards; Evaluation determines how an actual result performs against those standards.
-5. Evaluation applies competency criteria supplied by Learning and applicable quality standards supplied by Quality; it reports measured performance, method, conditions and limitations to Learning, and deviations against quality standards to Quality. Evidence independently reports whether the claims and supporting material are substantiated. Learning interprets both inputs against its competency model and criteria, then alone makes and records the competency-level decision. Evaluation does not assign or promote a level; Evidence does not measure performance or assign a level; Quality does not make competency decisions. Neither an Evaluation result nor an Evidence status automatically assigns or promotes a level.
+5. Evaluation applies competency criteria supplied by Learning and applicable quality standards supplied by Quality; it reports measured performance, method, conditions and limitations to Learning, and deviations against quality standards to Quality. Where a specific evaluation depends on claims already assessed by Evidence, Evidence may transfer bounded substantiation context to Evaluation under INT-16; this does not make Evidence responsible for measurement or Evaluation responsible for substantiation. Evidence independently reports its findings to Learning. Learning interprets the Evidence and Evaluation inputs as distinct contributions within its competency model and criteria, then alone makes and records the competency-level decision. Evaluation does not assign or promote a level; Evidence does not measure performance or assign a level; Quality does not make competency decisions. Neither an Evaluation result nor an Evidence status automatically assigns or promotes a level.
 6. Quality defines standards and reviews process conformance; it does not replace Evidence's generic substantiation assessment or Learning's competency decision.
 7. Error Management coordinates correction and prevention; the owner of the affected function remains responsible for its normative content.
 8. Continuity is a navigation and recovery mechanism, not a current-fact database.
