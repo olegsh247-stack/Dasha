@@ -223,7 +223,7 @@ For this assessment, the proposed classification is: Knowledge, Learning, Eviden
 
 **Boundary:** repository automation verifies selected repository properties. It does not evaluate the entire Dasha system or prove behavioral quality.
 
-**Assessment:** M2 for the existence and execution of selected repository checks; M3 for their configured workflow integration. The latest run is not a successful full pass, so M4 is not assigned.
+**Assessment:** M2 for selected repository checks (**MAT-QLT-01**); M3 for their configured GitHub Actions workflow integration (**MAT-QLT-02**). The latest run is not a successful full pass, so M4 is not assigned.
 
 **Next verification:** inspect the failed validation job logs, correct the underlying issue under separate authorization if needed, then verify every job on the exact target SHA.
 
@@ -290,7 +290,7 @@ For this assessment, the proposed classification is: Knowledge, Learning, Eviden
 
 **Not confirmed in the inspected repository tree:** a standalone executable Dasha application, Knowledge Router, Knowledge Index, Evidence Engine, Evaluation Engine or general mechanism integration bus.
 
-**Assessment:** M2–M3 for selected repository automation only. The overall implementation of Architecture 2 mechanisms is not confirmed.
+**Assessment:** M2 for selected repository automation (**MAT-IMPL-01**) and M3 for its GitHub Actions workflow integration (**MAT-IMPL-02**). These levels apply only to the named repository checks; the overall implementation of Architecture 2 mechanisms is not confirmed.
 
 **Next verification:** prepare a component map with responsibilities, inputs, outputs, dependencies, execution environment, ownership, tests and recovery behavior. Do not begin development solely to satisfy an architectural diagram.
 
