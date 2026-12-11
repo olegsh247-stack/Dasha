@@ -57,7 +57,9 @@ Architecture 2 currently describes these principal blocks:
 - System mechanisms, including Knowledge Router, Knowledge Index, Learning System, Governance and Evidence Management
 - Professional Domains
 - Project Registry
-- Retrieval & Quality Control
+- Retrieval & Quality Control (the legacy grouping defined in Architecture 2, §1.5)
+
+The current Architecture 2 source still contains Retrieval & Quality Control as a named grouping. This Reconciliation records that source state; it does not endorse R&QC as a permanent block in the proposed target model.
 
 The architecture also records a distinction between conceptual architecture and implementation status. Its implementation section explicitly warns that describing a component does not mean that it has been implemented or works.
 
@@ -185,11 +187,26 @@ Architecture 2 describes a Project Registry, but the reviewed tree did not revea
 
 **Open decision:** identify the canonical Project Registry source or explicitly designate an existing file. Do not create a duplicate registry before that decision.
 
-### Retrieval & Quality Control
+### Retrieval & Quality Control — legacy grouping and proposed retirement
 
-The current architecture groups retrieval and quality control together. This grouping risks conflating Knowledge, Evidence, Quality and Evaluation.
+Architecture 2, §1.5, names this grouping **Retrieval & Quality Control (R&QC)** and lists five responsibilities: control of knowledge retrieval; a retrieval trace log; control questions; assessment of answer completeness and quality; and checking whether knowledge gaps are detected.
 
-**Target:** treat Retrieval & Quality Control as a component grouping or workflow only if its sub-responsibilities are explicitly assigned to the owning functions. It must not become an ambiguous parallel authority.
+Those responsibilities do not require a permanent umbrella component. Their proposed allocation is:
+
+- retrieval, source discovery, retrieval trace and identification of knowledge gaps — **Knowledge**;
+- substantiation of claims based on retrieved material, including provenance, corroboration and counterevidence — **Evidence**;
+- quality standards, process control and audit — **Quality**;
+- control questions, test design, measurement of answer completeness and evaluation of gap-detection results — **Evaluation**.
+
+The functions are distinct: Evidence assesses whether claims are supported; it does not own retrieval or general answer-quality measurement. Quality defines and audits standards; Evaluation measures results against criteria. Knowledge owns retrieval and source traceability.
+
+**Preferred target direction:** retire R&QC as a named structural grouping in the next separately approved revision of Architecture 2, once every responsibility above has an explicit owner and the relevant handoffs are documented and checked. Do not retain R&QC as a permanent parallel mechanism merely for historical continuity.
+
+**Current-source constraint:** Architecture 2, §1.5, remains unchanged and canonical during this Draft 1.1 reconciliation. WP-05 records the proposed future disposition; it does not itself remove or rename the section in Architecture 2, approve the target architecture, or authorize implementation. The historical source reference and responsibility mapping should remain traceable in this Reconciliation.
+
+**Transition condition:** before proposing removal from Architecture 2, verify that no responsibility is left unowned, that Knowledge/Evidence/Quality/Evaluation handoffs are consistent with the Functional Interface Matrix, and that the Project Registry ↔ Knowledge/Governance contracts are either grounded in a designated canonical registry or explicitly remain unknown/unregistered.
+
+The audit identifiers referenced by WP-05 are identifiers from the reworked audit register (AR-02 — R&QC architectural position; AR-07 — residual risk). They are not the same namespace as the local AR-02 and AR-07 rows in this Draft's discrepancy register below.
 
 ## 6. Discrepancy register
 
