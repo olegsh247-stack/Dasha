@@ -206,7 +206,7 @@ The functions remain distinct: Evidence assesses whether claims are substantiate
 
 **Residual condition:** before the target model is submitted for final architecture approval, verify that all five responsibilities have explicit owners and that the Matrix handoffs preserve context, limitations and object identity. The Project Registry ↔ Knowledge/Governance contracts remain logical only until an authoritative registry source is designated; missing registry data remains unknown/unregistered.
 
-The audit identifiers referenced by WP-05 are identifiers from the reworked audit register (AR-02 — R&QC architectural position; AR-07 — residual risk). They are not the same namespace as the local AR-02 and AR-07 rows in this Draft's discrepancy register below.
+The `AR-*` identifiers used in the correction plan refer to the reworked audit register, not to the local discrepancy-register namespace below. In the audit register, **AR-02** is the R&QC architectural position (WP-05), **AR-03** is the Learning/Evaluation overlap (WP-06), **AR-06** is the Quality/Evidence boundary (WP-07), and **AR-07** is the residual handoff/Project Registry risk. In this Draft's local discrepancy register, those same IDs refer respectively to normative E0–E5 ownership, distributed Evidence responsibilities, Error Management not being explicit, and Continuity not being explicit. Never infer that two records are the same Finding from the shared identifier alone.
 
 ## 6. Discrepancy register
 
