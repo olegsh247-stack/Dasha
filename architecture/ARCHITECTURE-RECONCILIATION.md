@@ -83,7 +83,7 @@ The repository contains learning methodology, learning records, competency regis
 
 **Finding:** normative E0–E5 definitions are currently located in Knowledge Management, while Learning materials and the Competency Register rely on those definitions.
 
-**Target:** Learning owns the competency model, learning objectives, competency criteria/rubrics, curricula, practice and normative E0–E5 definitions. It interprets measured results from Evaluation together with substantiation findings from Evidence, then makes and records the competency-level decision. Domain-specific registers continue to record actual levels and their supporting evidence. This target ownership remains a Draft proposal; normative E0–E5 definitions are not moved from their current Knowledge Management source by this work. Domain-specific registers continue to record actual levels and their supporting evidence.
+**Target:** Learning owns the competency model, learning objectives, competency criteria/rubrics, curricula, practice and normative E0–E5 definitions. It interprets measured results from Evaluation together with substantiation findings from Evidence, then makes and records the competency-level decision. Domain-specific registers continue to record actual levels and their supporting evidence. This target ownership remains a Draft proposal; normative E0–E5 definitions are not moved from their current Knowledge Management source by this work.
 
 ### 4.3. Evidence
 
@@ -93,7 +93,7 @@ Evidence-related responsibilities are distributed across provenance, source rele
 
 **Finding:** there is no single, clearly bounded generic Evidence function in the current architecture.
 
-**Target:** Evidence assesses whether claims and their supporting material are substantiated: claim type and essential premises, source relevance and provenance, sufficiency, completeness, corroboration, counterevidence, contradictions, uncertainty, scope, limitations and revision triggers. It transfers bounded findings to Learning for competency decisions but does not measure performance, assign E0–E5, or decide a competency level. Knowledge retains source and retrieval records. Quality retains quality standards, audit requirements and review methodology. Knowledge retains source and retrieval records. Quality retains audit standards and review methodology.
+**Target:** Evidence assesses whether claims and their supporting material are substantiated: claim type and essential premises, source relevance and provenance, sufficiency, completeness, corroboration, counterevidence, contradictions, uncertainty, scope, limitations and revision triggers. It transfers bounded findings to Learning for competency decisions but does not measure performance, assign E0–E5, or decide a competency level. Knowledge retains source and retrieval records. Quality retains quality standards, audit requirements and review methodology.
 
 ### 4.4. Governance
 

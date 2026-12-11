@@ -600,7 +600,7 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 | Competency model, criteria and level decisions | Learning | Define competency requirements and interpret measured results plus substantiation findings; retain normative E0–E5 in the current source until separately authorized |
 | Quality standards and audit methodology | Quality | Define process/acceptance standards and review conformance without taking over generic substantiation or competency decisions |
 | Evaluation methodology and measured results | Evaluation | Measure performance against approved criteria and report reproducible results without deciding competency levels |
-| Retrieval and knowledge lifecycle | Knowledge |
+| Retrieval and knowledge lifecycle | Knowledge | Retain source authority, provenance, retrieval, application and refresh responsibilities; do not assign normative competency levels or claim-substantiation decisions to Knowledge |
 | Technical realization | Implementation Layer | Do not present Implementation as a peer System mechanism |
 
 ## 7. Implementation and verification status
