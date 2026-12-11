@@ -260,7 +260,7 @@ Quality может аудировать качество доказательс�
 
 **Аудиторский статус:** пересобранный AUDIT-2026-12-09-01 остаётся In Progress / REWORK REQUIRED. Независимый reviewer для FM-04 не назначен. Сам реестр находится в Library, а не в GitHub; эта карта фиксирует исполнение плана, но не заменяет и не переписывает аудиторский реестр.
 
-**Контроль ветки:** на момент записи рабочая ветка — architecture/interface-reconciliation; main остаётся на 1f35c2f904383dd6d2d08d5571c31b59341f60d9. CI run 1248 для commit ab23853811afc93f5d4aed7bb57b9fe26ca828fb — SUCCESS по всем трём проверкам. PR и merge не создавались.
+**Контроль ветки:** рабочая ветка architecture/interface-reconciliation на HEAD c58ca87e5e185445dfe48279493ba136b735c48c; main остаётся на 1f35c2f904383dd6d2d08d5571c31b59341f60d9. CI run 1249 для текущего HEAD — SUCCESS по всем трём проверкам. PR и merge не создавались.
 
 **Унаследованные изменения вне текущего Draft-scope:** относительно main в ветке присутствуют пять ранее внесённых изменений — professional-learning-system/manifest.json и четыре Psychology-файла (commit 0bd8cc4 / 3af1c27). В WP-01—WP-10 они не изменялись. До любого будущего merge эти изменения должны быть отдельно учтены; данная карта не разрешает merge.
 
