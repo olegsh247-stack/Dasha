@@ -296,13 +296,13 @@ This table is not a numerical rating of Dasha as a whole. It separates the kinds
 | Field | Record |
 |---|---|
 | Status | Open — residual risk; not rated |
-| Risk statement | During the transition away from the legacy R&QC grouping, responsibility boundaries could become less visible or a listed responsibility could be left without an owner. Separately, the canonical Project Registry ↔ Knowledge/Governance relationship remains unresolved until an authoritative registry source is designated. |
+| Risk statement | With no separate R&QC coordinating grouping in the target model, cross-functional handoffs could lose task/subject identity, source limitations or completion status if the interface contracts and Workflow controls are not applied consistently. Separately, the canonical Project Registry ↔ Knowledge/Governance relationship remains unresolved until an authoritative registry source is designated. |
 | Potential consequence | Retrieval, claim substantiation, quality assurance and evaluation may be conflated or incompletely handed off; project provenance and governance constraints may be inferred without an authoritative registry record. |
 | Owner for tracking and mitigation | Architecture reconciliation workstream (Dasha). |
 | Decision authority | The user retains approval authority for any target-architecture decision and changes to canonical Architecture 2. |
-| Current controls | WP-05 responsibility mapping; Functional Interface Matrix contracts INT-12, INT-13 and INT-14; missing Project Registry data is treated as unknown/unregistered, never inferred. |
-| Review trigger | After WP-07 and the cross-document consistency check, before any proposal to approve the target architecture or retire §1.5 from canonical Architecture 2. |
-| Intended disposition | Prefer retirement of R&QC as a named grouping after all five source responsibilities have verified owners and handoffs. Keep the Project Registry ↔ Knowledge/Governance uncertainty open until its canonical source is designated. |
+| Current controls | WP-05 responsibility mapping; Functional Interface Matrix contracts and cross-functional rule 12 for end-to-end task integrity; INT-12, INT-13 and INT-14; missing Project Registry data is treated as unknown/unregistered, never inferred. |
+| Review trigger | After WP-07 and the cross-document consistency check, before final target-architecture approval; also after the first end-to-end test of a multi-function handoff. |
+| Intended disposition | Keep R&QC excluded from the target model. Retain the risk as NOT_RATED until end-to-end handoff tests confirm that all five source responsibilities have owners and that task identity, limitations and completion state survive transfers. Keep the Project Registry ↔ Knowledge/Governance uncertainty open until its canonical source is designated. |
 
 This is a residual risk, not a confirmed operational defect. The NOT_RATED status from the audit is preserved; no severity or likelihood is inferred here. The risk must be reviewed at the trigger above, not closed merely because this mapping is documented.
 
