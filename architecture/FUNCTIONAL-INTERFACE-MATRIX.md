@@ -57,7 +57,7 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 - A transfer is complete only when the consumer has acknowledged receipt and either accepted the information as complete for the stated purpose or returned a specific deficiency/conflict notice. Acknowledgement is a logical completion condition, not a claim that a technical acknowledgement mechanism exists.
 - Required information that is unavailable must be marked explicitly as unknown, unavailable, or not verified; it must not be silently inferred.
 - Conflicts are preserved with their source and scope. No contract authorizes one function to take over another function's normative responsibility.
-- Where the contract refers to an external action, approval, or change, the applicable Governance rules remain controlling. This section does not add or replace the separate pre-action control contract planned under WP-02.
+- Where the contract refers to an external action, approval, or change, the applicable Governance rules remain controlling. The action-specific pre-action control is defined in INT-12; this general rule notice does not replace that contract.
 
 ### INT-01 — Knowledge → Evidence: claim context and source package
 
@@ -147,7 +147,7 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 **Owner:** Governance  
 **Producer:** Governance  
 **Consumer:** each System mechanism and cross-cutting function receiving or acting on a relevant Governance rule or decision  
-**Purpose and scope:** make applicable permissions, prohibitions, constraints, approval status, and action boundaries available to functions. This existing general interface does not replace the more specific Workflow → Governance → Workflow pre-action ALLOW/STOP contract reserved for WP-02.
+**Purpose and scope:** make applicable permissions, prohibitions, constraints, approval status, and action boundaries available to functions. This general interface does not replace the action-specific Workflow → Governance → Workflow pre-action ALLOW/STOP contract in INT-12.
 
 **Transfer trigger:** a rule or decision is created, changed, withdrawn, expires, or becomes applicable to a function, project, action, or risk context; or a function requests clarification of an existing constraint.
 
@@ -444,6 +444,111 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 
 **Completion evidence:** acknowledged requirement-to-realization trace with artifact/version references, evidence, limitations, and acceptance/open-issue disposition by the function owner.
 
+### INT-12 — Workflow → Governance → Workflow: pre-action authority decision
+
+**Direction A — Workflow → Governance (action-specific authorization request)**
+
+**Owner:** Governance for the authority decision; the requesting workflow remains accountable for request accuracy and completeness  
+**Producer:** requesting workflow / designated action owner  
+**Consumer:** Governance or the authority designated by Governance  
+**Purpose and scope:** submit one specific proposed atomic action for a pre-action ALLOW/STOP decision under Governance §6. This contract operationalizes that control; it does not create a parallel approval policy or grant authority to the workflow.
+
+**Transfer trigger:** before each separate external or state-changing action, and before an action that may produce external side effects or cross a protected project/system boundary.
+
+**Required input:**
+- unique request identifier and exact proposed atomic operation;
+- requesting actor and accountable action owner;
+- project/system/repository, branch/ref, file/resource, environment, and exact target object;
+- intended effect, scope, expected outcome, and automatic side effects (including CI, notifications, integrations, publication, or deployment);
+- source of claimed authority: exact user instruction or applicable standing decision/rule, with date, scope, and reference;
+- action type (read, create, edit, commit, push, merge, delete, publish, deploy, settings/permissions change, or other precisely named operation);
+- impact, reversibility, risk, recovery/rollback possibility, and dependencies;
+- relevant current-state evidence and project-specific restrictions;
+- adjacent or subsequent operations explicitly excluded from this request.
+
+**Expected output:** an action-specific decision record with exactly one decision: **ALLOW** or **STOP**. It identifies the request and reviewed scope; applicable rule/source and authority basis; rationale; permitted action and precise limits; required conditions, safeguards, approvals, or verification; validity period or expiry/recheck trigger where applicable; and actions that remain unauthorized. ALLOW applies only to the named atomic action and stated boundaries.
+
+**Validation:** Governance verifies current authoritative rules and project constraints, explicit authority, exact match between permission and proposed operation/object/environment, side effects, reversibility, and separate approvals. Missing, stale, ambiguous, or conflicting authority results in STOP. The workflow checks that the decision matches the request and does not exceed its scope.
+
+**Error / incomplete / conflict handling:** incomplete requests receive a specific clarification request or STOP; conflicting authority sources are preserved and escalated under Governance. No action is performed while STOP or unresolved. ALLOW for one action does not authorize a later commit, push, merge, publication, deployment, deletion, or other distinct operation; each requires its own pre-action check and explicit authority. PR creation remains prohibited without exception.
+
+**Completion evidence:** request record, exact Governance decision and applicable source/version, conditions and scope, timestamp, and workflow record stating whether the named action was performed, blocked, or not attempted. Post-action verification is linked separately; a decision record is not proof that the action occurred.
+
+**Direction B — Governance → Workflow (decision and constraints)**
+
+**Owner:** Governance  
+**Producer:** Governance / designated authority  
+**Consumer:** requesting workflow / action owner  
+**Purpose and scope:** return the binding pre-action decision and constraints for the exact request received.
+
+**Transfer trigger:** Governance completes review of a valid action-specific request or revises/withdraws a prior decision before execution.
+
+**Required input:** request identifier and submitted action scope; current applicable rules and project restrictions; verified authority basis; review findings and unresolved limitations.
+
+**Expected output:** the decision record described above, explicitly stating ALLOW or STOP, the single action covered, all conditions and limits, expiry/recheck triggers, rationale, and what remains unauthorized.
+
+**Validation:** the workflow checks request/decision identity, exact action/object/environment match, decision status, conditions, and currency immediately before execution. Any mismatch or material state change means STOP and renewed review.
+
+**Error / incomplete / conflict handling:** missing or mismatched decision, expired conditions, changed scope, or new side effects invalidate reliance on the decision; return to Governance. The workflow must not infer ALLOW from silence, prior approvals, or technical access.
+
+**Completion evidence:** acknowledged decision record linked to the request, followed by a verified action result or recorded STOP/non-execution disposition.
+
+### INT-13 — Project Registry → Knowledge: external project identity and knowledge provenance
+
+**Owner:** Knowledge for source authority, provenance, retrieval, and knowledge-transfer decisions; Project Registry record owner for accuracy of supplied metadata  
+**Producer:** designated Project Registry record owner / authoritative registry source  
+**Consumer:** Knowledge  
+**Purpose and scope:** provide project identity and boundary metadata needed to identify the correct external source of truth and assess whether project material may be retrieved, used, or transferred into Dasha's knowledge base. External project repositories remain canonical for their own facts, decisions, code, data, and artifacts.
+
+**Transfer trigger:** a project is registered or materially changes identity, ownership, canonical source, integration status, boundaries, or transfer conditions; or Knowledge begins retrieval/transfer involving an external project.
+
+**Required input (when an authoritative registry record is designated and available):**
+- stable project identifier and name; purpose and scope/boundaries;
+- canonical repository/source and exact relevant ref/version where applicable;
+- accountable project owner and source/record maintainer;
+- integration status and relationship to Dasha, if any;
+- explicit statement of what knowledge may be retrieved, referenced, or transferred into shared Dasha materials, and what remains project-local;
+- verification, provenance, review, and approval requirements for transfer;
+- restrictions on sensitive data, private materials, secrets, or other non-transferable content;
+- record status/version, last verification date, and provenance for material fields.
+
+**Expected output:** a source-linked project-context package distinguishing verified metadata from unknown, stale, or unverified fields. Knowledge uses it to scope retrieval, then independently verifies source authority, provenance, currency, and transfer permission under Knowledge Management. Registry metadata alone does not prove external project contents or current state.
+
+**Validation:** Knowledge checks record authority and currency for the intended use; resolvability of canonical source/ref; clarity of project boundaries and owner; explicit transfer permissions; and whether provenance/verification requirements can be met. Knowledge retains responsibility for source selection and for deciding whether each item is fit for use or transfer.
+
+**Error / incomplete / conflict handling:** if no authoritative registry record is designated or available, mark metadata unregistered/unknown and obtain canonical source and boundary information from an authorized source before relying on it. Do not guess owner, repository, status, or transfer permission. If registry metadata conflicts with the external project's canonical source or an applicable decision, preserve both references, suspend affected retrieval/transfer, and resolve authority through the responsible owner and Governance as needed. No material is silently imported into shared knowledge.
+
+**Completion evidence:** source-linked project-context package, exact registry record/version (or explicit unregistered/unknown status), Knowledge provenance/authority assessment, and recorded disposition for retrieval/transfer: accepted, limited, rejected, or pending clarification.
+
+### INT-14 — Project Registry → Governance: project boundaries and authority context
+
+**Owner:** Governance for authority and action decisions; Project Registry record owner for accuracy of supplied metadata  
+**Producer:** designated Project Registry record owner / authoritative registry source  
+**Consumer:** Governance  
+**Purpose and scope:** provide project identity, ownership, boundary, and constraint metadata so Governance can assess a proposed action involving an independent external project. Project Registry describes context; it never grants permission or expands anyone's authority.
+
+**Transfer trigger:** a project is registered or its owner, canonical source, boundaries, permitted interaction, approval route, or risk constraints materially change; or Governance reviews an action affecting that project.
+
+**Required input (when an authoritative registry record is designated and available):**
+- stable project identifier, name, purpose, and scope/boundaries;
+- canonical repository/source and current verified ref/version;
+- project owner, authorized maintainers, and designated approver(s), with basis and scope of each role;
+- integration relationship/status with Dasha, if any;
+- actions permitted, prohibited, or requiring separate approval, each with explicit scope and conditions;
+- boundaries for reading, editing, committing, pushing, merging, deleting, publishing, deploying, and changing settings/permissions;
+- data-handling, confidentiality, disclosure, and transfer constraints;
+- external dependencies, affected systems/environments, and known side effects;
+- required approvals, verification, rollback, and escalation routes;
+- record status/version, verification date, and provenance for material fields.
+
+**Expected output:** a traceable project-authority context package distinguishing verified restrictions and approval routes from missing or unverified information. Governance uses it as context under Governance §6 and independently confirms explicit user authorization and applicable rules for each atomic action.
+
+**Validation:** Governance checks record authority, currency, provenance, project boundary, owner/approver role and scope, and consistency with canonical project sources and current instructions. A registry entry or listed permitted action is not itself user authorization for a particular operation.
+
+**Error / incomplete / conflict handling:** where no authoritative registry record is designated or available, treat project identity, roles, and constraints as unknown until verified from an authorized source; do not infer permission from technical access or absence of a prohibition. If registry data conflicts with the canonical project source, explicit user instruction, or Governance, stop the affected action and resolve the conflict with the responsible authority. Registry metadata cannot override an explicit prohibition or authorize an external change.
+
+**Completion evidence:** source-linked project-authority context package, exact registry record/version (or explicit unregistered/unknown status), Governance applicability assessment, and—where an action is proposed—the separate INT-12 request and ALLOW/STOP decision record.
+
 ## 5. Cross-functional rules
 
 1. Governance applies to every System mechanism, cross-cutting function, and external or state-changing action. Technical access does not grant authority.
@@ -486,7 +591,7 @@ Do not infer a higher state from a lower one.
 
 ## 8. Open decisions
 
-1. Confirm the canonical location and minimum content of a dedicated Project Registry, or explicitly designate an existing source.
+1. Confirm the canonical location and minimum content of the Project Registry, or explicitly designate an existing authoritative source. Until then, INT-13 and INT-14 are logical contracts only; missing registry data must be treated as unknown/unregistered, never inferred.
 2. Decide whether Retrieval & Quality Control remains a technical component grouping or is decomposed into explicit Knowledge, Evidence, Quality and Evaluation responsibilities.
 3. Define the minimum evidence record and the mechanism by which it is attached to claims.
 4. Define evaluation ownership, independence requirements and regression thresholds before the next baseline.
