@@ -600,6 +600,7 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 9. Implementation status must be stated separately from conceptual or documentary status.
 10. Project facts and artifacts remain in the corresponding project's own source of truth.
 11. A documented interface is not proof of a technical integration.
+12. End-to-end task integrity is maintained through Workflow and the defined interface contracts: preserve the original task and subject identifiers, carry forward source scope and limitations, require consumer acknowledgement or a specific deficiency notice, and reconcile the final answer against the substantiated claims and measured results. Workflow coordinates the sequence; Knowledge, Evidence, Quality and Evaluation retain their own validation responsibilities. This is a process responsibility, not a separate mechanism or R&QC replacement component.
 
 ## 6. Ownership decisions to reconcile in canonical documentation
 
@@ -631,11 +632,12 @@ Do not infer a higher state from a lower one.
 
 ## 8. Open decisions
 
+**Resolved target disposition:** the proposed target model does not retain Retrieval & Quality Control (R&QC) as a separate grouping or coordinating component. Its five source responsibilities are allocated to Knowledge, Evidence, Quality and Evaluation; end-to-end handoff integrity is maintained through Workflow and the interface contracts in this matrix. Architecture 2, §1.5, remains the historical canonical source until that document is separately revised.
+
 1. Confirm the canonical location and minimum content of the Project Registry, or explicitly designate an existing authoritative source. Until then, INT-13 and INT-14 are logical contracts only; missing registry data must be treated as unknown/unregistered, never inferred.
-2. Decide whether Retrieval & Quality Control remains a technical component grouping or is decomposed into explicit Knowledge, Evidence, Quality and Evaluation responsibilities.
-3. Define the minimum evidence record and the mechanism by which it is attached to claims.
-4. Define evaluation ownership, independence requirements and regression thresholds before the next baseline.
-5. Specify technical interfaces only after functional ownership and operational need are confirmed.
+2. Define the minimum evidence record and the mechanism by which it is attached to claims.
+3. Define evaluation ownership, independence requirements and regression thresholds before the next baseline.
+4. Specify technical interfaces only after functional ownership and operational need are confirmed.
 
 ## 9. Acceptance criteria
 
