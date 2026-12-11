@@ -133,7 +133,7 @@ Quality defines standards, audit methodology and review requirements. Repository
 - Evaluation: how did actual performance compare with the approved criteria under the recorded conditions?
 - Learning: what do the measured result and substantiation findings mean within the competency model, and what competency level is justified?
 
-The Evidence-Based Audit Standard remains in Quality because it defines audit methodology, not the generic claim-substantiation model.
+Quality may audit whether evidence collection, handling, review and substantiation procedures conform to applicable quality and audit standards, including requirements for method, traceability, completeness and review. This is a process-conformance audit: Quality does not re-perform Evidence's assessment of whether a particular claim is substantiated and does not issue or replace the claim-substantiation verdict. Evidence remains the owner of that verdict. The Evidence-Based Audit Standard remains in Quality because it defines audit methodology and process requirements, not the generic claim-substantiation model.
 
 ### 4.7. Communication
 
@@ -220,7 +220,7 @@ The audit identifiers referenced by WP-05 are identifiers from the reworked audi
 | AR-06 | Error Management is documented but not explicit in the System list | Represent as a cross-cutting function | Medium |
 | AR-07 | Continuity is documented but not explicit in the System list | Represent as a cross-cutting function | Medium |
 | AR-08 | Implementation appears at risk of being treated as a peer mechanism | Separate it as a realization layer | High |
-| AR-09 | Quality and Evidence responsibilities overlap | Clarify substantiation, standards and result evaluation boundaries | High |
+| AR-09 | Quality and Evidence responsibilities overlap | Resolved in this target Draft: Evidence owns claim-substantiation judgments; Quality owns standards and audits process conformance (including evidence-handling methodology), without replacing the substantiation verdict; Evaluation measures results against criteria. This does not amend canonical Architecture 2. | High |
 | AR-10 | Dedicated external Project Registry source was not identified | Decide canonical location or designation | Medium |
 | AR-11 | Retrieval & Quality Control overlaps several functional responsibilities | Resolved in the target Draft model: allocate the five source responsibilities to Knowledge, Evidence, Quality and Evaluation; preserve end-to-end handoff integrity through Workflow and interface contracts, without a separate grouping | Medium |
 
