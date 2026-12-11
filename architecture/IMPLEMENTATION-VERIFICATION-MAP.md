@@ -35,6 +35,32 @@ Self-report is not a substitute for technical evidence.
 
 This map assesses the inspected GitHub repository and documented procedures. It cannot establish the presence or absence of capabilities inside the ChatGPT platform runtime that are not exposed in the repository.
 
+### 1.4. Evidence alignment and maturity-claim traceability
+
+The evidence types in §1.2 support different parts of the maturity scale. The table describes the minimum or typical evidence package for each level; it does not make any evidence type sufficient by label alone.
+
+| Maturity level | Evidence alignment | What the evidence must establish |
+|---|---|---|
+| M0 | DOC | Purpose, accountable responsibility/owner, and functional boundaries are explicitly described. |
+| M1 | DOC | Current normative or operational documentation is identifiable by exact path, lifecycle status, owner, and version/ref. |
+| M2 | DOC + artifact/procedure; CODE for software; RUN and/or TEST | A real technical or manual operating mechanism exists and has actually been exercised. For a manual procedure, the procedure and execution record may replace CODE. |
+| M3 | M2 evidence + interface contracts + end-to-end RUN, TRACE, and/or TEST | The mechanism operates with its relevant dependencies and workflows; handoffs and their results are traceable across the stated scope. |
+| M4 | Cumulative M0–M3 evidence + repeatable TEST and/or BASELINE + regression evidence + REVIEW | Results are reproducible within a defined scope, regression behavior is checked, and the evidence package has been reviewed independently. |
+
+For every maturity claim, record:
+
+- claim or object ID and the specific function/component assessed;
+- assigned maturity level and the criteria claimed as satisfied;
+- primary supporting artifact(s) and exact repository path/link;
+- exact commit, version/ref, or date for each material artifact;
+- RUN/TEST/BASELINE identifier(s), where applicable;
+- scenario, conditions, dependencies, and scope actually checked;
+- observed result and the conclusion it supports;
+- limitations, exclusions, uncertainty, and unverified areas;
+- reviewer identity/role, review scope, date, and status.
+
+If supporting evidence cannot be located or inspected, mark the maturity claim **unverified** or explicitly **limited**; do not infer a higher level. Absence of a citation from this Map alone does not prove that evidence does not exist elsewhere. Record the retrieval limitation and verify the relevant source before making a system-wide absence claim.
+
 ## 2. Repository-level findings
 
 At the reviewed snapshot:
