@@ -51,8 +51,9 @@ Interfaces describe logical information handoffs between functions. They do not 
 
 Each contract identifies its accountable owner, producer, consumer, purpose, transfer trigger, required input, expected output, validation, exception handling, and completion evidence.
 
-- **Owner** is accountable for the completeness and correctness of the outgoing handoff. For a two-way exchange, accountability follows the producer for each direction; the two directions are specified separately under the same contract ID.
-- **Producer** prepares and transfers the information. **Consumer** receives it and is responsible for validating it for the stated purpose.
+- **Owner** is the single function accountable for the outgoing handoff in the stated direction. For a multi-stage exchange, each stage has its own owner, producer, and consumer; accountability must not be shared ambiguously.
+- **Producer** prepares and transfers the information. **Consumer** receives it and validates it for the stated purpose.
+- Each transferred output uses the following minimum logical record structure (fields may be marked not applicable only with a reason): contract ID and direction/stage; record ID; subject/claim/task identifier; producer and accountable owner; intended consumer; creation/transfer date and relevant source/version references; status; substantive content/result; unknown or unavailable fields; conflicts and their sources/scope; limitations and assumptions; validation result; consumer acknowledgement and disposition; follow-up owner and next action where applicable. This is a logical content requirement, not a prescribed API, JSON schema, database, or technical integration.
 - A transfer is complete only when the consumer has acknowledged receipt and either accepted the information as complete for the stated purpose or returned a specific deficiency/conflict notice. Acknowledgement is a logical completion condition, not a claim that a technical acknowledgement mechanism exists.
 - Required information that is unavailable must be marked explicitly as unknown, unavailable, or not verified; it must not be silently inferred.
 - Conflicts are preserved with their source and scope. No contract authorizes one function to take over another function's normative responsibility.
@@ -247,109 +248,201 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 
 ### INT-08 — Error Management ↔ All mechanisms and cross-cutting functions: error lifecycle
 
-**Owner:** Error Management for intake, coordination, and closure tracking; the affected function remains owner of its own correction.  
-**Producer / Consumer:** any function may raise an error; Error Management coordinates intake and disposition; affected functions return analysis and correction evidence.  
-**Purpose and scope:** ensure errors are recorded, assessed, corrected by the responsible owner, and addressed to reduce recurrence. Error Management does not independently authorize changes to protected systems.
+**Direction A — Reporting function → Error Management (error intake)**
 
-**Transfer trigger:** an error, suspected error, near miss, recurring failure, or material inconsistency is detected; or a corrective action is completed and requires closure review.
+**Owner:** the reporting function's designated reporter/owner  
+**Producer:** reporting function  
+**Consumer:** Error Management  
+**Purpose and scope:** submit a traceable error, suspected error, near miss, recurring failure, or material inconsistency for registration and triage.
 
-**Required input:**
-- unique error/incident identifier, reporter, date, and affected function/project;
-- observed behavior or discrepancy and expected behavior/source;
-- reproduction steps or available trace/artifact;
-- impact, scope, severity, and confidence;
-- immediate containment already performed, if any, with authorization basis where relevant;
-- suspected cause clearly distinguished from confirmed cause;
-- related prior errors or recurrence references.
+**Transfer trigger:** an error or material inconsistency is detected.
 
-**Expected output:** an error record with classification, assigned functional owner, investigation/correction actions, prevention measure, verification requirement, and closure status. The affected function supplies the actual correction; Error Management coordinates and tracks it.
+**Required input:** unique error/incident identifier if already assigned; reporter and date; affected function/project; observed and expected behavior/source; reproduction steps or available trace; impact, scope, severity estimate and confidence; immediate containment and its authorization basis, if any; suspected cause clearly distinguished from confirmed cause; related incidents.
 
-**Validation:** Error Management checks that the report is actionable, impact and severity are justified, evidence is retained, ownership is assigned, and the proposed correction does not exceed authority. The affected function checks technical/professional correctness of its own correction.
+**Expected output:** an error-intake record containing the reported facts, evidence references, uncertainty, and requested/known urgency. Error Management assigns the registry identifier if none exists.
 
-**Error / incomplete / conflict handling:** request missing reproduction/context details; retain uncertainty where cause is unknown; escalate disagreements over severity or ownership. If correction requires an external or protected change, apply Governance before acting. Do not mark an error closed solely because a fix was proposed.
+**Validation:** Error Management checks actionability, evidence traceability, impact description, and whether uncertainty is explicit.
 
-**Completion evidence:** linked error record, root-cause status, corrective/preventive action, authorized change evidence where relevant, verification result, and explicit closure rationale by the designated owner/reviewer.
+**Error / incomplete / conflict handling:** return a specific deficiency request; retain competing reports and source references where accounts conflict. Do not silently convert a suspected cause into a confirmed cause.
+
+**Completion evidence:** intake record with identifier, transfer date, reporter, evidence references, and Error Management acknowledgement or deficiency notice.
+
+**Direction B — Error Management → Affected function (investigation and correction assignment)**
+
+**Owner:** Error Management  
+**Producer:** Error Management  
+**Consumer:** designated owner of the affected function  
+**Purpose and scope:** coordinate triage and request investigation, correction, and prevention from the function that owns the affected behavior. Error Management coordinates; it does not take over the affected function's normative or technical ownership.
+
+**Transfer trigger:** intake is accepted for triage and an affected function/owner is identified.
+
+**Required input:** registered incident record; observed discrepancy and impact; available evidence; triage/severity status and rationale; assigned function owner; requested investigation/correction/prevention response; verification and closure requirements; authority constraints.
+
+**Expected output:** an assigned-action record stating the accountable function owner, requested deliverables, priority rationale, due/review point if established, and unresolved questions.
+
+**Validation:** the receiving function confirms scope, ownership, feasibility, and whether the request requires authority not yet established.
+
+**Error / incomplete / conflict handling:** escalate disputed ownership or severity without assigning responsibility by assumption. Any protected/external correction remains subject to Governance authorization.
+
+**Completion evidence:** acknowledged assignment or recorded ownership/authority dispute with escalation route.
+
+**Direction C — Affected function → Error Management (investigation and correction response)**
+
+**Owner:** designated owner of the affected function  
+**Producer:** affected function  
+**Consumer:** Error Management  
+**Purpose and scope:** return the function's investigation, root-cause status, corrective/preventive action, and supporting evidence.
+
+**Transfer trigger:** investigation or an assigned corrective/preventive action reaches a reportable state, including a finding that the cause remains unknown.
+
+**Required input:** incident identifier; investigation scope and method; confirmed facts and unresolved hypotheses; root-cause status; correction/prevention performed or proposed; exact artifacts/versions; authorization evidence where required; verification evidence and limitations.
+
+**Expected output:** a structured investigation/correction response that distinguishes completed, proposed, blocked, and not-applicable actions and links each status to evidence.
+
+**Validation:** Error Management checks completeness, traceability, status accuracy, and closure criteria; the affected function remains responsible for technical/professional correctness.
+
+**Error / incomplete / conflict handling:** return unsupported completion claims for evidence or status downgrade. Preserve uncertainty and dissent; do not close an incident solely because a fix was proposed.
+
+**Completion evidence:** accepted response or recorded deficiency notice, with linked artifacts, authorization basis where relevant, and verification result/status.
+
+**Direction D — Error Management → Reporter / designated closure reviewer (closure disposition)**
+
+**Owner:** Error Management  
+**Producer:** Error Management  
+**Consumer:** reporter and designated closure reviewer/stakeholder  
+**Purpose and scope:** communicate the incident's current disposition and whether closure criteria have been met, without replacing the affected function's responsibility for its correction.
+
+**Transfer trigger:** closure review is completed, a material status changes, or closure is rejected/reopened.
+
+**Required input:** incident and assignment identifiers; affected function's response; root-cause status; corrective/preventive actions; verification results; outstanding risks and limitations; closure criteria and reviewer disposition.
+
+**Expected output:** a closure/disposition record stating open, blocked, closed, or reopened status, the rationale, residual risks, and any follow-up owner/action.
+
+**Validation:** recipient checks that the disposition matches the evidence and that unresolved items are not represented as closed.
+
+**Error / incomplete / conflict handling:** return unsupported closure rationale; preserve a disputed closure and escalate to the designated reviewer. Reopen when later evidence invalidates the closure basis.
+
+**Completion evidence:** dated disposition record and recipient acknowledgement or recorded challenge/escalation.
 
 ### INT-09 — Communication ↔ All mechanisms and cross-cutting functions: status and handoff
 
-**Owner:** the originating function owns factual accuracy of its content; Communication owns clarity and completeness of the communication handoff.  
-**Producer / Consumer:** any function may originate information; Communication structures the handoff; the intended receiving function or user consumes it.  
-**Purpose and scope:** make material status, results, uncertainty, limitations, decisions, and next steps understandable without changing the underlying facts or authority.
+**Direction A — Originating function → Communication (content submission)**
 
-**Transfer trigger:** a material status/result/decision must be reported, a user-facing response is due, a handoff occurs, or a change affects previously communicated information.
+**Owner:** originating function's designated content owner  
+**Producer:** originating function  
+**Consumer:** Communication  
+**Purpose and scope:** submit factual content and its authority/context for preparation as an internal or user-facing communication. The originating function remains accountable for the underlying facts and decisions.
 
-**Required input:**
-- originating function and responsible owner;
-- subject, intended audience, and purpose;
-- current status and relevant date/version;
-- facts, results, decisions, and source references as appropriate;
-- uncertainty, limitations, assumptions, and unresolved questions;
-- actions taken, actions not taken, and next-step owner where applicable;
-- confidentiality and disclosure constraints.
+**Transfer trigger:** a material status, result, decision, uncertainty, limitation, or next step must be communicated.
 
-**Expected output:** a concise, audience-appropriate communication or handoff that accurately separates confirmed facts, interpretations, recommendations, unknowns, and pending actions.
+**Required input:** originating function and accountable content owner; subject and intended audience; purpose; current status/date/version; facts, results, decisions, and source references; interpretations/recommendations clearly labeled; uncertainty, limitations, assumptions, and unresolved questions; actions taken/not taken; confidentiality and disclosure constraints.
 
-**Validation:** the originator checks factual accuracy and scope; Communication checks clarity, completeness, audience fit, uncertainty disclosure, and absence of unsupported claims or implied approvals.
+**Expected output:** a source-linked content package with approved factual scope, explicit status, known caveats, and any required review/approval status. It is not yet a sent communication.
 
-**Error / incomplete / conflict handling:** return unclear or unsupported statements to the originating owner. If sources or functions disagree, report the disagreement and its status rather than silently selecting a version. Correct material miscommunication through a traceable update.
+**Validation:** Communication checks that the intended audience, purpose, source references, status, disclosure limits, and required content are sufficiently clear to prepare a faithful message. The originator remains responsible for factual accuracy.
 
-**Completion evidence:** sent/published communication or recorded internal handoff, with date, recipient/audience, source/status references, and any required acknowledgement. Communication itself does not authorize publication or external disclosure.
+**Error / incomplete / conflict handling:** return ambiguous or unsupported statements to the originating owner. Preserve disagreement between sources/functions rather than selecting a preferred account without authority.
+
+**Completion evidence:** accepted content package or a specific deficiency/conflict notice, with originator and Communication acknowledgement.
+
+**Direction B — Communication → Intended recipient (communication delivery)**
+
+**Owner:** Communication for faithful presentation and completeness of the delivery; the originating function retains ownership of underlying facts/decisions.  
+**Producer:** Communication  
+**Consumer:** intended receiving function or user  
+**Purpose and scope:** deliver an audience-appropriate communication or handoff without changing facts, decision status, uncertainty, or authority.
+
+**Transfer trigger:** the content package is validated and the required communication/review path is complete.
+
+**Required input:** accepted content package; recipient/audience; channel and disclosure constraints; required review/approval status; date/version; requested recipient action or acknowledgement, if any.
+
+**Expected output:** a concise communication/handoff that separates confirmed facts, interpretations, recommendations, unknowns, pending actions, and the owner of each next step. It must not imply approval or publication authority that is absent.
+
+**Validation:** Communication checks clarity, completeness, audience fit, uncertainty disclosure, and fidelity to the source package; the recipient checks relevance and identifies any missing information.
+
+**Error / incomplete / conflict handling:** correct material miscommunication through a traceable update. If the recipient identifies a factual discrepancy, route it to the originating content owner; do not independently rewrite the underlying decision.
+
+**Completion evidence:** sent communication or recorded internal handoff, with date, recipient/audience, content/source version, required acknowledgement, and any follow-up owner. Communication itself does not authorize publication or external disclosure.
 
 ### INT-10 — Continuity ↔ Knowledge / workflows: context recovery and current-state navigation
 
-**Owner:** Continuity for recovery package integrity; Knowledge or the relevant workflow owner for the accuracy of its canonical source/current state.  
-**Producer / Consumer:** Continuity prepares recovery information; Knowledge and workflow owners supply or validate canonical references and current task state.  
-**Purpose and scope:** restore work context and identify the verified next step without treating old summaries as authoritative current facts.
+**Direction A — Continuity → Resuming workflow/person (recovery package)**
+
+**Owner:** Continuity  
+**Producer:** Continuity  
+**Consumer:** designated resuming workflow owner/person  
+**Purpose and scope:** provide a navigable recovery package so work can resume without treating historical summaries as authoritative current facts.
 
 **Transfer trigger:** a new session or handoff begins, work is interrupted, context is lost, or a prior decision/task state must be recovered.
 
-**Required input:**
-- project/task identifier and boundary;
-- canonical repository/source references and relevant refs/versions;
-- current verified state and verification timestamp;
-- decisions, constraints, approvals, and unresolved questions with their status and source;
-- completed and pending steps;
-- known blockers, risks, and required next-step checks;
-- explicit distinction between historical summary and live-verified state.
+**Required input:** project/task identifier and boundary; canonical repository/source references and relevant refs/versions; last verified state and timestamp; decisions, constraints, approvals, unresolved questions with status/provenance; completed and pending steps; blockers, risks, and required live checks; distinction between historical summary and live-verified state.
 
-**Expected output:** a recovery package that enables the receiving workflow/person to resume safely, including canonical locations, decision provenance, current-state confidence, and a concrete next step. It must identify anything requiring live re-verification.
+**Expected output:** a recovery record containing canonical locations, provenance, confidence/currentness, completed/pending steps, blockers, and a proposed next step explicitly marked as requiring authorization or live verification where applicable.
 
-**Validation:** the receiving owner checks that links resolve, refs/versions are explicit, statuses are not presented as current without verification, project boundaries are respected, and the proposed next step remains authorized.
+**Validation:** the receiving owner checks project boundaries, resolvability of references, explicit versions/statuses, and whether the next step is still current and authorized.
 
-**Error / incomplete / conflict handling:** mark inaccessible or stale references as unverified; return conflicting task states for reconciliation against the canonical source; do not reconstruct missing decisions as facts. Re-verify live external state before actions that depend on it.
+**Error / incomplete / conflict handling:** mark inaccessible/stale references unverified; do not reconstruct missing decisions as facts. Return material state conflicts for reconciliation against canonical sources.
 
-**Completion evidence:** accepted recovery record with source refs, state timestamp, completed/pending step list, and receiving owner acknowledgement or a recorded list of unresolved verification needs.
+**Completion evidence:** acknowledged recovery record or a specific deficiency/unverified-items list, with state timestamp and recipient disposition.
+
+**Direction B — Knowledge / relevant workflow owner → Continuity (canonical state and decision update)**
+
+**Owner:** the owner of the canonical source or relevant workflow for the supplied information  
+**Producer:** Knowledge or the relevant workflow owner, as identified per record  
+**Consumer:** Continuity  
+**Purpose and scope:** supply authoritative references and verified current-state updates needed to maintain an accurate recovery/navigation record. Continuity does not become the source of truth for those facts.
+
+**Transfer trigger:** a canonical source, decision, approval, task status, or blocker materially changes, or Continuity requests live re-verification.
+
+**Required input:** project/task identifier; canonical source and exact ref/version; verified fact/status/decision; verification date and responsible owner; applicable scope; superseded state reference where relevant; unresolved conflicts and limits.
+
+**Expected output:** a source-linked state update that identifies what changed, what remains unresolved, and which prior state it supersedes (if any).
+
+**Validation:** Continuity checks that source authority, exact reference/version, verification date, scope, and responsible owner are explicit; it does not independently upgrade an unverified statement to verified.
+
+**Error / incomplete / conflict handling:** return updates lacking provenance or exact status; preserve contradictory records and request reconciliation from the relevant source owners. Do not resolve source conflicts by choosing the newest summary alone.
+
+**Completion evidence:** accepted state update linked to the recovery record, or recorded deficiency/conflict notice with the responsible source owner.
 
 ### INT-11 — Implementation ↔ Function owners: realization requirements and implementation evidence
 
-**Owner:** the relevant function owner for normative requirements; Implementation owner for technical/operational realization records.  
-**Producer / Consumer:** function owners provide requirements and acceptance expectations; Implementation returns realization status and evidence.  
-**Purpose and scope:** translate functional contracts into documents, procedures, platform capabilities, automation, code, integrations, and tests without transferring normative ownership to the implementation team or layer.
+**Direction A — Function owner → Implementation (requirements and acceptance expectations)**
 
-**Transfer trigger:** a function is selected for realization, implementation scope changes, a dependency changes, or a test/release review requires updated implementation evidence.
+**Owner:** designated owner of the relevant function  
+**Producer:** relevant function owner  
+**Consumer:** Implementation owner  
+**Purpose and scope:** provide normative requirements and acceptance expectations for realization. Implementation does not acquire authority to redefine the function.
 
-**Required input from function owner:**
-- function and requirement identifiers;
-- intended behavior, boundaries, inputs, outputs, and exception conditions;
-- applicable policies, standards, and authority constraints;
-- dependencies and expected interaction with other functions;
-- acceptance criteria and verification expectations;
-- explicit distinction between mandatory requirements and proposals.
+**Transfer trigger:** a function is selected for realization, requirements change, or a dependency/acceptance condition changes.
 
-**Required input from Implementation:**
-- implementation artifact/procedure and exact location/version;
-- technical or operational design and dependencies;
-- actual status (conceptual, documented, implemented, integrated, verified);
-- test/run evidence and scope, where available;
-- known limitations, failure modes, and unimplemented requirements.
+**Required input:** function and requirement identifiers; intended behavior and boundaries; logical inputs/outputs and exception conditions; applicable policies, standards, and authority constraints; dependencies; acceptance and verification expectations; distinction between mandatory requirements and proposals; current decision/status.
 
-**Expected output:** a traceable realization record mapping each requirement to its implementation status and supporting evidence, with gaps and limitations explicit. A document or design proposal alone must not be reported as implemented or integrated.
+**Expected output:** a versioned requirements/acceptance package with traceable identifiers, scope, constraints, and open questions.
 
-**Validation:** function owner checks that the realization preserves functional intent and boundaries; Implementation owner checks that status claims are supported by actual artifacts and test/run evidence. Integration and verification are reported separately from implementation.
+**Validation:** Implementation checks completeness, internal consistency, dependencies, and feasibility; ambiguities are returned to the function owner rather than silently interpreted as normative requirements.
 
-**Error / incomplete / conflict handling:** return ambiguous requirements to the function owner; return unsupported status claims to Implementation for evidence or downgrade. Resolve technical trade-offs with the function owner; do not let technical convenience silently alter normative requirements. Any external or protected change remains subject to Governance authorization.
+**Error / incomplete / conflict handling:** return unclear/conflicting requirements with specific questions. Technical convenience must not silently alter normative requirements.
 
-**Completion evidence:** requirement-to-realization trace, exact artifact/version references, status and test/run evidence where applicable, recorded limitations, and acceptance or open-issue disposition by the responsible function owner.
+**Completion evidence:** acknowledged requirements package or recorded deficiency/clarification request, with exact version and owner.
+
+**Direction B — Implementation → Function owner (realization status and evidence)**
+
+**Owner:** designated Implementation owner  
+**Producer:** Implementation  
+**Consumer:** relevant function owner  
+**Purpose and scope:** report how requirements have actually been realized and provide evidence for status claims. Documentation or a proposal alone is not evidence of implementation or integration.
+
+**Transfer trigger:** implementation, integration, testing, or release review reaches a reportable state; or a material limitation/dependency changes.
+
+**Required input:** requirement identifiers and accepted version; implementation artifact/procedure and exact location/version; technical/operational design and dependencies; actual status (conceptual, documented, implemented, integrated, verified); test/run evidence and scope where available; known limitations, failure modes, and unimplemented requirements.
+
+**Expected output:** a traceable realization record mapping each requirement to status and supporting evidence, with gaps, limitations, and non-implemented items explicit.
+
+**Validation:** the function owner checks preservation of functional intent and boundaries; Implementation checks that each status claim is supported by actual artifacts and test/run evidence. Integration and verification are reported separately from implementation.
+
+**Error / incomplete / conflict handling:** return unsupported status claims for evidence or downgrade. Resolve technical trade-offs with the function owner; protected/external changes remain subject to Governance authorization.
+
+**Completion evidence:** acknowledged requirement-to-realization trace with artifact/version references, evidence, limitations, and acceptance/open-issue disposition by the function owner.
 
 ## 5. Cross-functional rules
 
