@@ -277,6 +277,7 @@ The detailed functional contracts are specified in [Functional Interface Matrix]
 - Quality supplies applicable quality standards and process criteria to Evaluation.
 - Learning supplies competency models and competency criteria/rubrics to Evaluation.
 - Evaluation supplies measured results, methods, conditions and limitations to Learning and quality deviations to Quality.
+- Where a specific evaluation depends on a claim assessed by Evidence, Evidence supplies bounded substantiation context to Evaluation under INT-16; Evaluation retains independent measurement and does not replace the substantiation verdict.
 - Evidence supplies claim-substantiation findings, counterevidence and limitations to Learning; it does not assign competency levels.
 - Learning integrates Evaluation results and Evidence findings, then records the competency decision under its model.
 - Error Management coordinates correction and prevention with the affected function.
