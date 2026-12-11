@@ -33,6 +33,16 @@ The proposed structure distinguishes:
 | Continuity | Cross-cutting function | Preservation and recovery of work state | Context recovery, decision continuity, current-state navigation, next-step preservation, project-session handoff | Source of truth for current external facts; replacement for live verification |
 | Implementation Layer | Realization layer | Technical and operational realization | Mapping functions to documents, procedures, platform features, automation, code, integrations, tests and runtime components | Independent policy authority or ownership of the functional requirements |
 
+## 2.1. Terminology: Evidence, Evidence Level, and Evidence Management
+
+The following terms refer to different architectural concepts and must not be used interchangeably:
+
+- **Evidence** — the functional responsibility for assessing whether a claim is substantiated by its supporting material. This includes examining source relevance and provenance, sufficiency, completeness, corroboration, counterevidence, contradictions, uncertainty, scope, and limitations. Evidence does not assign competency levels.
+- **Evidence Level (E0–E5)** — the scale used to describe how convincingly a specific competency is substantiated. Its current normative definitions and operating rules remain in `professional-learning-system/core/knowledge-management.md`, Section 5. The proposed Learning ownership shown in this Draft matrix does not itself transfer that normative source or change the current canonical document.
+- **Evidence Management** — the name of a mechanism listed in the current canonical Architecture 2 specification, Section 1.2. That architectural label is not, by itself, a definition of the proposed Evidence function in this matrix, nor evidence that a separately implemented component exists.
+
+Use the full term when context could make the distinction unclear. A reference to Evidence must not silently mean the E0–E5 scale or the Evidence Management mechanism.
+
 ## 3. Structural blocks and boundaries
 
 | Structural block | Role | Boundary |
