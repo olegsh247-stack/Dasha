@@ -23,11 +23,11 @@ The proposed structure distinguishes:
 | Function / layer | Classification | Primary responsibility | Owns | Does not own |
 |---|---|---|---|---|
 | Knowledge | System mechanism | Knowledge lifecycle and retrieval | Discovery, selection, source authority, classification, provenance, storage, indexing, retrieval, application, refresh, source conflicts | Normative competency levels; final evidential judgment for claims; permissions |
-| Learning | System mechanism | Professional development and competency formation | Learning objectives, curricula, learning sequence, practice, feedback, competency model, normative E0–E5 definitions, learning progress | Ownership of domain subject matter; source authority for external project facts |
-| Evidence | System mechanism | Substantiation of claims | Claim types, premises, source relevance, sufficiency, corroboration, contradictions, uncertainty, evidence status and limitations | General knowledge storage; audit quality standards; permission decisions |
+| Learning | System mechanism | Professional development and competency decisions | Learning objectives, curricula, learning sequence, practice, competency model and criteria/rubrics, normative E0–E5 definitions, interpretation of substantiated evidence, competency-level decisions and learning progress | Source authority for external project facts; independent measurement of performance; generic claim-substantiation assessment |
+| Evidence | System mechanism | Substantiation of claims and supporting evidence | Claim types and essential premises; source relevance, provenance, sufficiency, completeness, corroboration, counterevidence, contradictions, uncertainty, substantiation status, scope and limitations; review findings for Learning | General knowledge storage; performance measurement or test execution; competency-level decisions; quality policy; permission decisions |
 | Governance | System mechanism | Authority and change control | Permissions, prohibitions, risk boundaries, approvals, action scope, external-change control, project boundaries | Professional methods or factual truth of claims |
-| Evaluation | System mechanism | Measurement of actual results | Test design, evaluation criteria application, behavioral assessment, reproducibility, regression assessment, evaluation records | Defining general quality policy; maintaining learning curricula |
-| Quality | Cross-cutting function | Standards and quality requirements | Quality principles, acceptance standards, audit methodology, review requirements, quality thresholds | Claim substantiation model; execution of every evaluation |
+| Evaluation | System mechanism | Measurement of actual performance and results | Test design, application of approved competency and quality criteria, behavioral/performance assessment, reproducibility, regression assessment, methods, conditions and evaluation records | Defining competency models or criteria; deciding competency levels; substantiating claims; defining general quality policy; maintaining learning curricula |
+| Quality | Cross-cutting function | Standards and quality requirements | Quality principles, quality acceptance standards, audit methodology, review requirements, quality thresholds, review of whether evaluation/audit processes follow applicable standards | Generic claim-substantiation decisions; competency-level decisions; execution of every evaluation |
 | Communication | Cross-cutting function | Information exchange and reporting | User-facing communication, status reporting, handoff clarity, uncertainty disclosure, report structure | Authority to change underlying facts or decisions |
 | Error Management | Cross-cutting function | Error lifecycle and prevention | Error registration, severity, causal analysis, correction, prevention, recurrence tracking, closure evidence | Unilateral permission to change protected systems |
 | Continuity | Cross-cutting function | Preservation and recovery of work state | Context recovery, decision continuity, current-state navigation, next-step preservation, project-session handoff | Source of truth for current external facts; replacement for live verification |
@@ -220,31 +220,33 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 
 **Completion evidence:** evaluation report/record with test ID, criteria version, result artifacts, deviations, and Quality review disposition.
 
-### INT-07 — Evaluation → Learning: competency and learning feedback
+### INT-07 — Evaluation → Learning: measured competency and learning feedback
 
 **Owner:** Evaluation  
 **Producer:** Evaluation  
 **Consumer:** Learning  
-**Purpose and scope:** inform learning design and competency development with measured performance and assessment evidence. Evaluation reports observed outcomes; Learning interprets them within its competency model and retains authority over competency-level decisions.
+**Purpose and scope:** transfer measured performance and assessment outcomes to Learning for interpretation against its competency model and criteria. Evaluation reports what was measured, how, under which conditions, and with what limitations. Learning retains authority to interpret the result and decide whether it changes a competency level.
 
-**Transfer trigger:** an assessment or relevant evaluation is completed, repeated performance reveals a pattern, or a reassessment identifies a material change.
+**Transfer trigger:** an assessment or relevant evaluation is completed, repeated performance reveals a pattern, or reassessment identifies a material change.
 
 **Required input:**
 - learner/competency or learning-objective identifier, using appropriate data minimization;
 - assessment purpose, scope, date, and conditions;
-- criteria and rubric/version applied;
-- observed performance and supporting evidence references;
-- demonstrated strengths, gaps, error patterns, and uncertainty;
-- assessment limitations, accommodations or contextual factors relevant to interpretation;
+- competency criteria/rubric and version supplied or approved by Learning, plus any applicable Quality standard/version;
+- test design, method, environment, configuration and evaluator;
+- observed performance, raw/derived results and supporting artifact references;
+- demonstrated strengths, gaps, error patterns and repeatability information;
+- uncertainty, exclusions, accommodations or contextual factors relevant to interpretation;
+- Evidence assessment reference and status, if performed; otherwise an explicit status such as not assessed, pending, or not applicable;
 - evaluator and review status.
 
-**Expected output:** a structured assessment-feedback package linked to the relevant learning objective or competency area. It may recommend practice or reassessment needs, but it does not automatically assign or promote a competency level.
+**Expected output:** a traceable measured-result package with outcome, applied criteria, method, conditions, supporting artifacts, deviations and limitations. The package may recommend practice or reassessment, but it does not assign or promote a competency level. An Evaluation result alone does not establish that its supporting claims are adequately substantiated.
 
-**Validation:** Learning checks that the assessment aligns with its competency model and learning objectives, that criteria and evidence are traceable, and that contextual limitations are visible before interpreting the result.
+**Validation:** Learning checks that the assessment aligns with its competency model and criteria, that the method and result artifacts are traceable, that relevant Evidence findings or their explicit absence are visible, and that contextual limitations are considered before making a competency decision.
 
-**Error / incomplete / conflict handling:** return feedback with unclear criteria, missing evidence, or insufficient scope for clarification or reassessment. Preserve contradictory assessment results and evaluate whether they reflect different conditions, measurement limits, or actual change. No automatic competency promotion follows from a single result.
+**Error / incomplete / conflict handling:** return feedback with unclear criteria, missing result artifacts, insufficient scope or undisclosed limitations for clarification or reassessment. Preserve contradictory assessment results and evaluate whether they reflect different conditions, measurement limits or actual change. Do not treat an unassessed or pending Evidence status as positive substantiation. No automatic competency promotion follows from a single result.
 
-**Completion evidence:** accepted feedback item with assessment and evidence references, plus a Learning disposition such as incorporated into a learning plan, queued for review, or disputed with reason.
+**Completion evidence:** accepted feedback item with assessment, criteria and artifact references, Evidence assessment reference/status (or explicit absence), plus a Learning disposition such as incorporated into a learning plan, queued for review, competency decision recorded, or disputed with reason.
 
 ### INT-08 — Error Management ↔ All mechanisms and cross-cutting functions: error lifecycle
 
@@ -549,28 +551,56 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 
 **Completion evidence:** source-linked project-authority context package, exact registry record/version (or explicit unregistered/unknown status), Governance applicability assessment, and—where an action is proposed—the separate INT-12 request and ALLOW/STOP decision record.
 
+### INT-15 — Evidence → Learning: substantiation findings for competency decisions
+
+**Owner:** Evidence  
+**Producer:** Evidence  
+**Consumer:** Learning  
+**Purpose and scope:** provide Learning with a bounded assessment of whether claims and supporting material used in a competency decision are adequately substantiated. Evidence assesses the support for claims; Learning interprets those findings within its competency model and remains solely responsible for competency-level decisions. This contract does not transfer normative E0–E5 ownership from the current Knowledge Management source.
+
+**Transfer trigger:** Learning requests substantiation of evidence supporting a competency decision, or Evidence materially revises an assessment because source material, provenance, scope, contradictions or other relevant conditions have changed.
+
+**Required input:**
+- claim, competency-area and learning-objective identifiers, where available;
+- exact claim(s) to be substantiated and their scope;
+- supporting source/artifact references, versions, provenance and relevant dates;
+- relevant context supplied by Knowledge, including retrieval scope and known source limitations;
+- applicable Evidence method or assessment criteria and version;
+- known counterevidence, contradictions, missing premises and uncertainty;
+- intended use and decision context, without asking Evidence to assign a competency level.
+
+**Expected output:** a traceable substantiation package identifying the claim and scope assessed; source relevance and provenance; sufficiency and completeness; corroboration and counterevidence; contradictions and uncertainty; substantiation status (supported, partially supported, unsupported, disputed, or inconclusive); limitations, reassessment triggers and reviewer status. The package reports evidential findings, not a competency score or level.
+
+**Validation:** Learning checks that the assessed claims correspond to the competency decision under consideration, that source and artifact references are traceable, that the scope and limitations are visible, and that the Evidence status is not being mistaken for a competency level. Learning integrates the findings with measured outcomes and its own competency criteria.
+
+**Error / incomplete / conflict handling:** return mismatched claims, missing source references or unclear scope for clarification. Preserve conflicting evidence and competing assessments; do not silently discard counterevidence or convert an inconclusive result into support. If substantiation is pending, disputed or incomplete, Learning records that limitation and does not present the affected claim as fully established.
+
+**Completion evidence:** accepted substantiation package linked to the relevant claim and competency context, with source/version references, Evidence assessment date and reviewer status, plus a Learning disposition such as accepted for interpretation, returned for clarification, or excluded with reason.
+
 ## 5. Cross-functional rules
 
 1. Governance applies to every System mechanism, cross-cutting function, and external or state-changing action. Technical access does not grant authority.
 2. Knowledge records where information comes from and how it is retrieved; Evidence assesses whether a claim is substantiated.
 3. Learning owns the competency model and normative E0–E5 definitions. Competency registers record actual levels and supporting evidence within their domain.
 4. Quality defines standards; Evaluation determines how an actual result performs against those standards.
-5. Evaluation findings may inform Learning, but no competency promotion occurs automatically.
-6. Error Management coordinates correction and prevention; the owner of the affected function remains responsible for its normative content.
-7. Continuity is a navigation and recovery mechanism, not a current-fact database.
-8. Implementation status must be stated separately from conceptual or documentary status.
-9. Project facts and artifacts remain in the corresponding project's own source of truth.
-10. A documented interface is not proof of a technical integration.
+5. Evaluation reports measured performance; Evidence reports whether supporting claims are substantiated. Learning interprets both against its competency model and criteria and alone decides the competency level. Neither an Evaluation result nor an Evidence status automatically assigns or promotes a level.
+6. Quality defines standards and reviews process conformance; it does not replace Evidence's generic substantiation assessment or Learning's competency decision.
+7. Error Management coordinates correction and prevention; the owner of the affected function remains responsible for its normative content.
+8. Continuity is a navigation and recovery mechanism, not a current-fact database.
+9. Implementation status must be stated separately from conceptual or documentary status.
+10. Project facts and artifacts remain in the corresponding project's own source of truth.
+11. A documented interface is not proof of a technical integration.
 
 ## 6. Ownership decisions to reconcile in canonical documentation
 
 | Topic | Target owner | Required alignment |
 |---|---|---|
 | E0–E5 normative definitions | Learning | Move normative authority out of Knowledge Management; keep Knowledge references and retrieval guidance |
-| Claim substantiation | Evidence | Consolidate the generic evidence model; keep audit methodology in Quality |
-| Quality criteria | Quality | Provide criteria to Evaluation without taking over result measurement |
-| Evaluation methodology and results | Evaluation | Add as a distinct System mechanism in Architecture 2 |
-| Retrieval and knowledge lifecycle | Knowledge | Retain source authority, provenance and retrieval procedures |
+| Claim substantiation | Evidence | Assess the support for claims and transfer substantiation findings to Learning without assigning competency levels |
+| Competency model, criteria and level decisions | Learning | Define competency requirements and interpret measured results plus substantiation findings; retain normative E0–E5 in the current source until separately authorized |
+| Quality standards and audit methodology | Quality | Define process/acceptance standards and review conformance without taking over generic substantiation or competency decisions |
+| Evaluation methodology and measured results | Evaluation | Measure performance against approved criteria and report reproducible results without deciding competency levels |
+| Retrieval and knowledge lifecycle | Knowledge |
 | Technical realization | Implementation Layer | Do not present Implementation as a peer System mechanism |
 
 ## 7. Implementation and verification status

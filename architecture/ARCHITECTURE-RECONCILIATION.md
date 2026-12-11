@@ -83,7 +83,7 @@ The repository contains learning methodology, learning records, competency regis
 
 **Finding:** normative E0–E5 definitions are currently located in Knowledge Management, while Learning materials and the Competency Register rely on those definitions.
 
-**Target:** Learning owns the competency model, learning objectives, curricula, practice, assessment methodology and normative E0–E5 definitions. Domain-specific registers continue to record actual levels and their supporting evidence.
+**Target:** Learning owns the competency model, learning objectives, competency criteria/rubrics, curricula, practice and normative E0–E5 definitions. It interprets measured results from Evaluation together with substantiation findings from Evidence, then makes and records the competency-level decision. Domain-specific registers continue to record actual levels and their supporting evidence. This target ownership remains a Draft proposal; normative E0–E5 definitions are not moved from their current Knowledge Management source by this work. Domain-specific registers continue to record actual levels and their supporting evidence.
 
 ### 4.3. Evidence
 
@@ -93,7 +93,7 @@ Evidence-related responsibilities are distributed across provenance, source rele
 
 **Finding:** there is no single, clearly bounded generic Evidence function in the current architecture.
 
-**Target:** Evidence assesses whether claims are substantiated: claim type, essential premises, source relevance, sufficiency, corroboration, contradictions, uncertainty, scope and revision triggers. Knowledge retains source and retrieval records. Quality retains audit standards and review methodology.
+**Target:** Evidence assesses whether claims and their supporting material are substantiated: claim type and essential premises, source relevance and provenance, sufficiency, completeness, corroboration, counterevidence, contradictions, uncertainty, scope, limitations and revision triggers. It transfers bounded findings to Learning for competency decisions but does not measure performance, assign E0–E5, or decide a competency level. Knowledge retains source and retrieval records. Quality retains quality standards, audit requirements and review methodology. Knowledge retains source and retrieval records. Quality retains audit standards and review methodology.
 
 ### 4.4. Governance
 
@@ -113,7 +113,7 @@ Architecture 2 describes historical and planned baseline work. Baseline A was co
 
 **Finding:** Evaluation is not separately represented as a System mechanism, despite existing evaluation activity and the need to measure actual results.
 
-**Target:** Evaluation is a distinct logical System function responsible for test design, applying criteria, assessing actual behavior, reproducibility and regression results. This does not require an independent software engine at the outset.
+**Target:** Evaluation is a distinct logical System function responsible for test design, applying competency criteria supplied by Learning and applicable quality criteria supplied by Quality, measuring actual performance, and recording method, conditions, reproducibility, deviations and regression results. It reports measured outcomes to Learning and Quality but does not define competency criteria, substantiate claims, or decide competency levels. This does not require an independent software engine at the outset.
 
 Baseline A remains a historical, limited evaluation. It does not establish full architectural implementation or current system-wide performance. Baseline C must not be marked complete before relevant implementation and verification.
 
@@ -126,9 +126,10 @@ Quality defines standards, audit methodology and review requirements. Repository
 **Finding:** Quality and Evidence overlap in some documentation, but their questions differ.
 
 **Target boundary:**
-- Evidence: is this claim adequately substantiated?
-- Quality: does the work meet the applicable standard?
-- Evaluation: how did the actual result perform against the criteria?
+- Evidence: are the claim and its supporting material adequately substantiated?
+- Quality: does the process/work meet the applicable quality standard, and was the audit/review method followed?
+- Evaluation: how did actual performance compare with the approved criteria under the recorded conditions?
+- Learning: what do the measured result and substantiation findings mean within the competency model, and what competency level is justified?
 
 The Evidence-Based Audit Standard remains in Quality because it defines audit methodology, not the generic claim-substantiation model.
 
@@ -256,8 +257,11 @@ The detailed functional contracts are specified in [Functional Interface Matrix]
 - Knowledge supplies claim context, sources, provenance and retrieval scope to Evidence.
 - Evidence returns substantiation status, limitations and conflicts to Knowledge.
 - Governance supplies permissions and constraints to all mechanisms.
-- Quality supplies standards and criteria to Evaluation.
-- Evaluation supplies results and gaps to Quality and Learning.
+- Quality supplies applicable quality standards and process criteria to Evaluation.
+- Learning supplies competency models and competency criteria/rubrics to Evaluation.
+- Evaluation supplies measured results, methods, conditions and limitations to Learning and quality deviations to Quality.
+- Evidence supplies claim-substantiation findings, counterevidence and limitations to Learning; it does not assign competency levels.
+- Learning integrates Evaluation results and Evidence findings, then records the competency decision under its model.
 - Error Management coordinates correction and prevention with the affected function.
 - Communication makes status and limitations clear.
 - Continuity preserves canonical references and verified work state.
