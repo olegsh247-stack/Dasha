@@ -1,0 +1,305 @@
+# Dasha — Architecture Reconciliation
+
+**Status:** Draft 1.1 — proposed reconciliation; approval not recorded  
+**Purpose:** reconcile the current Architecture 2 model with the documented functions, ownership boundaries, and implementation evidence.  
+**Repository snapshot reviewed:** `olegsh247-stack/Dasha`, `main` @ `1f35c2f904383dd6d2d08d5571c31b59341f60d9`.  
+**Scope:** documentation and repository state visible at the stated commit. This is not an audit of the entire ChatGPT platform or any unexposed runtime.
+
+## 1. Executive conclusion
+
+**Decision status:** the reviewed canonical materials do not record approval of the revised function taxonomy in this document. The reconciliation is therefore a proposal for review, not a replacement for the current Architecture 2 specification.
+
+Architecture 2 provides a coherent high-level structure, but its current System list does not fully represent the documented operating functions. Several responsibilities are distributed across documents, some ownership boundaries are inconsistent, and the architecture does not consistently distinguish functional mechanisms from implementation components.
+
+The proposed target model, pending an explicit architecture decision, retains the existing structural blocks and distinguishes five System mechanisms from four cross-cutting functions:
+
+**System mechanisms**
+- Knowledge
+- Learning
+- Evidence
+- Governance
+- Evaluation
+
+**Cross-cutting functions**
+- Quality
+- Communication
+- Error Management
+- Continuity
+
+**Implementation Layer** is a separate realization layer, not a peer System mechanism. This taxonomy is a proposal in this draft; it must not be described as adopted Architecture 2 until approved.
+
+The repository contains a substantial documented operating model and selected automation for repository checks. The inspected tree does not confirm executable implementations of a Knowledge Router, Knowledge Index, Evidence Engine, Evaluation Engine, or a general integration bus. Documentation must not be represented as proof that these components run.
+
+## 2. Method and source boundary
+
+The review used the same-commit repository snapshot listed above and the canonical documents relevant to Architecture 2, including:
+
+- `architecture/DASHA-V2-ARCHITECTURE.md`
+- `professional-learning-system/core/knowledge-management.md`
+- `professional-learning-system/core/governance.md`
+- `professional-learning-system/core/quality.md`
+- `professional-learning-system/core/communication.md`
+- `professional-learning-system/core/error-management.md`
+- `professional-learning-system/learning-system/SKILL.md`
+- `learning/COMPETENCY-REGISTER.md`
+- `continuity/CURRENT-STATE.md`
+- `.github/workflows/quality.yml`
+
+Repository inventory at the reviewed snapshot: 122 files — 117 Markdown, 2 YAML workflow files, 1 JSON manifest, 1 JSONC file, and 1 service file.
+
+The inventory and document review establish what is present in the repository. They do not prove the absence of platform-level capabilities outside the repository.
+
+## 3. Current Architecture 2 structure
+
+Architecture 2 currently describes these principal blocks:
+
+- Core / Identity
+- System mechanisms, including Knowledge Router, Knowledge Index, Learning System, Governance and Evidence Management
+- Professional Domains
+- Project Registry
+- Retrieval & Quality Control (the legacy grouping defined in Architecture 2, §1.5)
+
+The current Architecture 2 source still contains Retrieval & Quality Control as a named grouping. This Reconciliation records that historical source state. The target model in this Draft excludes R&QC as a separate structural grouping or coordinating component; its responsibilities are assigned to existing functions below. This does not amend Architecture 2 itself.
+
+The architecture also records a distinction between conceptual architecture and implementation status. Its implementation section explicitly warns that describing a component does not mean that it has been implemented or works.
+
+The reconciliation preserves the existing Core / Identity, Professional Domains and Project Registry blocks. It does not collapse them into the System mechanism list.
+
+## 4. Function-by-function reconciliation
+
+### 4.1. Knowledge
+
+**Current source:** `professional-learning-system/core/knowledge-management.md`.
+
+Knowledge Management already covers source authority and ownership, information types, retrieval, provenance, Learning State, Evidence Level, attribution, migration, synchronization and integrity controls. It also contains the operational Retrieval procedure.
+
+**Finding:** the document currently combines knowledge lifecycle and retrieval responsibilities with evidence-related concepts and normative E0–E5 definitions.
+
+**Target:** Knowledge owns the lifecycle of knowledge and retrieval: discovery, selection, authority, classification, provenance, storage, indexing, retrieval, application, refresh and source-conflict handling. It does not own normative competency levels or final substantiation decisions for claims.
+
+### 4.2. Learning
+
+**Current sources:** `professional-learning-system/learning-system/SKILL.md`, `learning/LEARNING-SYSTEM.md`, and `learning/COMPETENCY-REGISTER.md`.
+
+The repository contains learning methodology, learning records, competency registers and evidence requirements.
+
+**Finding:** normative E0–E5 definitions are currently located in Knowledge Management, while Learning materials and the Competency Register rely on those definitions.
+
+**Target:** Learning owns the competency model, learning objectives, competency criteria/rubrics, curricula, practice and normative E0–E5 definitions. For a competency decision, Learning receives two distinct inputs: **Evaluation** reports measured performance against Learning's approved competency criteria and the applicable standards supplied by Quality; **Evidence** reports whether the claims and supporting material are substantiated. Learning interprets both inputs within its competency model and alone makes and records the competency-level decision. Evaluation does not assign or promote a level; Evidence does not assign a level or measure performance; Quality defines standards and reviews process conformance but does not make the competency decision. Domain-specific registers continue to record actual levels and their supporting evidence. This target ownership remains a Draft proposal; normative E0–E5 definitions are not moved from their current Knowledge Management source by this work.
+
+### 4.3. Evidence
+
+**Current sources:** Knowledge Management and Quality.
+
+Evidence-related responsibilities are distributed across provenance, source relevance, evidence levels, attribution, uncertainty and audit requirements.
+
+**Finding:** there is no single, clearly bounded generic Evidence function in the current architecture.
+
+**Target:** Evidence assesses whether claims and their supporting material are substantiated: claim type and essential premises, source relevance and provenance, sufficiency, completeness, corroboration, counterevidence, contradictions, uncertainty, scope, limitations and revision triggers. It transfers bounded findings to Learning for competency decisions but does not measure performance, assign E0–E5, or decide a competency level. Where a specific evaluation depends on claims already assessed by Evidence, Evidence may also transfer bounded substantiation context to Evaluation under Matrix contract INT-16. That context preserves claim scope, source basis and limitations; it does not transfer the substantiation decision or a performance conclusion. Knowledge retains source and retrieval records. Quality retains quality standards, audit requirements and review methodology.
+
+### 4.4. Governance
+
+**Current source:** `professional-learning-system/core/governance.md`.
+
+Governance already defines authority, permissions, prohibitions, external-change control, project boundaries and GitHub change rules.
+
+**Finding:** the function is documented, but Architecture 2 should make its cross-cutting authority explicit.
+
+**Target:** Governance applies to every mechanism and every external or state-changing operation. It does not determine factual truth or replace professional methods.
+
+### 4.5. Evaluation
+
+**Current sources:** Architecture 2, Baseline A materials and Quality.
+
+Architecture 2 describes historical and planned baseline work. Baseline A was completed on 11.11.2026 with three evaluated reports and 478/480 (99.58%). Baseline B has not been conducted and is conditional. Baseline C is planned and has not been conducted.
+
+**Finding:** Evaluation is not separately represented as a System mechanism, despite existing evaluation activity and the need to measure actual results.
+
+**Target:** Evaluation is a distinct logical System function responsible for test design, applying competency criteria supplied by Learning and applicable quality criteria supplied by Quality, measuring actual performance, and recording method, conditions, reproducibility, deviations and regression results. Where a specific evaluation depends on a claim assessed by Evidence, Evaluation receives bounded substantiation context under Matrix contract INT-16 so that claim scope, source basis and limitations remain visible. Evaluation does not re-perform Evidence's substantiation assessment or convert its status into a measured result. It transfers its own measured outcomes, methods, conditions and limitations to **Learning** for interpretation within the competency model, and reports deviations against applicable quality standards to **Quality** for process-conformance review. Evaluation does not define competency criteria, substantiate claims, or decide competency levels. Learning alone interprets Evaluation results together with Evidence's substantiation findings and records the competency-level decision. This does not require an independent software engine at the outset.
+
+Baseline A remains a historical, limited evaluation. It does not establish full architectural implementation or current system-wide performance. Baseline C must not be marked complete before relevant implementation and verification.
+
+### 4.6. Quality
+
+**Current source:** `professional-learning-system/core/quality.md` and `.github/workflows/quality.yml`.
+
+Quality defines standards, audit methodology and review requirements. Repository automation checks selected documentation and structural properties.
+
+**Finding:** Quality and Evidence overlap in some documentation, but their questions differ.
+
+**Target boundary:**
+- Evidence: are the claim and its supporting material adequately substantiated?
+- Quality: does the process/work meet the applicable quality standard, and was the audit/review method followed?
+- Evaluation: how did actual performance compare with the approved criteria under the recorded conditions?
+- Learning: what do the measured result and substantiation findings mean within the competency model, and what competency level is justified?
+
+Quality may audit whether evidence collection, handling, review and substantiation procedures conform to applicable quality and audit standards, including requirements for method, traceability, completeness and review. This is a process-conformance audit: Quality does not re-perform Evidence's assessment of whether a particular claim is substantiated and does not issue or replace the claim-substantiation verdict. Evidence remains the owner of that verdict. The Evidence-Based Audit Standard remains in Quality because it defines audit methodology and process requirements, not the generic claim-substantiation model.
+
+### 4.7. Communication
+
+**Current source:** `professional-learning-system/core/communication.md`.
+
+Communication is documented as an operating function but is not clearly represented in the Architecture 2 System list.
+
+**Target:** make Communication an explicit cross-cutting function for information exchange, reporting, status, handoffs, limitations and uncertainty disclosure.
+
+### 4.8. Error Management
+
+**Current source:** `professional-learning-system/core/error-management.md`.
+
+Error registration, causal analysis, correction and prevention are documented, but Error Management is not clearly represented in the Architecture 2 System list.
+
+**Target:** make Error Management an explicit cross-cutting function. The owner of the affected mechanism remains responsible for normative corrections to that mechanism.
+
+### 4.9. Continuity
+
+**Current sources:** `continuity/CURRENT-STATE.md` and `plugin-skills/dasha-chat-continuity-and-role-identity.md`.
+
+Continuity documentation establishes live source recovery, decision navigation and context-restoration rules.
+
+**Finding:** Continuity is documented but is not explicit in the Architecture 2 System list.
+
+**Target:** represent Continuity as a cross-cutting function for state navigation, context recovery, decision history and next-step preservation. CURRENT-STATE remains a navigation index, not a source of current facts.
+
+### 4.10. Implementation
+
+**Current source:** Architecture 2 and repository technical artifacts.
+
+The repository includes GitHub Actions and structured documentation controls.
+
+**Finding:** implementation is a realization dimension, not a peer functional mechanism. A function may be documented without being implemented, and an implemented component may not yet be integrated or verified.
+
+**Target:** define an Implementation Layer that records how each function is realized through documentation, procedures, platform capabilities, automation, code and integrations.
+
+## 5. Additional structural blocks
+
+### Core / Identity
+
+Retain as the stable identity and common-principles layer. It is not a System mechanism.
+
+### Professional Domains
+
+Retain as independent subject-matter areas with their own methods, sources, curricula and evidence. Domain content must not be indiscriminately moved into shared Core.
+
+### Project Registry
+
+Architecture 2 describes a Project Registry, but the reviewed tree did not reveal a dedicated standalone external-project registry file. `professional-learning-system/MODULE-REGISTRY.md` is a registry of learning modules, not an external Project Registry.
+
+**Open decision:** identify the canonical Project Registry source or explicitly designate an existing file. Do not create a duplicate registry before that decision.
+
+### Retrieval & Quality Control — historical source grouping and target disposition
+
+Architecture 2, §1.5, names **Retrieval & Quality Control (R&QC)** and lists five responsibilities: control of knowledge retrieval; a retrieval trace log; control questions; assessment of answer completeness and quality; and checking whether knowledge gaps are detected. This is the historical description in the current canonical Architecture 2; it is retained here for traceability and is not carried forward as a separate target component.
+
+**Target decision (11.12.2026):** exclude R&QC as a separate structural grouping and coordinating component. Its responsibilities are assigned as follows:
+
+- control of source discovery, retrieval, provenance and retrieval trace — **Knowledge**;
+- assessment of claim substantiation, including relevance, sufficiency, corroboration, counterevidence, contradictions and uncertainty — **Evidence**;
+- quality standards, process requirements and audit — **Quality**;
+- control questions, test design, measurement of answer completeness and assessment of gap-detection effectiveness — **Evaluation**.
+
+The end-to-end integrity of the task is maintained through **Workflow and the interface contracts**, not through another component: the original task and subject identifiers, source scope, limitations, handoff status and final claim/result alignment must remain traceable across the sequence. Workflow coordinates the sequence; each function validates its own output. This does not transfer Evidence, Quality or Evaluation responsibilities to Workflow.
+
+The functions remain distinct: Evidence assesses whether claims are substantiated; Quality defines and audits standards; Evaluation measures results against criteria; Knowledge owns retrieval and source traceability. No additional R&QC layer is introduced.
+
+**Canonical-source constraint:** Architecture 2, §1.5, remains unchanged and canonical until separately revised. This Draft records the target decision but does not itself amend Architecture 2, authorize implementation, or remove the historical source reference.
+
+**Target-architecture approval conditions (not blockers to editorial completion of this Draft set):** before the target model is submitted for final architecture approval, verify that all five responsibilities have explicit owners and that the Matrix handoffs preserve context, limitations and object identity. The Project Registry ↔ Knowledge/Governance contracts remain logical only until an authoritative registry source is designated; missing registry data remains unknown/unregistered.
+
+The `AR-*` identifiers used in the correction plan refer to the reworked audit register, not to the local discrepancy-register namespace below. In the audit register, **AR-02** is the R&QC architectural position (WP-05), **AR-03** is the Learning/Evaluation overlap (WP-06), **AR-06** is the Quality/Evidence boundary (WP-07), and **AR-07** is the residual handoff/Project Registry risk. In this Draft's local discrepancy register, those same IDs refer respectively to normative E0–E5 ownership, distributed Evidence responsibilities, Error Management not being explicit, and Continuity not being explicit. Never infer that two records are the same Finding from the shared identifier alone.
+
+## 6. Discrepancy register
+
+| ID | Finding | Required resolution | Priority |
+|---|---|---|---|
+| AR-01 | Architecture 2 function list does not fully match the documented operating functions | Review and, if approved, align architecture with the proposed function model | High |
+| AR-02 | Normative E0–E5 definitions are located in Knowledge Management | Proposed target: Learning may assume normative ownership only after a separate explicit architecture decision and synchronized source updates. Until then, Knowledge Management remains the current normative source; no transfer is made by this Draft. | High |
+| AR-03 | Evidence responsibilities are distributed | Represented in this target Draft: Evidence has a distinct claim-substantiation responsibility and interfaces INT-01, INT-02 and INT-15; it does not measure performance or decide competency levels. Canonical Architecture 2 remains unchanged. | High |
+| AR-04 | Evaluation is not a distinct System mechanism | Represented in this target Draft: Evaluation is a distinct logical System function that measures results against Learning criteria and Quality standards; no separate engine is assumed. Canonical Architecture 2 remains unchanged. | High |
+| AR-05 | Communication is documented but not explicit in the System list | Represented in this target Draft as a cross-cutting function for information exchange, reporting, status, handoffs, limitations and uncertainty disclosure. Canonical Architecture 2 remains unchanged. | Medium |
+| AR-06 | Error Management is documented but not explicit in the System list | Represented in this target Draft as a cross-cutting function; the owner of the affected mechanism remains responsible for its normative and technical correction. Canonical Architecture 2 remains unchanged. | Medium |
+| AR-07 | Continuity is documented but not explicit in the System list | Represented in this target Draft as a cross-cutting function for context recovery, decision continuity and next-step preservation; CURRENT-STATE remains a navigation index. Canonical Architecture 2 remains unchanged. | Medium |
+| AR-08 | Implementation appears at risk of being treated as a peer mechanism | Represented in this target Draft as a separate realization layer; functional owners retain authority over requirements and Implementation does not acquire independent policy authority. Canonical Architecture 2 remains unchanged. | High |
+| AR-09 | Quality and Evidence responsibilities overlap | Resolved in this target Draft: Evidence owns claim-substantiation judgments; Quality owns standards and audits process conformance (including evidence-handling methodology), without replacing the substantiation verdict; Evaluation measures results against criteria. This does not amend canonical Architecture 2. | High |
+| AR-10 | Dedicated external Project Registry source was not identified | Decide canonical location or designation | Medium |
+| AR-11 | Retrieval & Quality Control overlaps several functional responsibilities | Resolved in the target Draft model: allocate the five source responsibilities to Knowledge, Evidence, Quality and Evaluation; preserve end-to-end handoff integrity through Workflow and interface contracts, without a separate grouping | Medium |
+
+## 7. Proposed target architecture (pending approval)
+
+### Structural layers
+
+1. Core / Identity
+2. Professional Domains
+3. Project Registry
+4. System mechanisms
+5. Implementation Layer
+
+### System mechanisms
+
+- Knowledge
+- Learning
+- Evidence
+- Governance
+- Evaluation
+
+### Cross-cutting functions
+
+- Quality
+- Communication
+- Error Management
+- Continuity
+
+Quality remains a distinct function with its own standards and interfaces. Its cross-cutting application does not make it an authority over Evidence or Evaluation.
+
+The exact placement of cross-cutting functions in the Architecture 2 diagram is a presentation decision. The classification and responsibility boundaries remain proposals until the architecture decision is approved.
+
+## 8. Required documentation alignment
+
+| Document | Required change |
+|---|---|
+| `architecture/DASHA-V2-ARCHITECTURE.md` | Update System list; add Evaluation; represent cross-cutting functions; separate Implementation Layer; clarify component groupings |
+| `professional-learning-system/core/knowledge-management.md` | Clarify Knowledge ownership; remove normative ownership of E0–E5; retain retrieval, provenance and source handling |
+| `professional-learning-system/learning-system/SKILL.md` | Make Learning the normative source for E0–E5 |
+| `learning/COMPETENCY-REGISTER.md` | Preserve actual competency levels and evidence; refer to Learning for normative definitions |
+| `professional-learning-system/core/quality.md` | Clarify boundary between audit standards, Evidence and Evaluation |
+| `professional-learning-system/core/communication.md` | Define communication interfaces and cross-cutting role |
+| `professional-learning-system/core/error-management.md` | Define ownership, handoff and closure evidence |
+| `continuity/CURRENT-STATE.md` | Preserve its navigation-only role; align references if canonical paths change |
+| Project Registry source | Decide canonical location before creating or migrating records |
+
+## 9. Minimum handoff contracts
+
+The detailed functional contracts are specified in [Functional Interface Matrix](FUNCTIONAL-INTERFACE-MATRIX.md). At minimum:
+
+- Knowledge supplies claim context, sources, provenance and retrieval scope to Evidence.
+- Evidence returns substantiation status, limitations and conflicts to Knowledge.
+- Governance supplies permissions and constraints to all mechanisms.
+- Quality supplies applicable quality standards and process criteria to Evaluation.
+- Learning supplies competency models and competency criteria/rubrics to Evaluation.
+- Evaluation supplies measured results, methods, conditions and limitations to Learning and quality deviations to Quality.
+- Where a specific evaluation depends on a claim assessed by Evidence, Evidence supplies bounded substantiation context to Evaluation under INT-16; Evaluation retains independent measurement and does not replace the substantiation verdict.
+- Evidence supplies claim-substantiation findings, counterevidence and limitations to Learning; it does not assign competency levels.
+- Learning integrates Evaluation results and Evidence findings, then records the competency decision under its model.
+- Error Management coordinates correction and prevention with the affected function.
+- Communication makes status and limitations clear.
+- Continuity preserves canonical references and verified work state.
+- Implementation reports actual realization and verification evidence without changing functional ownership.
+
+These are logical contracts; they do not assert the existence of automated APIs or a message bus.
+
+## 10. Limitations and unresolved decisions
+
+1. The repository snapshot does not expose the complete ChatGPT platform runtime.
+2. No independent executable Knowledge Router, Knowledge Index, Evidence Engine or Evaluation Engine was confirmed in the inspected repository tree.
+3. GitHub Actions demonstrate selected repository automation, not system-wide behavioral evaluation.
+4. Baseline A is historical and limited; Baseline B and C remain unperformed.
+5. The canonical Project Registry location remains unresolved.
+6. The exact implementation technology and deployment model remain outside this reconciliation.
+
+## 11. Conclusion and next phase
+
+The proposed architecture separates functional responsibility from structural organization and technical realization. Its proposed changes include Learning ownership of E0–E5, a distinct Evidence function, explicit Evaluation, explicit cross-cutting functions, and a separate Implementation Layer. None of these changes should be treated as adopted solely on the basis of this draft.
+
+The next planning artifact is [Implementation & Verification Map](IMPLEMENTATION-VERIFICATION-MAP.md), which assesses maturity and evidence against the proposed taxonomy. It does not approve the taxonomy or authorize technical implementation.
+
+**Architecture is a model of responsibilities and boundaries. A documented component is not a running component; a running component is not an integrated component; and integration is not proof of verified performance.**

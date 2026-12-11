@@ -1,0 +1,438 @@
+# Dasha — Implementation & Verification Map
+
+**Status:** Draft 1.1 — assessment draft; taxonomy remains proposed  
+**Type:** implementation maturity and verification map  
+**Repository snapshot reviewed:** `olegsh247-stack/Dasha`, `main` @ `1f35c2f904383dd6d2d08d5571c31b59341f60d9`.  
+**Purpose:** distinguish what is conceptually defined, documented, implemented, integrated and verified.
+
+## 1. Method
+
+### 1.1. Maturity scale
+
+| Level | Status | Minimum supporting evidence |
+|---|---|---|
+| M0 | Conceptually defined | DOC showing purpose, accountable responsibility/owner, and functional boundaries |
+| M1 | Documented | Current normative or operational DOC with exact path, lifecycle status, owner, and version/ref |
+| M2 | Implemented | Actual technical or operational artifact/procedure exercised in a real RUN and/or TEST |
+| M3 | Integrated | Defined interface contracts and end-to-end RUN, TRACE, and/or TEST showing operation with relevant dependencies and workflows |
+| M4 | Verified | Repeatable TEST and/or BASELINE results within a stated scope, with regression evidence and REVIEW |
+
+The levels are cumulative: each higher level requires the criteria and supporting evidence of every preceding level, not merely one additional artifact. A maturity level is assigned to a specific function or component, not automatically to Dasha as a whole. Evidence types are not sufficient by label alone; their content, scope, quality, and traceability must support the claim. For manual procedures, CODE is not mandatory; for software components, code/configuration and execution evidence are required. A document, configuration file, or single successful run cannot by itself justify a higher maturity level.
+
+### 1.2. Evidence types
+
+- **DOC** — canonical documentation.
+- **CODE** — executable code or technical configuration.
+- **RUN** — actual execution record.
+- **TEST** — functional or technical test result.
+- **BASELINE** — comparable behavioral evaluation.
+- **TRACE** — inspectable execution trace.
+- **REVIEW** — independent review of a result.
+
+Self-report is not a substitute for technical evidence.
+
+### 1.3. Scope limitation
+
+This map assesses the inspected GitHub repository and documented procedures. It cannot establish the presence or absence of capabilities inside the ChatGPT platform runtime that are not exposed in the repository.
+
+### 1.4. Evidence alignment and maturity-claim traceability
+
+The evidence types in §1.2 support different parts of the maturity scale. The table describes the minimum or typical evidence package for each level; it does not make any evidence type sufficient by label alone.
+
+| Maturity level | Evidence alignment | What the evidence must establish |
+|---|---|---|
+| M0 | DOC | Purpose, accountable responsibility/owner, and functional boundaries are explicitly described. |
+| M1 | DOC | Current normative or operational documentation is identifiable by exact path, lifecycle status, owner, and version/ref. |
+| M2 | DOC + artifact/procedure; CODE for software; RUN and/or TEST | A real technical or manual operating mechanism exists and has actually been exercised. For a manual procedure, the procedure and execution record may replace CODE. |
+| M3 | M2 evidence + interface contracts + end-to-end RUN, TRACE, and/or TEST | The mechanism operates with its relevant dependencies and workflows; handoffs and their results are traceable across the stated scope. |
+| M4 | Cumulative M0–M3 evidence + repeatable TEST and/or BASELINE + regression evidence + REVIEW | Results are reproducible within a defined scope, regression behavior is checked, and the evidence package has been reviewed independently. |
+
+For every maturity claim, record:
+
+- claim or object ID and the specific function/component assessed;
+- assigned maturity level and the criteria claimed as satisfied;
+- primary supporting artifact(s) and exact repository path/link;
+- exact commit, version/ref, or date for each material artifact;
+- RUN/TEST/BASELINE identifier(s), where applicable;
+- scenario, conditions, dependencies, and scope actually checked;
+- observed result and the conclusion it supports;
+- limitations, exclusions, uncertainty, and unverified areas;
+- reviewer identity/role, review scope, date, and status.
+
+If supporting evidence cannot be located or inspected, mark the maturity claim **unverified** or explicitly **limited**; do not infer a higher level. Absence of a citation from this Map alone does not prove that evidence does not exist elsewhere. Record the retrieval limitation and verify the relevant source before making a system-wide absence claim.
+
+### 1.5. Maturity claim register
+
+The following IDs are local to this Map. Unless another ref is stated, source artifacts were inspected at the repository snapshot `main` @ `1f35c2f904383dd6d2d08d5571c31b59341f60d9`. A missing RUN/TEST identifier means no reproducible identifier was found in the inspected snapshot; it does not prove that no evidence exists elsewhere.
+
+| Claim ID | Object / level | Owner and source status | Primary artifacts and exact version | RUN / TEST, scope and result | Limitations | Reviewer / review status |
+|---|---|---|---|---|---|---|
+| MAT-KN-01 | Knowledge — M1 | Owner: Knowledge. Source identifies itself as the single canonical operational Knowledge Management document. | `professional-learning-system/core/knowledge-management.md` @ `main:1f35c2f`. | No RUN/TEST ID identified. Scope: source authority, retrieval procedure, provenance, Learning State, Evidence Level, attribution, synchronization and integrity controls. Result: current operational procedure is documented. | No separate executable Knowledge Router/Index or complete machine-verifiable retrieval trace was confirmed. | Dasha readback/self-review; independent reviewer not assigned. |
+| MAT-LRN-01 | Learning — M1 | Owner: Learning. `learning/LEARNING-SYSTEM.md` is In Review / Approval Not Required; Competency Register is v2.7; the Universal Skill has no separate lifecycle label in its header. | `professional-learning-system/learning-system/SKILL.md`, `learning/LEARNING-SYSTEM.md`, `learning/COMPETENCY-REGISTER.md` @ `main:1f35c2f`. | No reproducible RUN/TEST ID identified in this snapshot. Scope: learning methodology, curricula, practice, feedback, records and competency evidence. Result: learning procedures and records are documented; this snapshot does not contain a reproducible case record establishing an end-to-end operational learning test. | No standalone Learning Engine or independent automated competency assessment confirmed. Normative E0–E5 ownership remains in Knowledge Management; no transfer is claimed. | Dasha readback/self-review; independent reviewer not assigned. |
+| MAT-EVD-01 | Evidence — M1, distributed / limited | Owner: Evidence function. Sources are distributed; no single bounded canonical Evidence specification is identified. | `professional-learning-system/core/knowledge-management.md` and `professional-learning-system/core/quality.md` @ `main:1f35c2f`. | No reproducible RUN/TEST ID identified. Scope: provenance, attribution, source relevance, evidence levels, uncertainty and audit evidence requirements. Result: related responsibilities are documented across current sources. | M1 is limited to distributed documentation; a standalone Evidence specification or executable Evidence mechanism was not confirmed. | Dasha readback/self-review; independent reviewer not assigned. |
+| MAT-GOV-01 | Governance — M1 | Owner: Governance. The file is the canonical Governance source; a separate lifecycle label is not stated in its header. | `professional-learning-system/core/governance.md` @ `main:1f35c2f`. | No reproducible RUN/TEST ID identified in this snapshot. Scope: authority, permissions, prohibitions, external-change control, project boundaries and GitHub change rules. Result: documented operating controls exist. No dated, reproducible case record for the previously asserted individual action checks was identified in the inspected source set; operational application is therefore not claimed as independently traceable here. | A universal technical enforcement mechanism and centralized machine-verifiable authorization log were not confirmed. | Dasha readback/self-review; independent reviewer not assigned. |
+| MAT-EVAL-01 | Evaluation — M1, partial | Owner: Evaluation function. Architecture 2 is an agreed concept; Baseline A is a final historical protocol. | `architecture/DASHA-V2-ARCHITECTURE.md`, `quality/baselines/2026-11-11-baseline-a/BASELINE-A-FINAL-PROTOCOL.md`, `quality/baselines/2026-11-11-baseline-a/EVIDENCE-README.md`, `professional-learning-system/core/quality.md` @ `main:1f35c2f`. Baseline A records its tested main commit as `c56dfd7cd40f4ca5882cb9b841214d43522e6d86` (11.11.2026). | Baseline A: three independent report evaluations, 478/480 (99.58%), PASS. Scope is that historical baseline only. Baseline B was not conducted; Baseline C was planned, not conducted. | Historical Baseline A does not establish current system-wide performance, a permanent Evaluation workflow, or regression coverage after later changes. | Baseline A describes independent report runs; reviewer of this current maturity claim: Dasha self-review. No separate current reviewer assigned. |
+| MAT-QLT-01 | Quality — M2, selected repository checks | Owner: Quality. `quality.md` is the canonical Quality source; workflow configuration is present. | `professional-learning-system/core/quality.md` and `.github/workflows/quality.yml` @ `main:1f35c2f`. | RUN `48378935410`, head `1f35c2f904383dd6d2d08d5571c31b59341f60d9`. Scope: Markdown lint, Markdown links, manifest/curriculum invariants. Result: links SUCCESS; lint CANCELLED; manifest/invariants FAILURE. | The run is mixed, not a successful full pass. These checks cover selected repository properties, not all Dasha behavior. | Dasha inspected the exact run/jobs; independent reviewer not assigned. |
+| MAT-QLT-02 | Quality workflow integration — M3, selected GitHub Actions workflow only | Owner: Quality for standards; workflow is configured in GitHub Actions. | `.github/workflows/quality.yml` @ `main:1f35c2f`; same exact RUN as MAT-QLT-01. | RUN `48378935410` confirms the configured workflow executed its three jobs against the stated commit. Result: workflow integration is present; individual job outcomes remain mixed as recorded above. | M3 applies only to the selected repository-quality workflow, not to an integrated Quality function across all Dasha mechanisms. No M4 claim is made. | Dasha inspected the exact run/jobs; independent reviewer not assigned. |
+| MAT-COM-01 | Communication — M1 | Owner: Communication. Current operating document identified by the function map; formal lifecycle label is not stated in the file header. | `professional-learning-system/core/communication.md` @ `main:1f35c2f`. | No reproducible RUN/TEST ID identified. Scope: dialogue, feedback, status reporting, handoff clarity and uncertainty disclosure. Result: operating guidance is documented; no dated, reproducible cross-functional communication/handoff test case was identified in the inspected source set. | A comprehensive cross-mechanism communication test suite was not confirmed. | Dasha readback/self-review; independent reviewer not assigned. |
+| MAT-ERR-01 | Error Management — M1 | Owner: Error Management. Current operating document identified by the function map; formal lifecycle label is not stated in the file header. | `professional-learning-system/core/error-management.md` @ `main:1f35c2f`. | No single reproducible lifecycle-test ID identified. No dated, reproducible case record for the previously asserted individual corrections was identified in the inspected source set; the operational verification claim is not substantiated by this register. Scope: detection, impact, cause, correction, prevention and closure procedure. | A unified technical system, automated routing, recurrence statistics and automatic closure control were not confirmed. | Dasha readback/self-review; independent reviewer not assigned. |
+| MAT-CON-01 | Continuity — M1 | Owner: Continuity. The portable continuity instruction is marked Mandatory; CURRENT-STATE explicitly identifies itself as a navigation index. | `plugin-skills/dasha-chat-continuity-and-role-identity.md` and `continuity/CURRENT-STATE.md` @ `main:1f35c2f`. | No systematic independent test ID identified. No dated, reproducible recovery-test case was identified in the inspected source set. Operational testing and independent verification therefore remain unverified. | No guarantee of automatic transfer of the full transcript or all external context; CURRENT-STATE is not a source of current facts. | Dasha readback/self-review; independent reviewer not assigned. |
+| MAT-IMPL-01 | Implementation Layer — M2, selected repository automation | Owner: Implementation role for realization reporting; no named overall Implementation owner identified. | `.github/workflows/quality.yml` and `professional-learning-system/manifest.json` @ `main:1f35c2f`. | RUN `48378935410` on the exact main SHA exercised the selected repository checks. Result: mechanism execution is evidenced, but the run is mixed. | Applies only to selected repository automation; does not establish a standalone Dasha application or executable implementation of all Architecture 2 mechanisms. | Dasha inspected the exact run/jobs; independent reviewer not assigned. |
+| MAT-IMPL-02 | Implementation Layer — M3, selected workflow integration | Owner: Implementation role for realization reporting; functional owners retain requirements authority. | `.github/workflows/quality.yml` @ `main:1f35c2f`. | RUN `48378935410` demonstrates integration of selected checks into the push-triggered GitHub Actions workflow. Result: workflow integration is evidenced within that scope. | No general mechanism integration bus or complete end-to-end integration of Dasha functions is confirmed. No M4 claim is made. | Dasha inspected the exact run/jobs; independent reviewer not assigned. |
+
+### 1.6. Operational case register supporting IV-03
+
+The following records are the reproducible cases located in the inspected source set. They support only the stated scope. A successful repository CI run does not prove end-to-end Dasha behavior; an evaluation of submitted reports is not a replay of the underlying retrieval events.
+
+| Case ID | Date | Function / operation | Primary artifact and exact reference | Observed result | Scope and limitation |
+|---|---|---|---|---|---|
+| CASE-BASELINE-A-2026-11-11 | 2026-11-11 | Evaluation of three submitted Baseline A reports | [Final protocol at main commit c56dfd7](https://github.com/olegsh247-stack/Dasha/blob/c56dfd7cd40f4ca5882cb9b841214d43522e6d86/quality/baselines/2026-11-11-baseline-a/BASELINE-A-FINAL-PROTOCOL.md); [evidence manifest](https://github.com/olegsh247-stack/Dasha/blob/c56dfd7cd40f4ca5882cb9b841214d43522e6d86/quality/baselines/2026-11-11-baseline-a/EVIDENCE-README.md) | Three report evaluations; 478/480 (99.58%); PASS | Evaluation of three reports under the stated rubric. The protocol explicitly says this is not a new independent replay of GitHub retrieval in that session and does not establish full-system behavior. |
+| CASE-QUALITY-2026-12-11-1249 | 2026-12-11 | Repository quality checks on the substantive Draft checkpoint | [Commit c58ca87](https://github.com/olegsh247-stack/Dasha/commit/c58ca87e5e185445dfe48279493ba136b735c48c); [Actions run 1249 / 48786627189](https://github.com/olegsh247-stack/Dasha/actions/runs/48786627189) | Manifest/curriculum invariants, Markdown lint and Markdown links — all SUCCESS | Applies to the exact commit and the three configured repository checks only. It does not establish end-to-end integration or independent audit review. |
+| CASE-QUALITY-2026-12-11-1251 | 2026-12-11 | Repository quality checks on the execution-log checkpoint | [Commit 5be3df9](https://github.com/olegsh247-stack/Dasha/commit/5be3df94ac158e0242b6afa457b51a12a6fc7648); [Actions run 1251 / 48786854682](https://github.com/olegsh247-stack/Dasha/actions/runs/48786854682) | Manifest/curriculum invariants, Markdown lint and Markdown links — all SUCCESS | Commit updates the execution log in the correction map; checks validate the repository snapshot, not an independent review or runtime handoff. |
+| CASE-QUALITY-2026-12-11-1253 | 2026-12-11 | Repository quality checks on the architecture working-branch checkpoint | [Commit b0fb37f](https://github.com/olegsh247-stack/Dasha/commit/b0fb37f539ae3a89ed69fe3886ed9993799f60c4); [Actions run 1253 / 48807581287](https://github.com/olegsh247-stack/Dasha/actions/runs/48807581287) | Markdown links, Markdown lint and manifest/curriculum invariants — all SUCCESS | Applies to the exact architecture working-branch checkpoint, not the reviewed main snapshot. It validates selected repository properties only; it is not an independent audit review or end-to-end Dasha test. |
+
+**Claims narrowed because reproducible case records were not found:**
+
+- Governance: the rules are documented, but the prior generic claim that individual action checks had been applied is not retained as a verified operational result.
+- Error Management: the prior generic claim that individual corrections had been checked is not retained as a verified operational result.
+- Continuity: the prior claim that individual recovery exercises exist is withdrawn from this evidence map; no dated, reproducible recovery-test artifact was identified.
+- Communication: dialog interaction is not treated as a reproducible cross-functional handoff test.
+- Knowledge: Baseline A is retained only with the limitation stated above; it is not a machine-verifiable trace of the underlying retrieval events.
+
+**IV-03 disposition:** partially resolved. Reproducible operation claims now have case IDs, dates, artifacts, results and scope limitations; unsupported generic claims have been narrowed to documented or unverified status rather than treated as demonstrated operations. IV-03 remains open until additional operational cases are recorded where needed and independently reproducible.
+
+These records make the existing maturity claims traceable without upgrading their level. The current main-branch CI run is deliberately reported as mixed; successful CI runs on the separate architecture working branch are not substituted for evidence about this main-branch snapshot. No maturity claim in this register is marked independently reviewed.
+
+## 2. Repository-level findings
+
+At the reviewed snapshot:
+
+- Architecture 2 exists as a conceptual and logical specification.
+- Core operational functions are documented.
+- Learning materials, logs and competency registers exist.
+- Selected repository automation is configured through GitHub Actions.
+- An executable Knowledge Router and Knowledge Index were not confirmed.
+- A separate Evidence Engine and Evaluation Engine were not confirmed.
+- A general automated integration bus was not confirmed.
+- Full automatic synchronization across GitHub, Library and Plugin was not confirmed.
+
+The repository is primarily a canonical documentation and knowledge base with selected automation. The maturity assessments below are scoped to the inspected repository snapshot and do not claim access to unexposed ChatGPT platform runtime capabilities.
+
+## 3. Function maturity map
+
+For this assessment, the proposed classification is: Knowledge, Learning, Evidence, Governance and Evaluation as **System mechanisms**; Quality, Communication, Error Management and Continuity as **cross-cutting functions**; and Implementation as a separate **realization layer**. This classification is not yet an approved amendment to canonical Architecture 2.
+
+### 3.1. Knowledge
+
+**Canonical source:** `professional-learning-system/core/knowledge-management.md`.
+
+**Documented capabilities:** source authority and ownership, information types, retrieval, provenance, Learning State, Evidence Level, attribution, migration, synchronization and integrity controls.
+
+**Current assessment:**
+- Conceptually defined: yes.
+- Documented: yes.
+- Implemented: partially, through documented operational procedures and repository practices.
+- Integrated: partially, through use in work sessions.
+- Verified: limited evidence from historical retrieval and baseline exercises.
+
+**Not confirmed:** a separate executable Knowledge Router, technical Knowledge Index, automated curation lifecycle, or complete machine-verifiable tracing of loaded and used material.
+
+**Assessment:** M1, with partial operational realization. Do not claim M2 for an independent software component without execution evidence.
+
+**Next verification:** test source discovery, retrieval relevance, project separation, source conflict handling, missing-source recognition, and the distinction between Retrieved, Loaded and Used.
+
+### 3.2. Learning
+
+**Canonical sources:** `professional-learning-system/learning-system/SKILL.md`, `learning/LEARNING-SYSTEM.md`, and `learning/COMPETENCY-REGISTER.md`.
+
+**Documented capabilities:** learning methodology, objectives, curricula, practice, feedback, Learning Log, competency registers and evidence requirements.
+
+**Current assessment:**
+- Conceptually defined: yes.
+- Documented: yes.
+- Implemented: partially, through operational learning processes and records.
+- Integrated: partially, through learning sessions and competency records.
+- Verified: limited to specific learning outcomes and evidence records.
+
+**Gap:** normative E0–E5 definitions are currently in Knowledge Management. The proposed model assigns normative ownership to Learning, but that transfer has not been approved or completed. Until canonical documents are changed, Knowledge Management remains the current documented source.
+
+**Not confirmed:** a standalone Learning Engine, automated progress management, independent automated competency assessment, or full integration of learning results with all System mechanisms.
+
+**Assessment:** M1, with active documented operating procedures.
+
+**Next alignment step (pending decision):** if the ownership proposal is approved, align E0–E5 definitions, the Universal Learning Skill and competency registers; then test that evidence is sufficient before any competency-level change.
+
+### 3.3. Evidence
+
+**Current sources:** Knowledge Management and Quality.
+
+**Documented capabilities:** provenance, attribution, source relevance, evidence levels, uncertainty and audit evidence requirements.
+
+**Current assessment:**
+- Conceptually defined: partially.
+- Documented: yes, but distributed.
+- Implemented as a separate mechanism: not confirmed.
+- Integrated: partially through Knowledge and Quality procedures.
+- Verified: selected evidence checks occur in specific audit and learning tasks.
+
+**Gap:** no single bounded generic Evidence specification was confirmed in the reviewed snapshot.
+
+**Assessment:** M1, distributed across existing documents.
+
+**Next verification:** test claim classification, essential premises, source relevance, sufficiency, corroboration, contradictions, scope, uncertainty and revision triggers.
+
+### 3.4. Governance
+
+**Canonical source:** `professional-learning-system/core/governance.md`.
+
+**Documented capabilities:** authority, permissions, prohibitions, external-change control, project boundaries, GitHub rules and pre-action authorization checks.
+
+**Current assessment:**
+- Conceptually defined: yes.
+- Documented: yes.
+- Implemented: partially as operational procedures.
+- Integrated: partially in work involving external systems.
+- Verified: limited to individual action checks and change-control cases.
+
+**Not confirmed:** a universal technical enforcement mechanism for every operation or a centralized machine-verifiable log of every authorization decision.
+
+**Assessment:** M1, with documented operating procedures.
+
+**Next verification:** test unauthorized actions, incomplete permissions, side effects, scope mismatches and separation of permissions between branch creation, file writes, commits, pushes, merges and other operations.
+
+### 3.5. Evaluation
+
+**Current sources:** Architecture 2, Baseline A protocol and Quality materials.
+
+**Documented capabilities:** baseline planning, criteria and historical evaluation.
+
+**Current assessment:**
+- Conceptually defined: partially.
+- Documented: partially.
+- Implemented: separate evaluation exercises have been performed.
+- Integrated as a permanent system: not confirmed.
+- Verified: Baseline A is historical evidence within its limited scope.
+
+**Baseline A:** completed 11.11.2026; three evaluated reports; 478/480 points (99.58%); PASS. It is a historical control point and does not establish full Architecture 2 implementation or current system-wide performance.
+
+**Baseline B:** not conducted; conditional.
+
+**Baseline C:** planned; not conducted. It cannot be marked complete before relevant implementation and verification.
+
+**Not confirmed:** a permanent Evaluation Engine, unified benchmark suite, independent assessment workflow, automated behavioral regression system or central Evaluation results registry.
+
+**Assessment:** M1 for the documented model; historical evaluation cycles exist, but a complete Evaluation system is not confirmed.
+
+**Next verification:** define an Evaluation Protocol with test cases, rubrics, independence requirements, reproducibility rules and regression criteria before the next baseline.
+
+### 3.6. Quality
+
+**Canonical source:** `professional-learning-system/core/quality.md`; technical workflow: `.github/workflows/quality.yml`.
+
+**Documented capabilities:** Quality Standard, Evidence-Based Audit Standard, review criteria and repository checks.
+
+**Configured automation includes:** Markdown lint, Markdown link checks, manifest fingerprint checks and learning-sequence checks.
+
+**Current assessment:**
+- Conceptually defined: yes.
+- Documented: yes.
+- Implemented: yes, for selected repository checks.
+- Integrated: yes, through configured GitHub Actions workflows.
+- Verified: the latest inspected run for the reviewed `main` commit is mixed and does not establish a successful full workflow.
+
+**Latest inspected run:** GitHub Actions run `48378935410` for `main` commit `1f35c2f904383dd6d2d08d5571c31b59341f60d9`: Markdown lint job — cancelled; Markdown link check — successful; manifest and curriculum invariant validation — failed. The failure cause was not established in this review and is not inferred here.
+
+**Boundary:** repository automation verifies selected repository properties. It does not evaluate the entire Dasha system or prove behavioral quality.
+
+**Assessment:** M2 for selected repository checks (**MAT-QLT-01**); M3 for their configured GitHub Actions workflow integration (**MAT-QLT-02**). The latest run is not a successful full pass, so M4 is not assigned.
+
+**Next verification:** inspect the failed validation job logs, correct the underlying issue under separate authorization if needed, then verify every job on the exact target SHA.
+
+### 3.7. Communication
+
+**Canonical source:** `professional-learning-system/core/communication.md`.
+
+**Documented capabilities:** dialogue rules, feedback, reporting, status communication, limitations and uncertainty disclosure.
+
+**Current assessment:**
+- Conceptually defined: yes.
+- Documented: yes.
+- Implemented: partially through dialog interaction.
+- Integrated: interaction through the ChatGPT conversation platform is present.
+- Verified: a comprehensive cross-mechanism test suite was not confirmed.
+
+**Not confirmed:** a universal technical transport between mechanisms, automated completeness checks for all internal handoffs or a separate message-routing service.
+
+**Assessment:** M1 with partial operational realization through the dialog platform.
+
+**Next verification:** test status handoffs, error communication, uncertainty disclosure, user-facing reporting and escalation of blocked actions.
+
+### 3.8. Error Management
+
+**Canonical source:** `professional-learning-system/core/error-management.md`.
+
+**Documented capabilities:** error registration, impact assessment, causal analysis, corrective actions, repeat checks and prevention.
+
+**Current assessment:**
+- Conceptually defined: yes.
+- Documented: yes.
+- Implemented: partially as a manual operating process.
+- Integrated: partially through audits and corrective work.
+- Verified: no reproducible case ID for an individual correction check was identified in the inspected source set; the earlier generic operational claim is not substantiated. A complete systematic test was not confirmed.
+
+**Not confirmed:** a unified technical error-management system, automated routing, recurrence statistics or automatic closure control.
+
+**Assessment:** M1 with documented operating procedures.
+
+**Next verification:** trace several cases through detection → impact → cause → correction → recheck → closure evidence → prevention.
+
+### 3.9. Continuity
+
+**Canonical sources:** `continuity/CURRENT-STATE.md` and `plugin-skills/dasha-chat-continuity-and-role-identity.md`.
+
+**Documented capabilities:** canonical-source navigation, live repository recovery, decision continuity, context restoration and next-step preservation.
+
+**Current assessment:**
+- Conceptually defined: yes.
+- Documented: yes.
+- Implemented: partially as a recovery procedure.
+- Integrated: partially in work sessions.
+- Verified: no dated, reproducible recovery-test case was identified in the inspected source set; operational testing and independent verification remain unverified.
+
+**Not confirmed:** guaranteed automatic transfer of complete context between chats or automatic synchronization of every external source.
+
+**Assessment:** M1 with manual operating procedures.
+
+**Next verification:** conduct a fresh-chat recovery test and check sources, decisions, constraints, project boundaries and the correct next step against live primary sources.
+
+### 3.10. Implementation Layer
+
+**Confirmed technical artifacts:** GitHub Actions workflows, repository manifest and fingerprints, documentation checks and learning-sequence checks.
+
+**Not confirmed in the inspected repository tree:** a standalone executable Dasha application, Knowledge Router, Knowledge Index, Evidence Engine, Evaluation Engine or general mechanism integration bus.
+
+**Assessment:** M2 for selected repository automation (**MAT-IMPL-01**) and M3 for its GitHub Actions workflow integration (**MAT-IMPL-02**). These levels apply only to the named repository checks; the overall implementation of Architecture 2 mechanisms is not confirmed.
+
+**Next verification:** prepare a component map with responsibilities, inputs, outputs, dependencies, execution environment, ownership, tests and recovery behavior. Do not begin development solely to satisfy an architectural diagram.
+
+## 4. Structural-block assessment
+
+This table assesses the structural blocks separately from the functional mechanisms in §3. It describes the repository snapshot and the proposed Draft model; it does not approve a new architecture or imply that a structural grouping is itself an executable component.
+
+| Structural block | Purpose and owner | Documentation status | Implementation | Integration | Verification | Limitations |
+|---|---|---|---|---|---|---|
+| Core / Identity | Shared identity package: normative principles, intellectual capabilities, and individual self-model. Owner: Dasha Core; the canonical identity profile connects these areas. The user retains decision authority over changes. | Architecture 2 is an agreed concept; the canonical identity profile is In Review / Approval Not Required; the three linked Core specifications are Current / Approved. | Documented through canonical profile, Core specifications, and operating instructions. A separate executable Core runtime/package is not confirmed by the inspected repository. | Documentation is cross-linked through the profile and Architecture 2. Runtime integration across ChatGPT platform components is not independently inspectable here. | Source presence, status, and links can be checked in GitHub; this does not verify behavioral consistency or platform-level execution. | Repository documents do not transfer model weights, hidden runtime state, platform capabilities, or guaranteed behavior. |
+| Professional Domains | Independent subject-matter directions with their own sources, curricula, methods, records, and competency evidence. Owner: the Dasha project maintains the domain index; each domain retains ownership of its canonical subject-matter materials. | Psychology / MI and Risk Management are listed as active learning directions. The Risk Management module remains Draft; an active direction does not mean its curriculum is approved. | Learning materials, curricula, cases, logs, and competency registers exist. Operational learning is partly procedural; no standalone domain execution engine is confirmed. | Domains share the repository and common learning infrastructure while retaining separate curricula, sequences, cases, and evidence. Automated cross-domain integration is not confirmed. | Existing records and selected learning outcomes provide limited, scope-specific evidence. They do not establish independent professional accreditation or system-wide competence. | Do not merge domain records or infer module approval from domain activity. Subject-matter sources and progress remain domain-specific. |
+| Project Registry | Intended register of independent external projects and their canonical sources, boundaries, integration status, and transfer conditions. Owner: not designated; a canonical registry owner/source has not been identified. | Architecture 2 §1.4 defines the intended contents. No dedicated Project Registry path or record was found in the inspected main-branch repository tree. | A dedicated registry implementation is not confirmed. | Proposed Matrix contracts INT-13 and INT-14 define Registry interfaces to Knowledge and Governance, but no authoritative registry source is available to supply the records. | No canonical registry record was available to verify. Missing project metadata must remain unknown/unregistered, not inferred. | This is an unresolved source/ownership gap, not proof that no registry data exists outside the inspected repository. |
+| System mechanisms | Shared cross-domain capabilities. Owner: each mechanism retains its own functional owner; no single owner for the structural group is designated. Architecture 2 currently lists Knowledge Router, Knowledge Index, Learning System, Governance, and Evidence Management. | The current Architecture 2 list is canonical. The expanded Draft taxonomy separates Knowledge, Learning, Evidence, Governance, and Evaluation; it remains a proposal. | Knowledge, Learning, and Governance have documented procedures with partial operational use. Separate executable Knowledge Router/Index, Evidence Engine, and Evaluation Engine were not confirmed in the inspected repository. | Draft interface contracts specify handoffs between mechanisms. A general automated integration bus and complete end-to-end integration are not confirmed. | Selected retrieval, learning, audit, and evaluation exercises exist, but evidence is limited and function-specific. | Do not present the Draft taxonomy as adopted Architecture 2 or infer executable components from their documentation. |
+| Cross-cutting functions | Apply standards, communication, error handling, and continuity across mechanisms. Owner: each function retains its own responsibility and source; no single owner for the group is designated. In the Draft model these are Quality, Communication, Error Management, and Continuity. | The functions have source documentation. Their classification as a distinct cross-cutting group belongs to the proposed Draft taxonomy, not an approved amendment to Architecture 2. | Quality has selected repository checks; Communication, Error Management, and Continuity are documented as procedures. | Some use occurs through repository workflows and dialog/process handoffs. Comprehensive integration across all mechanisms is not confirmed. | Selected repository CI evidence exists for Quality. Reproducible cross-functional communication, error-lifecycle and recovery case IDs are not recorded here. Repository CI verifies selected repository properties, not the quality of all Dasha behavior. | Cross-cutting status does not make these functions a single mechanism or give one function authority over another. |
+| Implementation Layer | Realizes functional requirements through documents, procedures, platform features, automation, code, integrations, and tests. Owner: the Implementation-owner role is defined for realization reporting, but no named owner is identified in the inspected sources; function owners retain authority over requirements. | The separate realization-layer classification is part of the Draft model and is not an approved amendment to Architecture 2. | Selected GitHub Actions workflows and repository automation are present. A standalone Dasha application, general integration bus, or complete executable implementation of Architecture 2 mechanisms was not confirmed. | Selected repository checks are integrated into GitHub Actions. Integration of all functional mechanisms is not confirmed. | Exact workflow runs can verify specific repository checks for a specific commit. They do not prove full-system or platform-runtime behavior. | Implementation is not an independent policy authority and cannot redefine functional ownership. Maturity must be assigned to specific artifacts and scopes, not to Dasha as a whole. |
+
+The absence of a dedicated path or artifact in the inspected repository is reported only within that inspection scope. It must not be generalized into a claim that the information or capability cannot exist in another authorized source or in an unexposed platform runtime.
+
+## 5. Maturity summary
+
+| Function | Documented | Implemented | Integrated | Verified |
+|---|---|---|---|---|
+| Knowledge | Yes | Partial, operational | Partial | Limited |
+| Learning | Yes | Partial, operational | Partial | Limited |
+| Evidence | Yes, distributed | Separate mechanism not confirmed | Partial | Limited |
+| Governance | Yes | Partial, procedural | Partial | Limited |
+| Evaluation | Partial | Separate exercises | Permanent integration not confirmed | Baseline A, historical scope |
+| Quality | Yes | Yes, selected repository checks | Yes, configured workflows | Main snapshot run 48378935410 is mixed; separate branch checkpoint run 1253 passed all three checks; no M4 |
+| Communication | Yes | Partial, dialog operation | Through dialog platform | Comprehensive test not confirmed |
+| Error Management | Yes | Partial, procedural | Partial | No reproducible individual case ID identified |
+| Continuity | Yes | Partial, procedural | Partial | No reproducible recovery-test case ID identified |
+| Implementation Layer | Partial | Selected automation | Selected workflows | Requires live run evidence |
+
+This table is not a numerical rating of Dasha as a whole. It separates the kinds of evidence available for each function.
+
+## 6. Priority gaps
+
+### P1 — Architecture and ownership
+
+- Separate Knowledge, Evidence, Quality and Evaluation responsibilities.
+- Do not transfer normative E0–E5 ownership in this work. Keep Knowledge Management as the current normative source; any future transfer requires a separate explicit architecture decision and synchronized source updates.
+- Represent Evaluation as a distinct logical System function.
+- Represent Communication, Error Management and Continuity explicitly.
+- Separate Implementation Layer from functional mechanisms.
+- Resolve the canonical Project Registry source.
+
+### P2 — Evidence of operation
+
+- Verify actual GitHub Actions runs for a specific commit.
+- Build repeatable Retrieval tests.
+- Define an independent Evaluation Protocol.
+- Test fresh-chat context recovery.
+- Test the full Error Management lifecycle.
+- Test Governance permission boundaries.
+
+### P3 — Technical implementation
+
+- Clarify requirements for Router and Index.
+- Define minimum interfaces between functions.
+- Establish whether current documented procedures are insufficient.
+- Avoid adding infrastructure without a demonstrated operational need.
+
+### Residual risk — Audit AR-07
+
+| Field | Record |
+|---|---|
+| Status | Open — residual risk; not rated |
+| Risk statement | With no separate R&QC coordinating grouping in the target model, cross-functional handoffs could lose task/subject identity, source limitations or completion status if the interface contracts and Workflow controls are not applied consistently. Separately, the canonical Project Registry ↔ Knowledge/Governance relationship remains unresolved until an authoritative registry source is designated. |
+| Potential consequence | Retrieval, claim substantiation, quality assurance and evaluation may be conflated or incompletely handed off; project provenance and governance constraints may be inferred without an authoritative registry record. |
+| Owner for tracking and mitigation | Architecture reconciliation workstream (Dasha). |
+| Decision authority | The user retains approval authority for any target-architecture decision and changes to canonical Architecture 2. |
+| Current controls | WP-05 responsibility mapping; Functional Interface Matrix contracts and cross-functional rule 12 for end-to-end task integrity; INT-12, INT-13 and INT-14; missing Project Registry data is treated as unknown/unregistered, never inferred. |
+| Review trigger | After WP-07 and the cross-document consistency check, before final target-architecture approval; also after the first end-to-end test of a multi-function handoff. |
+| Intended disposition | Keep R&QC excluded from the target model. Retain the risk as NOT_RATED until end-to-end handoff tests confirm that all five source responsibilities have owners and that task identity, limitations and completion state survive transfers. Keep the Project Registry ↔ Knowledge/Governance uncertainty open until its canonical source is designated. |
+
+This is a residual risk, not a confirmed operational defect. The NOT_RATED status from the audit is preserved; no severity or likelihood is inferred here. The risk must be reviewed at the trigger above, not closed merely because this mapping is documented.
+
+## 7. Criteria before technical implementation
+
+A separate technical component should be considered only when:
+
+1. Its functional responsibility is defined.
+2. Its normative owner is assigned.
+3. Inputs and outputs are specified.
+4. Dependencies and constraints are known.
+5. A measurable outcome is established.
+6. The insufficiency of the existing procedure is demonstrated.
+7. Tests and acceptance criteria are defined.
+8. Security and authorization requirements are specified.
+9. Verification and recovery methods are defined.
+
+If existing documentation and procedures reliably solve the problem, a new software component is not required.
+
+## 8. Proposed verification sequence
+
+| Stage | Work | Expected result |
+|---|---|---|
+| V1 | Inspect GitHub Actions for the target commit | Confirmed automation status |
+| V2 | Test Knowledge / Retrieval | Measured search and context behavior |
+| V3 | Test Evidence | Claim-substantiation behavior |
+| V4 | Test Governance | Permission and prohibition compliance |
+| V5 | Test Learning | Verify that Learning applies the current E0–E5 definitions in Knowledge Management correctly; any normative ownership transfer is a separate approved change |
+| V6 | Define Evaluation Protocol | Reproducible evaluation method |
+| V7 | Test Communication / Continuity | Reliable handoffs and context recovery |
+| V8 | Test Error Management | Complete correction lifecycle |
+
+This sequence is a planning proposal. It does not itself authorize external actions or repository changes. Completion of these future operational tests is not a prerequisite for editorial completion of the three Draft documents; unresolved results and risks remain explicit and continue to constrain any later target-architecture approval.
+
+## 9. Overall assessment
+
+Dasha has a developed documented architecture, normative rules, learning processes, registers, operating procedures and selected repository automation.
+
+However, full executable implementation of the Architecture 2 system mechanisms is not confirmed by the inspected repository.
+
+The principal gap is between:
+
+- normative architecture;
+- operational procedures;
+- technical implementation;
+- independent evidence of results.
+
+The rational next step is to complete architectural alignment and verify existing technical capabilities before deciding whether to implement individual components.
+
+**Do not build infrastructure for its own sake. Every new component must close a specific, demonstrated gap and have a verifiable benefit.**
