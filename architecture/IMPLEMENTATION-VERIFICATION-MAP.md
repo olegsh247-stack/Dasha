@@ -273,7 +273,22 @@ For this assessment, the proposed classification is: Knowledge, Learning, Eviden
 
 **Next verification:** prepare a component map with responsibilities, inputs, outputs, dependencies, execution environment, ownership, tests and recovery behavior. Do not begin development solely to satisfy an architectural diagram.
 
-## 4. Maturity summary
+## 4. Structural-block assessment
+
+This table assesses the structural blocks separately from the functional mechanisms in §3. It describes the repository snapshot and the proposed Draft model; it does not approve a new architecture or imply that a structural grouping is itself an executable component.
+
+| Structural block | Purpose and owner | Documentation status | Implementation | Integration | Verification | Limitations |
+|---|---|---|---|---|---|---|
+| Core / Identity | Shared identity package: normative principles, intellectual capabilities, and individual self-model. The canonical identity profile connects these areas; changes remain subject to the user's decision authority. | Architecture 2 describes the three Core areas; the canonical identity profile and linked Core specifications are present in the repository. | Documented through canonical profile, Core specifications, and operating instructions. A separate executable Core runtime/package is not confirmed by the inspected repository. | Documentation is cross-linked through the profile and Architecture 2. Runtime integration across ChatGPT platform components is not independently inspectable here. | Source presence, status, and links can be checked in GitHub; this does not verify behavioral consistency or platform-level execution. | Repository documents do not transfer model weights, hidden runtime state, platform capabilities, or guaranteed behavior. |
+| Professional Domains | Independent subject-matter directions with their own sources, curricula, methods, records, and competency evidence. The Dasha project maintains the domain index; each domain retains its own canonical materials. | Psychology / MI and Risk Management are listed as active learning directions. The Risk Management module remains Draft; an active direction does not mean its curriculum is approved. | Learning materials, curricula, cases, logs, and competency registers exist. Operational learning is partly procedural; no standalone domain execution engine is confirmed. | Domains share the repository and common learning infrastructure while retaining separate curricula, sequences, cases, and evidence. Automated cross-domain integration is not confirmed. | Existing records and selected learning outcomes provide limited, scope-specific evidence. They do not establish independent professional accreditation or system-wide competence. | Do not merge domain records or infer module approval from domain activity. Subject-matter sources and progress remain domain-specific. |
+| Project Registry | Intended register of independent external projects and their canonical sources, boundaries, integration status, and transfer conditions. A canonical registry owner/source has not been identified. | Architecture 2 §1.4 defines the intended contents. No dedicated Project Registry path or record was found in the inspected main-branch repository tree. | A dedicated registry implementation is not confirmed. | Proposed Matrix contracts INT-13 and INT-14 define Registry interfaces to Knowledge and Governance, but no authoritative registry source is available to supply the records. | No canonical registry record was available to verify. Missing project metadata must remain unknown/unregistered, not inferred. | This is an unresolved source/ownership gap, not proof that no registry data exists outside the inspected repository. |
+| System mechanisms | Shared cross-domain capabilities. Architecture 2 currently lists Knowledge Router, Knowledge Index, Learning System, Governance, and Evidence Management. | The current Architecture 2 list is canonical. The expanded Draft taxonomy separates Knowledge, Learning, Evidence, Governance, and Evaluation; it remains a proposal. | Knowledge, Learning, and Governance have documented procedures with partial operational use. Separate executable Knowledge Router/Index, Evidence Engine, and Evaluation Engine were not confirmed in the inspected repository. | Draft interface contracts specify handoffs between mechanisms. A general automated integration bus and complete end-to-end integration are not confirmed. | Selected retrieval, learning, audit, and evaluation exercises exist, but evidence is limited and function-specific. | Do not present the Draft taxonomy as adopted Architecture 2 or infer executable components from their documentation. |
+| Cross-cutting functions | Apply standards, communication, error handling, and continuity across mechanisms. In the Draft model these are Quality, Communication, Error Management, and Continuity; each retains its own functional responsibility. | The functions have source documentation. Their classification as a distinct cross-cutting group belongs to the proposed Draft taxonomy, not an approved amendment to Architecture 2. | Quality has selected repository checks; Communication, Error Management, and Continuity are documented and partly operational as procedures. | Some use occurs through repository workflows and dialog/process handoffs. Comprehensive integration across all mechanisms is not confirmed. | Individual checks and cases provide limited evidence. Repository CI verifies selected repository properties, not the quality of all Dasha behavior. | Cross-cutting status does not make these functions a single mechanism or give one function authority over another. |
+| Implementation Layer | Realizes functional requirements through documents, procedures, platform features, automation, code, integrations, and tests. Function owners retain authority over requirements; Implementation owns realization reporting. | The separate realization-layer classification is part of the Draft model and is not an approved amendment to Architecture 2. | Selected GitHub Actions workflows and repository automation are present. A standalone Dasha application, general integration bus, or complete executable implementation of Architecture 2 mechanisms was not confirmed. | Selected repository checks are integrated into GitHub Actions. Integration of all functional mechanisms is not confirmed. | Exact workflow runs can verify specific repository checks for a specific commit. They do not prove full-system or platform-runtime behavior. | Implementation is not an independent policy authority and cannot redefine functional ownership. Maturity must be assigned to specific artifacts and scopes, not to Dasha as a whole. |
+
+The absence of a dedicated path or artifact in the inspected repository is reported only within that inspection scope. It must not be generalized into a claim that the information or capability cannot exist in another authorized source or in an unexposed platform runtime.
+
+## 5. Maturity summary
 
 | Function | Documented | Implemented | Integrated | Verified |
 |---|---|---|---|---|
@@ -290,7 +305,7 @@ For this assessment, the proposed classification is: Knowledge, Learning, Eviden
 
 This table is not a numerical rating of Dasha as a whole. It separates the kinds of evidence available for each function.
 
-## 5. Priority gaps
+## 6. Priority gaps
 
 ### P1 — Architecture and ownership
 
@@ -332,7 +347,7 @@ This table is not a numerical rating of Dasha as a whole. It separates the kinds
 
 This is a residual risk, not a confirmed operational defect. The NOT_RATED status from the audit is preserved; no severity or likelihood is inferred here. The risk must be reviewed at the trigger above, not closed merely because this mapping is documented.
 
-## 6. Criteria before technical implementation
+## 7. Criteria before technical implementation
 
 A separate technical component should be considered only when:
 
@@ -348,7 +363,7 @@ A separate technical component should be considered only when:
 
 If existing documentation and procedures reliably solve the problem, a new software component is not required.
 
-## 7. Proposed verification sequence
+## 8. Proposed verification sequence
 
 | Stage | Work | Expected result |
 |---|---|---|
@@ -363,7 +378,7 @@ If existing documentation and procedures reliably solve the problem, a new softw
 
 This sequence is a planning proposal. It does not itself authorize external actions or repository changes.
 
-## 8. Overall assessment
+## 9. Overall assessment
 
 Dasha has a developed documented architecture, normative rules, learning processes, registers, operating procedures and selected repository automation.
 
