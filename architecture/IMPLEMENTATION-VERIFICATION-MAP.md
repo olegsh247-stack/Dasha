@@ -89,6 +89,7 @@ The following records are the reproducible cases located in the inspected source
 | CASE-BASELINE-A-2026-11-11 | 2026-11-11 | Evaluation of three submitted Baseline A reports | [Final protocol at main commit c56dfd7](https://github.com/olegsh247-stack/Dasha/blob/c56dfd7cd40f4ca5882cb9b841214d43522e6d86/quality/baselines/2026-11-11-baseline-a/BASELINE-A-FINAL-PROTOCOL.md); [evidence manifest](https://github.com/olegsh247-stack/Dasha/blob/c56dfd7cd40f4ca5882cb9b841214d43522e6d86/quality/baselines/2026-11-11-baseline-a/EVIDENCE-README.md) | Three report evaluations; 478/480 (99.58%); PASS | Evaluation of three reports under the stated rubric. The protocol explicitly says this is not a new independent replay of GitHub retrieval in that session and does not establish full-system behavior. |
 | CASE-QUALITY-2026-12-11-1249 | 2026-12-11 | Repository quality checks on the substantive Draft checkpoint | [Commit c58ca87](https://github.com/olegsh247-stack/Dasha/commit/c58ca87e5e185445dfe48279493ba136b735c48c); [Actions run 1249 / 48786627189](https://github.com/olegsh247-stack/Dasha/actions/runs/48786627189) | Manifest/curriculum invariants, Markdown lint and Markdown links — all SUCCESS | Applies to the exact commit and the three configured repository checks only. It does not establish end-to-end integration or independent audit review. |
 | CASE-QUALITY-2026-12-11-1251 | 2026-12-11 | Repository quality checks on the execution-log checkpoint | [Commit 5be3df9](https://github.com/olegsh247-stack/Dasha/commit/5be3df94ac158e0242b6afa457b51a12a6fc7648); [Actions run 1251 / 48786854682](https://github.com/olegsh247-stack/Dasha/actions/runs/48786854682) | Manifest/curriculum invariants, Markdown lint and Markdown links — all SUCCESS | Commit updates the execution log in the correction map; checks validate the repository snapshot, not an independent review or runtime handoff. |
+| CASE-QUALITY-2026-12-11-1253 | 2026-12-11 | Repository quality checks on the architecture working-branch checkpoint | [Commit b0fb37f](https://github.com/olegsh247-stack/Dasha/commit/b0fb37f539ae3a89ed69fe3886ed9993799f60c4); [Actions run 1253 / 48807581287](https://github.com/olegsh247-stack/Dasha/actions/runs/48807581287) | Markdown links, Markdown lint and manifest/curriculum invariants — all SUCCESS | Applies to the exact architecture working-branch checkpoint, not the reviewed main snapshot. It validates selected repository properties only; it is not an independent audit review or end-to-end Dasha test. |
 
 **Claims narrowed because reproducible case records were not found:**
 
@@ -277,7 +278,7 @@ For this assessment, the proposed classification is: Knowledge, Learning, Eviden
 - Documented: yes.
 - Implemented: partially as a manual operating process.
 - Integrated: partially through audits and corrective work.
-- Verified: individual corrections have been checked in specific cases; a complete systematic test was not confirmed.
+- Verified: no reproducible case ID for an individual correction check was identified in the inspected source set; the earlier generic operational claim is not substantiated. A complete systematic test was not confirmed.
 
 **Not confirmed:** a unified technical error-management system, automated routing, recurrence statistics or automatic closure control.
 
@@ -296,7 +297,7 @@ For this assessment, the proposed classification is: Knowledge, Learning, Eviden
 - Documented: yes.
 - Implemented: partially as a recovery procedure.
 - Integrated: partially in work sessions.
-- Verified: individual recovery exercises exist; a systematic independent test was not confirmed.
+- Verified: no dated, reproducible recovery-test case was identified in the inspected source set; operational testing and independent verification remain unverified.
 
 **Not confirmed:** guaranteed automatic transfer of complete context between chats or automatic synchronization of every external source.
 
@@ -324,7 +325,7 @@ This table assesses the structural blocks separately from the functional mechani
 | Professional Domains | Independent subject-matter directions with their own sources, curricula, methods, records, and competency evidence. Owner: the Dasha project maintains the domain index; each domain retains ownership of its canonical subject-matter materials. | Psychology / MI and Risk Management are listed as active learning directions. The Risk Management module remains Draft; an active direction does not mean its curriculum is approved. | Learning materials, curricula, cases, logs, and competency registers exist. Operational learning is partly procedural; no standalone domain execution engine is confirmed. | Domains share the repository and common learning infrastructure while retaining separate curricula, sequences, cases, and evidence. Automated cross-domain integration is not confirmed. | Existing records and selected learning outcomes provide limited, scope-specific evidence. They do not establish independent professional accreditation or system-wide competence. | Do not merge domain records or infer module approval from domain activity. Subject-matter sources and progress remain domain-specific. |
 | Project Registry | Intended register of independent external projects and their canonical sources, boundaries, integration status, and transfer conditions. Owner: not designated; a canonical registry owner/source has not been identified. | Architecture 2 §1.4 defines the intended contents. No dedicated Project Registry path or record was found in the inspected main-branch repository tree. | A dedicated registry implementation is not confirmed. | Proposed Matrix contracts INT-13 and INT-14 define Registry interfaces to Knowledge and Governance, but no authoritative registry source is available to supply the records. | No canonical registry record was available to verify. Missing project metadata must remain unknown/unregistered, not inferred. | This is an unresolved source/ownership gap, not proof that no registry data exists outside the inspected repository. |
 | System mechanisms | Shared cross-domain capabilities. Owner: each mechanism retains its own functional owner; no single owner for the structural group is designated. Architecture 2 currently lists Knowledge Router, Knowledge Index, Learning System, Governance, and Evidence Management. | The current Architecture 2 list is canonical. The expanded Draft taxonomy separates Knowledge, Learning, Evidence, Governance, and Evaluation; it remains a proposal. | Knowledge, Learning, and Governance have documented procedures with partial operational use. Separate executable Knowledge Router/Index, Evidence Engine, and Evaluation Engine were not confirmed in the inspected repository. | Draft interface contracts specify handoffs between mechanisms. A general automated integration bus and complete end-to-end integration are not confirmed. | Selected retrieval, learning, audit, and evaluation exercises exist, but evidence is limited and function-specific. | Do not present the Draft taxonomy as adopted Architecture 2 or infer executable components from their documentation. |
-| Cross-cutting functions | Apply standards, communication, error handling, and continuity across mechanisms. Owner: each function retains its own responsibility and source; no single owner for the group is designated. In the Draft model these are Quality, Communication, Error Management, and Continuity. | The functions have source documentation. Their classification as a distinct cross-cutting group belongs to the proposed Draft taxonomy, not an approved amendment to Architecture 2. | Quality has selected repository checks; Communication, Error Management, and Continuity are documented and partly operational as procedures. | Some use occurs through repository workflows and dialog/process handoffs. Comprehensive integration across all mechanisms is not confirmed. | Individual checks and cases provide limited evidence. Repository CI verifies selected repository properties, not the quality of all Dasha behavior. | Cross-cutting status does not make these functions a single mechanism or give one function authority over another. |
+| Cross-cutting functions | Apply standards, communication, error handling, and continuity across mechanisms. Owner: each function retains its own responsibility and source; no single owner for the group is designated. In the Draft model these are Quality, Communication, Error Management, and Continuity. | The functions have source documentation. Their classification as a distinct cross-cutting group belongs to the proposed Draft taxonomy, not an approved amendment to Architecture 2. | Quality has selected repository checks; Communication, Error Management, and Continuity are documented as procedures. | Some use occurs through repository workflows and dialog/process handoffs. Comprehensive integration across all mechanisms is not confirmed. | Selected repository CI evidence exists for Quality. Reproducible cross-functional communication, error-lifecycle and recovery case IDs are not recorded here. Repository CI verifies selected repository properties, not the quality of all Dasha behavior. | Cross-cutting status does not make these functions a single mechanism or give one function authority over another. |
 | Implementation Layer | Realizes functional requirements through documents, procedures, platform features, automation, code, integrations, and tests. Owner: the Implementation-owner role is defined for realization reporting, but no named owner is identified in the inspected sources; function owners retain authority over requirements. | The separate realization-layer classification is part of the Draft model and is not an approved amendment to Architecture 2. | Selected GitHub Actions workflows and repository automation are present. A standalone Dasha application, general integration bus, or complete executable implementation of Architecture 2 mechanisms was not confirmed. | Selected repository checks are integrated into GitHub Actions. Integration of all functional mechanisms is not confirmed. | Exact workflow runs can verify specific repository checks for a specific commit. They do not prove full-system or platform-runtime behavior. | Implementation is not an independent policy authority and cannot redefine functional ownership. Maturity must be assigned to specific artifacts and scopes, not to Dasha as a whole. |
 
 The absence of a dedicated path or artifact in the inspected repository is reported only within that inspection scope. It must not be generalized into a claim that the information or capability cannot exist in another authorized source or in an unexposed platform runtime.
@@ -338,10 +339,10 @@ The absence of a dedicated path or artifact in the inspected repository is repor
 | Evidence | Yes, distributed | Separate mechanism not confirmed | Partial | Limited |
 | Governance | Yes | Partial, procedural | Partial | Limited |
 | Evaluation | Partial | Separate exercises | Permanent integration not confirmed | Baseline A, historical scope |
-| Quality | Yes | Yes, selected repository checks | Yes, configured workflows | Latest inspected run mixed: one check passed, one failed, one cancelled; no M4 |
+| Quality | Yes | Yes, selected repository checks | Yes, configured workflows | Main snapshot run 48378935410 is mixed; separate branch checkpoint run 1253 passed all three checks; no M4 |
 | Communication | Yes | Partial, dialog operation | Through dialog platform | Comprehensive test not confirmed |
-| Error Management | Yes | Partial, procedural | Partial | Individual cases |
-| Continuity | Yes | Partial, procedural | Partial | Individual cases |
+| Error Management | Yes | Partial, procedural | Partial | No reproducible individual case ID identified |
+| Continuity | Yes | Partial, procedural | Partial | No reproducible recovery-test case ID identified |
 | Implementation Layer | Partial | Selected automation | Selected workflows | Requires live run evidence |
 
 This table is not a numerical rating of Dasha as a whole. It separates the kinds of evidence available for each function.
@@ -351,7 +352,7 @@ This table is not a numerical rating of Dasha as a whole. It separates the kinds
 ### P1 — Architecture and ownership
 
 - Separate Knowledge, Evidence, Quality and Evaluation responsibilities.
-- Decide whether to transfer normative E0–E5 ownership to Learning; if approved, complete and verify the migration.
+- Do not transfer normative E0–E5 ownership in this work. Keep Knowledge Management as the current normative source; any future transfer requires a separate explicit architecture decision and synchronized source updates.
 - Represent Evaluation as a distinct logical System function.
 - Represent Communication, Error Management and Continuity explicitly.
 - Separate Implementation Layer from functional mechanisms.
@@ -412,12 +413,12 @@ If existing documentation and procedures reliably solve the problem, a new softw
 | V2 | Test Knowledge / Retrieval | Measured search and context behavior |
 | V3 | Test Evidence | Claim-substantiation behavior |
 | V4 | Test Governance | Permission and prohibition compliance |
-| V5 | Test Learning | Correct E0–E5 ownership and evidence handling |
+| V5 | Test Learning | Verify that Learning applies the current E0–E5 definitions in Knowledge Management correctly; any normative ownership transfer is a separate approved change |
 | V6 | Define Evaluation Protocol | Reproducible evaluation method |
 | V7 | Test Communication / Continuity | Reliable handoffs and context recovery |
 | V8 | Test Error Management | Complete correction lifecycle |
 
-This sequence is a planning proposal. It does not itself authorize external actions or repository changes.
+This sequence is a planning proposal. It does not itself authorize external actions or repository changes. Completion of these future operational tests is not a prerequisite for editorial completion of the three Draft documents; unresolved results and risks remain explicit and continue to constrain any later target-architecture approval.
 
 ## 9. Overall assessment
 
