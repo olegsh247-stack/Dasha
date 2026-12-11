@@ -632,7 +632,7 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 
 | Topic | Target owner | Required alignment |
 |---|---|---|
-| E0–E5 normative definitions | Learning | Move normative authority out of Knowledge Management; keep Knowledge references and retrieval guidance |
+| E0–E5 normative definitions | Learning (proposed target owner) | No transfer in this work. Keep the current normative source in Knowledge Management; any future transfer requires a separate explicit architecture decision and synchronized source updates |
 | Claim substantiation | Evidence | Assess the support for claims and transfer substantiation findings to Learning without assigning competency levels |
 | Competency model, criteria and level decisions | Learning | Define competency requirements and interpret measured results plus substantiation findings; retain normative E0–E5 in the current source until separately authorized |
 | Quality standards and audit methodology | Quality | Define process/acceptance standards and review conformance without taking over generic substantiation or competency decisions |
