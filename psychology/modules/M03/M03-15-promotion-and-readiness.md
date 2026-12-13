@@ -100,7 +100,7 @@ MI Модуль 3 — занятие №15
    - Sturma, R. (2021). “The Role of Information or the Information from Roles? A Meta-Analysis of Planning and Performance.” DOI: https://doi.org/10.1080/00208825.2021.1898101.
 
 4. **Связь с мотивационным интервьюированием.** Miller & Rollnick (2023) описывают четыре задачи MI: engaging, focusing, evoking и planning. В этой беседе важно не подменить вызывание собственных мотивов клиента преждевременным планированием или советом принять повышение. Сергей сам формулирует интересы, сомнения и информационные критерии; решение остаётся за ним.
-   - Miller, W. R., & Rollnick, S. (2023). *Motivational Interviewing: Helping People Change and Grow* (4th ed.). Guilford Press. https://www.guilford.com/books/Motivational-Interviewing/Miller-Rollnick/9781462552795.
+   - Miller, W. R., & Rollnick, S. (2023). *Motivational Interviewing: Helping People Change and Grow* (4th ed.). Guilford Press. https://www.guilford.com/books/Motivational-Interviewing/Miller-Rollnick/9781462552795/new-to-edition.
 
 **Границы вывода:** Сергей и ситуация — учебная симуляция. Неизвестны фактические полномочия, бюджет, ресурсы, качество команды, поддержка перехода, реальные ожидания руководства и собственная оценка Сергеем ежедневного содержания новой роли. Ни исследования, ни консультация не доказывают, что Сергей готов или не готов, и не дают основания рекомендовать принять или отклонить предложение.
 

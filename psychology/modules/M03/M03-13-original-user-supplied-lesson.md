@@ -118,6 +118,6 @@ Michel et al. (2011), метааналитический обзор 178 выбо
 Исследования нагрузки и ролевых стрессоров не отвечают на вопрос, должна ли Елена увольняться, насколько справедлива её организация или какие юридические обязательства действуют при передаче дел. Это требует фактов о должностных обязанностях, договоре, сроке уведомления, финансовой устойчивости и реальных альтернативах. В консультации эти вопросы обозначены как следующие области проверки, а не как уже установленные обстоятельства.
 
 Проверенные источники:
-- Miller, W. R., & Rollnick, S. (2023). Motivational Interviewing: Helping People Change and Grow (4th ed.). Guilford Press. https://www.guilford.com/books/Motivational-Interviewing/Miller-Rollnick/9781462552795
+- Miller, W. R., & Rollnick, S. (2023). Motivational Interviewing: Helping People Change and Grow (4th ed.). Guilford Press. https://www.guilford.com/books/Motivational-Interviewing/Miller-Rollnick/9781462552795/new-to-edition
 - Bowling, N. A., Alarcon, G. M., Bragg, C. B., & Hartman, M. J. (2015). A meta-analytic examination of the potential correlates and consequences of workload. Work & Stress, 29(2), 95–113. https://doi.org/10.1080/02678373.2015.1033037
 - Michel, J. S., Kotrba, L. M., Mitchelson, J. K., Clark, M. A., & Baltes, B. B. (2011). Antecedents of work–family conflict: A meta-analytic review. Journal of Organizational Behavior, 32(5), 689–725. https://doi.org/10.1002/job.695

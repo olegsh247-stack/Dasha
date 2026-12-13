@@ -114,7 +114,7 @@ MI Модуль 3 — занятие №14
    - Hagger, M. S., & McAnally Star, K. (2026). “Self-Determination Theory and Workplace Outcomes: A Meta-Analysis.” *Stress and Health*, 42(1), e70151. DOI: https://doi.org/10.1002/smi.70151.
 
 3. **Методическая рамка MI.** Miller & Rollnick (2023) описывают четыре взаимосвязанные задачи MI: установление контакта, фокусирование, вызывание собственных мотивов человека и планирование. В этой симуляции заметны открытые вопросы, отражение амбивалентности, различение фактов и предположений, поддержка автономии и переход к планированию по выбору клиента. Корпоративное применение здесь — адаптация принципов MI, а не подтверждение клинической эффективности или независимой MI fidelity.
-   - Miller, W. R., & Rollnick, S. (2023). *Motivational Interviewing: Helping People Change and Grow* (4th ed.). Guilford Press. https://www.guilford.com/books/Motivational-Interviewing/Miller-Rollnick/9781462552795.
+   - Miller, W. R., & Rollnick, S. (2023). *Motivational Interviewing: Helping People Change and Grow* (4th ed.). Guilford Press. https://www.guilford.com/books/Motivational-Interviewing/Miller-Rollnick/9781462552795/new-to-edition.
 
 **Границы вывода:** исследования не устанавливают, что компания обязана повысить Андрею зарплату, что расширение обязанностей автоматически оправдывает повышение или что переговоры завершатся успехом. Для оценки компенсации нужны проверяемые результаты, должностные ожидания, внутренние диапазоны и политика компании. Психологическая работа помогает Андрею прояснить собственную позицию и подготовиться к разговору, но не подменяет кадровую и финансовую оценку.
 
