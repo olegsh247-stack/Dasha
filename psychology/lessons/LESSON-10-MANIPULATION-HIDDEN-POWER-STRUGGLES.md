@@ -37,7 +37,7 @@
 
 ## 3. Практический кейс
 
-**Источник, указанный в исходном материале:** [AI CERTs News — Corporate Power Conflict: Why CAIO Budgets Face Growing Scrutiny](https://www.aicerts.ai/news/corporate-power-conflict-why-caio-budgets-face-growing-scrutiny/?utm_source=chatgpt.com). В исходном материале также была приведена отдельная ссылка на изображение. Связь публикации с учебной историей Павла и Константина не объяснена; публикация не проверялась независимо. Кейс ниже рассматривается как учебная симуляция, а не подтверждённая история реальных лиц.
+**Источник, указанный в исходном материале:** [AI CERTs News — Corporate Power Conflict: Why CAIO Budgets Face Growing Scrutiny](https://www.aicerts.ai/news/corporate-power-conflict-why-caio-budgets-face-growing-scrutiny/). В исходном материале также была приведена отдельная ссылка на изображение. Связь публикации с учебной историей Павла и Константина не объяснена; публикация не проверялась независимо. Кейс ниже рассматривается как учебная симуляция, а не подтверждённая история реальных лиц.
 
 **Клиент:** Павел, 46 лет, директор по инвестициям.
 
