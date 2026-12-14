@@ -589,7 +589,7 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 
 ### INT-16 — Evidence → Evaluation: bounded substantiation context
 
-**Owner:** Evidence for substantiation findings; Evaluation for deciding whether and how the supplied context is relevant to a specific evaluation  \
+**Owner:** Evidence — owner of the outgoing substantiation-context handoff. Evaluation is the receiving function and determines whether and how the supplied context is relevant to its specific evaluation.  \
 **Producer:** Evidence  \
 **Consumer:** Evaluation  \
 **Purpose and scope:** provide Evaluation with a bounded, traceable substantiation context when a specific evaluation depends on claims or supporting material already assessed by Evidence. The transfer helps Evaluation understand the claim's scope, source basis, substantiation status and limitations. It does not transfer Evidence's decision authority, make Evidence responsible for measurement, or allow Evaluation to replace the substantiation verdict.
@@ -617,7 +617,7 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 
 1. Governance applies to every System mechanism, cross-cutting function, and external or state-changing action. Technical access does not grant authority.
 2. Knowledge records where information comes from and how it is retrieved; Evidence assesses whether a claim is substantiated.
-3. Learning owns the competency model and normative E0–E5 definitions. Competency registers record actual levels and supporting evidence within their domain.
+3. Learning owns the competency model and is the proposed target owner for normative E0–E5 definitions. Until a separate architecture decision approves and the relevant canonical sources are synchronized, Knowledge Management remains the current normative source; no transfer is made by this Draft. Competency registers record actual levels and supporting evidence within their domain.
 4. Quality defines standards; Evaluation determines how an actual result performs against those standards.
 5. Evaluation applies competency criteria supplied by Learning and applicable quality standards supplied by Quality; it reports measured performance, method, conditions and limitations to Learning, and deviations against quality standards to Quality. Where a specific evaluation depends on claims already assessed by Evidence, Evidence may transfer bounded substantiation context to Evaluation under INT-16; this does not make Evidence responsible for measurement or Evaluation responsible for substantiation. Evidence independently reports its findings to Learning. Learning interprets the Evidence and Evaluation inputs as distinct contributions within its competency model and criteria, then alone makes and records the competency-level decision. Evaluation does not assign or promote a level; Evidence does not measure performance or assign a level; Quality does not make competency decisions. Neither an Evaluation result nor an Evidence status automatically assigns or promotes a level.
 6. Quality defines standards and reviews process conformance; it does not replace Evidence's generic substantiation assessment or Learning's competency decision.
