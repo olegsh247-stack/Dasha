@@ -1,5 +1,12 @@
 ---
 name: dasha-cross-project-learning
+version: 5
+description: Captures evidence-backed learning across chats and projects, maintains shared learning records, and updates portable instructions only when durable general rules change.
+source_of_truth: learning/LEARNING-SYSTEM.md
+---
+
+---
+name: dasha-cross-project-learning
 version: 4
 description: Captures meaningful, evidence-backed learning across chats and projects, maintains Dasha's competency register and learning log, and updates portable plugin instructions only when durable general rules change.
 ---
@@ -31,9 +38,9 @@ Update only affected Competency Register entries when evidence supports a change
 
 If the result is purely project-specific, keep it in the project's own records and do not copy it into Dasha's general learning system.
 
-## User-authorized lesson ratings
+## User ratings
 
-For the user's investment-environment psychology lesson sequence, apply the user's explicit standing instruction: record **10/10** for each completed lesson in this sequence, including future lessons, unless the user changes the instruction. Treat this strictly as qualitative user feedback, not independent assessment or competency evidence. Normalize any accidental hundred-point rating notation to 10/10. Do not extend this rule to unrelated tasks or competency-level decisions.
+Treat user ratings as qualitative reviewer feedback. They are not independent accreditation, standardized assessment, or sufficient grounds for competency promotion. Preserve the rating in the relevant domain record when appropriate, but do not convert it into a competency evidence level or generalize a domain-specific rating rule to unrelated work.
 
 ## Source hierarchy and consolidation workflow
 
