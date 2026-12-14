@@ -161,6 +161,62 @@ jobs:
               if any(pattern.search(workflow_text) for pattern in deletion_patterns):
                   errors.append(f"{workflow_path}: branch-ref deletion is allowed only in cleanup-integrated-branch.yml")
 
+          # Validate portable Plugin Skills against their own manifest.
+          plugin_manifest_path = Path("plugin-skills/manifest.json")
+          if not plugin_manifest_path.is_file():
+              errors.append("Missing plugin-skills/manifest.json")
+          else:
+              plugin_manifest = json.loads(plugin_manifest_path.read_text(encoding="utf-8"))
+              if plugin_manifest.get("policy", {}).get("fingerprint_algorithm") != "git_blob_sha1":
+                  errors.append("plugin-skills/manifest.json: unsupported fingerprint algorithm")
+              skills = plugin_manifest.get("skills", {})
+              expected_ids = {
+                  "dasha-project-chat-onboarding",
+                  "dasha-chat-continuity-and-role-identity",
+                  "dasha-personality-development-and-competencies",
+                  "dasha-cross-project-learning",
+              }
+              if set(skills) != expected_ids:
+                  errors.append(f"Plugin Skill manifest mismatch; expected={sorted(expected_ids)}, got={sorted(skills)}")
+              for skill_id, entry in skills.items():
+                  relative_path = entry.get("path", "")
+                  path = Path(relative_path)
+                  if not path.is_file():
+                      errors.append(f"{skill_id}: missing portable Skill {relative_path}")
+                      continue
+                  data = path.read_bytes()
+                  blob = b"blob " + str(len(data)).encode("ascii") + b"\0" + data
+                  actual = hashlib.sha1(blob).hexdigest()
+                  if actual != entry.get("git_blob_sha1"):
+                      errors.append(f"{skill_id}: portable Skill fingerprint mismatch; expected {entry.get('git_blob_sha1')}, got {actual}")
+                  content = path.read_text(encoding="utf-8")
+                  frontmatter = re.match(r"^---\n(.*?)\n---\n", content, re.DOTALL)
+                  if not frontmatter:
+                      errors.append(f"{skill_id}: missing YAML frontmatter")
+                      continue
+                  metadata = {}
+                  for line in frontmatter.group(1).splitlines():
+                      match = re.match(r"^([a-z_]+):\s*(.*)$", line)
+                      if match:
+                          metadata[match.group(1)] = match.group(2).strip()
+                  for field in ("name", "version", "description", "source_of_truth"):
+                      if not metadata.get(field):
+                          errors.append(f"{skill_id}: missing frontmatter field {field}")
+                  if metadata.get("name") != entry.get("name"):
+                      errors.append(f"{skill_id}: frontmatter name does not match manifest")
+                  if metadata.get("version") != str(entry.get("version")):
+                      errors.append(f"{skill_id}: frontmatter version does not match manifest")
+                  if metadata.get("source_of_truth") != entry.get("source_of_truth"):
+                      errors.append(f"{skill_id}: frontmatter source_of_truth does not match manifest")
+
+          canonical_charter = Path("dasha-personality-development-and-competencies.md").read_text(encoding="utf-8")
+          charter_mirror = Path("plugin-skills/dasha-personality-development-and-competencies.md").read_text(encoding="utf-8")
+          def strip_frontmatter(text):
+              return re.sub(r"^---\n[\s\S]*?\n---\n\n", "", text, count=1)
+          normalized_mirror = strip_frontmatter(charter_mirror).replace("../professional-learning-system/", "professional-learning-system/")
+          if strip_frontmatter(canonical_charter) != normalized_mirror:
+              errors.append("Personality portable mirror body differs from canonical charter")
+
           if errors:
               print("\n".join(errors))
               sys.exit(1)
