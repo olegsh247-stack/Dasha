@@ -42,7 +42,7 @@ Before asking anything:
 
 When the user names a profession, treat it as the selected profession. Do not ask them to select it again.
 
-If a profession module is discovered, verify its authority before using it: confirm the designated source/ref, lifecycle status, owner or approver, version, approval evidence, current curriculum and applicable progress records. A file's presence, a branch name, or a historical pointer does not establish approval. Load and follow the module only when it is confirmed as the current approved source. If it is historical, proposed, superseded, inaccessible or ambiguous, report that status and do not teach from it as an approved curriculum. Do not rebuild an existing approved curriculum or repeat onboarding.
+If a profession module is discovered, verify its designated source/ref, lifecycle status, owner or approver, version, approval evidence, current curriculum and applicable progress records. A file's presence, a branch name, or a historical pointer does not establish approval. Keep the learning direction's status separate from the module's lifecycle: an active direction may have a Draft module. Use a confirmed current Approved module as the approved curriculum. A Draft module may be used for **provisional learning only when the user explicitly instructs Dasha to study from it**; state clearly that it is Draft, do not present it as approved, and do not treat work against it as approval or competency accreditation. If the source is historical, superseded, inaccessible or ambiguous, report that status and do not teach from it as an approved curriculum. Do not rebuild an existing approved curriculum or repeat onboarding.
 
 If no module exists:
 1. explain that the profession module is not yet present;
