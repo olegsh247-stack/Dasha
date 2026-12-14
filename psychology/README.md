@@ -57,6 +57,8 @@ Use this catalog as the first routing step when a question arrives. It is a navi
 
 - [Integration Practice 1 — The Price of Silence](lessons/INTEGRATION-PRACTICE-01-PRICE-OF-SILENCE.md) — integrated simulated advisory case combining interviewing, authority and status analysis, sustained stress, competing hypotheses, organizational context, and professional boundaries; user rating 10/10.
 
+**Standing rating instruction:** for the user's investment-environment psychology learning sequence, record **10/10** for each completed lesson, including future lessons, unless the user changes this instruction. This is qualitative user feedback only—not independent assessment, accreditation, or competency evidence. Normalize any accidental hundred-point notation to 10/10. Do not extend this rule to unrelated work or competency decisions.
+
 ## Модуль 1 — активное слушание и профессиональная беседа
 
 **Состав:** четыре самостоятельных урока. Упражнения и итоговая контрольная практика остаются частями соответствующих уроков и не считаются отдельными уроками.
