@@ -258,8 +258,8 @@ The exact placement of cross-cutting functions in the Architecture 2 diagram is 
 | Document | Required change |
 |---|---|
 | `architecture/DASHA-V2-ARCHITECTURE.md` | Update System list; add Evaluation; represent cross-cutting functions; separate Implementation Layer; clarify component groupings |
-| `professional-learning-system/core/knowledge-management.md` | Clarify Knowledge ownership; remove normative ownership of E0–E5; retain retrieval, provenance and source handling |
-| `professional-learning-system/learning-system/SKILL.md` | Make Learning the normative source for E0–E5 |
+| `professional-learning-system/core/knowledge-management.md` | Clarify Knowledge ownership; retain the current normative E0–E5 definitions, retrieval, provenance and source handling unless and until a separate architecture decision approves a transfer and synchronized source updates are completed |
+| `professional-learning-system/learning-system/SKILL.md` | If a separate architecture decision approves transfer of normative E0–E5 ownership, update Learning as the normative source in the same coordinated change; until then, Learning remains a consumer of the current Knowledge Management definitions |
 | `learning/COMPETENCY-REGISTER.md` | Preserve actual competency levels and evidence; refer to Learning for normative definitions |
 | `professional-learning-system/core/quality.md` | Clarify boundary between audit standards, Evidence and Evaluation |
 | `professional-learning-system/core/communication.md` | Define communication interfaces and cross-cutting role |
