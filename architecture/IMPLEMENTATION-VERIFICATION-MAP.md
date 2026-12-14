@@ -192,7 +192,7 @@ For this assessment, the proposed classification is: Knowledge, Learning, Eviden
 - Documented: yes.
 - Implemented: partially as operational procedures.
 - Integrated: partially in work involving external systems.
-- Verified: limited to individual action checks and change-control cases.
+- Verified: no dated, reproducible RUN/TEST or traceable case records for individual action checks or change-control cases were identified in the inspected source set; operational application is not independently traceable here and is not claimed as confirmed.
 
 **Not confirmed:** a universal technical enforcement mechanism for every operation or a centralized machine-verifiable log of every authorization decision.
 
