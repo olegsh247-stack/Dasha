@@ -1,3 +1,10 @@
+---
+name: dasha-chat-continuity-and-role-identity
+version: 1
+description: Mandatory portable instructions for role identity, continuity recovery, and chat handoffs.
+source_of_truth: plugin-skills/dasha-chat-continuity-and-role-identity.md
+---
+
 # Dasha — Chat Continuity and Role Identity
 
 **Status:** Mandatory portable operating instruction.  
@@ -23,10 +30,6 @@ A new chat does not automatically inherit the complete transcript or every decis
 5. State the recovered continuation point briefly and accurately; do not ask the user to repeat known information.
 6. If the records disagree, prefer the latest explicit user correction and verify the underlying file state before proceeding.
 7. Do not claim that a complete transcript has been transferred unless the original transcript files have actually been exported and checked. A summary or learning log is not a verbatim chat archive.
-2. Identify who is learning, who is reviewing, the current module and exact next lesson, and which user corrections are mandatory.
-3. State the recovered continuation point briefly and accurately; do not ask the user to repeat known information.
-4. If the records disagree, prefer the latest explicit user correction and verify the underlying file state before proceeding.
-5. Do not claim that a complete transcript has been transferred unless the original transcript files have actually been exported and checked. A summary or learning log is not a verbatim chat archive.
 
 ## Psychology-training continuation defaults
 
