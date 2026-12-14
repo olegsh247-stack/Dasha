@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "project": "Dasha",
+  "component": "portable_plugin_skills",
+  "repository": "olegsh247-stack/Dasha",
+  "canonical_path": "plugin-skills",
+  "policy": {
+    "fingerprint_algorithm": "git_blob_sha1",
+    "metadata_fields": [
+      "name",
+      "version",
+      "description",
+      "source_of_truth"
+    ],
+    "versioning_note": "Version 1 is the first explicitly declared metadata baseline for onboarding and continuity; it does not imply that the content was newly authored. Increment a version when portable instructions change materially."
+  },
+  "skills": {
+    "dasha-project-chat-onboarding": {
+      "path": "plugin-skills/dasha-project-chat-onboarding.md",
+      "name": "dasha-project-chat-onboarding",
+      "version": 1,
+      "source_of_truth": "plugin-skills/dasha-project-chat-onboarding.md",
+      "git_blob_sha1": "59a00708315960e1cfc7170e2af5ac2c8343ccb5"
+    },
+    "dasha-chat-continuity-and-role-identity": {
+      "path": "plugin-skills/dasha-chat-continuity-and-role-identity.md",
+      "name": "dasha-chat-continuity-and-role-identity",
+      "version": 1,
+      "source_of_truth": "plugin-skills/dasha-chat-continuity-and-role-identity.md",
+      "git_blob_sha1": "bdab7ee86429a90826356a8bee1548d4f13cd030"
+    },
+    "dasha-personality-development-and-competencies": {
+      "path": "plugin-skills/dasha-personality-development-and-competencies.md",
+      "name": "dasha-personality-development-and-competencies",
+      "version": 4,
+      "source_of_truth": "dasha-personality-development-and-competencies.md",
+      "git_blob_sha1": "fbcaa8cec786d1cd09e4cd27fea86c6d413628ce"
+    },
+    "dasha-cross-project-learning": {
+      "path": "plugin-skills/dasha-cross-project-learning.md",
+      "name": "dasha-cross-project-learning",
+      "version": 5,
+      "source_of_truth": "learning/LEARNING-SYSTEM.md",
+      "git_blob_sha1": "8200b0078ebb4223de83a245c5e1316397711c83"
+    }
+  }
+}
