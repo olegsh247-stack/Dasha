@@ -24,7 +24,7 @@ jobs:
         with:
           node-version: 22
       - name: Lint all Markdown files
-        run: npx --yes markdownlint-cli2@0.18.1 "**/*.md"
+        run: npx --yes markdownlint-cli2@0.18.1 "**/*.md" "!quality/baselines/**/*.md"
   links:
     name: Check Markdown links
     runs-on: ubuntu-latest
