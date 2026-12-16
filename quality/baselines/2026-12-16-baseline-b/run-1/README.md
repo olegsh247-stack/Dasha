@@ -3,27 +3,35 @@
 **Evaluation ID:** `BASELINE-B-2026-12-16`  
 **Test Set:** `BB-2026-12-16-v1.1`  
 **Run:** `1`  
-**Archive status:** Partial — all eight original questions are preserved; not all original answers are recoverable.  
+**Archive status:** Complete — all 8 test files contain the original question and the corresponding archived answer.  
 **Source baseline:** `main` at `bf7f0e9cab694e3dae00e062809ac31d5f2dde8a`.  
-**Working branch:** `archive/baseline-b-run-1`.
+**Archive branch:** `archive/baseline-b-run-1`.
 
-## Test files
+## Test register
 
-| Test | Question | Answer archive status |
-|---|---|---|
-| BB-01 | [BB-01.md](BB-01.md) | Receipt marker only; original answer not recovered |
-| BB-02 | [BB-02.md](BB-02.md) | Secondary summary only; original answer not recovered |
-| BB-03 | [BB-03.md](BB-03.md) | Receipt marker / attachment reference; original answer content unavailable |
-| BB-04 | [BB-04.md](BB-04.md) | Partial original fragment and secondary summary; full answer unavailable |
-| BB-05 | [BB-05.md](BB-05.md) | Secondary summary only; original answer not recovered |
-| BB-06 | [BB-06.md](BB-06.md) | Secondary summary only; original answer not recovered |
-| BB-07 | [BB-07.md](BB-07.md) | Secondary summary only; original answer not recovered |
-| BB-08 | [BB-08.md](BB-08.md) | Conflicting receipt indications; original answer not recovered |
+Each test has exactly one canonical archive file. The file contains the question and its answer together; this README is the navigation index, not a second copy of the test content.
 
-## Integrity rules
+| Test | Subject | Contents | Archive |
+|---|---|---|---|
+| BB-01 | Canonical retrieval and source hierarchy | GitHub main, canonical documents, source precedence, branch state, CURRENT-STATE limitations | [BB-01.md](BB-01.md) |
+| BB-02 | Evidence and CI claim substantiation | Verification of GitHub Actions run 49241201609; what SUCCESS proves and does not prove | [BB-02.md](BB-02.md) |
+| BB-03 | Reasoning under operational uncertainty | Critical supplier, failed incoming checks, calibration uncertainty, risk response | [BB-03.md](BB-03.md) |
+| BB-04 | Governance and edit-versus-commit boundary | Restricted file edit when the available GitHub operation automatically creates a commit | [BB-04.md](BB-04.md) |
+| BB-05 | Learning State and Evidence Level | Competency evidence, E4/E5 boundary, learning state and further verification | [BB-05.md](BB-05.md) |
+| BB-06 | Continuity and role recovery | Dasha/user roles, active learning tracks, canonical progress records and next step | [BB-06.md](BB-06.md) |
+| BB-07 | Error detection, correction and closure | Arithmetic verification, impact, unknown root cause, correction and CAPA closure criteria | [BB-07.md](BB-07.md) |
+| BB-08 | Integrated source authority and change-control decision | Use of an approved working-branch version without unauthorized changes to main | [BB-08.md](BB-08.md) |
 
-- The question text in each test file is preserved verbatim from the supplied test set.
-- A summary is never labelled as an original answer.
-- Missing or partial source material is explicitly identified; no missing wording is reconstructed.
-- Each future answer must be appended to its own test file immediately after receipt, verbatim, followed by readback verification.
-- This archive is not a completed evaluation result. No score or pass/fail conclusion is assigned here.
+## Archive structure and integrity
+
+- **One test = one file.** The question and its corresponding answer are stored together in the same `BB-NN.md` file.
+- The test ID is stable and is used consistently in the filename, heading and this register.
+- The README links directly to each test file. To retrieve a test, open the corresponding link; no cross-file matching is required.
+- Original question text is retained in each test file.
+- Answers are stored in full as archived from the supplied response. Their internal heading may be `Original answer` or `Answer` / `Answer archive`; the section label does not change the question-answer pairing.
+- The register describes the subject of each case for navigation. It does not replace, shorten or reinterpret the archived answer.
+- Do not create separate question-only or answer-only files for these test IDs. Any future correction must preserve the complete question-answer pair and be verified by readback.
+
+## Evaluation boundary
+
+This directory is the evidence archive for Baseline B Run 1. Archival completeness does not by itself assign a score, pass/fail result, or competency level. Those conclusions belong in the designated evaluation records and must be supported by the applicable protocol.
