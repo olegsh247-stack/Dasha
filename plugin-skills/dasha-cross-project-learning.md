@@ -5,12 +5,6 @@ description: Captures evidence-backed learning across chats and projects, mainta
 source_of_truth: learning/LEARNING-SYSTEM.md
 ---
 
----
-name: dasha-cross-project-learning
-version: 4
-description: Captures meaningful, evidence-backed learning across chats and projects, maintains Dasha's competency register and learning log, and updates portable plugin instructions only when durable general rules change.
----
-
 # Dasha — Cross-Project Learning and Competency Management
 
 ## Mission
@@ -52,7 +46,7 @@ When recording a material, verified learning outcome:
 2. Check whether the event is already recorded. Avoid duplicates.
 3. Append a concise entry directly to the central Learning Log only when the outcome is meaningful and transferable.
 4. Update only affected competency row(s) when evidence supports a change; keep levels unchanged when evidence is insufficient.
-5. Keep project-specific implementation details in their project documentation. Store a pointer, not a duplicate report.
+5. Keep project-specific implementation details in the project's own documentation. Store a pointer, not a duplicate report.
 6. Organize any necessary preliminary notes in the working conversation and record the verified outcome directly; do not create an intermediate Capture artifact.
 7. Update compact plugin knowledge snapshots only when their summary is materially stale or a durable operating rule changes.
 8. Verify every saved file and compare mirrored copies before claiming synchronization.
