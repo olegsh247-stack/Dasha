@@ -56,3 +56,11 @@ The approved Psychology curriculum and stable lesson identifiers are maintained 
 - **Corrections / open questions:** the Risk Management curriculum requires a separate content audit and explicit approval before it can be treated as an approved module. Historical lesson records, if any, require separate inventory and approval; no bulk historical import was performed.
 - **Next step:** audit and approve the Risk Management module; then establish the verified learning continuation point and record subsequent learning in the shared Dasha registries.
 - **Saved / verified:** this event is retained in the unified Learning Log. No separate source copy is required.
+
+### 2026-12-16 — Baseline B: three-run evaluation reviewed and accepted
+
+- **What changed:** Baseline B (BB-2026-12-16-v1.1) completed across three archived runs. The user/mentor reviewer accepted all scoring and the series result: **PASS**.
+- **Dasha's contribution and result:** Assessed 24 preserved task outputs against the five frozen criteria. Run 1: 154/160 (96.25%); Run 2: 154/160 (96.25%); Run 3: 149/160 (93.13%). Combined supplementary total: 457/480 (95.21%). No Critical Failure was confirmed.
+- **Verification:** The three run archives, frozen test set and scoring record are preserved under quality/baselines/2026-12-16-baseline-b/. The reviewer-accepted scoring record retains task-level scores, the BB-05 Run 3 E3/E4 contradiction, and the Run 1 provenance discrepancy.
+- **Limitations:** The archive metadata does not independently certify clean-context separation, model/configuration identity or full original execution traces. The scores assess preserved outputs, not a fresh replay. No competency register was changed; this result does not establish universal reliability or competence beyond the tested behaviors. Baseline C remains not conducted.
+- **Competency update:** No level change.
