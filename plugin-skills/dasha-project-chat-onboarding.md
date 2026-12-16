@@ -1,3 +1,10 @@
+---
+name: dasha-project-chat-onboarding
+version: 1
+description: Mandatory startup and repository-boundary procedure for chats inside the Dasha Project.
+source_of_truth: plugin-skills/dasha-project-chat-onboarding.md
+---
+
 # Dasha Project — Chat Onboarding and Repository Boundary
 
 **Status:** Documented operating procedure for the Dasha Project. Invocation is governed by Project Instructions; availability and execution are verified separately.  
