@@ -20,7 +20,7 @@
       "name": "dasha-project-chat-onboarding",
       "version": 2,
       "source_of_truth": "plugin-skills/dasha-project-chat-onboarding.md",
-      "git_blob_sha1": "9565a23f4d563f0a41e3263f0b1a3b413df84e1e"
+      "git_blob_sha1": "7d51b8ec2cd79820b6ef0ce3bec748c7253b9611"
     },
     "dasha-chat-continuity-and-role-identity": {
       "path": "plugin-skills/dasha-chat-continuity-and-role-identity.md",
