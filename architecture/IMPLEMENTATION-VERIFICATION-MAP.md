@@ -95,7 +95,7 @@ The following records are the reproducible cases located in the inspected source
 **Claims narrowed because reproducible case records were not found:**
 
 - Governance: the rules are documented, but the prior generic claim that individual action checks had been applied is not retained as a verified operational result.
-- Error Management: the prior generic claim that individual corrections had been checked is not retained as a verified operational result.
+- Error Management: the prior generic claim that individual corrections had been checked is not retained as a verified operational result. The later V8.1–V8.21 learning simulations are recorded separately; they do not constitute operational RUN/TEST evidence.
 - Continuity: the prior claim that individual recovery exercises exist is withdrawn from this evidence map; no dated, reproducible recovery-test artifact was identified.
 - Communication: dialog interaction is not treated as a reproducible cross-functional handoff test.
 - Knowledge: Baseline A is retained only with the limitation stated above; it is not a machine-verifiable trace of the underlying retrieval events.
@@ -278,20 +278,20 @@ For this assessment, the proposed classification is: Knowledge, Learning, Eviden
 
 **Documented capabilities:** error registration, impact assessment, causal analysis, corrective actions, repeat checks and prevention.
 
-**Current evidence cross-check:** the consolidated V1–V8 register records V8 as **not conducted / not evidenced**. No completed V8 test record or reproducible lifecycle case ID is identified.
+**Current evidence cross-check:** the consolidated V1–V8 register records V8.1–V8.21 as a completed simulation-based learning series with mentor feedback. V8.1–V8.20 covered separate error scenarios; V8.21 was an integrated final simulation. The scenarios were synthetic. Full original transcripts and independent scoring of all 21 scenarios are not archived in the current record. This is learning evidence, not an operational lifecycle RUN/TEST or independent validation.
 
 **Current assessment:**
 - Conceptually defined: yes.
 - Documented: yes.
 - Implemented: partially as a manual operating process.
 - Integrated: partially through audits and corrective work.
-- Verified: no reproducible lifecycle case; V8 has not been conducted.
+- Verified: V8.1–V8.21 simulation series completed as learning activity; no reproducible operational lifecycle case is established.
 
 **Not confirmed:** a unified technical error-management system, automated routing, recurrence statistics or automatic closure control.
 
 **Assessment:** M1 with documented operating procedures. No operational maturity upgrade is inferred from the existence of corrective documentation or unrelated audit work.
 
-**Next verification:** trace several cases through detection → impact → cause → correction → recheck → closure evidence → prevention, and record the evidence as a dedicated V8 test series.
+**Next verification:** obtain reproducible evidence from actual bounded operational cases, including execution traces and review appropriate to the claim. Do not repeat the completed simulation series as though it were operational validation.
 
 ### 3.9. Continuity
 
@@ -348,7 +348,7 @@ The absence of a dedicated path or artifact in the inspected repository is repor
 | Evaluation | Yes, Protocol v1.1 Approved | Yes, bounded protocol and Baseline B execution | Permanent integration not confirmed | Baseline A historical + Baseline B reviewer-accepted PASS; bounded scope, no M4 |
 | Quality | Yes | Yes, selected repository checks | Yes, configured workflows | Current main run 49994178878 at c8ff9e2 passed all three configured checks; earlier run 48378935410 was mixed on `architecture/interface-reconciliation`; no M4 |
 | Communication | Yes | Partial, dialog operation | Through dialog platform | Partial prior-session V7 evidence; no standalone repeatable series |
-| Error Management | Yes | Partial, procedural | Partial | V8 not conducted; no reproducible lifecycle case ID |
+| Error Management | Yes | Partial, procedural | Partial | V8.1–V8.21 simulation series completed with mentor feedback; no reproducible operational lifecycle case ID; no Maturity upgrade |
 | Continuity | Yes | Partial, procedural | Partial | No reproducible recovery-test case ID identified |
 | Implementation Layer | Partial | Selected automation | Selected workflows | Requires live run evidence |
 
@@ -425,7 +425,7 @@ If existing documentation and procedures reliably solve the problem, a new softw
 | V7 | Test Communication / Continuity | Reliable handoffs and context recovery |
 | V8 | Test Error Management | Complete correction lifecycle |
 
-This sequence is a planning proposal. It does not itself authorize external actions or repository changes. Execution status and evidence for V1–V8 are recorded in learning/GOVERNANCE-PRACTICAL-TESTS.md; these stage labels are distinct from the M0–M4 maturity ratings in this Map. A completed verification stage does not automatically establish M4. Completion of these future operational tests is not a prerequisite for editorial completion of the three Draft documents; unresolved results and risks remain explicit and continue to constrain any later target-architecture approval.
+This sequence is a planning proposal. It does not itself authorize external actions or repository changes. Execution status and evidence for V1–V8 are recorded in learning/GOVERNANCE-PRACTICAL-TESTS.md; these stage labels are distinct from the M0–M4 maturity ratings in this Map. V8 is recorded there as completed simulation-based learning, not operational validation. A completed verification stage does not automatically establish M4 or an operational maturity upgrade. Completion of these future operational tests is not a prerequisite for editorial completion of the three Draft documents; unresolved results and risks remain explicit and continue to constrain any later target-architecture approval.
 
 ## 9. Overall assessment
 
