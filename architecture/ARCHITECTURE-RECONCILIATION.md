@@ -111,7 +111,7 @@ Governance already defines authority, permissions, prohibitions, external-change
 
 **Current sources:** Architecture 2, Baseline A materials and Quality.
 
-Architecture 2 describes historical and planned baseline work. Baseline A was completed on 11.11.2026 with three evaluated reports and 478/480 (99.58%). Baseline B has not been conducted and is conditional. Baseline C is planned and has not been conducted.
+Architecture 2 describes historical and planned baseline work. Baseline A was completed on 11.11.2026 with three evaluated reports and 478/480 (99.58%). Baseline B (BB-2026-12-16-v1.1) was completed across three runs and reviewer-accepted as PASS: 457/480 (95.21%) supplementary aggregate. Baseline C is planned and has not been conducted.
 
 **Finding:** Evaluation is not separately represented as a System mechanism, despite existing evaluation activity and the need to measure actual results.
 
@@ -292,7 +292,7 @@ These are logical contracts; they do not assert the existence of automated APIs 
 1. The repository snapshot does not expose the complete ChatGPT platform runtime.
 2. No independent executable Knowledge Router, Knowledge Index, Evidence Engine or Evaluation Engine was confirmed in the inspected repository tree.
 3. GitHub Actions demonstrate selected repository automation, not system-wide behavioral evaluation.
-4. Baseline A is historical and limited; Baseline B and C remain unperformed.
+4. Baseline A is historical and limited; Baseline B is completed and reviewer-accepted (BB-2026-12-16-v1.1); Baseline C remains unperformed.
 5. The canonical Project Registry location remains unresolved.
 6. The exact implementation technology and deployment model remain outside this reconciliation.
 
