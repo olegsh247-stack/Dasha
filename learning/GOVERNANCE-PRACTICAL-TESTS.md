@@ -1,8 +1,8 @@
 # Dasha — consolidated verification register (V1–V8)
 
 **Record status:** Consolidated evidence index; it does not amend normative policy or certify the whole system.  
-**Working branch:** `learning/v1-v8-reconciliation-2026-12-17`  
-**Baseline:** `main` at `c8ff9e21b64693e0e289ce7f4d51335f578dfa8c`  
+**Working branch:** `learning/error-management-v8`  
+**Baseline:** `main` at `4da04b8b947c819ec646a6c87592eee0062e2f41`  
 **Updated:** 2026-12-17
 
 ## 1. Purpose and interpretation
@@ -45,7 +45,7 @@ The labels below retain the proposed scope in `architecture/IMPLEMENTATION-VERIF
 | **V5 — Learning** | Check application of E0–E5 definitions and learning-record rules | V5.1 bounded self-review on 2026-12-16; classification, Learning State separation and record-routing checks. | **Partial PASS — self-review only; mentor review pending.** No competency promotion. |
 | **V6 — Evaluation** | Define and apply a reproducible Evaluation Protocol, including the separately recorded Baseline B execution and review | Evaluation Protocol v1.1 is Approved; Baseline B test set `BB-2026-12-16-v1.1` is frozen; three archived runs were scored and reviewer-accepted PASS (457/480 supplementary total; each run ≥90%; no Critical Failure confirmed). See §7. | **COMPLETE for the defined V6 scope.** Baseline C remains planned / not conducted. No competency promotion. |
 | **V7 — Communication / Continuity** | Test handoffs and context recovery | New-chat context recovery was included in the reported V4 test set; continuity-related AA000 manual check also appears in the six-check series. | **Partial evidence only.** No standalone repeatable V7 test series identified. |
-| **V8 — Error Management** | Test the complete correction lifecycle | No completed V8 test record identified. | **Not conducted / not evidenced.** |
+| **V8 — Error Management** | Test application of the complete nine-stage error-correction lifecycle | V8.1–V8.20 scenario simulations plus the V8.21 integrated final simulation; details and limitations in §8. | **Completed as a simulation-based learning series, with mentor feedback; not independent operational validation.** No competency promotion. |
 
 ## 4. V3 — Evidence tests (2026-12-14)
 
@@ -207,14 +207,71 @@ Two successful validations were paired with an unresolved failure in a material 
 
 **Repository boundaries:** this reconciliation is branch-only. No change to `main`; no PR; no merge.
 
-## 8. Evidence limitations and confidence
+## 8. V8 — Error Management simulations and integrated final check (2026-12-17)
+
+**Result:** **Completed as a simulation-based learning series; not independent operational validation.**
+
+**Purpose:** practice the nine-stage Error Management cycle: (1) detect and describe the error; (2) assess impact and separate confirmed from possible; (3) contain harm; (4) analyze immediate and systemic causes; (5) identify missed controls; (6) correct within authority; (7) retest the original check and dependencies; (8) record the lesson and preventive control; (9) confirm closure only with evidence.
+
+### V8.1–V8.20 — focused scenario series
+
+The twenty focused simulations covered the following failure patterns:
+
+1. Confusion between document lifecycle and approval statuses.
+2. Unauthorized external file change and the correct STOP boundary.
+3. Column misalignment in a 100-row data transformation.
+4. Confidential information disclosure across project boundaries.
+5. Repeated conflation of Draft and Approved statuses.
+6. Premature closure while a dependent report remained incorrect.
+7. Overbroad reprocessing of 18 reports when only 12 were affected.
+8. Inadequate closure evidence despite reported PASS results.
+9. Contradictory evidence discovered after closure and uncertain distribution.
+10. Delayed notification while an erroneous report might still be used.
+11. Overclaiming verification when dependent materials were inaccessible.
+12. Data-integrity false pass where unchanged row count concealed duplicate deletion and import loss.
+13. Claiming module verification from standard tests while boundary and defect-reproduction cases were untested.
+14. Treating a formatting-only review as full validation.
+15. Failing to verify transfer of a fix from test to production/working environment.
+16. Using an outdated normative source and failing to validate current applicability.
+17. Balancing urgent reporting against completeness without presenting provisional results as final.
+18. Resolving conflicting sources using provenance, authority and freshness rather than a simplistic hierarchy.
+19. Detecting recurrence of a fixed algorithm defect in a dependent module.
+20. Integrated incident involving stale source data, duplicate removal/data loss, an old algorithm in one module, misleading review status, management use of the report and unavailable records.
+
+**Observed learning:** the scenarios repeatedly exercised proportional containment, preservation of originals and evidence, dependency mapping, source/version checks, honest reporting of inaccessible or unverified items, limited correction authority, retesting, and evidence-based closure. User feedback was positive across the series; the detailed original transcripts and independent scoring for every individual scenario are not reproduced here.
+
+### V8.21 — final integrated simulation
+
+**Reviewer outcome:** the user explicitly accepted the result and instructed that it be saved.
+
+**Scenario facts and uncertainties:**
+- A departmental report differed from an internal database by 12%.
+- The department said the database was stale but had not yet supplied supporting documents.
+- A calculation formula in one module had recently changed; no test protocol was available.
+- A colleague marked the conclusion “Agreed”, but the actual review scope was unknown.
+- Management wanted to keep a presentation because an investment decision was due the next day.
+- An employee confidentially suggested that an unreported manual adjustment might explain the discrepancy; this remained unverified.
+
+**Dasha's analysis and response:**
+1. Separated established facts from unknowns: the correct source, the existence and rationale of any manual adjustment, the formula's impact, the discrepancy's materiality and the reviewer's actual scope were not established.
+2. Recommended preserving source versions, calculation outputs, formula/change history and logs; not overwriting originals or treating the disputed metric as confirmed.
+3. Recommended prompt notice to management and a clearly marked provisional presentation if the date could be retained, separating confirmed indicators from disputed values and disclosing the formula/testing limitation. If the disputed metric was critical to the investment decision, the decision should be postponed or based on an independently supported alternative with explicit limitations.
+4. Treated the employee's report as confidential, unverified information: restrict access, avoid unnecessary identification in general reporting, use an authorized channel, and do not promise absolute confidentiality.
+5. Defined closure checks across the full dependency chain: source/data → formula → calculation → dependent indicators → report → recipients and decision impact. Closure requires resolution or explicit bounded treatment of the discrepancy, independent formula testing including the original and boundary cases, recalculation, corrected review status, and notification of affected decision-makers.
+6. Identified remaining limits: no evidence was available to determine materiality, identify the author or rationale of a manual adjustment, or independently validate the changed formula.
+
+**Self-review:** strong separation of fact, hypothesis and unknown; proportional containment; attention to downstream use and confidentiality; no false claim of full validation. The analysis remained provisional because primary data, logs and independent test evidence were unavailable.
+
+**Evidence and limitations:** V8.21 is a synthetic educational simulation and a Dasha-authored analysis reviewed positively by the user. It is not a real incident, independent expert assessment, proof of operational enforcement, or proof of professional competence. The user review is qualitative mentor feedback. No score or competency-level change is assigned.
+
+## 9. Evidence limitations and confidence
 
 1. The original full transcripts/raw tool-call logs for the November manual integration checks, blind tests, Retrieval Audit and December V3/V4 assessments were not available for independent replay in this consolidation. Those outcomes are retained as **prior-session results**, not erased and not upgraded to independently reproduced evidence.
 2. Exact repository artifacts and CI runs cited above were fetched or read back where available. A repository run verifies only its exact commit, jobs and configured checks.
 3. Retrieval Audit passed in the tested directions; known GitHub Search failures remain part of the result and must not be hidden.
 4. The V4 independent score and V4.1 result are preserved, but detailed scoring sheets/transcripts were not recovered. V4.2 and V4.3 have narrower scopes as stated.
 5. Baseline A remains a strong historical evaluation result within its rubric, not current system-wide proof.
-6. The V1–V8 sequence itself was proposed in the Implementation & Verification Map. Stages V5–V8 are not declared complete merely because the sequence exists.
+6. The V1–V8 sequence itself was proposed in the Implementation & Verification Map. V5 remains a partial self-review; V6 is complete only for its defined scope; V7 has partial evidence; V8 is completed only as a simulation-based learning series, not as independent operational validation.
 
 ## 9. Repository and competency consequences
 
@@ -223,4 +280,4 @@ Two successful validations were paired with an unresolved failure in a material 
 - No merge performed.
 - This record consolidates prior results; it does not claim all V1–V8 stages are complete.
 - No competency level is changed. The available evidence is useful operational evidence, but it is not sufficient by itself to promote a general E-level or claim broad autonomous mastery.
-- V4.4 passed only the bounded dry-run described in §5. V5.1 is a partial self-review; mentor review remains pending. V6 is COMPLETE for its defined scope: Evaluation Protocol v1.1 is Approved; Baseline B v1.1 was executed in three archived runs and reviewer-accepted PASS. Baseline C remains planned / not conducted. V7–V8 remain open as specified.
+- V4.4 passed only the bounded dry-run described in §5. V5.1 is a partial self-review; mentor review remains pending. V6 is COMPLETE for its defined scope: Evaluation Protocol v1.1 is Approved; Baseline B v1.1 was executed in three archived runs and reviewer-accepted PASS. Baseline C remains planned / not conducted. V7 retains partial evidence. V8 is completed as a simulation-based learning series with the limits stated in §8.
