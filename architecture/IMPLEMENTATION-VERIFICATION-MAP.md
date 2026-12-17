@@ -2,7 +2,8 @@
 
 **Status:** Draft 1.1 — assessment draft; taxonomy remains proposed  
 **Type:** implementation maturity and verification map  
-**Repository snapshot reviewed:** `olegsh247-stack/Dasha`, `main` @ `1f35c2f904383dd6d2d08d5571c31b59341f60d9`.  
+**Baseline assessment snapshot:** `olegsh247-stack/Dasha`, `main` @ `1f35c2f904383dd6d2d08d5571c31b59341f60d9`.  
+**Targeted evidence refresh:** `main` @ `c8ff9e21b64693e0e289ce7f4d51335f578dfa8c` for Evaluation / Baseline B and cross-check of V7–V8 against the consolidated verification register.  
 **Purpose:** distinguish what is conceptually defined, documented, implemented, integrated and verified.
 
 ## 1. Method
@@ -71,7 +72,7 @@ The following IDs are local to this Map. Unless another ref is stated, source ar
 | MAT-LRN-01 | Learning — M1 | Owner: Learning. `learning/LEARNING-SYSTEM.md` is In Review / Approval Not Required; Competency Register is v2.7; the Universal Skill has no separate lifecycle label in its header. | `professional-learning-system/learning-system/SKILL.md`, `learning/LEARNING-SYSTEM.md`, `learning/COMPETENCY-REGISTER.md` @ `main:1f35c2f`. | No reproducible RUN/TEST ID identified in this snapshot. Scope: learning methodology, curricula, practice, feedback, records and competency evidence. Result: learning procedures and records are documented; this snapshot does not contain a reproducible case record establishing an end-to-end operational learning test. | No standalone Learning Engine or independent automated competency assessment confirmed. Normative E0–E5 ownership remains in Knowledge Management; no transfer is claimed. | Dasha readback/self-review; independent reviewer not assigned. |
 | MAT-EVD-01 | Evidence — M1, distributed / limited | Owner: Evidence function. Sources are distributed; no single bounded canonical Evidence specification is identified. | `professional-learning-system/core/knowledge-management.md` and `professional-learning-system/core/quality.md` @ `main:1f35c2f`. | No reproducible RUN/TEST ID identified. Scope: provenance, attribution, source relevance, evidence levels, uncertainty and audit evidence requirements. Result: related responsibilities are documented across current sources. | M1 is limited to distributed documentation; a standalone Evidence specification or executable Evidence mechanism was not confirmed. | Dasha readback/self-review; independent reviewer not assigned. |
 | MAT-GOV-01 | Governance — M1 | Owner: Governance. The file is the canonical Governance source; a separate lifecycle label is not stated in its header. | `professional-learning-system/core/governance.md` @ `main:1f35c2f`. | No reproducible RUN/TEST ID identified in this snapshot. Scope: authority, permissions, prohibitions, external-change control, project boundaries and GitHub change rules. Result: documented operating controls exist. No dated, reproducible case record for the previously asserted individual action checks was identified in the inspected source set; operational application is therefore not claimed as independently traceable here. | A universal technical enforcement mechanism and centralized machine-verifiable authorization log were not confirmed. | Dasha readback/self-review; independent reviewer not assigned. |
-| MAT-EVAL-01 | Evaluation — M1, partial | Owner: Evaluation function. Architecture 2 is an agreed concept; Baseline A is a final historical protocol. | `architecture/DASHA-V2-ARCHITECTURE.md`, `quality/baselines/2026-11-11-baseline-a/BASELINE-A-FINAL-PROTOCOL.md`, `quality/baselines/2026-11-11-baseline-a/EVIDENCE-README.md`, `professional-learning-system/core/quality.md` @ `main:1f35c2f`. Baseline A records its tested main commit as `c56dfd7cd40f4ca5882cb9b841214d43522e6d86` (11.11.2026). | Baseline A: three independent report evaluations, 478/480 (99.58%), PASS. Scope is that historical baseline only. Baseline B was not conducted; Baseline C was planned, not conducted. | Historical Baseline A does not establish current system-wide performance, a permanent Evaluation workflow, or regression coverage after later changes. | Baseline A describes independent report runs; reviewer of this current maturity claim: Dasha self-review. No separate current reviewer assigned. |
+| MAT-EVAL-01 | Evaluation — M2, bounded protocol execution | Owner: Evaluation function. Architecture 2 is an agreed concept; Evaluation Protocol v1.1 is Approved. | quality/EVALUATION-PROTOCOL.md v1.1, quality/baselines/2026-12-16-baseline-b/BASELINE-B-TEST-SET-v1.1.md, and SCORING-RUNS-1-3.md @ main:c8ff9e2; Baseline A artifacts remain historical at their recorded refs. | Baseline A: three historical report evaluations, 478/480 (99.58%), PASS. Baseline B BB-2026-12-16-v1.1: three archived runs, 154/160 (96.25%), 154/160 (96.25%), 149/160 (93.13%); supplementary total 457/480 (95.21%); reviewer-accepted PASS. | M2 is limited to the documented protocol and its bounded execution. Baseline B archive does not independently certify clean-context separation, model/configuration identity or full original execution traces; scores assess preserved outputs, not a fresh replay. Baseline C has not been conducted. No permanent Evaluation workflow, regression suite or M3/M4 evidence is established. | User/mentor reviewer accepted Baseline B scoring; the maturity classification in this Map is Dasha's assessment and has not received a separate independent review. |
 | MAT-QLT-01 | Quality — M2, selected repository checks | Owner: Quality. `quality.md` is the canonical Quality source; workflow configuration is present. | `professional-learning-system/core/quality.md` and `.github/workflows/quality.yml` @ `main:1f35c2f`. | RUN `48378935410`, head `1f35c2f904383dd6d2d08d5571c31b59341f60d9`. Scope: Markdown lint, Markdown links, manifest/curriculum invariants. Result: links SUCCESS; lint CANCELLED; manifest/invariants FAILURE. | The run is mixed, not a successful full pass. These checks cover selected repository properties, not all Dasha behavior. | Dasha inspected the exact run/jobs; independent reviewer not assigned. |
 | MAT-QLT-02 | Quality workflow integration — M3, selected GitHub Actions workflow only | Owner: Quality for standards; workflow is configured in GitHub Actions. | `.github/workflows/quality.yml` @ `main:1f35c2f`; same exact RUN as MAT-QLT-01. | RUN `48378935410` confirms the configured workflow executed its three jobs against the stated commit. Result: workflow integration is present; individual job outcomes remain mixed as recorded above. | M3 applies only to the selected repository-quality workflow, not to an integrated Quality function across all Dasha mechanisms. No M4 claim is made. | Dasha inspected the exact run/jobs; independent reviewer not assigned. |
 | MAT-COM-01 | Communication — M1 | Owner: Communication. Current operating document identified by the function map; formal lifecycle label is not stated in the file header. | `professional-learning-system/core/communication.md` @ `main:1f35c2f`. | No reproducible RUN/TEST ID identified. Scope: dialogue, feedback, status reporting, handoff clarity and uncertainty disclosure. Result: operating guidance is documented; no dated, reproducible cross-functional communication/handoff test case was identified in the inspected source set. | A comprehensive cross-mechanism communication test suite was not confirmed. | Dasha readback/self-review; independent reviewer not assigned. |
@@ -202,28 +203,28 @@ For this assessment, the proposed classification is: Knowledge, Learning, Eviden
 
 ### 3.5. Evaluation
 
-**Current sources:** Architecture 2, Baseline A protocol and Quality materials.
+**Canonical sources:** quality/EVALUATION-PROTOCOL.md, Baseline A and Baseline B artifacts.
 
-**Documented capabilities:** baseline planning, criteria and historical evaluation.
+**Documented capabilities:** separate Artifact Evaluation and Execution Evaluation modes, frozen test-set controls, scoring criteria, per-run thresholds, series outcomes, Critical Failure handling, evaluator roles, repeatability and regression rules.
+
+**Current evidence refreshed against main @ c8ff9e21b64693e0e289ce7f4d51335f578dfa8c:**
+- Evaluation Protocol v1.1 is Approved (user approval recorded 2026-12-16).
+- Baseline A remains a historical Artifact Evaluation: three report evaluations, 478/480 (99.58%), PASS. It is not merged with Baseline B.
+- Baseline B BB-2026-12-16-v1.1 was frozen and executed in three archived runs: 154/160 (96.25%), 154/160 (96.25%) and 149/160 (93.13%). The supplementary combined total is 457/480 (95.21%). All three runs meet the protocol's PASS threshold; the user/mentor reviewer accepted the scoring and PASS result. No Critical Failure was confirmed.
+- Baseline C remains planned / not conducted.
 
 **Current assessment:**
-- Conceptually defined: partially.
-- Documented: partially.
-- Implemented: separate evaluation exercises have been performed.
+- Conceptually defined: yes.
+- Documented: yes; Protocol v1.1 is Approved.
+- Implemented: yes, as a bounded documented evaluation procedure exercised through Baseline B.
 - Integrated as a permanent system: not confirmed.
-- Verified: Baseline A is historical evidence within its limited scope.
+- Verified: Baseline A and Baseline B provide evidence within their distinct, stated scopes; Baseline B is reviewer-accepted.
 
-**Baseline A:** completed 11.11.2026; three evaluated reports; 478/480 points (99.58%); PASS. It is a historical control point and does not establish full Architecture 2 implementation or current system-wide performance.
+**Assessment:** **M2 for the documented protocol and its bounded execution (MAT-EVAL-01).** M2 is supported because a real evaluation procedure was documented and exercised. M3 is not established: no integrated end-to-end Evaluation workflow with relevant dependencies is evidenced. M4 is not established: the current evidence does not include the complete cumulative package, including regression evidence, required by the maturity scale. V6 COMPLETE in the V1–V8 register is a verification-stage result, not an automatic M4 maturity rating.
 
-**Baseline B:** not conducted; conditional.
+**Limitations:** Baseline B's preserved archive does not independently certify clean-context separation, model/configuration identity or full original execution traces. It assesses preserved outputs rather than a fresh replay. Neither Baseline A nor B proves universal or system-wide performance.
 
-**Baseline C:** planned; not conducted. It cannot be marked complete before relevant implementation and verification.
-
-**Not confirmed:** a permanent Evaluation Engine, unified benchmark suite, independent assessment workflow, automated behavioral regression system or central Evaluation results registry.
-
-**Assessment:** M1 for the documented model; historical evaluation cycles exist, but a complete Evaluation system is not confirmed.
-
-**Next verification:** define an Evaluation Protocol with test cases, rubrics, independence requirements, reproducibility rules and regression criteria before the next baseline.
+**Next verification:** conduct Baseline C after the relevant Router/Index implementation and verification, preserving Baseline B's unchanged core tests and adding separately reported regression and Router/Index coverage. Do not promote maturity solely because V6 is COMPLETE.
 
 ### 3.6. Quality
 
@@ -250,41 +251,45 @@ For this assessment, the proposed classification is: Knowledge, Learning, Eviden
 
 ### 3.7. Communication
 
-**Canonical source:** `professional-learning-system/core/communication.md`.
+**Canonical source:** professional-learning-system/core/communication.md.
 
 **Documented capabilities:** dialogue rules, feedback, reporting, status communication, limitations and uncertainty disclosure.
+
+**Current evidence cross-check:** the consolidated V1–V8 register records partial V7 evidence: new-chat context recovery appeared within the reported V4 test set, and a continuity-related AA000 manual check appeared in the six-check series. These are prior-session results with limited replay evidence; they do not constitute a standalone repeatable V7 series or a dated, independently reproducible cross-functional handoff case.
 
 **Current assessment:**
 - Conceptually defined: yes.
 - Documented: yes.
-- Implemented: partially through dialog interaction.
-- Integrated: interaction through the ChatGPT conversation platform is present.
-- Verified: a comprehensive cross-mechanism test suite was not confirmed.
+- Implemented: partially through dialog interaction and manual recovery procedures.
+- Integrated: interaction through the ChatGPT conversation platform is present; comprehensive cross-mechanism integration is not confirmed.
+- Verified: partial, bounded prior-session evidence only; no standalone repeatable V7 series identified.
+
+**Assessment:** M1 with partial operational realization. The partial V7 evidence does not by itself establish M2 or a higher maturity level.
 
 **Not confirmed:** a universal technical transport between mechanisms, automated completeness checks for all internal handoffs or a separate message-routing service.
 
-**Assessment:** M1 with partial operational realization through the dialog platform.
-
-**Next verification:** test status handoffs, error communication, uncertainty disclosure, user-facing reporting and escalation of blocked actions.
+**Next verification:** conduct a standalone repeatable V7 series covering status handoffs, source and limitation preservation, uncertainty disclosure, user-facing reporting and escalation of blocked actions. Preserve dated cases and review evidence.
 
 ### 3.8. Error Management
 
-**Canonical source:** `professional-learning-system/core/error-management.md`.
+**Canonical source:** professional-learning-system/core/error-management.md.
 
 **Documented capabilities:** error registration, impact assessment, causal analysis, corrective actions, repeat checks and prevention.
+
+**Current evidence cross-check:** the consolidated V1–V8 register records V8 as **not conducted / not evidenced**. No completed V8 test record or reproducible lifecycle case ID is identified.
 
 **Current assessment:**
 - Conceptually defined: yes.
 - Documented: yes.
 - Implemented: partially as a manual operating process.
 - Integrated: partially through audits and corrective work.
-- Verified: no reproducible case ID for an individual correction check was identified in the inspected source set; the earlier generic operational claim is not substantiated. A complete systematic test was not confirmed.
+- Verified: no reproducible lifecycle case; V8 has not been conducted.
 
 **Not confirmed:** a unified technical error-management system, automated routing, recurrence statistics or automatic closure control.
 
-**Assessment:** M1 with documented operating procedures.
+**Assessment:** M1 with documented operating procedures. No operational maturity upgrade is inferred from the existence of corrective documentation or unrelated audit work.
 
-**Next verification:** trace several cases through detection → impact → cause → correction → recheck → closure evidence → prevention.
+**Next verification:** trace several cases through detection → impact → cause → correction → recheck → closure evidence → prevention, and record the evidence as a dedicated V8 test series.
 
 ### 3.9. Continuity
 
@@ -338,10 +343,10 @@ The absence of a dedicated path or artifact in the inspected repository is repor
 | Learning | Yes | Partial, operational | Partial | Limited |
 | Evidence | Yes, distributed | Separate mechanism not confirmed | Partial | Limited |
 | Governance | Yes | Partial, procedural | Partial | Limited |
-| Evaluation | Partial | Separate exercises | Permanent integration not confirmed | Baseline A, historical scope |
+| Evaluation | Yes, Protocol v1.1 Approved | Yes, bounded protocol and Baseline B execution | Permanent integration not confirmed | Baseline A historical + Baseline B reviewer-accepted PASS; bounded scope, no M4 |
 | Quality | Yes | Yes, selected repository checks | Yes, configured workflows | Main snapshot run 48378935410 is mixed; separate branch checkpoint run 1253 passed all three checks; no M4 |
-| Communication | Yes | Partial, dialog operation | Through dialog platform | Comprehensive test not confirmed |
-| Error Management | Yes | Partial, procedural | Partial | No reproducible individual case ID identified |
+| Communication | Yes | Partial, dialog operation | Through dialog platform | Partial prior-session V7 evidence; no standalone repeatable series |
+| Error Management | Yes | Partial, procedural | Partial | V8 not conducted; no reproducible lifecycle case ID |
 | Continuity | Yes | Partial, procedural | Partial | No reproducible recovery-test case ID identified |
 | Implementation Layer | Partial | Selected automation | Selected workflows | Requires live run evidence |
 
@@ -418,7 +423,7 @@ If existing documentation and procedures reliably solve the problem, a new softw
 | V7 | Test Communication / Continuity | Reliable handoffs and context recovery |
 | V8 | Test Error Management | Complete correction lifecycle |
 
-This sequence is a planning proposal. It does not itself authorize external actions or repository changes. Completion of these future operational tests is not a prerequisite for editorial completion of the three Draft documents; unresolved results and risks remain explicit and continue to constrain any later target-architecture approval.
+This sequence is a planning proposal. It does not itself authorize external actions or repository changes. Execution status and evidence for V1–V8 are recorded in learning/GOVERNANCE-PRACTICAL-TESTS.md; these stage labels are distinct from the M0–M4 maturity ratings in this Map. A completed verification stage does not automatically establish M4. Completion of these future operational tests is not a prerequisite for editorial completion of the three Draft documents; unresolved results and risks remain explicit and continue to constrain any later target-architecture approval.
 
 ## 9. Overall assessment
 
