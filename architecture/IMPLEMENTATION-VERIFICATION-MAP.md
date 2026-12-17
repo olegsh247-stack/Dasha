@@ -239,7 +239,7 @@ For this assessment, the proposed classification is: Knowledge, Learning, Eviden
 - Documented: yes.
 - Implemented: yes, for selected repository checks.
 - Integrated: yes, through configured GitHub Actions workflows.
-- Verified: the latest inspected run for the reviewed `main` commit is mixed and does not establish a successful full workflow.
+- Verified: current `main` run `49994178878` at `c8ff9e21b64693e0e289ce7f4d51335f578dfa8c` passed all three configured checks; verification remains limited to those repository checks.
 
 **Current main-branch verification:** GitHub Actions run `49994178878` (`Repository quality`, run 1385) for `main` commit `c8ff9e21b64693e0e289ce7f4d51335f578dfa8c`. Markdown link check, Markdown lint and manifest/curriculum invariant validation — all three jobs **SUCCESS**.
 
