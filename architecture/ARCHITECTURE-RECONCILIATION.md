@@ -2,7 +2,7 @@
 
 **Status:** Draft 1.1 — proposed reconciliation; approval not recorded  
 **Purpose:** reconcile the current Architecture 2 model with the documented functions, ownership boundaries, and implementation evidence.  
-**Repository snapshot reviewed:** `olegsh247-stack/Dasha`, `main` @ `1f35c2f904383dd6d2d08d5571c31b59341f60d9`.  
+**Repository snapshot reviewed:** `olegsh247-stack/Dasha`, `main` @ `c8ff9e21b64693e0e289ce7f4d51335f578dfa8c` (17.12.2026).  
 **Scope:** documentation and repository state visible at the stated commit. This is not an audit of the entire ChatGPT platform or any unexposed runtime.
 
 ## 1. Executive conclusion
@@ -44,10 +44,27 @@ The review used the same-commit repository snapshot listed above and the canonic
 - `learning/COMPETENCY-REGISTER.md`
 - `continuity/CURRENT-STATE.md`
 - `.github/workflows/quality.yml`
+- `architecture/FUNCTIONAL-INTERFACE-MATRIX.md`
+- `architecture/ARCHITECTURE-DRAFT-CORRECTIONS-MAP.md`
+- `architecture/IMPLEMENTATION-VERIFICATION-MAP.md`
+- `quality/EVALUATION-PROTOCOL.md`
+- `quality/baselines/2026-12-16-baseline-b/BASELINE-B-TEST-SET-v1.1.md`
+- `quality/baselines/2026-12-16-baseline-b/SCORING-RUNS-1-3.md`
 
-Repository inventory at the reviewed snapshot: 122 files — 117 Markdown, 2 YAML workflow files, 1 JSON manifest, 1 JSONC file, and 1 service file.
+Repository inventory at the reviewed snapshot: 159 files — 153 Markdown, 2 YAML workflow files, 2 JSON files, 1 JSONC file, and 1 `.gitkeep` file. The inventory was counted from the complete, non-truncated recursive Git tree for `c8ff9e21b64693e0e289ce7f4d51335f578dfa8c`.
 
 The inventory and document review establish what is present in the repository. They do not prove the absence of platform-level capabilities outside the repository.
+
+### 2.1. Changes since the previously reviewed snapshot
+
+The earlier review used `main` at `1f35c2f904383dd6d2d08d5571c31b59341f60d9`. The current review uses `main` at `c8ff9e21b64693e0e289ce7f4d51335f578dfa8c`; the two snapshots differ by 89 commits. The following changes are relevant to this reconciliation:
+
+- `professional-learning-system/learning-system/SKILL.md` now explicitly distinguishes an active learning direction from the lifecycle of its profession module. A Draft module may be used for provisional learning only when the user explicitly instructs Dasha to study from it; this does not make the module approved or accredit competence. The distinction refines the operational learning rules but does not transfer normative E0–E5 ownership from Knowledge Management.
+- `.github/workflows/quality.yml` now excludes `quality/baselines/**/*.md` from the general Markdown lint invocation and adds validation for the portable Plugin Skills manifest, their fingerprints and frontmatter, and parity between the canonical personality charter and its portable mirror. These are repository-level checks; they do not establish runtime behavior of the functional architecture.
+- The current repository contains the Functional Interface Matrix, the correction map, the Implementation & Verification Map, the Evaluation Protocol, and the Baseline B v1.1 test set and three scoring runs. These artifacts provide more detailed interface, verification and evaluation evidence than the earlier inventory.
+- Baseline B evidence artifacts are present in the reviewed repository snapshot. The older Reconciliation text on `main` still says Baseline B has not been conducted; that statement is stale relative to the Baseline B records. This Draft records the three-run, reviewer-accepted result (457/480; 95.21%) as supplementary aggregate evidence. It does not turn that result into proof of system-wide performance or M4 maturity.
+
+The review confirmed that `architecture/DASHA-V2-ARCHITECTURE.md`, Knowledge Management, Governance, Quality, Communication, Error Management, `learning/COMPETENCY-REGISTER.md` and `continuity/CURRENT-STATE.md` have unchanged file contents between the earlier reviewed snapshot and the current `main` snapshot. The Learning System Skill and Quality workflow are the two reviewed canonical sources whose contents changed and are addressed above.
 
 ## 3. Current Architecture 2 structure
 
