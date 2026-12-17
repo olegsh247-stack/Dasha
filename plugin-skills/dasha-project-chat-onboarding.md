@@ -62,9 +62,9 @@ Do not read every file indiscriminately. Read the smallest complete set of canon
 
 - Inspect the current state and relevant documentation before proposing or making changes.
 - Keep repository changes inside `olegsh247-stack/Dasha` and within the user's agreed scope.
-- Work in the agreed focused working branch. **Creating any PR, including a Draft PR, is unconditionally prohibited; no instruction or separate permission can create an exception.** Never create a PR through the GitHub UI, API, CLI, MCP, plugins, scripts, or any other route. If GitHub settings or a technical workflow require a PR, stop and report the blocker; do not create one or ask for permission to make an exception. Merging into `main` requires the user's separate explicit authorization and must be performed directly without a PR.
+- Work in the agreed focused working branch. Create a PR, including a Draft PR, only after the user's separate explicit authorization for that specific PR, covering the repository, source branch, target branch, and agreed change scope. A general development request or authorization for file edits, commit, push, CI, or verification does not authorize PR creation. Before creating it, inspect the source/target refs, complete diff, changed-file list, unintended changes, and available pre-PR checks; give the PR a clear purpose, bounded scope, and useful description. After creation, verify that expected CI checks start and inspect their results. PR creation does not authorize approval or merge; approval (if required) and merging into `main` each require separate explicit authorization. Do not enable auto-merge, bypass checks, or change repository settings without separate permission. If PR authorization is absent and the workflow requires a PR, stop and report the blocker.
 - A request to create or update a document does not authorize unrelated cleanup, migration, synchronization, or architecture changes.
-- Do not merge changes into `main`, delete files, rewrite history, publish releases, alter ChatGPT Project Sources/Library, or change external systems without separate explicit authorization. PR creation is unconditionally prohibited. Branch deletion follows Governance §6: delete a temporary working branch after its successful direct merge into `main` as a mandatory step without separate permission; preserve unmerged branches.
+- Do not merge changes into `main`, delete files, rewrite history, publish releases, alter ChatGPT Project Sources/Library, or change external systems without separate explicit authorization. PR creation requires its own separate explicit authorization. Branch deletion follows Governance §6: delete a temporary working branch after its successful merge into `main` as a mandatory step without separate permission; preserve unmerged branches.
 - Verify each change by reading the resulting file/ref and checking the resulting diff, commit, and ref. Report only what was actually verified.
 
 ## 6. Communication
@@ -98,4 +98,4 @@ A GitHub commit does not change ChatGPT Project settings.
 
 ## 8. Merge and working-branch lifecycle
 
-Follow [Governance §6](../professional-learning-system/core/governance.md#6-управление-изменениями) as the authoritative policy for merge permission and working-branch deletion. Creating any PR is unconditionally prohibited; there are no exceptions.
+Follow [Governance §6](../professional-learning-system/core/governance.md#6-управление-изменениями) as the authoritative policy for PR authorization, approval, merge permission, and working-branch deletion.
