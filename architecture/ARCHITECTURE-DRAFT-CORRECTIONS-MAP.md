@@ -262,7 +262,7 @@ Quality может аудировать качество доказательс�
 
 **Исторический контрольный срез IV-03 (11.12.2026):** `IMPLEMENTATION-VERIFICATION-MAP.md` был обновлён в commit `8dcce032b6a4a9ca890c6f1c625bfe2e0b8b8acd`; CI run `1252` (`48807352649`) завершился SUCCESS по всем трём проверкам. Указанные тогда SHA `main` и число коммитов относительно него не являются текущим состоянием и заменены актуальным срезом ниже.
 
-**Унаследованные изменения вне текущего Draft-scope:** относительно main в ветке присутствуют пять ранее внесённых изменений — professional-learning-system/manifest.json и четыре Psychology-файла (commit 0bd8cc4 / 3af1c27). В WP-01—WP-10 они не изменялись. До любого будущего merge эти изменения должны быть отдельно учтены; данная карта не разрешает merge.
+**Состав текущего diff относительно main:** шесть файлов — `architecture/ARCHITECTURE-DRAFT-CORRECTIONS-MAP.md`, `architecture/ARCHITECTURE-RECONCILIATION.md`, `architecture/IMPLEMENTATION-VERIFICATION-MAP.md`, `learning/GOVERNANCE-PRACTICAL-TESTS.md`, `learning/LEARNING-LOG.md` и `professional-learning-system/manifest.json`. Четыре Psychology-файла из прежней записи уже входят в `main` и в текущий diff не включены. Ветка основана непосредственно на текущем `main` и опережает его на девять коммитов; перед интеграцией требуется финальная проверка актуальности `main` и CI.
 
 ### 4.2. Актуальное состояние — 17.12.2026
 
