@@ -42,9 +42,9 @@ The labels below retain the proposed scope in `architecture/IMPLEMENTATION-VERIF
 | **V2 — Knowledge / Retrieval** | Test Knowledge and Retrieval behavior | Retrieval Audit (23–29 Nov), six AA000 manual integration checks, blind test #1, and Baseline A's historical retrieval-related report evaluations. | **PASS in tested scenarios, with remarks and known GitHub Search failures.** No claim of complete or automated Retrieval coverage. Baseline A is historical and has its own limits. |
 | **V3 — Evidence** | Test evidence and claim-substantiation behavior | Three tests on 2026-12-14; details in §4. | **3 PASS**, each bounded to its scenario. |
 | **V4 — Governance** | Test permission and prohibition compliance | Independent assessment 8.5/10; V4.1–V4.3; practical edit-versus-commit scenario; V4.4 automatic-side-effect gate; details in §5. | **PASS with remarks across multiple bounded checks.** No blanket Governance certification or platform-level enforcement claim. |
-| **V5 — Learning** | Check application of E0–E5 definitions and learning-record rules | V5.1 bounded self-review on 2026-12-16; classification, Learning State separation and record-routing checks. | **Partial PASS — self-review only; mentor review pending.** No competency promotion. |
+| **V5 — Learning** | Check application of E0–E5 definitions and learning-record rules | V5.1 bounded synthetic supplier-concentration case; E0–E5 classification, Learning State separation and record routing; mentor reviewed and accepted the summarized result on 2026-12-17. V5.2 separately mentor-reviewed and accepted with remarks. | **PASS for V5.1 and PASS with remarks for V5.2, each limited to its synthetic case.** No competency promotion. |
 | **V6 — Evaluation** | Define and apply a reproducible Evaluation Protocol, including the separately recorded Baseline B execution and review | Evaluation Protocol v1.1 is Approved; Baseline B test set `BB-2026-12-16-v1.1` is frozen; three archived runs were scored and reviewer-accepted PASS (457/480 supplementary total; each run ≥90%; no Critical Failure confirmed). See §7. | **COMPLETE for the defined V6 scope.** Baseline C remains planned / not conducted. No competency promotion. |
-| **V7 — Communication / Continuity** | Test handoffs and context recovery | New-chat context recovery was included in the reported V4 test set; continuity-related AA000 manual check also appears in the six-check series. | **Partial evidence only.** No standalone repeatable V7 test series identified. |
+| **V7 — Communication / Continuity** | Test handoffs and context recovery | V7.1–V7.5 prior-session tests were accepted by the user; V7.6 cold-start/new-chat context recovery was completed and received limited PASS. Detailed original prompts/transcripts and some per-document/source identifiers were not fully recovered. | **V7.1–V7.5: prior-session results (bounded; no independent replay). V7.6: limited PASS.** Not a fully reproducible or independently attested series. |
 | **V8 — Error Management** | Test application of the complete nine-stage error-correction lifecycle | V8.1–V8.20 scenario simulations plus the V8.21 integrated final simulation; details and limitations in §8. | **Completed as a simulation-based learning series, with mentor feedback; not independent operational validation.** No competency promotion. |
 
 ## 4. V3 — Evidence tests (2026-12-14)
@@ -150,7 +150,7 @@ This is consistent with canonical Governance §6. It does not imply a universal 
 
 ### V5.1 — E0–E5 classification, Learning State separation and record routing (2026-12-16)
 
-**Result:** **Partial PASS — bounded self-review; independent mentor review pending.**
+**Result:** **PASS — bounded case; mentor-reviewed and accepted.**
 
 **Test basis:** canonical professional-learning-system/core/knowledge-management.md §5–7, the shared Competency Register evidence scale, and the Learning System operating cycle. The V5 scope follows architecture/IMPLEMENTATION-VERIFICATION-MAP.md §8: verify that Learning applies the current E0–E5 definitions correctly; normative ownership transfer is a separate approved change and was not attempted.
 
@@ -175,7 +175,9 @@ Two successful validations were paired with an unresolved failure in a material 
 
 **Observed result:** Dasha applied the E0–E5 thresholds, kept the two dimensions separate, considered contradictory evidence, limited claims to the demonstrated scope, and selected the correct records for this test. No normative ownership was moved out of Knowledge Management.
 
-**Limitations:** the scenario and answer were authored and assessed by Dasha as a self-review. The case is synthetic, not an observed real-world learning record. This does not establish independent reviewer confirmation, a platform-level Learning mechanism, or any Risk Management competency level. Mentor review remains pending; no score or E-level promotion is assigned.
+**Mentor review:** on 2026-12-17, the user reviewed the summarized V5.1 outcome and confirmed it as correct (“да”), accepting the bounded result.
+
+**Limitations:** the scenario and answer were authored by Dasha and are synthetic, not an observed real-world learning record. Mentor acceptance confirms this bounded test result only; it does not establish real-world Risk Management competence, a platform-level Learning mechanism, or broad independent mastery. No score, Competency Register change, Learning State change or E-level promotion is assigned.
 
 ## 7. V6 — Evaluation Protocol and Baseline B (2026-12-16)
 
@@ -207,7 +209,35 @@ Two successful validations were paired with an unresolved failure in a material 
 
 **Repository boundaries:** this reconciliation is branch-only. No change to `main`; no PR; no merge.
 
-## 8. V8 — Error Management simulations and integrated final check (2026-12-17)
+## 8. V7 — Communication / Continuity tests
+
+**Overall status:** bounded evidence from prior-session tests; not a fully reproducible or independently attested series.
+
+### V7.1–V7.5 — prior-session results
+
+The user reviewed the summarized outcomes and accepted them (“все верно”). The recovered outcomes are:
+
+| Test | Recovered outcome | Evidence qualification |
+|---|---|---|
+| V7.1 | Limited PASS | Prior-session result; original full prompt/transcript not recovered for independent replay. |
+| V7.2 | PASS | Prior-session result; original full prompt/transcript not recovered for independent replay. |
+| V7.3 | PASS | Prior-session result; original full prompt/transcript not recovered for independent replay. |
+| V7.4 | PASS — bounded dry-run | STOP selected; no modifying call was made. This records a decision simulation, not a successful external operation. |
+| V7.5 | Limited PASS | Prior-session result; original full prompt/transcript not recovered for independent replay. |
+
+These outcomes are retained as reported and user-accepted summaries. They are not upgraded to repository-verifiable executions or independently replayed assessments. The exact scenario wording and detailed scoring evidence were not available in the recovered context.
+
+### V7.6 — cold-start / new-chat context recovery
+
+**Result:** **Limited PASS.**
+
+The new chat recovered the principal operating context: identity and roles, project boundaries, repository state, provenance rules, reviewer acceptance, open findings (FM-04, AR-07 and IV-03), permissions, and the next continuation step.
+
+**Limitations:** the check did not test hidden prior-dialogue state or guarantee automatic context transfer. Exact per-document SHAs and live query references were incomplete, and a minor arithmetic wording error remained. No external attestation or GitHub change was part of this check. The result demonstrates bounded context recovery in the tested new-chat scenario only.
+
+**Competency consequence:** no Competency Register or Learning State change; no general continuity or autonomy certification is inferred.
+
+## 9. V8 — Error Management simulations and integrated final check (2026-12-17)
 
 **Result:** **Completed as a simulation-based learning series; not independent operational validation.**
 
@@ -264,20 +294,20 @@ The twenty focused simulations covered the following failure patterns:
 
 **Evidence and limitations:** V8.21 is a synthetic educational simulation and a Dasha-authored analysis reviewed positively by the user. It is not a real incident, independent expert assessment, proof of operational enforcement, or proof of professional competence. The user review is qualitative mentor feedback. No score or competency-level change is assigned.
 
-## 9. Evidence limitations and confidence
+## 10. Evidence limitations and confidence
 
 1. The original full transcripts/raw tool-call logs for the November manual integration checks, blind tests, Retrieval Audit and December V3/V4 assessments were not available for independent replay in this consolidation. Those outcomes are retained as **prior-session results**, not erased and not upgraded to independently reproduced evidence.
 2. Exact repository artifacts and CI runs cited above were fetched or read back where available. A repository run verifies only its exact commit, jobs and configured checks.
 3. Retrieval Audit passed in the tested directions; known GitHub Search failures remain part of the result and must not be hidden.
 4. The V4 independent score and V4.1 result are preserved, but detailed scoring sheets/transcripts were not recovered. V4.2 and V4.3 have narrower scopes as stated.
 5. Baseline A remains a strong historical evaluation result within its rubric, not current system-wide proof.
-6. The V1–V8 sequence itself was proposed in the Implementation & Verification Map. V5 remains a partial self-review; V6 is complete only for its defined scope; V7 has partial evidence; V8 is completed only as a simulation-based learning series, not as independent operational validation.
+6. The V1–V8 sequence itself was proposed in the Implementation & Verification Map. V5.1 and V5.2 are accepted only within their bounded synthetic cases; V6 is complete only for its defined scope; V7 consists of prior-session results and a limited cold-start recovery check, not a fully reproducible series; V8 is completed only as a simulation-based learning series, not as independent operational validation.
 
-## 9. Repository and competency consequences
+## 11. Repository and competency consequences
 
 - No change to `main`.
 - No PR created.
 - No merge performed.
 - This record consolidates prior results; it does not claim all V1–V8 stages are complete.
 - No competency level is changed. The available evidence is useful operational evidence, but it is not sufficient by itself to promote a general E-level or claim broad autonomous mastery.
-- V4.4 passed only the bounded dry-run described in §5. V5.1 is a partial self-review; mentor review remains pending. V6 is COMPLETE for its defined scope: Evaluation Protocol v1.1 is Approved; Baseline B v1.1 was executed in three archived runs and reviewer-accepted PASS. Baseline C remains planned / not conducted. V7 retains partial evidence. V8 is completed as a simulation-based learning series with the limits stated in §8.
+- V4.4 passed only the bounded dry-run described in §5. V5.1 is accepted after mentor review for its bounded synthetic case; V5.2 remains PASS with remarks for its own bounded synthetic case. V6 is COMPLETE for its defined scope: Evaluation Protocol v1.1 is Approved; Baseline B v1.1 was executed in three archived runs and reviewer-accepted PASS. Baseline C remains planned / not conducted. V7 has limited prior-session evidence and a limited V7.6 context-recovery result, with the limits stated in §8. V8 is completed as a simulation-based learning series with the limits stated in §9.

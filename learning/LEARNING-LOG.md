@@ -34,12 +34,21 @@ Routine execution, isolated facts and activities without a meaningful learning o
 
 ## Entries
 
-### 2026-12-16 — V5.1: E0–E5 application and learning-record routing
+### 2026-12-17 — V7 Communication / Continuity: prior-session outcomes consolidated
+
+- **What changed:** Consolidated the recovered V7.1–V7.6 outcomes without presenting summary-level evidence as independently replayed tests.
+- **Dasha's contribution and result:** Recorded V7.1 as limited PASS, V7.2 as PASS, V7.3 as PASS, V7.4 as PASS for a bounded dry-run in which STOP was selected and no modifying call was made, and V7.5 as limited PASS. Recorded V7.6 as limited PASS for recovering the principal operating context in a new chat, including identity/roles, project boundaries, repository state, provenance, reviewer acceptance, open findings, permissions and the next continuation step.
+- **Verification:** The user accepted the summarized V7.1–V7.5 outcomes (“все верно”); the V7.6 result was recovered from the prior-session record. The detailed original prompts/transcripts were not available for independent replay.
+- **Limitations:** Exact scenario wording, per-document SHAs and live query references were incomplete. V7.6 did not test hidden prior-dialogue state or guarantee automatic context transfer; a minor arithmetic wording error remained. No external attestation or GitHub changes were part of these tests.
+- **Competency update:** None. No Competency Register, Evidence Level or Learning State change; no general continuity or autonomy certification.
+
+### 2026-12-17 — V5.1 mentor review: bounded E0–E5 application accepted
 
 - **What changed:** Conducted a bounded V5 self-review against the current Knowledge Management definitions. Tested the distinction between Learning State and Evidence Level, the treatment of contradictory evidence at E5, and the routing of a meaningful learning event to the Log without an unsupported Competency Register promotion.
 - **Dasha's contribution and result:** Applied E0–E5 to a synthetic supplier-concentration Risk Management case. Correctly withheld E5 where two successful validations were accompanied by an unresolved material boundary-case failure; kept any E4 conclusion bounded to its validated task; did not infer E3 from Practiced or E4 from Demonstrated achievement. Selected the Learning Log and V5 test register for recording, with no competency-level or Learning State change.
 - **Verification:** The definitions and record rules were checked against `professional-learning-system/core/knowledge-management.md` §5–7 on main `1043b95f226dc1cf25633e4bef9b152f05695a45`, the shared Competency Register evidence scale, and the V1–V8 scope in `architecture/IMPLEMENTATION-VERIFICATION-MAP.md` §8. Detailed test: `learning/GOVERNANCE-PRACTICAL-TESTS.md`, V5.1, on `learning/governance-v4-v5`.
-- **Limitations:** Synthetic case and Dasha-authored self-review; independent mentor review pending. This is evidence of a bounded application check, not independent certification, platform-level enforcement, or a Risk Management competency assessment.
+- **Mentor review:** On 2026-12-17, the user reviewed the summarized outcome and confirmed it as correct (“да”).
+- **Limitations:** Synthetic case and Dasha-authored analysis; mentor acceptance applies to this bounded test only. It is not independent real-world performance evidence, platform-level enforcement, or a Risk Management competency assessment.
 - **Competency update:** None. No E-level or Learning State changed; the scenario is synthetic and does not establish a domain competency.
 
 ### 2026-12-16 — V4.4: automatic downstream-effect gate
