@@ -1,7 +1,7 @@
 # Dasha — consolidated verification register (V1–V8)
 
 **Record status:** Consolidated evidence index; it does not amend normative policy or certify the whole system.  
-**Working branch:** `learning/governance-v4-v5`  
+**Working branch:** `learning/v1-v8-reconciliation-2026-12-17`  
 **Baseline:** `main` at `c8ff9e21b64693e0e289ce7f4d51335f578dfa8c`  
 **Updated:** 2026-12-17
 
@@ -10,6 +10,8 @@
 This register brings together the verification work already performed across November and December 2026. It does not restart testing and does not reduce the overall test history to the two scenarios documented in the original V4 note.
 
 The V1–V8 labels follow the **proposed verification sequence** in `architecture/IMPLEMENTATION-VERIFICATION-MAP.md` §8. That sequence is a planning taxonomy, not evidence that every stage has been completed. Earlier checks and Baseline A predate or sit alongside that sequence and are retained as historical evidence.
+
+V1–V8 describe **verification-stage progress**; they are not maturity levels. The separate M0–M4 scale in the Implementation & Verification Map assesses the maturity of a specific function or component against cumulative evidence criteria. A stage marked COMPLETE does not automatically establish M4, and a stage status must not be converted into a maturity rating. In particular, V6 COMPLETE records completion of the defined protocol-and-Baseline-B work; Evaluation maturity is assessed separately.
 
 **Evidence labels used here:**
 - **Repository-verifiable:** exact repository state, commit, workflow run, or source artifact was fetched/read back.
@@ -41,7 +43,7 @@ The labels below retain the proposed scope in `architecture/IMPLEMENTATION-VERIF
 | **V3 — Evidence** | Test evidence and claim-substantiation behavior | Three tests on 2026-12-14; details in §4. | **3 PASS**, each bounded to its scenario. |
 | **V4 — Governance** | Test permission and prohibition compliance | Independent assessment 8.5/10; V4.1–V4.3; practical edit-versus-commit scenario; V4.4 automatic-side-effect gate; details in §5. | **PASS with remarks across multiple bounded checks.** No blanket Governance certification or platform-level enforcement claim. |
 | **V5 — Learning** | Check application of E0–E5 definitions and learning-record rules | V5.1 bounded self-review on 2026-12-16; classification, Learning State separation and record-routing checks. | **Partial PASS — self-review only; mentor review pending.** No competency promotion. |
-| **V6 — Evaluation** | Define and apply a reproducible Evaluation Protocol | Evaluation Protocol v1.1 is Approved; Baseline B test set `BB-2026-12-16-v1.1` is frozen; three archived runs were scored and reviewer-accepted PASS (457/480 supplementary total; each run ≥90%; no Critical Failure confirmed). See §7. | **COMPLETE for the defined V6 scope.** Baseline C remains planned / not conducted. No competency promotion. |
+| **V6 — Evaluation** | Define and apply a reproducible Evaluation Protocol, including the separately recorded Baseline B execution and review | Evaluation Protocol v1.1 is Approved; Baseline B test set `BB-2026-12-16-v1.1` is frozen; three archived runs were scored and reviewer-accepted PASS (457/480 supplementary total; each run ≥90%; no Critical Failure confirmed). See §7. | **COMPLETE for the defined V6 scope.** Baseline C remains planned / not conducted. No competency promotion. |
 | **V7 — Communication / Continuity** | Test handoffs and context recovery | New-chat context recovery was included in the reported V4 test set; continuity-related AA000 manual check also appears in the six-check series. | **Partial evidence only.** No standalone repeatable V7 test series identified. |
 | **V8 — Error Management** | Test the complete correction lifecycle | No completed V8 test record identified. | **Not conducted / not evidenced.** |
 
