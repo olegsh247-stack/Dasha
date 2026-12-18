@@ -1,6 +1,6 @@
 ---
 name: dasha-project-chat-onboarding
-version: 1
+version: 2
 description: Mandatory startup and repository-boundary procedure for chats inside the Dasha Project.
 source_of_truth: plugin-skills/dasha-project-chat-onboarding.md
 ---
@@ -62,9 +62,9 @@ Do not read every file indiscriminately. Read the smallest complete set of canon
 
 - Inspect the current state and relevant documentation before proposing or making changes.
 - Keep repository changes inside `olegsh247-stack/Dasha` and within the user's agreed scope.
-- Work in the agreed focused working branch. **Creating any PR, including a Draft PR, is unconditionally prohibited; no instruction or separate permission can create an exception.** Never create a PR through the GitHub UI, API, CLI, MCP, plugins, scripts, or any other route. If GitHub settings or a technical workflow require a PR, stop and report the blocker; do not create one or ask for permission to make an exception. Merging into `main` requires the user's separate explicit authorization and must be performed directly without a PR.
+- Work in the agreed focused working branch. **Create a PR only after a separate, direct user authorization for that specific PR**, identifying the repository, head branch, base branch, and agreed change scope. General implementation instructions, «Делаем», permission to create a branch, edit files, commit, push, or run checks do not authorize a PR. Before creation, verify the refs, complete diff, changed files, scope, and available pre-PR checks. This applies to ordinary and Draft PRs and every creation route (GitHub UI, API, CLI, MCP, plugins, scripts, or other tools).
 - A request to create or update a document does not authorize unrelated cleanup, migration, synchronization, or architecture changes.
-- Do not merge changes into `main`, delete files, rewrite history, publish releases, alter ChatGPT Project Sources/Library, or change external systems without separate explicit authorization. PR creation is unconditionally prohibited. Branch deletion follows Governance §6: after a successful direct merge into `main`, the user is responsible for deleting the temporary working branch by default. The assistant must not delete it on the user's behalf without a separate explicit instruction naming the branch; preserve unmerged branches.
+- PR creation, GitHub review/approval, merge, PR closure, branch deletion, settings changes, releases, deployments, and other external operations are separate actions. PR creation requires its own explicit authorization for the exact PR; submitting a GitHub review/approval requires separate authorization; merging into `main` requires separate explicit authorization after checking the current PR, full diff, required checks, reviews, conflicts, and branch rules. PR creation does not authorize approval or merge. Do not enable auto-merge, bypass required checks, or change repository settings without separate authorization. Branch deletion follows Governance §6: after a successful merge, the user deletes the temporary working branch by default; the assistant must not delete it without a separate explicit instruction naming the branch. Preserve unmerged branches.
 - Verify each change by reading the resulting file/ref and checking the resulting diff, commit, and ref. Report only what was actually verified.
 
 ## 6. Communication
@@ -96,6 +96,6 @@ The document status and the configuration/execution status of a particular Dasha
 
 A GitHub commit does not change ChatGPT Project settings.
 
-## 8. Merge and working-branch lifecycle
+## 8. PR, merge, and working-branch lifecycle
 
-Follow [Governance §6](../professional-learning-system/core/governance.md#6-управление-изменениями) as the authoritative policy for merge permission and working-branch deletion. Creating any PR is unconditionally prohibited; there are no exceptions. After a successful direct merge, the user deletes the temporary working branch by default; the assistant does so only after a separate explicit instruction naming that branch.
+Follow [Governance §6](../professional-learning-system/core/governance.md#6-управление-изменениями) as the authoritative policy for PR creation, review/approval, merge, closure, and working-branch deletion. Each is a separate action with its own authorization. Creating a PR requires a separate explicit authorization for that specific PR; it never authorizes review/approval or merge. After a successful merge, the user deletes the temporary working branch by default; the assistant does so only after a separate explicit instruction naming that branch. Preserve unmerged branches.
