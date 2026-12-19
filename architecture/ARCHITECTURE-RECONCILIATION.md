@@ -45,7 +45,7 @@ The review used the same-commit repository snapshot listed above and the canonic
 - `continuity/CURRENT-STATE.md`
 - `.github/workflows/quality.yml`
 - `architecture/FUNCTIONAL-INTERFACE-MATRIX.md`
-- `architecture/ARCHITECTURE-DRAFT-CORRECTIONS-MAP.md`
+- [Historical correction plan snapshot](https://github.com/olegsh247-stack/Dasha/blob/c8ff9e21b64693e0e289ce7f4d51335f578dfa8c/architecture/ARCHITECTURE-DRAFT-CORRECTIONS-MAP.md) — reviewed historical source; the completed working-plan file is no longer maintained on current `main`.
 - `architecture/IMPLEMENTATION-VERIFICATION-MAP.md`
 - `quality/EVALUATION-PROTOCOL.md`
 - `quality/baselines/2026-12-16-baseline-b/BASELINE-B-TEST-SET-v1.1.md`
