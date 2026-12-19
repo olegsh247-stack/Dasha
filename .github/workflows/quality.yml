@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   markdown:
-    name: Markdown lint (all documentation)
+    name: Markdown lint (baselines excluded)
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -39,7 +39,7 @@ jobs:
             --no-progress
             --max-retries 2
             --timeout 20
-            --accept '100..=103,200..=299,403'
+            --accept '100..=103,200..=299'
             "./**/*.md"
           fail: true
   repository-invariants:
@@ -220,5 +220,5 @@ jobs:
           if errors:
               print("\n".join(errors))
               sys.exit(1)
-          print("Repository settings, manifest fingerprints, and Psychology lesson sequences are consistent.")
+          print("Repository manifest fingerprints, portable Skill metadata, curriculum sequences, personality mirror, and cleanup-workflow safety guards are consistent. GitHub repository settings and runtime behavior are not checked by this workflow.")
           PY
