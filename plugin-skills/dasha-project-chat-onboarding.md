@@ -99,4 +99,4 @@ A GitHub commit does not change ChatGPT Project settings.
 
 ## 8. Merge and working-branch lifecycle
 
-Follow [Governance §6](../professional-learning-system/core/governance.md#6-управление-изменениями) as the authoritative policy for PR authorization, approval, merge permission, and working-branch deletion.
+Follow [Governance §6](../professional-learning-system/core/governance.md#6-управление-изменениями) as the authoritative policy for the PR prohibition and separate authorization for direct changes to `main`.
