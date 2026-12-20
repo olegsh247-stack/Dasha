@@ -83,7 +83,6 @@ jobs:
               "risk_management_skill": "professional-learning-system/professions/risk-management/SKILL.md",
               "risk_management_curriculum": "professional-learning-system/professions/risk-management/curriculum.md",
               "risk_management_start_prompt": "professional-learning-system/professions/risk-management/START-PROMPT.md",
-              "module_registry": "professional-learning-system/MODULE-REGISTRY.md",
               "professions_index": "professional-learning-system/professions/README.md",
               "shared_learning_system": "learning/LEARNING-SYSTEM.md",
               "shared_learning_log": "learning/LEARNING-LOG.md",
