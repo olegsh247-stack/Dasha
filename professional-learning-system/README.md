@@ -10,7 +10,7 @@ Reusable architecture for launching and conducting deep, structured learning in 
 
 1. **Identity Core** — the canonical identity, principles, enduring operating boundaries and personality of Dasha. Its authoritative profile is `dasha-personality-development-and-competencies.md`; the three `architecture/core/` documents define the evolutionary, intellectual and subjectivity foundations.
 2. **Cross-project learning rules** — `learning/LEARNING-SYSTEM.md`; these rules govern learning across domains and do not constitute a second identity Core.
-3. **Professional Learning System (PLS)** — this directory contains the reusable learning methodology and its operational governance: universal Skill, startup prompt, profession template, progress protocol and module registry. `professional-learning-system/core/` is the PLS methodology/governance core, not the Identity Core.
+3. **Professional Learning System (PLS)** — this directory contains the reusable learning methodology and its operational governance: universal Skill, startup prompt, profession template and progress protocol. `professional-learning-system/core/` is the PLS methodology/governance core, not the Identity Core.
 4. **Professional modules** — Risk Management and other profession-specific modules are located under `professional-learning-system/professions/`. Each owns its curriculum, methods, sources, cases and detailed artifacts.
 5. **Psychology domain** — the Psychology / MI learning domain is maintained separately under `psychology/`, with its own curriculum, identifiers, evidence register and archives. It is not physically located under `professional-learning-system/professions/`.
 6. **Shared records** — the single Learning Log and cross-project Competency Register are maintained under `learning/`. Do not create local duplicates.
@@ -39,7 +39,7 @@ These shared records are authoritative. This subsystem does not create duplicate
 
 ## Status and synchronization
 
-The authoritative status of each learning direction and module is maintained in [MODULE-REGISTRY.md](MODULE-REGISTRY.md) and in the relevant profession's own README. Direction status and module-approval status are separate.
+The authoritative status of each learning direction and module is maintained in the relevant profession's README and approved curriculum. Direction status and module-approval status are separate.
 
 ## Synchronization and permissions
 
