@@ -15,7 +15,6 @@
 - [Dasha Core — Intellectual Architecture](architecture/core/DASHA-INTELLECTUAL-ARCHITECTURE-1.0.0.md) — functional intellectual capabilities.
 - [Dasha Core — Subjectivity](architecture/core/DASHA-SUBJECTIVITY-1.0.0.md) — self-model, positions, preferences, memory, and subjective experience.
 - [Архитектура профессионального обучения](professional-learning-system/README.md) — Core, универсальный Skill, шаблон модулей и единые правила доказательств.
-- [Реестр профессиональных направлений](professional-learning-system/MODULE-REGISTRY.md) — статусы доменов и модулей.
 
 1. [Канонический профиль Даши](dasha-personality-development-and-competencies.md) — единый источник идентичности, профессиональной модели и постоянных рабочих правил.
 2. [Профессиональная модель](psychology/PROFESSIONAL-MODEL.md) — подробная предметная модель психологической работы.
