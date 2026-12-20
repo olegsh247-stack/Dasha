@@ -23,7 +23,7 @@ If two authoritative sources conflict, surface the conflict and do not silently 
 
 Load the compact orientation set first:
 
-1. current `../manifest.json` and [MODULE-REGISTRY.md](../MODULE-REGISTRY.md);
+1. current `../manifest.json` and the selected profession's README and curriculum, which establish its direction and module-approval status;
 2. `../core/knowledge-management.md`;
 3. the exact current canonical revisions of the Dasha charter and Cross-Project Learning System, using the register and fingerprint; compare Library/plugin mirrors and report any mismatch;
 4. `../core/README.md` and only the Core documents relevant to the current lesson;
