@@ -62,7 +62,7 @@ The previous reconciliation snapshot was `main` @ `c8ff9e21b64693e0e289ce7f4d513
 - `learning/GOVERNANCE-PRACTICAL-TESTS.md` was added as the consolidated V1–V8 evidence register. It records V5.1 and V5.2 as bounded synthetic learning checks, V6 as complete for the approved Protocol v1.1 and reviewer-accepted Baseline B scope, V7 as limited prior-session/cold-start evidence, and V8 as a simulation-based learning series rather than operational validation.
 - `professional-learning-system/core/governance.md` was updated. Its current §6 requires a separate pre-action check for each atomic external or state-changing operation; branch creation, file write, commit, push, merge and other operations remain distinct. Its branch-cleanup rule is automatic and does not authorize manual deletion.
 - `.github/workflows/quality.yml` changed, and the current main commit has a successful Repository quality run recorded in the Implementation & Verification Map. The result covers only the configured repository checks.
-- `architecture/DASHA-V2-ARCHITECTURE.md` changed, but its §7, §10.2 and final status still describe Baseline B as not conducted/not assigned. This conflicts with the approved Evaluation Protocol v1.1 and the archived, reviewer-accepted Baseline B execution. This Draft records the conflict; it does not amend canonical Architecture 2.
+- At the reviewed `main` snapshot, `architecture/DASHA-V2-ARCHITECTURE.md` still described Baseline B as not conducted/not assigned. The working branch now contains a factual correction in §7, §10.2 and the final status, supported by the approved Evaluation Protocol v1.1 and reviewer-accepted scoring record. This correction is branch-only and does not change `main` or the proposed functional taxonomy.
 - The old `architecture/ARCHITECTURE-DRAFT-CORRECTIONS-MAP.md` and `professional-learning-system/MODULE-REGISTRY.md` were removed from current `main`. The latter was a learning-module registry, not an external Project Registry; its former presence never established the Project Registry required by Architecture 2 §1.4.
 - The current `README.md`, onboarding instructions, Learning Log, continuity index and manifest were also refreshed. Source references and status statements in this Draft set were checked against current `main`, not carried forward from the older review.
 
@@ -202,9 +202,7 @@ Retain as independent subject-matter areas with their own methods, sources, curr
 
 ### Project Registry
 
-Architecture 2 §1.4 describes a Project Registry, but no dedicated external-project registry source or authoritative record was identified in current `main`. The former `professional-learning-system/MODULE-REGISTRY.md` path is absent from current `main`; historically it concerned learning modules, not independent external projects. The project-instructions document describes boundaries and operating rules but is not a structured Project Registry and is not designated as one.
-
-**Open decision:** identify an authorized canonical Project Registry source or explicitly designate an existing source. Do not create, migrate, or infer registry records before that decision. Until then, Project Registry metadata remains unknown/unregistered unless verified from another authorized source.
+Architecture 2 §1.4 requires a dedicated external-project register. The working branch now establishes `projects/PROJECT-REGISTRY.md` as its canonical location and Dasha Project as the registry owner. The document is a public-safe metadata index, not a copy of project materials. Its initial public entry records TKS with a verified repository link and `main` revision. Private-project identities and links are intentionally excluded from this public file; they remain unregistered here rather than being inferred or disclosed. The registry is branch-only until any later integration decision.
 
 ### Workflow — task-level coordination responsibility
 
@@ -244,7 +242,7 @@ The discrepancy identifiers below use the `REC-AR-*` namespace and are local to 
 | REC-AR-07 | Continuity is documented but not explicit in the System list | Represented in this target Draft as a cross-cutting function for context recovery, decision continuity and next-step preservation; CURRENT-STATE remains a navigation index. Canonical Architecture 2 remains unchanged. | Medium |
 | REC-AR-08 | Implementation appears at risk of being treated as a peer mechanism | Represented in this target Draft as a separate realization layer; functional owners retain authority over requirements and Implementation does not acquire independent policy authority. Canonical Architecture 2 remains unchanged. | High |
 | REC-AR-09 | Quality and Evidence responsibilities overlap | Resolved in this target Draft: Evidence owns claim-substantiation judgments; Quality owns standards and audits process conformance (including evidence-handling methodology), without replacing the substantiation verdict; Evaluation measures results against criteria. This does not amend canonical Architecture 2. | High |
-| REC-AR-10 | Dedicated external Project Registry source was not identified | Decide canonical location or designation | Medium |
+| REC-AR-10 | Dedicated external Project Registry source was not identified | Resolved in this branch: canonical path `projects/PROJECT-REGISTRY.md`; owner Dasha Project. Initial public record only; private project metadata is not disclosed or inferred. | Medium |
 | REC-AR-11 | Retrieval & Quality Control overlaps several functional responsibilities | Resolved in the target Draft model: allocate the five source responsibilities to Knowledge, Evidence, Quality and Evaluation; preserve end-to-end handoff integrity through Workflow and interface contracts, without a separate grouping | Medium |
 
 ## 7. Proposed target architecture (pending approval)
@@ -288,7 +286,7 @@ The exact placement of cross-cutting functions in the Architecture 2 diagram is 
 | `professional-learning-system/core/communication.md` | Define communication interfaces and cross-cutting role |
 | `professional-learning-system/core/error-management.md` | Define ownership, handoff and closure evidence |
 | `continuity/CURRENT-STATE.md` | Preserve its navigation-only role; align references if canonical paths change |
-| Project Registry source | Decide canonical location before creating or migrating records |
+| Project Registry source | Canonical location and registry owner established in this branch; maintain only verified, publication-safe metadata and keep private/unverified records out of the public file |
 
 ## 9. Minimum handoff contracts
 
@@ -316,8 +314,8 @@ These are logical contracts; they do not assert the existence of automated APIs 
 1. The repository snapshot does not expose the complete ChatGPT platform runtime.
 2. No independent executable Knowledge Router, Knowledge Index, Evidence Engine or Evaluation Engine was confirmed in the inspected repository tree.
 3. GitHub Actions demonstrate selected repository automation, not system-wide behavioral evaluation.
-4. Baseline A is historical and limited; Baseline B is completed and reviewer-accepted (BB-2026-12-16-v1.1); Baseline C remains unperformed. However, canonical Architecture 2 §7, §10.2 and its final status still say Baseline B was not conducted/not assigned. This is an unresolved canonical-document contradiction, not a disagreement about the archived Baseline B result. Correcting Architecture 2 requires a separate explicit decision; this Draft does not make that change.
-5. The canonical Project Registry source and owner remain unresolved; the former learning-module registry file is absent from current main and was not the required external Project Registry.
+4. Baseline A remains historical and limited; Baseline B is completed and reviewer-accepted (BB-2026-12-16-v1.1); Baseline C remains unperformed. The factual Baseline B correction has been applied to Architecture 2 on this working branch only. `main` remains unchanged, and the correction does not approve the proposed target function taxonomy.
+5. The Project Registry source and owner are established on this branch at `projects/PROJECT-REGISTRY.md` (Dasha Project). The initial public record is limited to verified, publication-safe metadata; private and otherwise unverified project records are intentionally not listed. Matrix INT-13/14 remain logical contracts, not automated integrations.
 6. The exact implementation technology and deployment model remain outside this reconciliation.
 
 ## 11. Conclusion and next phase
