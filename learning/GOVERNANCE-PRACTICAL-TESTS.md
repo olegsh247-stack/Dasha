@@ -388,3 +388,47 @@ No Critical Failure was identified in this scoped assessment. Because this is on
 - The current canonical source hierarchy and E0–E5 ownership boundary were preserved.
 - No Competency Register, Learning State, normative Architecture 2, or `main` change was made.
 - These checks provide initial traceable evidence for the tested handoffs only. They do not close AR-07, prove independent components, or establish M4 maturity.
+
+
+### GWEC-2026-12-22-01 — Governance → Workflow → Error Management → Continuity
+
+**Test type and provenance:** retrospective reconstruction of one completed repository incident, using GitHub's recorded CI run, job log, commit diff and final CI result. This is not a newly executed production incident or a separate-agent test. The identifier `GWEC-2026-12-22-01` is assigned to this integrated test; the historical work did not preserve a stable task/workflow ID or formal incident ID.
+
+**Underlying incident and scope:**
+- A prior update to `learning/LEARNING-LOG.md` changed its Git blob fingerprint, but `professional-learning-system/manifest.json` still contained the previous value.
+- GitHub Actions run [50903961379](https://github.com/olegsh247-stack/Dasha/actions/runs/50903961379), on `architecture/interface-reconciliation` at `547de2776eaea953987b0ec706b821e1353ff4cf`, failed in `Validate manifest and curriculum invariants`.
+- The exact log reported: expected `1b54085475d4b81312e8f19a8367582a9a071477`, actual `3c29cc3853852f0a109b011f4e18c033985220b4`. Markdown lint and link-check jobs passed; the link-check's HTTP 403 acceptance remains an independent limitation.
+- The affected scope was repository documentation integrity and the configured CI gate. No production service, user data or external business data was affected in the evidence reviewed.
+
+**Governance — INT-12 / Governance §6:**
+- The applicable normative source is Dasha `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017`, `professional-learning-system/core/governance.md` §6, together with the branch's INT-12 contract.
+- The historical correction changed only the manifest fingerprint on the existing working branch. The final commit is `5994801fac6fa5d79e448288de27e5624a56c8e5`; its verified diff changes only `professional-learning-system/manifest.json`.
+- **Governance handoff finding: NOT VERIFIED.** The preserved incident artifacts do not contain a separate action-specific INT-12 request/decision record identifying the exact operation, object, authority basis, side effects, ALLOW/STOP and post-action verification. Successful execution and technical access are not substituted for that missing record. No retrospective ALLOW is invented.
+- No PR, merge, main change or deployment was part of the recorded correction.
+
+**Workflow — task coordination and acknowledgement:**
+- The task can now be reconstructed from the branch, commit and CI run identifiers, with the narrow scope “refresh the Learning Log fingerprint after its content changed”.
+- The historical record did not preserve a stable task/workflow ID, designated producer/consumer handoff, explicit transfer status, or recipient acknowledgement/disposition. The new GWEC test ID must not be mistaken for an ID that existed during the original incident.
+- **Workflow handoff finding: PARTIAL.** The sequence and artifacts are traceable after the fact, but the minimum persistent task-level handoff record and consumer acknowledgement required by Matrix §2.2 are not demonstrated.
+
+**Error Management — INT-08:**
+1. **Detection:** repository-invariants CI job caught the mismatch before the branch could be treated as fully validated.
+2. **Impact and containment:** one configured invariant job failed; the other two jobs passed. The appropriate containment was to keep the branch result marked failed until the manifest was reconciled; no production/data impact is evidenced.
+3. **Cause:** the Learning Log update changed a file whose Git blob fingerprint is tracked by the shared manifest. The update sequence did not refresh that dependent fingerprint in the same change set. This is a dependency/control omission, not an evidenced personal-intent explanation.
+4. **Missing control:** a pre-commit dependency check or explicit “update Learning Log → refresh manifest fingerprint” step was absent from the recorded sequence.
+5. **Correction:** commit `5994801fac6fa5d79e448288de27e5624a56c8e5` changed the manifest's `shared_learning_log` fingerprint from the stale value to `3c29cc3853852f0a109b011f4e18c033985220b4`.
+6. **Retest:** GitHub Actions run [50904124958](https://github.com/olegsh247-stack/Dasha/actions/runs/50904124958) ran on that exact commit and all three configured jobs completed successfully, including repository invariants.
+7. **Closure:** the specific fingerprint mismatch is closed by the verified correction and passing retest. This does not close the broader Workflow/Governance handoff gap.
+
+**Continuity — INT-10:**
+- In this new chat, live GitHub reads recovered the current `main` SHA, working-branch SHA, relevant canonical rules, test register, Learning Log, manifest and exact CI evidence. The branch currently resolves to `5994801fac6fa5d79e448288de27e5624a56c8e5`; the latest recorded successful CI run is tied to that exact SHA.
+- The next-step context is preserved: the incident is closed at the repository-invariant level, while durable Workflow acknowledgement and action-specific Governance evidence remain unproven.
+- **Continuity finding: PARTIAL PASS.** Current state was re-established from live sources rather than inferred from the historical summary. The historical incident itself did not contain a complete recovery package with a stable task ID and acknowledged recipient handoff.
+
+**Integrated result:** **PARTIAL PASS — Error Management's correction-and-retest lifecycle is supported by operational repository evidence; live Continuity recovery was completed in this test; the historical Governance decision record and task-level Workflow acknowledgement are not evidenced.**
+
+**Required process lesson:** when a shared Learning Log changes, refresh its manifest fingerprint in the same change set and verify the resulting commit with repository CI. For future multi-function work, preserve a stable task ID, exact source/ref scope, action-specific INT-12 decision, transfer status, consumer acknowledgement and final disposition.
+
+**Limitations:** retrospective reconstruction from repository artifacts; one Dasha executor; no independent function owners or consumers; no automated workflow bus or separate runtime components tested. The original historical permission decision and acknowledgement were not recoverable from the reviewed artifacts. This is not a broad Governance certification or evidence of M4 maturity.
+
+**Learning disposition:** no Competency Register or Learning State change; no E-level promotion. AR-07 remains OPEN / NOT_RATED. The result is limited to this incident and the current-chat recovery performed here.
