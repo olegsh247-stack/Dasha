@@ -3,7 +3,8 @@
 **Status:** Draft 1.2 — assessment of the target model approved as the basis for transition on 21.12.2026; this document remains Draft.  
 **Type:** implementation maturity and verification map  
 **Repository inventory snapshot:** `olegsh247-stack/Dasha`, `architecture/interface-reconciliation` @ `8cd87bd1531f9d7c87045fd4fe873ad11a7175fb` (21.12.2026). At this snapshot the branch was 11 commits ahead of `main` and 0 behind.  
-**Evidence refresh:** branch-specific architecture documents and repository inventory were checked at the stated working-branch snapshot; unchanged canonical operational sources and historical evidence retain their exact recorded refs. Historical tests and baselines retain their original dates, refs and limitations.\n**Dependency review snapshot:** Dasha `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017` and `architecture/interface-reconciliation` @ `d7e9ffb2bc3264d05c448684177eadb98cfb1a84` (22.12.2026).
+**Evidence refresh:** branch-specific architecture documents and repository inventory were checked at the stated working-branch snapshot; unchanged canonical operational sources and historical evidence retain their exact recorded refs. Historical tests and baselines retain their original dates, refs and limitations.
+**Dependency review snapshot:** Dasha `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017` and `architecture/interface-reconciliation` @ `d7e9ffb2bc3264d05c448684177eadb98cfb1a84` (22.12.2026).
 **Target-model decision:** the user approved the target model as the basis for the next transition stage on 21.12.2026. This approval does not amend normative Architecture 2, close AR-07, or authorize implementation.  
 **Purpose:** distinguish what is conceptually defined, documented, implemented, integrated and verified.
 
