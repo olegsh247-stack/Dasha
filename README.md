@@ -30,9 +30,9 @@
 
 Эти документы — справочные Draft-материалы, а не обязательная часть стартовой загрузки. Открывай их только при соответствующей архитектурной задаче:
 
-- [Architecture Reconciliation](architecture/ARCHITECTURE-RECONCILIATION.md) — Draft 1.1, предлагаемое согласование архитектурной модели; не утверждено.
-- [Functional Interface Matrix](architecture/FUNCTIONAL-INTERFACE-MATRIX.md) — Draft 1.1, предлагаемая модель функциональных границ и контрактов; не утверждена.
-- [Implementation & Verification Map](architecture/IMPLEMENTATION-VERIFICATION-MAP.md) — Draft 1.1, оценка реализации и доказательств; не является подтверждением работающих механизмов.
+- [Architecture Reconciliation](architecture/ARCHITECTURE-RECONCILIATION.md) — Draft 1.2, согласование целевой модели для перехода; не изменяет нормативную Architecture 2.
+- [Functional Interface Matrix](architecture/FUNCTIONAL-INTERFACE-MATRIX.md) — Draft 1.2, целевые функциональные границы и логические контракты; не подтверждает техническую интеграцию.
+- [Implementation & Verification Map](architecture/IMPLEMENTATION-VERIFICATION-MAP.md) — Draft 1.2, оценка реализации, зависимостей и доказательств; не является подтверждением работы механизмов.
 
 ## Иерархия источников
 
