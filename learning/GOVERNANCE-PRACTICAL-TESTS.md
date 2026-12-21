@@ -436,7 +436,7 @@ No Critical Failure was identified in this scoped assessment. Because this is on
 
 ### WFGA-2026-12-22-01 — Live Task/Handoff and Governance Authorization Record trial
 
-**Test status:** bounded live instantiation; execution and repository readback to be completed in this change set; recipient acknowledgement remains pending until user review. This is not an independent multi-agent test, a production workflow, or evidence of an automated Workflow component.
+**Test status:** bounded live instantiation executed on the existing branch; repository readback completed. The first push-triggered CI run detected one Markdown-lint formatting error in this newly added record; the repository-invariants and link-check jobs passed. The formatting defect is being corrected and the exact follow-up CI result will be recorded. Recipient acknowledgement remains pending until user review. This is not an independent multi-agent test, a production workflow, or evidence of an automated Workflow component.
 
 **Task / Handoff Record**
 
@@ -453,15 +453,21 @@ No Critical Failure was identified in this scoped assessment. Because this is on
 
 **Action Authorization Record — atomic actions**
 
-Applicable authority source: canonical `professional-learning-system/core/governance.md` §6 at `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017`; project-specific prohibition on PR creation and separate authorization for `main) changes; user instruction `«Делаем»` in this task, approving the described edits to the existing working-branch artifacts.
+Applicable authority source: canonical `professional-learning-system/core/governance.md` §6 at `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017`; project-specific prohibition on PR creation and separate authorization for `main` changes; user instruction `«Делаем»` in this task, approving the described edits to the existing working-branch artifacts.
 
 | Request ID | Exact action / object | Side effects and limits | Decision |
 |---|---|---|---|
 | `WFGA-AUTH-01` | Create a Git tree containing only the three named file replacements, based on the verified current branch tree. | Creates an unreferenced Git object; does not move a branch ref or trigger push CI. No other paths. | **ALLOW** — exact three-file scope is covered by the user's instruction. |
-| `WFGA-AUTH-02` | Create one commit with that tree and parent `3f17f217d062f22c5cd5dc4c9d4c32bc1239fe65`. | Creates a commit object only; no PR, merge or `main) update. | **ALLOW** — user authorized working-branch edits/commits for this agreed task. |
+| `WFGA-AUTH-02` | Create one commit with that tree and parent `3f17f217d062f22c5cd5dc4c9d4c32bc1239fe65`. | Creates a commit object only; no PR, merge or `main` update. | **ALLOW** — user authorized working-branch edits/commits for this agreed task. |
 | `WFGA-AUTH-03` | Advance only `refs/heads/architecture/interface-reconciliation` from the verified parent to the new commit (fast-forward; no force). | This is the branch update/push-equivalent operation and triggers the repository's `push`-configured quality workflow. No production deploy is configured in the inspected quality workflow. No other ref changes. | **ALLOW** — the user approved direct edits in the existing working branch; the automatic CI side effect is disclosed and limited to the inspected repository-quality workflow. |
 
-**Execution and verification evidence:** to be completed from the actual tool results. A decision is not proof of execution. The final record must identify the resulting commit, readback result, and CI run/result tied to the exact commit. If branch state changes before the ref update, stop and reassess rather than force-update.
+**Execution and verification evidence:**
+- Git tree created with only the three named file replacements: `e71ce89fbbc452fcc83189a4b133ad6da5264f42`.
+- Commit created with the recorded parent: `68eaf66fcee79dee2fc08749704aedf6bbb41b68`; branch fast-forwarded from `3f17f217d062f22c5cd5dc4c9d4c32bc1239fe65`. Compare confirmed exactly the three intended files changed and no others.
+- Readback from the resulting commit confirmed the two record templates, Map update and this test entry. `main` remained at `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017`; no PR was created.
+- Initial push CI: [run 50907443741](https://github.com/olegsh247-stack/Dasha/actions/runs/50907443741), exact head `68eaf66fcee79dee2fc08749704aedf6bbb41b68`. Repository invariants: SUCCESS; link check: SUCCESS (HTTP 403 responses are accepted and therefore inconclusive for those URLs); Markdown lint: FAILURE, one MD038 finding at this test entry caused by spaces inside a code span. This is a documentation-formatting defect, not a repository-invariant failure.
+- **Correction authorization — `WFGA-AUTH-04`:** user instruction `«Делаем»` covers correcting the formatting defect introduced by this same agreed task, limited to the exact test-record lines. **ALLOW** for that correction only. A new commit and branch update remain separate atomic actions under Governance §6; the branch update will trigger the same repository-quality CI workflow. No other file or ref is included.
+- Follow-up correction and CI verification are recorded in the next paragraph after execution.
 
 **Functional result and limitations:** this trial can demonstrate that one executor explicitly records scope, source versions, authority, side effects, handoff state and acknowledgement status. It cannot demonstrate independent Governance review, independent consumer validation, multiple producers/consumers, automated workflow enforcement, or a complete handoff until the user supplies the acknowledgement/disposition.
 
