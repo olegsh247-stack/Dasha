@@ -3,7 +3,7 @@
 **Status:** Draft 1.2 — assessment of the target model approved as the basis for transition on 21.12.2026; this document remains Draft.  
 **Type:** implementation maturity and verification map  
 **Repository inventory snapshot:** `olegsh247-stack/Dasha`, `architecture/interface-reconciliation` @ `8cd87bd1531f9d7c87045fd4fe873ad11a7175fb` (21.12.2026). At this snapshot the branch was 11 commits ahead of `main` and 0 behind.  
-**Evidence refresh:** branch-specific architecture documents and repository inventory were checked at the stated working-branch snapshot; unchanged canonical operational sources and historical evidence retain their exact recorded refs. Historical tests and baselines retain their original dates, refs and limitations.
+**Evidence refresh:** branch-specific architecture documents and repository inventory were checked at the stated working-branch snapshot; unchanged canonical operational sources and historical evidence retain their exact recorded refs. Historical tests and baselines retain their original dates, refs and limitations.\n**Dependency review snapshot:** Dasha `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017` and `architecture/interface-reconciliation` @ `d7e9ffb2bc3264d05c448684177eadb98cfb1a84` (22.12.2026).
 **Target-model decision:** the user approved the target model as the basis for the next transition stage on 21.12.2026. This approval does not amend normative Architecture 2, close AR-07, or authorize implementation.  
 **Purpose:** distinguish what is conceptually defined, documented, implemented, integrated and verified.
 
@@ -361,30 +361,53 @@ This table is not a numerical rating of Dasha as a whole. It separates the kinds
 
 ## 6. Priority gaps
 
-### P1 — Architecture and ownership
+### P1 — Remaining architecture and ownership prerequisites
 
-- Separate Knowledge, Evidence, Quality and Evaluation responsibilities.
-- Do not transfer normative E0–E5 ownership in this work. Keep Knowledge Management as the current normative source; any future transfer requires a separate explicit architecture decision and synchronized source updates.
-- Represent Evaluation as a distinct logical System function.
-- Represent Communication, Error Management and Continuity explicitly.
-- Separate Implementation Layer from functional mechanisms.
-- Decide separately whether private project metadata requires an authorized private register; keep INT-13/14 as logical contracts until operational need and handoff behavior are verified.
+- The target Draft now defines the boundaries between Knowledge, Learning, Evidence, Governance, Evaluation, Quality and the cross-cutting functions. This resolves the target-model design work in this Draft set; it does not amend normative Architecture 2.
+- Keep normative E0–E5 definitions in Knowledge Management. Learning is the approved transition target owner, but transfer remains deferred until a separate explicit decision and coordinated source updates.
+- Define the minimum claim/evidence record and stable identifiers needed to instantiate INT-01, INT-02, INT-15 and INT-16. The Matrix specifies the handoff content but leaves the minimum persistent record format open.
+- Define the minimum task-level Workflow handoff record and acknowledgement needed to preserve task/subject identity, source scope and version, limitations, status, unresolved deficiencies and final disposition. Workflow remains a task-level coordination responsibility, not another System mechanism.
+- Assign an accountable, task-specific Implementation owner before any technical work. The inspected sources define the realization responsibility but do not identify a named owner; function owners retain authority over their requirements and acceptance.
+- Keep the Project Registry public-safe and partial. Private or unverified project metadata remains unknown/unregistered; INT-13 and INT-14 remain logical contracts until actual handoffs are verified.
 
 ### P2 — Evidence of operation
 
-- Verify actual GitHub Actions runs for a specific commit.
-- Build repeatable Retrieval tests.
-- Define an independent Evaluation Protocol.
-- Test fresh-chat context recovery.
-- Test the full Error Management lifecycle.
-- Test Governance permission boundaries.
+- Verify GitHub Actions against the exact commit under review; repository CI covers only its configured checks.
+- Build repeatable Knowledge/Retrieval tests that distinguish Retrieved, Loaded and Used and trace source selection through the resulting answer.
+- Run end-to-end claim-substantiation handoffs across Knowledge, Evidence and the receiving function, including recipient acknowledgement and disposition.
+- Verify the Governance pre-action control for individual atomic actions, including exact action/object/environment matching, ALLOW/STOP and post-action verification.
+- Verify the approved Evaluation Protocol v1.1 in the Quality → Evaluation → Learning chain. Do not create a duplicate protocol. Baseline B is a reviewer-accepted PASS within its declared scope; it is not proof of permanent integration or system-wide performance.
+- Conduct a repeatable fresh-chat Continuity series. The recorded V7.6 cold-start result is limited evidence, not a complete repeatable series.
+- Obtain an actual bounded Error Management lifecycle case. V8.1–V8.21 are simulation-based learning evidence, not operational lifecycle validation.
+- Verify Project Registry handoffs only against registered, publication-safe records and authorized sources; an absent/private record must remain explicitly unknown.
 
 ### P3 — Technical implementation
 
-- Clarify requirements for Router and Index.
-- Define minimum interfaces between functions.
-- Establish whether current documented procedures are insufficient.
-- Avoid adding infrastructure without a demonstrated operational need.
+- Clarify Router and Index requirements only if repeatable Retrieval tests demonstrate that the existing documented procedure and available tools are insufficient.
+- Specify technical interfaces only after the minimum records, ownership, dependencies, security boundaries, measurable outcomes, tests and recovery requirements are established.
+- Do not build an Evidence Engine, Evaluation Engine, integration bus or separate Workflow service merely to mirror the diagram. A manual procedure is acceptable when it reliably meets the requirement.
+
+### Stage 3 — Dependency and handoff review (22.12.2026)
+
+This review checks the logical contracts against the current Dasha source documents and repository state. It is a documentation and evidence assessment, not an end-to-end operational test. The Matrix contracts remain logical interfaces unless a traceable execution proves otherwise.
+
+| Dependency / contract | Current Dasha basis | Actual gap or dependency | Evidence needed to advance |
+|---|---|---|---|
+| Knowledge → Evidence (INT-01); Evidence → Knowledge (INT-02) | Knowledge Management §§4–6 defines source authority, provenance, retrieval and attribution. The Matrix defines a claim/source package and feedback disposition. The Knowledge Management source also records that AA000 Knowledge Retrieval & Decision Compliance was integrated into Dasha `main` on 26.11.2026. | Retrieval policy is already part of the Dasha documentation; it must not be duplicated. A separate executable Router/Index or Evidence mechanism is not confirmed. The minimum persistent claim/evidence record remains open. | A repeatable trace linking a specific claim ID, exact source refs/versions, scope, dates, caveats, conflicts, Evidence finding, recipient acknowledgement and Knowledge disposition. |
+| Knowledge ↔ Learning (INT-03) | The Learning System Skill loads Knowledge Management as the source for Learning State and Evidence Level; the Competency Register records actual levels. | Normative E0–E5 definitions remain in Knowledge Management. Learning is the approved target owner, but no transfer has occurred. | If transfer is ever proposed: separate explicit decision, coordinated changes to all affected canonical sources, synchronized references and readback. Until then, keep Knowledge Management authoritative. |
+| Evidence → Learning (INT-15); Evidence → Evaluation (INT-16); Quality ↔ Evaluation (INT-05/06); Evaluation → Learning (INT-07) | The Matrix separates claim substantiation, measured performance, quality standards and competency decisions. Quality has an audit standard; Evaluation Protocol v1.1 is Approved; Baseline B has a reviewer-accepted PASS. | The ownership model and protocol exist, but no reproducible end-to-end record was identified that carries a claim from substantiation through measurement and quality review to a Learning disposition. Baseline B does not establish that integrated pipeline. | A scoped test package with linked claim, evidence, test, criteria, measured result, quality review, Learning disposition, limitations and reviewer record. |
+| Governance → all (INT-04); Workflow ↔ Governance (INT-12) | Governance §6 requires an action-specific pre-action check for every external or state-changing operation. The Matrix defines the request, ALLOW/STOP response and workflow acknowledgement. | The control is documented and applied procedurally; an automated policy gate is not confirmed. Permissions must not be inherited from a handoff or prior chat. Dasha's absolute PR prohibition remains controlling. | For each tested action: exact request, applicable rule/version, authority basis, object/environment/side effects, ALLOW or STOP, execution or non-execution result, and post-action verification. |
+| Error Management ↔ affected functions (INT-08) | Error Management defines detection, impact, containment, cause analysis, correction, retest, lesson and closure. | V8.1–V8.21 are simulation-based learning evidence. No reproducible operational lifecycle case ID was identified. | One bounded operational case with traceable impact, cause, affected owner, authorized correction, repeat test, prevention change and closure disposition. |
+| Communication ↔ functions (INT-09); Continuity ↔ Knowledge/workflows (INT-10) | Communication standard defines faithful reporting and status disclosure. Continuity sources define live-source recovery and next-step preservation. CURRENT-STATE is navigation-only. | Handoffs and recovery are mainly procedural. V7.6 provides limited cold-start evidence; no complete repeatable handoff/recovery series was identified. | A repeatable case preserving task identity, source/version, uncertainty, limitations, status, recipient acknowledgement and verified next step across a fresh context. |
+| Workflow and end-to-end task integrity (Matrix rule 12) | The Matrix assigns sequence and traceability to the designated task owner and requires consumer acknowledgement or a specific deficiency notice. | No separate Workflow engine or common persistent case record is confirmed. This is not a reason to create a new mechanism by default; the task owner can coordinate manually if the process is reliable. | Multi-function traces showing stable task/subject IDs, source scope, handoff order, acknowledgements, STOP/return/reopen/close states and final reconciliation. |
+| Project Registry → Knowledge/Governance (INT-13/14); function owners ↔ Implementation (INT-11) | The branch contains a static, public-safe Project Registry with one verified public TKS entry. The Matrix defines project provenance and implementation-evidence contracts. | Registry handoffs are logical, not automated; private/unverified projects remain intentionally unregistered. No named Implementation owner was identified, and the inspected Dasha trees contain no standalone application source files or general integration bus; the two YAML workflows provide selected repository automation only. | Source-linked registry package or explicit unknown status; task-specific Implementation owner; requirement-to-artifact trace; actual RUN/TEST evidence; function-owner acceptance and recorded limitations. |
+
+**Stage 3 assessment**
+
+1. The principal gaps are not missing architecture labels. The target Draft already separates the responsibilities. The remaining gaps concern minimum records, accountable implementation ownership, operational handoff evidence and verification.
+2. No confirmed system-wide executable defect is established by this review. Where an operational trace or runtime is unavailable, the status remains limited or unverified; absence of evidence is not automatically evidence of failure.
+3. No new software component is justified yet. The first step is to define the minimum records and run bounded end-to-end tests using the existing procedures and available tools.
+4. AR-07 remains **OPEN / NOT_RATED**. Documentation of the contracts does not close the risk; closure still requires practical handoff tests that preserve all five R&QC source responsibilities, task identity, limitations and completion state, plus the Registry-to-Knowledge/Governance boundary.
 
 ### Residual risk — Audit AR-07
 
