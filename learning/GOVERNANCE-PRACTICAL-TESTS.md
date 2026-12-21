@@ -432,3 +432,37 @@ No Critical Failure was identified in this scoped assessment. Because this is on
 **Limitations:** retrospective reconstruction from repository artifacts; one Dasha executor; no independent function owners or consumers; no automated workflow bus or separate runtime components tested. The original historical permission decision and acknowledgement were not recoverable from the reviewed artifacts. This is not a broad Governance certification or evidence of M4 maturity.
 
 **Learning disposition:** no Competency Register or Learning State change; no E-level promotion. AR-07 remains OPEN / NOT_RATED. The result is limited to this incident and the current-chat recovery performed here.
+
+
+### WFGA-2026-12-22-01 — Live Task/Handoff and Governance Authorization Record trial
+
+**Test status:** bounded live instantiation; execution and repository readback to be completed in this change set; recipient acknowledgement remains pending until user review. This is not an independent multi-agent test, a production workflow, or evidence of an automated Workflow component.
+
+**Task / Handoff Record**
+
+- **Task ID:** `WFGA-2026-12-22-01`.
+- **Original request:** apply the agreed operational-record clarification to the existing Draft Matrix and Implementation & Verification Map, and record a practical test in the existing verification register.
+- **Task owner / producer:** Dasha (single executor).
+- **Intended consumer:** user / project owner.
+- **Scope:** existing branch `architecture/interface-reconciliation`; files `architecture/FUNCTIONAL-INTERFACE-MATRIX.md`, `architecture/IMPLEMENTATION-VERIFICATION-MAP.md`, and `learning/GOVERNANCE-PRACTICAL-TESTS.md`.
+- **Source boundaries:** canonical Governance and Knowledge Management from `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017`; working Draft Matrix, Map and verification register from branch parent `3f17f217d062f22c5cd5dc4c9d4c32bc1239fe65`.
+- **Expected outcome:** define the two distinct records without creating another mechanism/document; record the first bounded instantiation; preserve all authority boundaries and open risks.
+- **Exclusions:** no changes to `main`, Architecture 2, Governance, Learning Log, manifest, Competency Register, Learning State, PRs, merge, deployment, publication or external production systems.
+- **Handoff status:** output is prepared by Dasha for user review. **Recipient acknowledgement: PENDING.** It will be complete only after the user accepts the result or returns a specific deficiency/conflict notice.
+- **Closure:** pending recipient disposition and final repository/CI verification.
+
+**Action Authorization Record — atomic actions**
+
+Applicable authority source: canonical `professional-learning-system/core/governance.md` §6 at `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017`; project-specific prohibition on PR creation and separate authorization for `main) changes; user instruction `«Делаем»` in this task, approving the described edits to the existing working-branch artifacts.
+
+| Request ID | Exact action / object | Side effects and limits | Decision |
+|---|---|---|---|
+| `WFGA-AUTH-01` | Create a Git tree containing only the three named file replacements, based on the verified current branch tree. | Creates an unreferenced Git object; does not move a branch ref or trigger push CI. No other paths. | **ALLOW** — exact three-file scope is covered by the user's instruction. |
+| `WFGA-AUTH-02` | Create one commit with that tree and parent `3f17f217d062f22c5cd5dc4c9d4c32bc1239fe65`. | Creates a commit object only; no PR, merge or `main) update. | **ALLOW** — user authorized working-branch edits/commits for this agreed task. |
+| `WFGA-AUTH-03` | Advance only `refs/heads/architecture/interface-reconciliation` from the verified parent to the new commit (fast-forward; no force). | This is the branch update/push-equivalent operation and triggers the repository's `push`-configured quality workflow. No production deploy is configured in the inspected quality workflow. No other ref changes. | **ALLOW** — the user approved direct edits in the existing working branch; the automatic CI side effect is disclosed and limited to the inspected repository-quality workflow. |
+
+**Execution and verification evidence:** to be completed from the actual tool results. A decision is not proof of execution. The final record must identify the resulting commit, readback result, and CI run/result tied to the exact commit. If branch state changes before the ref update, stop and reassess rather than force-update.
+
+**Functional result and limitations:** this trial can demonstrate that one executor explicitly records scope, source versions, authority, side effects, handoff state and acknowledgement status. It cannot demonstrate independent Governance review, independent consumer validation, multiple producers/consumers, automated workflow enforcement, or a complete handoff until the user supplies the acknowledgement/disposition.
+
+**Competency and risk disposition:** no Competency Register or Learning State change; no E-level promotion. AR-07 remains OPEN / NOT_RATED. No claim of M4 maturity or general Workflow/Governance certification.

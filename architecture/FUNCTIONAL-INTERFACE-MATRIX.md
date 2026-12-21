@@ -58,6 +58,33 @@ The task/workflow owner coordinates the agreed sequence and preserves:
 
 Each function validates its own output and retains its professional and normative responsibility. Workflow coordinates sequence and traceability; it does not decide whether claims are substantiated, measure performance, assign competency levels, define quality standards, change source authority, or authorize actions. Communication owns faithful reporting; Continuity owns recovery/navigation of state; Error Management owns its error lifecycle; Governance retains permission and change-control authority. Before any external or state-changing operation, the task owner must use Governance §6 and INT-12 for that specific atomic action.
 
+### Minimum operational records for task execution
+
+The requirements above are instantiated through two linked records. They may be kept together in one task file or record set; they are not new mechanisms, approvals, or technical components.
+
+**A. Task / Handoff Record — one per task or coordinated workflow**
+
+- Stable Task ID; original request and unchanged subject/project identifiers.
+- Task owner and accountable function owner; producer and intended consumer for each handoff.
+- Scope, expected outcome, exclusions, source boundaries, exact refs/versions and retrieval context.
+- Applicable constraints, decisions, approvals and unresolved questions, each with provenance and status.
+- Ordered work steps and handoff records: producer, consumer, transfer time, output/evidence reference and transfer status.
+- Consumer acknowledgement: accepted for the stated purpose, or a specific deficiency/conflict notice. Pending acknowledgement remains pending; silence is not acceptance.
+- STOP, blocked, clarification, reassessment, reopen and closure dispositions, including reason, next owner and next action.
+- Final reconciliation against the original request and a user-facing disposition.
+
+**B. Action Authorization Record — one per atomic external or state-changing action**
+
+- Stable authorization/request ID linked to the Task ID.
+- Exact operation, target object, repository/system, branch/ref, file/resource and environment.
+- Requesting actor/action owner; exact authority source and user instruction or standing decision, with date and scope.
+- Intended effect, limits, exclusions, side effects (including CI, notifications, integrations and publication), dependencies and risk.
+- Reversibility and recovery/rollback method.
+- Applicable Governance source/version and explicit **ALLOW** or **STOP**, with rationale, conditions and expiry/recheck trigger.
+- Execution disposition (performed, blocked, or not attempted), exact result/ref and separate post-action readback/verification evidence.
+
+**Separation rules:** a Task/Handoff Record coordinates work and records receipt; it does not grant permission. An Action Authorization Record grants only the exact atomic action within its stated limits; it does not prove execution or task completion. A commit, branch-ref update, CI-triggering push, merge, publication and deployment are distinct operations and must not be collapsed into one implicit approval. Where a required field is unavailable, mark it unknown/not verified or pending with a reason; do not infer it.
+
 ## 3. Structural blocks and boundaries
 
 | Structural block | Role | Boundary |
