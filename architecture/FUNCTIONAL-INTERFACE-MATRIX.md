@@ -1,8 +1,8 @@
 # Dasha — Functional Interface Matrix
 
-**Status:** Draft 1.1 — proposed interface model; approval not recorded  
+**Status:** Draft 1.2 — proposed interface model; approval not recorded  
 **Purpose:** define functional ownership boundaries and minimum information contracts between Dasha's system mechanisms.  
-**Canonical repository snapshot:** `olegsh247-stack/Dasha`, `main` @ `1f35c2f904383dd6d2d08d5571c31b59341f60d9`.  
+**Canonical repository snapshot reviewed:** `olegsh247-stack/Dasha`, `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017` (21.12.2026).  
 **Authority:** this matrix is a design artifact for review; it does not supersede the canonical source documents or itself authorize implementation.
 
 ## 1. Architectural model
@@ -42,6 +42,21 @@ The following terms refer to different architectural concepts and must not be us
 - **Evidence Management** — the name of a mechanism listed in the current canonical Architecture 2 specification, Section 1.2. That architectural label is not, by itself, a definition of the proposed Evidence function in this matrix, nor evidence that a separately implemented component exists.
 
 Use the full term when context could make the distinction unclear. A reference to Evidence must not silently mean the E0–E5 scale or the Evidence Management mechanism.
+
+## 2.2. Workflow and task coordination
+
+**Workflow is a task-level coordination responsibility, not a sixth System mechanism or an additional cross-cutting authority function.** It is assigned to the designated owner of the specific task or workflow; there is no separate global Workflow owner implied by this Matrix.
+
+The task/workflow owner coordinates the agreed sequence and preserves:
+- the original task, subject, claim and project identifiers, without silently replacing or broadening them;
+- task scope, intended outcome, source boundaries, relevant source versions and retrieval context;
+- applicable constraints, decisions, approvals and unresolved questions, with status and provenance;
+- the responsible producer, accountable function owner and intended consumer at each handoff;
+- transfer status, consumer acknowledgement, accepted output or a specific deficiency/conflict notice;
+- STOP, blocked, return-for-clarification, reassessment, reopen and closure states, including reason and next responsible owner;
+- final reconciliation between the original task, outputs received and disposition communicated to the requester.
+
+Each function validates its own output and retains its professional and normative responsibility. Workflow coordinates sequence and traceability; it does not decide whether claims are substantiated, measure performance, assign competency levels, define quality standards, change source authority, or authorize actions. Communication owns faithful reporting; Continuity owns recovery/navigation of state; Error Management owns its error lifecycle; Governance retains permission and change-control authority. Before any external or state-changing operation, the task owner must use Governance §6 and INT-12 for that specific atomic action.
 
 ## 3. Structural blocks and boundaries
 
@@ -230,7 +245,7 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 
 **Completion evidence:** evaluation report/record with test ID, criteria version, result artifacts, deviations, and Quality review disposition.
 
-### INT-07 — Evaluation → Learning: measured competency and learning feedback
+### INT-07 — Evaluation → Learning: measured performance and learning feedback
 
 **Owner:** Evaluation  
 **Producer:** Evaluation  
