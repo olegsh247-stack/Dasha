@@ -214,6 +214,8 @@ For this assessment, the proposed classification is: Knowledge, Learning, Eviden
 - Baseline B BB-2026-12-16-v1.1 was frozen and executed in three archived runs: 154/160 (96.25%), 154/160 (96.25%) and 149/160 (93.13%). The supplementary combined total is 457/480 (95.21%). All three runs meet the protocol's PASS threshold; the user/mentor reviewer accepted the scoring and PASS result. No Critical Failure was confirmed.
 - Baseline C remains planned / not conducted.
 
+**Canonical-source discrepancy:** Architecture 2 §7, §10.2 and its final status still state that Baseline B was not conducted/not assigned. The approved Evaluation Protocol v1.1 and archived scoring records establish the later Baseline B result. This Map records the evidence and the contradiction but does not amend canonical Architecture 2; a separate explicit decision is required to correct that source.
+
 **Current assessment:**
 - Conceptually defined: yes.
 - Documented: yes; Protocol v1.1 is Approved.
@@ -240,7 +242,7 @@ For this assessment, the proposed classification is: Knowledge, Learning, Eviden
 - Documented: yes.
 - Implemented: yes, for selected repository checks.
 - Integrated: yes, through configured GitHub Actions workflows.
-- Verified: current `main` run `49994178878` at `c8ff9e21b64693e0e289ce7f4d51335f578dfa8c` passed all three configured checks; verification remains limited to those repository checks.
+- Verified: current `main` run `50819003112` at `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017` passed all three configured jobs; verification remains limited to those repository checks. The link-check job treats HTTP 403 responses as inconclusive.
 
 **Current main-branch verification:** GitHub Actions run `50819003112` (`Repository quality`, run 1465) for `main` commit `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017`. The three jobs — Markdown lint (baselines excluded), Markdown link check, and manifest/curriculum invariant validation — all completed with **SUCCESS**. The link-check job name itself notes that HTTP 403 responses are inconclusive; job success is not proof that every external URL was reachable.
 
