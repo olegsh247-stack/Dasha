@@ -436,7 +436,7 @@ No Critical Failure was identified in this scoped assessment. Because this is on
 
 ### WFGA-2026-12-22-01 — Live Task/Handoff and Governance Authorization Record trial
 
-**Test status:** bounded live instantiation executed on the existing branch; repository readback completed. The first push-triggered CI run detected one Markdown-lint formatting error in this newly added record; the repository-invariants and link-check jobs passed. The formatting defect is being corrected and the exact follow-up CI result will be recorded. Recipient acknowledgement remains pending until user review. This is not an independent multi-agent test, a production workflow, or evidence of an automated Workflow component.
+**Test status:** bounded live instantiation, correction and repository readback completed. The corrective commit's exact push-triggered CI run passed all three configured jobs. Recipient acknowledgement remains pending until user review. This is not an independent multi-agent test, a production workflow, or evidence of an automated Workflow component.
 
 **Task / Handoff Record**
 
@@ -467,7 +467,9 @@ Applicable authority source: canonical `professional-learning-system/core/govern
 - Readback from the resulting commit confirmed the two record templates, Map update and this test entry. `main` remained at `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017`; no PR was created.
 - Initial push CI: [run 50907443741](https://github.com/olegsh247-stack/Dasha/actions/runs/50907443741), exact head `68eaf66fcee79dee2fc08749704aedf6bbb41b68`. Repository invariants: SUCCESS; link check: SUCCESS (HTTP 403 responses are accepted and therefore inconclusive for those URLs); Markdown lint: FAILURE, one MD038 finding at this test entry caused by spaces inside a code span. This is a documentation-formatting defect, not a repository-invariant failure.
 - **Correction authorization — `WFGA-AUTH-04`:** user instruction `«Делаем»` covers correcting the formatting defect introduced by this same agreed task, limited to the exact test-record lines. **ALLOW** for that correction only. A new commit and branch update remain separate atomic actions under Governance §6; the branch update will trigger the same repository-quality CI workflow. No other file or ref is included.
-- Follow-up correction and CI verification are recorded in the next paragraph after execution.
+- **Follow-up correction:** commit `6665f6d20e50322dda9b9ea0b9b59d70ea0d3d33` corrected the single MD038 code-span spacing defect in this test record. Its push-triggered [CI run 50907742969](https://github.com/olegsh247-stack/Dasha/actions/runs/50907742969) completed **SUCCESS** on that exact SHA: Markdown lint, link check and repository invariants all passed. The link-check workflow accepts HTTP 403; reachability for such responses remains inconclusive.
+- **Post-correction readback:** the test record was fetched from the corrective commit; the malformed code spans are fixed and the execution/authorization evidence is present.
+- **Record finalization authorization — `WFGA-AUTH-05`:** the user-approved scope includes recording actual execution, readback and CI results in this same test record. **ALLOW** for this limited evidence update and commit on the same working branch; the branch update triggers the inspected repository-quality workflow. No other path or ref is included.
 
 **Functional result and limitations:** this trial can demonstrate that one executor explicitly records scope, source versions, authority, side effects, handoff state and acknowledgement status. It cannot demonstrate independent Governance review, independent consumer validation, multiple producers/consumers, automated workflow enforcement, or a complete handoff until the user supplies the acknowledgement/disposition.
 
