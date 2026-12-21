@@ -1,9 +1,10 @@
 # Dasha — Implementation & Verification Map
 
-**Status:** Draft 1.2 — assessment draft; taxonomy remains proposed  
+**Status:** Draft 1.2 — assessment of the target model approved as the basis for transition on 21.12.2026; this document remains Draft.  
 **Type:** implementation maturity and verification map  
-**Baseline assessment snapshot:** `olegsh247-stack/Dasha`, `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017` (21.12.2026).  
-**Evidence refresh:** current canonical sources and verification records were rechecked at the same `main` snapshot. Historical tests and baselines retain their original dates, refs and limitations.  
+**Repository inventory snapshot:** `olegsh247-stack/Dasha`, `architecture/interface-reconciliation` @ `8cd87bd1531f9d7c87045fd4fe873ad11a7175fb` (21.12.2026). At this snapshot the branch was 11 commits ahead of `main` and 0 behind.  
+**Evidence refresh:** branch-specific architecture documents and repository inventory were checked at the stated working-branch snapshot; unchanged canonical operational sources and historical evidence retain their exact recorded refs. Historical tests and baselines retain their original dates, refs and limitations.
+**Target-model decision:** the user approved the target model as the basis for the next transition stage on 21.12.2026. This approval does not amend normative Architecture 2, close AR-07, or authorize implementation.  
 **Purpose:** distinguish what is conceptually defined, documented, implemented, integrated and verified.
 
 ## 1. Method
@@ -64,7 +65,7 @@ If supporting evidence cannot be located or inspected, mark the maturity claim *
 
 ### 1.5. Maturity claim register
 
-The following IDs are local to this Map. Unless another ref is stated, current source artifacts were inspected at `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017`. Historical tests and baselines retain their own source refs. A missing RUN/TEST identifier means no reproducible identifier was found in the inspected source set; it does not prove that no evidence exists elsewhere.
+The following IDs are local to this Map. Unless another ref is stated, branch-specific architecture artifacts were inspected at `architecture/interface-reconciliation` @ `8cd87bd1531f9d7c87045fd4fe873ad11a7175fb`; unchanged canonical operational sources and historical tests/baselines retain their own exact refs. A missing RUN/TEST identifier means no reproducible identifier was found in the inspected source set; it does not prove that no evidence exists elsewhere.
 
 | Claim ID | Object / level | Owner and source status | Primary artifacts and exact version | RUN / TEST, scope and result | Limitations | Reviewer / review status |
 |---|---|---|---|---|---|---|
@@ -107,7 +108,7 @@ These records make the existing maturity claims traceable without upgrading thei
 
 ## 2. Repository-level findings
 
-At the reviewed snapshot:
+At the reviewed working-branch snapshot:
 
 - Architecture 2 exists as a conceptual and logical specification.
 - Core operational functions are documented.
@@ -117,12 +118,13 @@ At the reviewed snapshot:
 - A separate Evidence Engine and Evaluation Engine were not confirmed.
 - A general automated integration bus was not confirmed.
 - Full automatic synchronization across GitHub, Library and Plugin was not confirmed.
+- The recursive repository tree contains 159 files: 153 Markdown, 2 YAML workflows, 2 JSON files, 1 JSONC file and 1 `.gitkeep`. No standalone application source modules were found; selected repository automation is implemented in the two GitHub Actions workflows.
 
 The repository is primarily a canonical documentation and knowledge base with selected automation. The maturity assessments below are scoped to the inspected repository snapshot and do not claim access to unexposed ChatGPT platform runtime capabilities.
 
 ## 3. Function maturity map
 
-For this assessment, the proposed classification is: Knowledge, Learning, Evidence, Governance and Evaluation as **System mechanisms**; Quality, Communication, Error Management and Continuity as **cross-cutting functions**; and Implementation as a separate **realization layer**. This classification is not yet an approved amendment to canonical Architecture 2.
+For this assessment, the approved transition target classification is: Knowledge, Learning, Evidence, Governance and Evaluation as **System mechanisms**; Quality, Communication, Error Management and Continuity as **cross-cutting functions**; and Implementation as a separate **realization layer**. This is an approved basis for transition, not an amendment to current normative Architecture 2.
 
 ### 3.1. Knowledge
 
@@ -156,13 +158,13 @@ For this assessment, the proposed classification is: Knowledge, Learning, Eviden
 - Integrated: partially, through learning sessions and competency records.
 - Verified: limited to specific learning outcomes and evidence records.
 
-**Gap:** normative E0–E5 definitions are currently in Knowledge Management. The proposed model assigns normative ownership to Learning, but that transfer has not been approved or completed. Until canonical documents are changed, Knowledge Management remains the current documented source.
+**Boundary:** normative E0–E5 definitions remain in Knowledge Management. The approved transition model identifies Learning as the intended future owner, but no transfer is in scope or has been completed in this stage. Knowledge Management remains the current normative source.
 
 **Not confirmed:** a standalone Learning Engine, automated progress management, independent automated competency assessment, or full integration of learning results with all System mechanisms.
 
 **Assessment:** M1, with active documented operating procedures.
 
-**Next alignment step (pending decision):** if the ownership proposal is approved, align E0–E5 definitions, the Universal Learning Skill and competency registers; then test that evidence is sufficient before any competency-level change.
+**Current-stage boundary:** do not transfer E0–E5 definitions. Keep Knowledge Management as the normative source. Any later transfer requires a separate explicit decision and synchronized source updates; it is outside this transition stage.
 
 ### 3.3. Evidence
 
@@ -327,15 +329,15 @@ For this assessment, the proposed classification is: Knowledge, Learning, Eviden
 
 ## 4. Structural-block assessment
 
-This table assesses the structural blocks separately from the functional mechanisms in §3. It describes the repository snapshot and the proposed Draft model; it does not approve a new architecture or imply that a structural grouping is itself an executable component.
+This table assesses structural blocks separately from functional mechanisms in §3. It describes the repository snapshot against the target model approved as the basis for transition; it does not amend normative Architecture 2 or imply that a structural grouping is an executable component.
 
 | Structural block | Purpose and owner | Documentation status | Implementation | Integration | Verification | Limitations |
 |---|---|---|---|---|---|---|
 | Core / Identity | Shared identity package: normative principles, intellectual capabilities, and individual self-model. Owner: Dasha Core; the canonical identity profile connects these areas. The user retains decision authority over changes. | Architecture 2 is an agreed concept; the canonical identity profile is In Review / Approval Not Required; the three linked Core specifications are Current / Approved. | Documented through canonical profile, Core specifications, and operating instructions. A separate executable Core runtime/package is not confirmed by the inspected repository. | Documentation is cross-linked through the profile and Architecture 2. Runtime integration across ChatGPT platform components is not independently inspectable here. | Source presence, status, and links can be checked in GitHub; this does not verify behavioral consistency or platform-level execution. | Repository documents do not transfer model weights, hidden runtime state, platform capabilities, or guaranteed behavior. |
 | Professional Domains | Independent subject-matter directions with their own sources, curricula, methods, records, and competency evidence. Owner: the Dasha project maintains the domain index; each domain retains ownership of its canonical subject-matter materials. | Psychology / MI and Risk Management are listed as active learning directions. The Risk Management module remains Draft; an active direction does not mean its curriculum is approved. | Learning materials, curricula, cases, logs, and competency registers exist. Operational learning is partly procedural; no standalone domain execution engine is confirmed. | Domains share the repository and common learning infrastructure while retaining separate curricula, sequences, cases, and evidence. Automated cross-domain integration is not confirmed. | Existing records and selected learning outcomes provide limited, scope-specific evidence. They do not establish independent professional accreditation or system-wide competence. | Do not merge domain records or infer module approval from domain activity. Subject-matter sources and progress remain domain-specific. |
 | Project Registry | Register of independent external projects and their canonical sources, boundaries, integration status, and transfer conditions. Owner: Dasha Project maintains the register; each external project retains ownership of its own canonical content and decisions. | `projects/PROJECT-REGISTRY.md` is created on this working branch as a public-safe metadata index. It contains an initial verified TKS entry; private and unverified projects are intentionally not enumerated. The artifact remains branch-only. | Implemented as a static Markdown register; no automated registry service is confirmed or implied. | Matrix INT-13 and INT-14 define logical handoffs to Knowledge and Governance. No automated interface or integration bus is confirmed. | The path, TKS repository URL, and TKS `main` revision were checked on 2026-12-21. Missing/private metadata remains unknown/unregistered, not inferred. | The public register is not a full project inventory. Private project metadata requires a separately approved private source; registry entries do not grant action permissions. |
-| System mechanisms | Shared cross-domain capabilities. Owner: each mechanism retains its own functional owner; no single owner for the structural group is designated. Architecture 2 currently lists Knowledge Router, Knowledge Index, Learning System, Governance, and Evidence Management. | The current Architecture 2 list is canonical. The expanded Draft taxonomy separates Knowledge, Learning, Evidence, Governance, and Evaluation; it remains a proposal. | Knowledge, Learning, and Governance have documented procedures with partial operational use. Separate executable Knowledge Router/Index, Evidence Engine, and Evaluation Engine were not confirmed in the inspected repository. | Draft interface contracts specify handoffs between mechanisms. A general automated integration bus and complete end-to-end integration are not confirmed. | Selected retrieval, learning, audit, and evaluation exercises exist, but evidence is limited and function-specific. | Do not present the Draft taxonomy as adopted Architecture 2 or infer executable components from their documentation. |
-| Cross-cutting functions | Apply standards, communication, error handling, and continuity across mechanisms. Owner: each function retains its own responsibility and source; no single owner for the group is designated. In the Draft model these are Quality, Communication, Error Management, and Continuity. | The functions have source documentation. Their classification as a distinct cross-cutting group belongs to the proposed Draft taxonomy, not an approved amendment to Architecture 2. | Quality has selected repository checks; Communication, Error Management, and Continuity are documented as procedures. | Some use occurs through repository workflows and dialog/process handoffs. Comprehensive integration across all mechanisms is not confirmed. | Selected repository CI evidence exists for Quality. Reproducible cross-functional communication, error-lifecycle and recovery case IDs are not recorded here. Repository CI verifies selected repository properties, not the quality of all Dasha behavior. | Cross-cutting status does not make these functions a single mechanism or give one function authority over another. |
+| System mechanisms | Shared cross-domain capabilities. Owner: each mechanism retains its own functional owner; no single owner for the structural group is designated. Architecture 2 currently lists Knowledge Router, Knowledge Index, Learning System, Governance, and Evidence Management. | The current Architecture 2 list remains canonical. The approved transition target separates Knowledge, Learning, Evidence, Governance, and Evaluation; it is not yet incorporated into normative Architecture 2. | Knowledge, Learning, and Governance have documented procedures with partial operational use. Separate executable Knowledge Router/Index, Evidence Engine, and Evaluation Engine were not confirmed in the inspected repository. | Draft interface contracts specify handoffs between mechanisms. A general automated integration bus and complete end-to-end integration are not confirmed. | Selected retrieval, learning, audit, and evaluation exercises exist, but evidence is limited and function-specific. | Do not present the Draft taxonomy as adopted Architecture 2 or infer executable components from their documentation. |
+| Cross-cutting functions | Apply standards, communication, error handling, and continuity across mechanisms. Owner: each function retains its own responsibility and source; no single owner for the group is designated. In the Draft model these are Quality, Communication, Error Management, and Continuity. | The functions have source documentation. Their classification as a distinct cross-cutting group belongs to the approved transition target model, not to an amendment of current normative Architecture 2. | Quality has selected repository checks; Communication, Error Management, and Continuity are documented as procedures. | Some use occurs through repository workflows and dialog/process handoffs. Comprehensive integration across all mechanisms is not confirmed. | Selected repository CI evidence exists for Quality. Reproducible cross-functional communication, error-lifecycle and recovery case IDs are not recorded here. Repository CI verifies selected repository properties, not the quality of all Dasha behavior. | Cross-cutting status does not make these functions a single mechanism or give one function authority over another. |
 | Implementation Layer | Realizes functional requirements through documents, procedures, platform features, automation, code, integrations, and tests. Owner: the Implementation-owner role is defined for realization reporting, but no named owner is identified in the inspected sources; function owners retain authority over requirements. | The separate realization-layer classification is part of the Draft model and is not an approved amendment to Architecture 2. | Selected GitHub Actions workflows and repository automation are present. A standalone Dasha application, general integration bus, or complete executable implementation of Architecture 2 mechanisms was not confirmed. | Selected repository checks are integrated into GitHub Actions. Integration of all functional mechanisms is not confirmed. | Exact workflow runs can verify specific repository checks for a specific commit. They do not prove full-system or platform-runtime behavior. | Implementation is not an independent policy authority and cannot redefine functional ownership. Maturity must be assigned to specific artifacts and scopes, not to Dasha as a whole. |
 
 The absence of a dedicated path or artifact in the inspected repository is reported only within that inspection scope. It must not be generalized into a claim that the information or capability cannot exist in another authorized source or in an unexposed platform runtime.
@@ -366,7 +368,7 @@ This table is not a numerical rating of Dasha as a whole. It separates the kinds
 - Represent Evaluation as a distinct logical System function.
 - Represent Communication, Error Management and Continuity explicitly.
 - Separate Implementation Layer from functional mechanisms.
-- Decide whether private project metadata requires a separate authorized private register; keep INT-13/14 as logical contracts until target-architecture approval and operational need are established.
+- Decide separately whether private project metadata requires an authorized private register; keep INT-13/14 as logical contracts until operational need and handoff behavior are verified.
 
 ### P2 — Evidence of operation
 
@@ -392,12 +394,12 @@ This table is not a numerical rating of Dasha as a whole. It separates the kinds
 | Risk statement | With no separate R&QC coordinating grouping in the target model, cross-functional handoffs could lose task/subject identity, source limitations or completion status if the interface contracts and Workflow controls are not applied consistently. Separately, the Project Registry source is now designated on this branch, but its Knowledge/Governance handoffs remain logical only; private and unregistered project metadata is still unknown. |
 | Potential consequence | Retrieval, claim substantiation, quality assurance and evaluation may be conflated or incompletely handed off; project provenance and governance constraints may be inferred without an authoritative registry record. |
 | Owner for tracking and mitigation | Architecture reconciliation workstream (Dasha). |
-| Decision authority | The user retains approval authority for any target-architecture decision and changes to canonical Architecture 2. |
+| Decision authority | The user approved the target model as the basis for transition on 21.12.2026 and retains approval authority for any normative amendment to Architecture 2 and any implementation decision. |
 | Current controls | WP-05 responsibility mapping; Functional Interface Matrix contracts and cross-functional rule 12 for end-to-end task integrity; INT-12, INT-13 and INT-14; the branch-only `projects/PROJECT-REGISTRY.md` supplies verified public metadata for registered entries; missing, private, or unverified project data remains unknown/unregistered, never inferred. |
-| Review trigger | After WP-07 and the cross-document consistency check, before final target-architecture approval; also after the first end-to-end test of a multi-function handoff. |
-| Intended disposition | Keep R&QC excluded from the target model. Retain the risk as NOT_RATED until end-to-end handoff tests confirm that all five source responsibilities have owners and that task identity, limitations and completion state survive transfers. Keep the Project Registry ↔ Knowledge/Governance operational risk open until the target model is approved and handoff behavior is verified; private/unregistered project records remain outside this public register. |
+| Review trigger | After WP-07 and the cross-document consistency check, before any normative amendment to Architecture 2; also after the first end-to-end test of a multi-function handoff. |
+| Intended disposition | Keep R&QC excluded from the approved transition target model. Retain the risk as NOT_RATED until end-to-end handoff tests confirm that all five source responsibilities have owners and that task identity, limitations and completion state survive transfers. Keep the Project Registry ↔ Knowledge/Governance operational risk open until handoff behavior is verified; private/unregistered project records remain outside this public register. |
 
-This is a residual risk, not a confirmed operational defect. The NOT_RATED status from the audit is preserved; no severity or likelihood is inferred here. The risk must be reviewed at the trigger above, not closed merely because this mapping is documented.
+This is a residual risk, not a confirmed operational defect. The NOT_RATED status from the audit is preserved; no severity or likelihood is inferred here. The target-model approval does not close the risk. It must be reviewed at the trigger above and remains open until practical handoff verification; documentation alone is insufficient.
 
 ## 7. Criteria before technical implementation
 
@@ -428,7 +430,7 @@ If existing documentation and procedures reliably solve the problem, a new softw
 | V7 | Test Communication / Continuity | Reliable handoffs and context recovery |
 | V8 | Test Error Management | Complete correction lifecycle |
 
-This sequence is a planning proposal. It does not itself authorize external actions or repository changes. Execution status and evidence for V1–V8 are recorded in learning/GOVERNANCE-PRACTICAL-TESTS.md; these stage labels are distinct from the M0–M4 maturity ratings in this Map. V8 is recorded there as completed simulation-based learning, not operational validation. A completed verification stage does not automatically establish M4 or an operational maturity upgrade. Completion of these future operational tests is not a prerequisite for editorial completion of the three Draft documents; unresolved results and risks remain explicit and continue to constrain any later target-architecture approval.
+This sequence is a planning proposal. It does not itself authorize external actions or repository changes. Execution status and evidence for V1–V8 are recorded in learning/GOVERNANCE-PRACTICAL-TESTS.md; these stage labels are distinct from the M0–M4 maturity ratings in this Map. V8 is recorded there as completed simulation-based learning, not operational validation. A completed verification stage does not automatically establish M4 or an operational maturity upgrade. Completion of these future operational tests is not a prerequisite for editorial completion of the three Draft documents; unresolved results and risks remain explicit and continue to constrain any later normative amendment to Architecture 2 and implementation.
 
 ## 9. Overall assessment
 

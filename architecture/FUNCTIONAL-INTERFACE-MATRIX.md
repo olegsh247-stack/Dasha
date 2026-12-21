@@ -1,21 +1,21 @@
 # Dasha — Functional Interface Matrix
 
-**Status:** Draft 1.2 — proposed interface model; approval not recorded  
+**Status:** Draft 1.2 — target model approved as the basis for transition on 21.12.2026; interface document remains Draft pending practical validation.  
 **Purpose:** define functional ownership boundaries and minimum information contracts between Dasha's system mechanisms.  
 **Canonical repository snapshot reviewed:** `olegsh247-stack/Dasha`, `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017` (21.12.2026).  
 **Authority:** this matrix is a design artifact for review; it does not supersede the canonical source documents or itself authorize implementation.
 
 ## 1. Architectural model
 
-This is a proposed model for review. It does not supersede the current canonical Architecture 2 specification unless and until the proposal is explicitly approved and the canonical documents are updated.
+The user approved this target model on 21.12.2026 as the basis for transition. This Matrix does not supersede or amend current normative Architecture 2, does not close AR-07, and does not authorize implementation. Its lifecycle status remains Draft pending practical validation.
 
-The proposed structure distinguishes:
+The approved transition target structure distinguishes:
 
 1. **Core / Identity** — stable identity, operating principles, and common behavioral constraints.
 2. **Professional Domains** — subject-matter knowledge, methods, standards, curricula, and domain-specific evidence.
 3. **Project Registry** — identifies independent external projects and their boundaries; it is not a substitute for each project's own source of truth.
 4. **System mechanisms** — five cross-domain mechanisms: Knowledge, Learning, Evidence, Governance, and Evaluation.
-5. **Cross-cutting functions** — Quality, Communication, Error Management, and Continuity. They apply across mechanisms but are not classified as peer System mechanisms in this proposal.
+5. **Cross-cutting functions** — Quality, Communication, Error Management, and Continuity. They apply across mechanisms but are not classified as peer System mechanisms in the approved transition target.
 6. **Implementation Layer** — describes how functions are realized through documentation, procedures, platform capabilities, automation, or software. It is a realization layer, not a functional mechanism.
 
 ## 2. Functional ownership matrix
@@ -38,7 +38,7 @@ The proposed structure distinguishes:
 The following terms refer to different architectural concepts and must not be used interchangeably:
 
 - **Evidence** — the functional responsibility for assessing whether a claim is substantiated by its supporting material. This includes examining source relevance and provenance, sufficiency, completeness, corroboration, counterevidence, contradictions, uncertainty, scope, and limitations. Evidence does not assign competency levels.
-- **Evidence Level (E0–E5)** — the scale used to describe how convincingly a specific competency is substantiated. Its current normative definitions and operating rules remain in `professional-learning-system/core/knowledge-management.md`, Section 5. The proposed Learning ownership shown in this Draft matrix does not itself transfer that normative source or change the current canonical document.
+- **Evidence Level (E0–E5)** — the scale used to describe how convincingly a specific competency is substantiated. Its current normative definitions and operating rules remain in `professional-learning-system/core/knowledge-management.md`, Section 5. The approved transition target identifies Learning as the intended future owner; this transition stage does not transfer the normative source or change the current canonical document.
 - **Evidence Management** — the name of a mechanism listed in the current canonical Architecture 2 specification, Section 1.2. That architectural label is not, by itself, a definition of the proposed Evidence function in this matrix, nor evidence that a separately implemented component exists.
 
 Use the full term when context could make the distinction unclear. A reference to Evidence must not silently mean the E0–E5 scale or the Evidence Management mechanism.
@@ -632,7 +632,7 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 
 1. Governance applies to every System mechanism, cross-cutting function, and external or state-changing action. Technical access does not grant authority.
 2. Knowledge records where information comes from and how it is retrieved; Evidence assesses whether a claim is substantiated.
-3. Learning owns the competency model and is the proposed target owner for normative E0–E5 definitions. Until a separate architecture decision approves and the relevant canonical sources are synchronized, Knowledge Management remains the current normative source; no transfer is made by this Draft. Competency registers record actual levels and supporting evidence within their domain.
+3. Learning owns the competency model and is the approved transition target owner for normative E0–E5 definitions. This stage does not transfer those definitions: Knowledge Management remains the current normative source until a separate transfer decision and synchronized canonical-source updates. Competency registers record actual levels and supporting evidence within their domain.
 4. Quality defines standards; Evaluation determines how an actual result performs against those standards.
 5. Evaluation applies competency criteria supplied by Learning and applicable quality standards supplied by Quality; it reports measured performance, method, conditions and limitations to Learning, and deviations against quality standards to Quality. Where a specific evaluation depends on claims already assessed by Evidence, Evidence may transfer bounded substantiation context to Evaluation under INT-16; this does not make Evidence responsible for measurement or Evaluation responsible for substantiation. Evidence independently reports its findings to Learning. Learning interprets the Evidence and Evaluation inputs as distinct contributions within its competency model and criteria, then alone makes and records the competency-level decision. Evaluation does not assign or promote a level; Evidence does not measure performance or assign a level; Quality does not make competency decisions. Neither an Evaluation result nor an Evidence status automatically assigns or promotes a level.
 6. Quality defines standards and reviews process conformance; it does not replace Evidence's generic substantiation assessment or Learning's competency decision.
@@ -647,7 +647,7 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 
 | Topic | Target owner | Required alignment |
 |---|---|---|
-| E0–E5 normative definitions | Learning (proposed target owner) | No transfer in this work. Keep the current normative source in Knowledge Management; any future transfer requires a separate explicit architecture decision and synchronized source updates |
+| E0–E5 normative definitions | Learning (approved transition target owner) | No transfer in this stage. Knowledge Management remains the current normative source; any later transfer requires a separate explicit decision and synchronized source updates |
 | Claim substantiation | Evidence | Assess the support for claims and transfer substantiation findings to Learning without assigning competency levels |
 | Competency model, criteria and level decisions | Learning | Define competency requirements and interpret measured results plus substantiation findings; retain normative E0–E5 in the current source until separately authorized |
 | Quality standards and audit methodology | Quality | Define process/acceptance standards and review conformance without taking over generic substantiation or competency decisions |
@@ -657,7 +657,7 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 
 ## 7. Implementation and verification status
 
-This matrix is a proposed design for review, not an approved normative model and not evidence of implementation.
+This Matrix records the target interface model approved as the basis for transition on 21.12.2026. It remains a Draft pending practical validation; it does not amend normative Architecture 2 and is not evidence of implementation.
 
 The current repository contains extensive documentation and selected repository automation. A separate executable Knowledge Router, Knowledge Index, Evidence Engine, Evaluation Engine, or general integration bus has not been confirmed in the inspected repository snapshot.
 
@@ -673,7 +673,7 @@ Do not infer a higher state from a lower one.
 
 ## 8. Open decisions
 
-**Resolved target disposition:** the proposed target model does not retain Retrieval & Quality Control (R&QC) as a separate grouping or coordinating component. Its five source responsibilities are allocated to Knowledge, Evidence, Quality and Evaluation; end-to-end handoff integrity is maintained through Workflow and the interface contracts in this matrix. Architecture 2, §1.5, remains the historical canonical source until that document is separately revised.
+**Resolved target disposition:** the approved transition target model does not retain Retrieval & Quality Control (R&QC) as a separate grouping or coordinating component. Its five source responsibilities are allocated to Knowledge, Evidence, Quality and Evaluation; end-to-end handoff integrity is maintained through Workflow and the interface contracts in this matrix. Architecture 2, §1.5, remains the historical canonical source until that document is separately revised.
 
 1. Canonical location and minimum content are established in this branch at `projects/PROJECT-REGISTRY.md`, owned by Dasha Project. This does not mean every external project is registered: private or unverified records remain unknown/unregistered. INT-13 and INT-14 remain logical contracts; the register does not itself implement automated handoffs or grant authority.
 2. Define the minimum evidence record and the mechanism by which it is attached to claims.

@@ -1,17 +1,17 @@
 # Dasha — Architecture Reconciliation
 
-**Status:** Draft 1.2 — proposed reconciliation; approval not recorded  
+**Status:** Draft 1.2 — target model approved as the basis for transition on 21.12.2026; this document remains Draft and does not amend normative Architecture 2.  
 **Purpose:** reconcile the current Architecture 2 model with the documented functions, ownership boundaries, and implementation evidence.  
 **Repository snapshot reviewed:** `olegsh247-stack/Dasha`, `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017` (21.12.2026).  
 **Scope:** documentation and repository state visible at the stated commit. This is not an audit of the entire ChatGPT platform or any unexposed runtime.
 
 ## 1. Executive conclusion
 
-**Decision status:** the reviewed canonical materials do not record approval of the revised function taxonomy in this document. The reconciliation is therefore a proposal for review, not a replacement for the current Architecture 2 specification.
+**Decision status:** the user approved the target architecture model on 21.12.2026 as the basis for the next transition stage. This decision does not amend or replace current normative Architecture 2, close residual risk AR-07, or authorize technical implementation.
 
 Architecture 2 provides a coherent high-level structure, but its current System list does not fully represent the documented operating functions. Several responsibilities are distributed across documents, some ownership boundaries are inconsistent, and the architecture does not consistently distinguish functional mechanisms from implementation components.
 
-The proposed target model, pending an explicit architecture decision, retains the existing structural blocks and distinguishes five System mechanisms from four cross-cutting functions:
+The approved transition target model retains the existing structural blocks and distinguishes five System mechanisms from four cross-cutting functions:
 
 **System mechanisms**
 - Knowledge
@@ -26,7 +26,7 @@ The proposed target model, pending an explicit architecture decision, retains th
 - Error Management
 - Continuity
 
-**Implementation Layer** is a separate realization layer, not a peer System mechanism. This taxonomy is a proposal in this draft; it must not be described as adopted Architecture 2 until approved.
+**Implementation Layer** is a separate realization layer, not a peer System mechanism. This taxonomy is approved as the target model for transition; it is not yet an amendment to normative Architecture 2 and must not be represented as the current canonical architecture.
 
 The repository contains a substantial documented operating model and selected automation for repository checks. The inspected tree does not confirm executable implementations of a Knowledge Router, Knowledge Index, Evidence Engine, Evaluation Engine, or a general integration bus. Documentation must not be represented as proof that these components run.
 
@@ -51,7 +51,7 @@ The review used the same-commit repository snapshot listed above and the canonic
 - `quality/baselines/2026-12-16-baseline-b/BASELINE-B-TEST-SET-v1.1.md`
 - `quality/baselines/2026-12-16-baseline-b/SCORING-RUNS-1-3.md`
 
-Repository inventory at the reviewed snapshot: 159 files — 153 Markdown, 2 YAML workflow files, 2 JSON files, 1 JSONC file, and 1 `.gitkeep` file. The inventory was counted from the complete, non-truncated recursive Git tree for `c8ff9e21b64693e0e289ce7f4d51335f578dfa8c`.
+Repository inventory at the transition baseline: 159 files — 153 Markdown, 2 YAML workflow files, 2 JSON files, 1 JSONC file, and 1 `.gitkeep` file. The complete recursive Git tree for `architecture/interface-reconciliation` @ `8cd87bd1531f9d7c87045fd4fe873ad11a7175fb` was checked. No standalone application source files (for example, Python, JavaScript/TypeScript, or SQL modules) were present; the two YAML workflows contain selected GitHub Actions automation and inline commands.
 
 The inventory and document review establish what is present in the repository. They do not prove the absence of platform-level capabilities outside the repository.
 
@@ -62,7 +62,7 @@ The previous reconciliation snapshot was `main` @ `c8ff9e21b64693e0e289ce7f4d513
 - `learning/GOVERNANCE-PRACTICAL-TESTS.md` was added as the consolidated V1–V8 evidence register. It records V5.1 and V5.2 as bounded synthetic learning checks, V6 as complete for the approved Protocol v1.1 and reviewer-accepted Baseline B scope, V7 as limited prior-session/cold-start evidence, and V8 as a simulation-based learning series rather than operational validation.
 - `professional-learning-system/core/governance.md` was updated. Its current §6 requires a separate pre-action check for each atomic external or state-changing operation; branch creation, file write, commit, push, merge and other operations remain distinct. Its branch-cleanup rule is automatic and does not authorize manual deletion.
 - `.github/workflows/quality.yml` changed, and the current main commit has a successful Repository quality run recorded in the Implementation & Verification Map. The result covers only the configured repository checks.
-- At the reviewed `main` snapshot, `architecture/DASHA-V2-ARCHITECTURE.md` still described Baseline B as not conducted/not assigned. The working branch now contains a factual correction in §7, §10.2 and the final status, supported by the approved Evaluation Protocol v1.1 and reviewer-accepted scoring record. This correction is branch-only and does not change `main` or the proposed functional taxonomy.
+- At the reviewed `main` snapshot, `architecture/DASHA-V2-ARCHITECTURE.md` still described Baseline B as not conducted/not assigned. The working branch now contains a factual correction in §7, §10.2 and the final status, supported by the approved Evaluation Protocol v1.1 and reviewer-accepted scoring record. This correction is branch-only and does not change `main`. The target functional model was separately approved as the basis for transition on 21.12.2026; that approval does not amend canonical Architecture 2.
 - The old `architecture/ARCHITECTURE-DRAFT-CORRECTIONS-MAP.md` and `professional-learning-system/MODULE-REGISTRY.md` were removed from current `main`. The latter was a learning-module registry, not an external Project Registry; its former presence never established the Project Registry required by Architecture 2 §1.4.
 - The current `README.md`, onboarding instructions, Learning Log, continuity index and manifest were also refreshed. Source references and status statements in this Draft set were checked against current `main`, not carried forward from the older review.
 
@@ -104,7 +104,7 @@ The repository contains learning methodology, learning records, competency regis
 
 **Finding:** normative E0–E5 definitions are currently located in Knowledge Management, while Learning materials and the Competency Register rely on those definitions.
 
-**Target:** Learning owns the competency model, learning objectives, competency criteria/rubrics, curricula, practice and normative E0–E5 definitions. For a competency decision, Learning receives two distinct inputs: **Evaluation** reports measured performance against Learning's approved competency criteria and the applicable standards supplied by Quality; **Evidence** reports whether the claims and supporting material are substantiated. Learning interprets both inputs within its competency model and alone makes and records the competency-level decision. Evaluation does not assign or promote a level; Evidence does not assign a level or measure performance; Quality defines standards and reviews process conformance but does not make the competency decision. Domain-specific registers continue to record actual levels and their supporting evidence. This target ownership remains a Draft proposal; normative E0–E5 definitions are not moved from their current Knowledge Management source by this work.
+**Target:** Learning owns the competency model, learning objectives, competency criteria/rubrics, curricula, practice and normative E0–E5 definitions. For a competency decision, Learning receives two distinct inputs: **Evaluation** reports measured performance against Learning's approved competency criteria and the applicable standards supplied by Quality; **Evidence** reports whether the claims and supporting material are substantiated. Learning interprets both inputs within its competency model and alone makes and records the competency-level decision. Evaluation does not assign or promote a level; Evidence does not assign a level or measure performance; Quality defines standards and reviews process conformance but does not make the competency decision. Domain-specific registers continue to record actual levels and their supporting evidence. The approved transition model identifies Learning as the target owner for normative E0–E5 definitions. This transition stage does not transfer them: Knowledge Management remains the current normative source until a separate transfer decision and synchronized source updates.
 
 ### 4.3. Evidence
 
@@ -225,7 +225,7 @@ The functions remain distinct: Evidence assesses whether claims are substantiate
 
 **Canonical-source constraint:** Architecture 2, §1.5, remains unchanged and canonical until separately revised. This Draft records the target decision but does not itself amend Architecture 2, authorize implementation, or remove the historical source reference.
 
-**Target-architecture approval conditions (not blockers to editorial completion of this Draft set):** before the target model is submitted for final architecture approval, verify that all five responsibilities have explicit owners and that the Matrix handoffs preserve context, limitations and object identity. The Project Registry source and record owner are designated in this branch; INT-13/14 remain logical contracts until the target model is approved and their operational use is verified. Missing, private or unverified project data remains unknown/unregistered.
+**Conditions before any later normative amendment to Architecture 2 (not blockers to editorial completion of this Draft set):** verify that all five responsibilities have explicit owners and that the Matrix handoffs preserve context, limitations and object identity. The Project Registry source and record owner are designated in this branch; INT-13/14 remain logical contracts until their operational use is verified. Missing, private or unverified project data remains unknown/unregistered.
 
 The discrepancy identifiers below use the `REC-AR-*` namespace and are local to this Reconciliation. They must not be confused with the separate audit register's `AR-*` identifiers, including audit **AR-02** (R&QC architectural position), **AR-03** (Learning/Evaluation overlap), **AR-06** (Quality/Evidence boundary), and **AR-07** (residual handoff/Project Registry risk). The audit IDs retain their original meaning; this Draft's local identifiers are prefixed to prevent collisions.
 
@@ -233,8 +233,8 @@ The discrepancy identifiers below use the `REC-AR-*` namespace and are local to 
 
 | ID | Finding | Required resolution | Priority |
 |---|---|---|---|
-| REC-AR-01 | Architecture 2 function list does not fully match the documented operating functions | Review and, if approved, align architecture with the proposed function model | High |
-| REC-AR-02 | Normative E0–E5 definitions are located in Knowledge Management | Proposed target: Learning may assume normative ownership only after a separate explicit architecture decision and synchronized source updates. Until then, Knowledge Management remains the current normative source; no transfer is made by this Draft. | High |
+| REC-AR-01 | Architecture 2 function list does not fully match the documented operating functions | Target model approved as the basis for transition on 21.12.2026; normative Architecture 2 remains unchanged pending practical handoff verification and a separate amendment decision | High |
+| REC-AR-02 | Normative E0–E5 definitions are located in Knowledge Management | Approved transition target: Learning is the intended future owner. No transfer is made in this stage; Knowledge Management remains the current normative source until a separate transfer decision and synchronized source updates. | High |
 | REC-AR-03 | Evidence responsibilities are distributed | Represented in this target Draft: Evidence has a distinct claim-substantiation responsibility and interfaces INT-01, INT-02 and INT-15; it does not measure performance or decide competency levels. Canonical Architecture 2 remains unchanged. | High |
 | REC-AR-04 | Evaluation is not a distinct System mechanism | Represented in this target Draft: Evaluation is a distinct logical System function that measures results against Learning criteria and Quality standards; no separate engine is assumed. Canonical Architecture 2 remains unchanged. | High |
 | REC-AR-05 | Communication is documented but not explicit in the System list | Represented in this target Draft as a cross-cutting function for information exchange, reporting, status, handoffs, limitations and uncertainty disclosure. Canonical Architecture 2 remains unchanged. | Medium |
@@ -245,7 +245,7 @@ The discrepancy identifiers below use the `REC-AR-*` namespace and are local to 
 | REC-AR-10 | Dedicated external Project Registry source was not identified | Resolved in this branch: canonical path `projects/PROJECT-REGISTRY.md`; owner Dasha Project. Initial public record only; private project metadata is not disclosed or inferred. | Medium |
 | REC-AR-11 | Retrieval & Quality Control overlaps several functional responsibilities | Resolved in the target Draft model: allocate the five source responsibilities to Knowledge, Evidence, Quality and Evaluation; preserve end-to-end handoff integrity through Workflow and interface contracts, without a separate grouping | Medium |
 
-## 7. Proposed target architecture (pending approval)
+## 7. Approved target architecture for transition (21.12.2026; not yet normative Architecture 2)
 
 ### Structural layers
 
@@ -272,7 +272,7 @@ The discrepancy identifiers below use the `REC-AR-*` namespace and are local to 
 
 Quality remains a distinct function with its own standards and interfaces. Its cross-cutting application does not make it an authority over Evidence or Evaluation.
 
-The exact placement of cross-cutting functions in the Architecture 2 diagram is a presentation decision. The classification and responsibility boundaries remain proposals until the architecture decision is approved.
+The exact placement of cross-cutting functions in a future Architecture 2 diagram is a presentation decision. The classification and responsibility boundaries are approved as the transition target; they do not amend the current canonical Architecture 2.
 
 ## 8. Required documentation alignment
 
@@ -314,14 +314,14 @@ These are logical contracts; they do not assert the existence of automated APIs 
 1. The repository snapshot does not expose the complete ChatGPT platform runtime.
 2. No independent executable Knowledge Router, Knowledge Index, Evidence Engine or Evaluation Engine was confirmed in the inspected repository tree.
 3. GitHub Actions demonstrate selected repository automation, not system-wide behavioral evaluation.
-4. Baseline A remains historical and limited; Baseline B is completed and reviewer-accepted (BB-2026-12-16-v1.1); Baseline C remains unperformed. The factual Baseline B correction has been applied to Architecture 2 on this working branch only. `main` remains unchanged, and the correction does not approve the proposed target function taxonomy.
+4. Baseline A remains historical and limited; Baseline B is completed and reviewer-accepted (BB-2026-12-16-v1.1); Baseline C remains unperformed. The factual Baseline B correction has been applied to Architecture 2 on this working branch only. `main` remains unchanged. Separately, the user approved the target function model as the basis for transition on 21.12.2026; the current normative Architecture 2 has not been amended.
 5. The Project Registry source and owner are established on this branch at `projects/PROJECT-REGISTRY.md` (Dasha Project). The initial public record is limited to verified, publication-safe metadata; private and otherwise unverified project records are intentionally not listed. Matrix INT-13/14 remain logical contracts, not automated integrations.
 6. The exact implementation technology and deployment model remain outside this reconciliation.
 
 ## 11. Conclusion and next phase
 
-The proposed architecture separates functional responsibility from structural organization and technical realization. Its proposed changes include Learning ownership of E0–E5, a distinct Evidence function, explicit Evaluation, explicit cross-cutting functions, and a separate Implementation Layer. None of these changes should be treated as adopted solely on the basis of this draft.
+The approved transition target model separates functional responsibility from structural organization and technical realization. Its target includes Learning as the intended future owner of E0–E5 (without transfer in this stage), a distinct Evidence function, explicit Evaluation, explicit cross-cutting functions, and a separate Implementation Layer. These target decisions do not by themselves amend the current normative Architecture 2.
 
-The next planning artifact is [Implementation & Verification Map](IMPLEMENTATION-VERIFICATION-MAP.md), which assesses maturity and evidence against the proposed taxonomy. It does not approve the taxonomy or authorize technical implementation.
+The [Implementation & Verification Map](IMPLEMENTATION-VERIFICATION-MAP.md) assesses maturity and evidence against the approved transition target model. The Map does not establish implementation or authorize technical implementation.
 
 **Architecture is a model of responsibilities and boundaries. A documented component is not a running component; a running component is not an integrated component; and integration is not proof of verified performance.**
