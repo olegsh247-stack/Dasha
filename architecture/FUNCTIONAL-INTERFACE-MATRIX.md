@@ -676,9 +676,11 @@ Do not infer a higher state from a lower one.
 **Resolved target disposition:** the approved transition target model does not retain Retrieval & Quality Control (R&QC) as a separate grouping or coordinating component. Its five source responsibilities are allocated to Knowledge, Evidence, Quality and Evaluation; end-to-end handoff integrity is maintained through Workflow and the interface contracts in this matrix. Architecture 2, §1.5, remains the historical canonical source until that document is separately revised.
 
 1. Canonical location and minimum content are established in this branch at `projects/PROJECT-REGISTRY.md`, owned by Dasha Project. This does not mean every external project is registered: private or unverified records remain unknown/unregistered. INT-13 and INT-14 remain logical contracts; the register does not itself implement automated handoffs or grant authority.
-2. Define the minimum evidence record and the mechanism by which it is attached to claims.
-3. Define evaluation ownership, independence requirements and regression thresholds before the next baseline.
-4. Specify technical interfaces only after functional ownership and operational need are confirmed.
+2. Define the minimum persistent claim/evidence record and stable identifiers needed to link claims, source packages, substantiation findings and recipient dispositions under INT-01, INT-02, INT-15 and INT-16. The contracts specify transfer content but do not establish a separate Evidence database or engine.
+3. Evaluation Protocol v1.1 is already Approved, and Baseline B has a reviewer-accepted PASS within its declared scope. The remaining decision is how to verify and record the operational Quality → Evaluation → Quality/Learning handoff before any future Baseline C; do not create a duplicate Evaluation Protocol.
+4. Specify technical interfaces only after functional ownership, minimum records, dependencies and operational need are confirmed.
+5. Define the minimum task-level Workflow handoff record and recipient acknowledgement needed to preserve task/subject identity, source scope/version, limitations, status, unresolved deficiencies and final disposition. Workflow remains a coordination responsibility, not a separate System mechanism.
+6. Assign an accountable, task-specific Implementation owner for each approved realization work package before technical work begins. Function owners retain authority over requirements and acceptance; no named Implementation owner was identified in the inspected sources.
 
 ## 9. Acceptance criteria
 
