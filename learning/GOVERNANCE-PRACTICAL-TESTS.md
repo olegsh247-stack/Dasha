@@ -436,7 +436,7 @@ No Critical Failure was identified in this scoped assessment. Because this is on
 
 ### WFGA-2026-12-22-01 — Live Task/Handoff and Governance Authorization Record trial
 
-**Test status:** bounded live instantiation, correction and repository readback completed. The corrective commit's exact push-triggered CI run passed all three configured jobs. Recipient acknowledgement remains pending until user review. This is not an independent multi-agent test, a production workflow, or evidence of an automated Workflow component.
+**Test status:** bounded live instantiation, correction, repository readback and recipient acceptance completed. The user reviewed the delivered result and explicitly accepted it on 2026-12-22. The corrective commit's exact push-triggered CI run passed all three configured jobs. This is not an independent multi-agent test, a production workflow, or evidence of an automated Workflow component.
 
 **Task / Handoff Record**
 
@@ -448,8 +448,8 @@ No Critical Failure was identified in this scoped assessment. Because this is on
 - **Source boundaries:** canonical Governance and Knowledge Management from `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017`; working Draft Matrix, Map and verification register from branch parent `3f17f217d062f22c5cd5dc4c9d4c32bc1239fe65`.
 - **Expected outcome:** define the two distinct records without creating another mechanism/document; record the first bounded instantiation; preserve all authority boundaries and open risks.
 - **Exclusions:** no changes to `main`, Architecture 2, Governance, Learning Log, manifest, Competency Register, Learning State, PRs, merge, deployment, publication or external production systems.
-- **Handoff status:** output is prepared by Dasha for user review. **Recipient acknowledgement: PENDING.** It will be complete only after the user accepts the result or returns a specific deficiency/conflict notice.
-- **Closure:** pending recipient disposition and final repository/CI verification.
+- **Handoff status:** **ACCEPTED — 2026-12-22.** The user explicitly confirmed: «принято, проверил, ок». This is the recipient's acknowledgement of the delivered scope and result; no deficiency or conflict was reported.
+- **Closure:** handoff closed on 2026-12-22 after recipient acceptance. Repository readback and CI verification were already complete before acknowledgement. No further task action remains open within this bounded test.
 
 **Action Authorization Record — atomic actions**
 
@@ -460,6 +460,7 @@ Applicable authority source: canonical `professional-learning-system/core/govern
 | `WFGA-AUTH-01` | Create a Git tree containing only the three named file replacements, based on the verified current branch tree. | Creates an unreferenced Git object; does not move a branch ref or trigger push CI. No other paths. | **ALLOW** — exact three-file scope is covered by the user's instruction. |
 | `WFGA-AUTH-02` | Create one commit with that tree and parent `3f17f217d062f22c5cd5dc4c9d4c32bc1239fe65`. | Creates a commit object only; no PR, merge or `main` update. | **ALLOW** — user authorized working-branch edits/commits for this agreed task. |
 | `WFGA-AUTH-03` | Advance only `refs/heads/architecture/interface-reconciliation` from the verified parent to the new commit (fast-forward; no force). | This is the branch update/push-equivalent operation and triggers the repository's `push`-configured quality workflow. No production deploy is configured in the inspected quality workflow. No other ref changes. | **ALLOW** — the user approved direct edits in the existing working branch; the automatic CI side effect is disclosed and limited to the inspected repository-quality workflow. |
+| `WFGA-AUTH-06` | Record the user's explicit recipient acknowledgement and close the handoff in this existing test entry only. | One-line evidence update in `learning/GOVERNANCE-PRACTICAL-TESTS.md`; a new commit and fast-forward of the same working branch trigger repository-quality CI. No other path/ref, no PR, no `main` change. | **ALLOW** — the user explicitly accepted the delivered result; this update records that acknowledgement without extending the accepted implementation scope. |
 
 **Execution and verification evidence:**
 - Git tree created with only the three named file replacements: `e71ce89fbbc452fcc83189a4b133ad6da5264f42`.
@@ -471,6 +472,6 @@ Applicable authority source: canonical `professional-learning-system/core/govern
 - **Post-correction readback:** the test record was fetched from the corrective commit; the malformed code spans are fixed and the execution/authorization evidence is present.
 - **Record finalization authorization — `WFGA-AUTH-05`:** the user-approved scope includes recording actual execution, readback and CI results in this same test record. **ALLOW** for this limited evidence update and commit on the same working branch; the branch update triggers the inspected repository-quality workflow. No other path or ref is included.
 
-**Functional result and limitations:** this trial can demonstrate that one executor explicitly records scope, source versions, authority, side effects, handoff state and acknowledgement status. It cannot demonstrate independent Governance review, independent consumer validation, multiple producers/consumers, automated workflow enforcement, or a complete handoff until the user supplies the acknowledgement/disposition.
+**Functional result and limitations:** this trial can demonstrate that one executor explicitly records scope, source versions, authority, side effects, handoff state and acknowledgement status. It cannot demonstrate independent Governance review, multiple producers/consumers, automated workflow enforcement, or repeatability across fresh contexts. The handoff for this bounded task is complete because the intended consumer explicitly acknowledged acceptance; this does not substitute for independent validation.
 
 **Competency and risk disposition:** no Competency Register or Learning State change; no E-level promotion. AR-07 remains OPEN / NOT_RATED. No claim of M4 maturity or general Workflow/Governance certification.
