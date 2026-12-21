@@ -39,7 +39,7 @@ The following terms refer to different architectural concepts and must not be us
 
 - **Evidence** — the functional responsibility for assessing whether a claim is substantiated by its supporting material. This includes examining source relevance and provenance, sufficiency, completeness, corroboration, counterevidence, contradictions, uncertainty, scope, and limitations. Evidence does not assign competency levels.
 - **Evidence Level (E0–E5)** — the scale used to describe how convincingly a specific competency is substantiated. Its current normative definitions and operating rules remain in `professional-learning-system/core/knowledge-management.md`, Section 5. The approved transition target identifies Learning as the intended future owner; this transition stage does not transfer the normative source or change the current canonical document.
-- **Evidence Management** — the name of a mechanism listed in the current canonical Architecture 2 specification, Section 1.2. That architectural label is not, by itself, a definition of the proposed Evidence function in this matrix, nor evidence that a separately implemented component exists.
+- **Evidence Management** — the name of a mechanism listed in the current canonical Architecture 2 specification, Section 1.2. That architectural label is not, by itself, a definition of the target Evidence function in this Matrix, nor evidence that a separately implemented component exists.
 
 Use the full term when context could make the distinction unclear. A reference to Evidence must not silently mean the E0–E5 scale or the Evidence Management mechanism.
 
