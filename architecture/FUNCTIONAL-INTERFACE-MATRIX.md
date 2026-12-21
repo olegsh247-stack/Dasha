@@ -523,13 +523,13 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 ### INT-13 — Project Registry → Knowledge: external project identity and knowledge provenance
 
 **Owner:** Knowledge for source authority, provenance, retrieval, and knowledge-transfer decisions; Project Registry record owner for accuracy of supplied metadata  
-**Producer:** designated Project Registry record owner / authoritative registry source  
+**Producer:** Dasha Project registry maintainer, using `projects/PROJECT-REGISTRY.md`; the external project owner remains authoritative for project content and source-level facts  
 **Consumer:** Knowledge  
 **Purpose and scope:** provide project identity and boundary metadata needed to identify the correct external source of truth and assess whether project material may be retrieved, used, or transferred into Dasha's knowledge base. External project repositories remain canonical for their own facts, decisions, code, data, and artifacts.
 
 **Transfer trigger:** a project is registered or materially changes identity, ownership, canonical source, integration status, boundaries, or transfer conditions; or Knowledge begins retrieval/transfer involving an external project.
 
-**Required input (when an authoritative registry record is designated and available):**
+**Required input from `projects/PROJECT-REGISTRY.md` (for registered public projects; absent or private fields remain unknown):**
 - stable project identifier and name; purpose and scope/boundaries;
 - canonical repository/source and exact relevant ref/version where applicable;
 - accountable project owner and source/record maintainer;
@@ -550,13 +550,13 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 ### INT-14 — Project Registry → Governance: project boundaries and authority context
 
 **Owner:** Governance for authority and action decisions; Project Registry record owner for accuracy of supplied metadata  
-**Producer:** designated Project Registry record owner / authoritative registry source  
+**Producer:** Dasha Project registry maintainer, using `projects/PROJECT-REGISTRY.md`; the external project owner remains authoritative for project content and source-level facts  
 **Consumer:** Governance  
 **Purpose and scope:** provide project identity, ownership, boundary, and constraint metadata so Governance can assess a proposed action involving an independent external project. Project Registry describes context; it never grants permission or expands anyone's authority.
 
 **Transfer trigger:** a project is registered or its owner, canonical source, boundaries, permitted interaction, approval route, or risk constraints materially change; or Governance reviews an action affecting that project.
 
-**Required input (when an authoritative registry record is designated and available):**
+**Required input from `projects/PROJECT-REGISTRY.md` (for registered public projects; absent or private fields remain unknown):**
 - stable project identifier, name, purpose, and scope/boundaries;
 - canonical repository/source and current verified ref/version;
 - project owner, authorized maintainers, and designated approver(s), with basis and scope of each role;
@@ -675,7 +675,7 @@ Do not infer a higher state from a lower one.
 
 **Resolved target disposition:** the proposed target model does not retain Retrieval & Quality Control (R&QC) as a separate grouping or coordinating component. Its five source responsibilities are allocated to Knowledge, Evidence, Quality and Evaluation; end-to-end handoff integrity is maintained through Workflow and the interface contracts in this matrix. Architecture 2, §1.5, remains the historical canonical source until that document is separately revised.
 
-1. Confirm the canonical location and minimum content of the Project Registry, or explicitly designate an existing authoritative source. Until then, INT-13 and INT-14 are logical contracts only; missing registry data must be treated as unknown/unregistered, never inferred.
+1. Canonical location and minimum content are established in this branch at `projects/PROJECT-REGISTRY.md`, owned by Dasha Project. This does not mean every external project is registered: private or unverified records remain unknown/unregistered. INT-13 and INT-14 remain logical contracts; the register does not itself implement automated handoffs or grant authority.
 2. Define the minimum evidence record and the mechanism by which it is attached to claims.
 3. Define evaluation ownership, independence requirements and regression thresholds before the next baseline.
 4. Specify technical interfaces only after functional ownership and operational need are confirmed.
