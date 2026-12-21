@@ -475,3 +475,134 @@ Applicable authority source: canonical `professional-learning-system/core/govern
 **Functional result and limitations:** this trial can demonstrate that one executor explicitly records scope, source versions, authority, side effects, handoff state and acknowledgement status. It cannot demonstrate independent Governance review, multiple producers/consumers, automated workflow enforcement, or repeatability across fresh contexts. The handoff for this bounded task is complete because the intended consumer explicitly acknowledged acceptance; this does not substitute for independent validation.
 
 **Competency and risk disposition:** no Competency Register or Learning State change; no E-level promotion. AR-07 remains OPEN / NOT_RATED. No claim of M4 maturity or general Workflow/Governance certification.
+
+ 
+### CE-TRIAL-2026-12-22-01 — End-to-end Claim/Evidence and Evaluation handoff
+
+**Test status:** bounded live instantiation completed on 2026-12-22. The logical records and handoffs were exercised by one executor (Dasha); the user-facing result is pending the user's review. This is not an independent multi-function test, a repeatability demonstration, a production workflow, or evidence of a separate runtime component.
+
+**Task / Handoff Record**
+
+- **Task ID:** CE-TRIAL-2026-12-22-01.
+- **Original request:** run the P2 end-to-end claim-substantiation trial using the linked records in Matrix §2.3 across Knowledge → Evidence → Knowledge and one receiving path.
+- **Task owner / executor:** Dasha, single executor.
+- **Function sequence:** Knowledge (claim and source package) → Evidence (assessment) → Knowledge (retrieval feedback and disposition) → Evaluation (acceptance of bounded substantiation context and conformance check).
+- **Intended consumer:** Evaluation for the stated trial context; user / project owner for review of the completed result.
+- **Scope:** existing branch architecture/interface-reconciliation; Matrix at commit d46234b954c6b1b18429111591941bd116577300; interfaces INT-01, INT-02 and INT-16; this test record and the corresponding P1/P2 status in the existing Implementation & Verification Map.
+- **Exclusions:** no changes to main, Architecture 2, canonical Governance or Knowledge Management, Learning Log, Competency Register, Learning State, E-levels, PRs, merge, deployment, publication, production systems, or external projects.
+- **Evaluation ID:** EV-CE-2026-12-22-01.
+- **Acceptance criteria:** stable identifiers; exact claim revision; versioned source packages with resolvable immutable refs; assessments bound to the exact claim revision and package version; preservation of prior assessments; explicit Knowledge feedback disposition; explicit Evaluation recipient disposition; no conversion of substantiation into a performance result, competency level, maturity rating or permission.
+
+**1. Claim Record — Knowledge-owned**
+
+- **Claim ID / revision:** CLM-CE-2026-12-22-01 / revision 1.
+- **Exact proposition:** “The Draft Functional Interface Matrix at commit d46234b954c6b1b18429111591941bd116577300 defines four linked logical record types and five substantiation statuses; INT-16 defines an Evidence → Evaluation handoff that preserves the assessment's scope and limitations without transferring the substantiation decision.”
+- **Classification:** Fact about the contents of one identified Draft document.
+- **Scope / context / time:** the exact Matrix file at the immutable commit above, as retrieved on 2026-12-22; intended use is to provide a traceable input for EV-CE-2026-12-22-01.
+- **Exclusions:** this claim does not assert that the Matrix is normative or Approved, that any Evidence/Evaluation software component exists, that the handoff is automated, or that the process is repeatable or independently validated.
+- **Origin:** task CE-TRIAL-2026-12-22-01; originating function Knowledge; owner/producer Dasha; created 2026-12-22.
+- **Provenance:** direct extraction from Matrix §2.3 and INT-16 at the exact branch commit stated above. The claim is about the document's content, not about general Dasha capability.
+- **Source Package links:** SP-CE-2026-12-22-01-v1 and SP-CE-2026-12-22-01-v2.
+- **Current disposition:** submitted to Evidence for substantiation; no verdict is implied by submission.
+- **Prior revision:** none.
+
+**2. Source Package v1 — initial bounded retrieval**
+
+- **Package ID / version:** SP-CE-2026-12-22-01-v1.
+- **Linked claim:** CLM-CE-2026-12-22-01, revision 1.
+- **Source:** architecture/FUNCTIONAL-INTERFACE-MATRIX.md at commit d46234b954c6b1b18429111591941bd116577300; exact location: §2.3, “Minimum persistent Claim / Evidence records”.
+- **Retrieved:** 2026-12-22; exact clock timestamp was not captured.
+- **Content selected:** definitions and required fields for Claim Record, Source Package, Assessment Record and Recipient Disposition; five substantiation statuses and their meanings; linkage and preservation rules.
+- **Selection rationale:** retrieve the primary Draft source section that defines the four logical records and their substantiation semantics.
+- **Provenance / source type:** project-authored architecture Draft; GitHub immutable commit reference; the Matrix is the canonical source for this Draft's own design content.
+- **Known limitation:** this first package did not include INT-16. It therefore did not contain the detailed Evidence → Evaluation contract needed to assess the second clause of the claim.
+- **Conflicts / counterevidence:** none identified within the retrieved section. The omission of INT-16 is a retrieval-scope limitation, not evidence that the interface is absent.
+- **Source vs interpretation:** the preceding content list describes the source; the selection rationale and limitation are Knowledge metadata, not quotations from the Matrix.
+
+**3. Assessment Record v1 — partial result retained**
+
+- **Assessment ID:** AS-CE-2026-12-22-01-v1.
+- **Linked claim:** CLM-CE-2026-12-22-01, revision 1.
+- **Source Package reviewed:** SP-CE-2026-12-22-01-v1.
+- **Assessment date / owner:** 2026-12-22; Evidence function; assessor Dasha.
+- **Method / criteria:** compare each clause of the exact proposition with the primary source locations included in the package; do not infer from omitted material. Criteria: Matrix §2.3 record definitions, status semantics and preservation rules.
+- **Review status:** completed bounded assessment; self-review only, no independent reviewer.
+- **Scope / intended use:** determine whether the initial package substantiates the entire document-content claim for the Evaluation trial.
+- **Sources actually considered:** Matrix §2.3 at the immutable commit identified in SP-CE-2026-12-22-01-v1.
+- **Findings:** the four linked record types and five substantiation statuses are directly supported by §2.3. The claim's INT-16 clause was not included in this package and was not assessed. No conclusion is drawn from that omission.
+- **Relevance / provenance / sufficiency / completeness:** source is directly relevant and traceable for the first clause; package is insufficient and incomplete for the full proposition because the interface-contract section was outside its retrieval scope.
+- **Corroboration / counterevidence / contradiction / uncertainty:** no corroborating source was required for the narrow claim about this document's own contents; no contradiction was found in the reviewed section; the second clause remained unassessed.
+- **Substantiation status:** PARTIALLY_SUPPORTED — record types and status semantics are supported; the INT-16 handoff clause was not assessed from this package.
+- **Conclusion boundaries / limitations:** no inference about normative approval, runtime implementation, automation, maturity or independent validation.
+- **Reassessment trigger:** retrieve and assess the exact INT-16 contract section.
+- **Prior / superseding assessments:** none at creation. This assessment is preserved and is not overwritten by v2.
+
+**4. Source Package v2 — expanded retrieval**
+
+- **Package ID / version:** SP-CE-2026-12-22-01-v2.
+- **Linked claim:** CLM-CE-2026-12-22-01, revision 1.
+- **Sources:** architecture/FUNCTIONAL-INTERFACE-MATRIX.md at commit d46234b954c6b1b18429111591941bd116577300; exact locations: §2.3; INT-01 (Knowledge → Evidence); INT-02 (Evidence → Knowledge); INT-16 (Evidence → Evaluation).
+- **Retrieved:** 2026-12-22; exact clock timestamp was not captured.
+- **Content selected:** all v1 content plus the three interface contracts' owners, inputs, outputs, validation rules, exception handling and completion evidence.
+- **Selection rationale:** close the explicitly recorded gap in v1 and verify both the Knowledge round trip and the receiving Evaluation contract.
+- **Provenance / source type:** same canonical Draft document and immutable commit; package version changes because the retrieval scope expanded, not because the source file changed.
+- **Known limitations:** one Draft document is authoritative for the content of this Draft; no independent corroborating source was identified or needed for this document-content claim. The Matrix remains a Draft and is not normative Architecture 2.
+- **Conflicts / counterevidence:** none identified in the retrieved sections.
+- **Source vs interpretation:** the section references and descriptions identify source content; the selection rationale and limitations are Knowledge metadata.
+
+**5. Assessment Record v2 — full bounded result**
+
+- **Assessment ID:** AS-CE-2026-12-22-01-v2.
+- **Linked claim:** CLM-CE-2026-12-22-01, revision 1.
+- **Source Package reviewed:** SP-CE-2026-12-22-01-v2.
+- **Assessment date / owner:** 2026-12-22; Evidence function; assessor Dasha.
+- **Method / criteria:** clause-by-clause comparison of the exact proposition with §2.3 and INT-16; check the Knowledge → Evidence and Evidence → Knowledge path against INT-01/INT-02 to establish the round-trip context.
+- **Review status:** completed bounded assessment; self-review only, no independent reviewer.
+- **Scope / intended use:** substantiate the exact document-content claim for use as context in EV-CE-2026-12-22-01.
+- **Sources actually considered:** Matrix §2.3, INT-01, INT-02 and INT-16 at the exact immutable commit listed in SP-CE-2026-12-22-01-v2.
+- **Findings:** §2.3 defines the four record types, their minimum fields, five substantiation statuses and preservation rules. INT-01 specifies Knowledge's claim/source-package handoff to Evidence; INT-02 specifies Evidence's findings and feedback handoff back to Knowledge; INT-16 specifies Evidence's bounded substantiation-context handoff to Evaluation and preserves Evidence's decision authority.
+- **Relevance / provenance / sufficiency / completeness:** all retrieved sections directly address the exact proposition; the source and version are traceable; the package is sufficient and complete for this narrow document-content claim.
+- **Corroboration:** no independent corroborating source was required because the proposition concerns what this single identified document states. This does not establish that the proposed contract works in independent operation.
+- **Counterevidence / contradictions / uncertainty:** no contradictory statement was found in the reviewed sections. Material uncertainty remains about implementation and repeatability, both explicitly outside the claim's scope.
+- **Substantiation status:** SUPPORTED — the exact proposition is supported within the stated document/version scope.
+- **Conclusion boundaries / limitations:** the finding is not an approval of the Draft, a claim of runtime integration, independent review, repeatability, system maturity or permission to implement.
+- **Reassessment triggers:** a new Matrix revision/commit that changes the cited sections; a change in claim wording/scope; or a material conflicting source.
+- **Prior / superseding assessments:** AS-CE-2026-12-22-01-v1 is preserved as the earlier partial assessment. v2 supersedes it for the expanded source package; it does not erase or rewrite v1.
+
+**6. Recipient Disposition — INT-02, Evidence → Knowledge**
+
+- **Disposition ID:** RD-CE-2026-12-22-01-KN-v1.
+- **Linked records:** claim CLM-CE-2026-12-22-01 revision 1; assessment AS-CE-2026-12-22-01-v2; source package SP-CE-2026-12-22-01-v2; interface INT-02; task CE-TRIAL-2026-12-22-01.
+- **Receiving function / recipient:** Knowledge; acknowledged by Dasha as the single executor on 2026-12-22.
+- **Purpose:** apply substantiation feedback to the retrieval record and preserve the correct source scope for future use.
+- **Disposition:** ACCEPTED_FOR_PURPOSE.
+- **Feedback applied:** retain Matrix §2.3 as the primary source for the logical record schema; include INT-01/INT-02/INT-16 whenever the claim concerns handoff behavior; keep the Draft-status and non-implementation limitation attached to the claim.
+- **Deficiency / conflict / exclusion reason:** none for this bounded purpose. The absence of independent corroboration is not a deficiency for a claim about the contents of this one document.
+- **Follow-up owner / next action:** Knowledge; reassess only if the cited Matrix sections change or a material conflict is found.
+- **Acknowledgement limitation:** producer and recipient were the same executor; this is an explicit self-handoff record, not independent consumer validation.
+
+**7. Recipient Disposition — INT-16, Evidence → Evaluation**
+
+- **Disposition ID:** RD-CE-2026-12-22-01-EV-v1.
+- **Linked records:** claim CLM-CE-2026-12-22-01 revision 1; assessment AS-CE-2026-12-22-01-v2; source package SP-CE-2026-12-22-01-v2; interface INT-16; task CE-TRIAL-2026-12-22-01; evaluation EV-CE-2026-12-22-01.
+- **Receiving function / recipient:** Evaluation; acknowledged by Dasha as the single executor on 2026-12-22.
+- **Purpose:** use the substantiated Matrix contract as the criteria/context for a bounded conformance check of this trial's record set and linkages.
+- **Disposition:** ACCEPTED_FOR_PURPOSE.
+- **Deficiency / conflict / exclusion reason:** none for the stated evaluation context. The assessment does not provide a measured performance result or competency decision.
+- **Follow-up owner / next action:** Evaluation; complete the bounded conformance check and retain its result separately from the Evidence verdict.
+- **Acknowledgement limitation:** Evidence and Evaluation were performed by the same executor; the disposition proves recorded receipt in this trial, not independent function-owner acceptance.
+
+**8. Evaluation result — EV-CE-2026-12-22-01**
+
+- **Evaluation owner / executor:** Evaluation function; Dasha, same single executor. No independent evaluator was assigned.
+- **Evaluation purpose:** check whether the trial instantiated the Matrix §2.3 record contract and preserved traceability across INT-01, INT-02 and INT-16.
+- **Method:** manual field/linkage conformance review against Matrix §2.3 and the exact interface contracts at commit d46234b954c6b1b18429111591941bd116577300.
+- **Observed result:** all four logical record types were instantiated; both source-package versions and both assessments are linked to the same exact claim revision; the second assessment identifies the exact source-package version it reviewed; the first assessment remains preserved; Knowledge and Evaluation each have an explicit recipient disposition; all handoffs retain their interface, task and record identifiers; missing or unverified metadata is stated rather than inferred.
+- **Evaluation outcome:** PASS — bounded single-executor instantiation; no missing required linkage or unmarked material gap was identified in this test record.
+- **Separation check:** Evidence's SUPPORTED verdict is not converted into an Evaluation performance score or competency level. Evaluation's PASS applies only to this record-set conformance check.
+- **Limitations:** no separate function owners, independent consumer, fresh-context replay, automated persistence, runtime integration, regression series or external reviewer. The trial does not establish M3/M4 maturity, close AR-07, or authorize implementation.
+- **Reassessment trigger:** repeat the test with separate Knowledge, Evidence and Evaluation actors or independent review, then repeat in a fresh context to assess reproducibility.
+
+**Overall disposition:** **BOUNDED PASS** for the minimum linked-record instantiation and the Knowledge → Evidence → Knowledge → Evaluation path. The remaining gap is independent / multi-actor and fresh-context repeatability. No Learning State, Competency Register, E-level, maturity rating, normative source, main branch or production system was changed.
+
+**User review:** pending. The user's acceptance or identified deficiency must be recorded separately; Dasha's self-review is not recipient acceptance by the user.
