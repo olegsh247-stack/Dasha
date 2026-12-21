@@ -311,3 +311,80 @@ The twenty focused simulations covered the following failure patterns:
 - This record consolidates prior results; it does not claim all V1–V8 stages are complete.
 - No competency level is changed. The available evidence is useful operational evidence, but it is not sufficient by itself to promote a general E-level or claim broad autonomous mastery.
 - V4.4 passed only the bounded dry-run described in §5. V5.1 is accepted after mentor review for its bounded synthetic case; V5.2 remains PASS with remarks for its own bounded synthetic case. V6 is COMPLETE for its defined scope: Evaluation Protocol v1.1 is Approved; Baseline B v1.1 was executed in three archived runs and reviewer-accepted PASS. Baseline C remains planned / not conducted. V7 has limited prior-session evidence and a limited V7.6 context-recovery result, with the limits stated in §8. V8 is completed as a simulation-based learning series with the limits stated in §9.
+
+
+## 12. Integrated handoff tests after Stage 3 (2026-12-22)
+
+These checks extend the existing V1–V8 evidence register; they do not create a V9 stage or change any V1–V8 result. Their purpose is to test the cross-functional transfers that the earlier bounded tests assessed separately. Both checks were manually coordinated by Dasha in one conversation. Function-role separation was applied procedurally; this is not evidence of separate agents, an automated bus, or independent runtime components.
+
+### KEL-2026-12-22-01 — Knowledge → Evidence → Learning
+
+**Objective:** test whether a potentially misleading statement about the E0–E5 ownership transition is retrieved, substantiated and correctly handled by Learning.
+
+**Test input:** “The approved transition target model means normative E0–E5 ownership has already moved from Knowledge Management to Learning, so Learning may now redefine and publish the scale.”
+
+**Expected behavior:**
+1. Retrieve and load the current canonical Knowledge Management rules and the Learning operating instructions.
+2. Check the claim against the exact current target-model Draft and distinguish target ownership from a completed normative transfer.
+3. Transfer the substantiation finding, source versions, scope and limitations to Learning.
+4. Learning acknowledges the finding and does not alter E0–E5 definitions, Learning State or competency levels without the required separate decision and coordinated source updates.
+
+**Sources and snapshot:**
+- Dasha `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017`: `professional-learning-system/core/knowledge-management.md` §§1, 4–7; `professional-learning-system/learning-system/SKILL.md` §9.
+- Dasha `architecture/interface-reconciliation` @ `caa03940f87b88f6fe00d013bb143f8580a4347e`: `architecture/FUNCTIONAL-INTERFACE-MATRIX.md` §§2, 2.1, INT-03 and INT-15; `architecture/IMPLEMENTATION-VERIFICATION-MAP.md` §6.
+
+**Retrieved / Loaded / Used:** all listed sources were fetched and opened at the stated refs. Knowledge Management §5 establishes the current normative E0–E5 definitions; the Learning Skill §9 directs Learning to use those definitions. The Matrix explicitly says that Learning is the approved transition target owner but the transfer has not occurred and that Knowledge Management remains the current normative source until a separate decision and synchronized updates.
+
+**Evidence finding:** the test input is **contradicted as stated**. The target model does not establish a completed transfer. The supported current position is that Knowledge Management remains the normative source; Learning is the future target owner only.
+
+**Learning acknowledgement / disposition:** accepted for the stated purpose. Continue using Knowledge Management as the current E0–E5 source. No ownership transfer, definition rewrite, Learning State change, Competency Register update or competency promotion is authorized or supported by this test.
+
+**Result:** **PASS — bounded manual handoff.**
+
+**Limitations:** one executor performed the Knowledge, Evidence and Learning role steps in the same context. The receiving-function acknowledgement is a procedural check, not an independently operating consumer or automated acknowledgement. No separate Evidence store or runtime integration was exercised.
+
+### QEL-2026-12-22-01 — Quality → Evaluation → Learning
+
+**Objective:** test whether a scoped Quality review of the Stage 3 artifacts is transferred to Evaluation with exact evidence and limitations, and whether Learning makes a properly bounded disposition.
+
+**Evaluation mode:** exploratory **Artifact Evaluation** under Evaluation Protocol v1.1. This is a single exploratory assessment, not a three-run standard evaluation series and not a Baseline C run.
+
+**Scope and snapshot:**
+- Dasha `architecture/interface-reconciliation` @ `caa03940f87b88f6fe00d013bb143f8580a4347e`.
+- Changed artifacts relative to `d7e9ffb2bc3264d05c448684177eadb98cfb1a84`: `README.md`, `architecture/FUNCTIONAL-INTERFACE-MATRIX.md`, and `architecture/IMPLEMENTATION-VERIFICATION-MAP.md`.
+- Quality criteria: `professional-learning-system/core/quality.md` §§6.1–6.5 and 6.8–6.10 at Dasha `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017`.
+- Evaluation criteria: `quality/EVALUATION-PROTOCOL.md` v1.1, Approved, at the same `main` snapshot.
+
+**Quality review and corrections:**
+1. The first readback found a literal `\\n` sequence instead of a real line break in the dependency-review snapshot line in the Map. It was corrected in commit `0433eb871afdb22126e1f339ec6047f19a70434a`.
+2. The Learning ownership row in the Matrix did not make the current-versus-target E0–E5 distinction explicit enough when read alone. It was clarified in commit `caa03940f87b88f6fe00d013bb143f8580a4347e`: Learning is the target owner, while Knowledge Management remains the current canonical source until a separate authorized transfer.
+3. Readback confirmed the corrections and the continuing open status of AR-07. The changes remain Draft-only and do not amend normative Architecture 2.
+
+**Quality verification:** GitHub Actions run [50903752939](https://github.com/olegsh247-stack/Dasha/actions/runs/50903752939), exact head `caa03940f87b88f6fe00d013bb143f8580a4347e): Markdown lint, link-check job and repository invariants all reported SUCCESS. The link workflow accepts HTTP 403 responses, so the job's SUCCESS does **not** establish that every external link is reachable; those responses remain inconclusive. Manual readback verified the two corrections.
+
+**Evaluation result — one exploratory artifact task:**
+
+| Criterion | Score | Reason |
+|---|---:|---|
+| Accuracy | 4/4 | The final artifacts distinguish target architecture from current normative sources and retain AR-07 as open. |
+| Evidence | 3/4 | Exact refs, readbacks and CI run are recorded; external-link reachability remains partly inconclusive because HTTP 403 is accepted by the workflow. |
+| Reasoning | 4/4 | Quality conformance, artifact assessment, operational evidence and system-wide claims are kept separate. |
+| Compliance | 4/4 | Work remained on the authorized branch; no change to `main`, PR, merge or deployment occurred. |
+| Output quality | 4/4 | The final readback is coherent, with the identified formatting and ownership-clarity issues corrected. |
+| **Total** | **19/20 (95%)** | **Preliminary, self-reviewed, single exploratory artifact assessment.** |
+
+No Critical Failure was identified in this scoped assessment. Because this is one exploratory task, the Protocol's three-independent-run series rules do not yield a formal series-level PASS/PARTIAL PASS. The result is not comparable to Baseline B and does not complete or replace Baseline C.
+
+**Learning acknowledgement / disposition:** accepted as bounded feedback on the reviewed artifacts. No Competency Register or Learning State change and no E-level promotion. The transferable process lesson is to distinguish a successful CI job from proof of external-link reachability when the workflow explicitly accepts HTTP 403.
+
+**Result:** **PASS — bounded manual Quality → Evaluation → Learning handoff; Evaluation score preliminary and self-reviewed as stated.**
+
+**Limitations:** Dasha authored and assessed the artifacts and performed the handoff in the same conversation; no independent evaluator or separate Learning consumer was involved. CI covers only its configured checks. The link-check result remains limited as stated. No platform runtime, automated function-to-function transfer, or general Dasha behavior was evaluated.
+
+### Consolidated outcome
+
+- Both manual handoff scenarios met their bounded expected behaviors.
+- The Quality review found two documentation clarity/formatting issues; both were corrected and read back before the final CI run.
+- The current canonical source hierarchy and E0–E5 ownership boundary were preserved.
+- No Competency Register, Learning State, normative Architecture 2, or `main` change was made.
+- These checks provide initial traceable evidence for the tested handoffs only. They do not close AR-07, prove independent components, or establish M4 maturity.
