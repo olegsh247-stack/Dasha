@@ -1,8 +1,8 @@
 # Dasha — Architecture Reconciliation
 
-**Status:** Draft 1.1 — proposed reconciliation; approval not recorded  
+**Status:** Draft 1.2 — proposed reconciliation; approval not recorded  
 **Purpose:** reconcile the current Architecture 2 model with the documented functions, ownership boundaries, and implementation evidence.  
-**Repository snapshot reviewed:** `olegsh247-stack/Dasha`, `main` @ `c8ff9e21b64693e0e289ce7f4d51335f578dfa8c` (17.12.2026).  
+**Repository snapshot reviewed:** `olegsh247-stack/Dasha`, `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017` (21.12.2026).  
 **Scope:** documentation and repository state visible at the stated commit. This is not an audit of the entire ChatGPT platform or any unexposed runtime.
 
 ## 1. Executive conclusion
@@ -57,14 +57,16 @@ The inventory and document review establish what is present in the repository. T
 
 ### 2.1. Changes since the previously reviewed snapshot
 
-The earlier review used `main` at `1f35c2f904383dd6d2d08d5571c31b59341f60d9`. The current review uses `main` at `c8ff9e21b64693e0e289ce7f4d51335f578dfa8c`; the two snapshots differ by 89 commits. The following changes are relevant to this reconciliation:
+The previous reconciliation snapshot was `main` @ `c8ff9e21b64693e0e289ce7f4d51335f578dfa8c`; this refresh uses `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017`, 61 commits later. The compare operation identified the following architecture-relevant changes:
 
-- `professional-learning-system/learning-system/SKILL.md` now explicitly distinguishes an active learning direction from the lifecycle of its profession module. A Draft module may be used for provisional learning only when the user explicitly instructs Dasha to study from it; this does not make the module approved or accredit competence. The distinction refines the operational learning rules but does not transfer normative E0–E5 ownership from Knowledge Management.
-- `.github/workflows/quality.yml` now excludes `quality/baselines/**/*.md` from the general Markdown lint invocation and adds validation for the portable Plugin Skills manifest, their fingerprints and frontmatter, and parity between the canonical personality charter and its portable mirror. These are repository-level checks; they do not establish runtime behavior of the functional architecture.
-- The current repository contains the Functional Interface Matrix, the correction map, the Implementation & Verification Map, the Evaluation Protocol, and the Baseline B v1.1 test set and three scoring runs. These artifacts provide more detailed interface, verification and evaluation evidence than the earlier inventory.
-- Baseline B evidence artifacts are present in the reviewed repository snapshot. The older Reconciliation text on `main` still says Baseline B has not been conducted; that statement is stale relative to the Baseline B records. This Draft records the three-run, reviewer-accepted result (457/480; 95.21%) as supplementary aggregate evidence. It does not turn that result into proof of system-wide performance or M4 maturity.
+- `learning/GOVERNANCE-PRACTICAL-TESTS.md` was added as the consolidated V1–V8 evidence register. It records V5.1 and V5.2 as bounded synthetic learning checks, V6 as complete for the approved Protocol v1.1 and reviewer-accepted Baseline B scope, V7 as limited prior-session/cold-start evidence, and V8 as a simulation-based learning series rather than operational validation.
+- `professional-learning-system/core/governance.md` was updated. Its current §6 requires a separate pre-action check for each atomic external or state-changing operation; branch creation, file write, commit, push, merge and other operations remain distinct. Its branch-cleanup rule is automatic and does not authorize manual deletion.
+- `.github/workflows/quality.yml` changed, and the current main commit has a successful Repository quality run recorded in the Implementation & Verification Map. The result covers only the configured repository checks.
+- `architecture/DASHA-V2-ARCHITECTURE.md` changed, but its §7, §10.2 and final status still describe Baseline B as not conducted/not assigned. This conflicts with the approved Evaluation Protocol v1.1 and the archived, reviewer-accepted Baseline B execution. This Draft records the conflict; it does not amend canonical Architecture 2.
+- The old `architecture/ARCHITECTURE-DRAFT-CORRECTIONS-MAP.md` and `professional-learning-system/MODULE-REGISTRY.md` were removed from current `main`. The latter was a learning-module registry, not an external Project Registry; its former presence never established the Project Registry required by Architecture 2 §1.4.
+- The current `README.md`, onboarding instructions, Learning Log, continuity index and manifest were also refreshed. Source references and status statements in this Draft set were checked against current `main`, not carried forward from the older review.
 
-The review confirmed that `architecture/DASHA-V2-ARCHITECTURE.md`, Knowledge Management, Governance, Quality, Communication, Error Management, `learning/COMPETENCY-REGISTER.md` and `continuity/CURRENT-STATE.md` have unchanged file contents between the earlier reviewed snapshot and the current `main` snapshot. The Learning System Skill and Quality workflow are the two reviewed canonical sources whose contents changed and are addressed above.
+The 61-commit comparison is a repository diff, not proof that every platform-level capability changed or is visible. Claims about runtime behavior remain limited to the inspected repository and recorded test evidence.
 
 ## 3. Current Architecture 2 structure
 
@@ -200,9 +202,13 @@ Retain as independent subject-matter areas with their own methods, sources, curr
 
 ### Project Registry
 
-Architecture 2 describes a Project Registry, but the reviewed tree did not reveal a dedicated standalone external-project registry file. `professional-learning-system/MODULE-REGISTRY.md` is a registry of learning modules, not an external Project Registry.
+Architecture 2 §1.4 describes a Project Registry, but no dedicated external-project registry source or authoritative record was identified in current `main`. The former `professional-learning-system/MODULE-REGISTRY.md` path is absent from current `main`; historically it concerned learning modules, not independent external projects. The project-instructions document describes boundaries and operating rules but is not a structured Project Registry and is not designated as one.
 
-**Open decision:** identify the canonical Project Registry source or explicitly designate an existing file. Do not create a duplicate registry before that decision.
+**Open decision:** identify an authorized canonical Project Registry source or explicitly designate an existing source. Do not create, migrate, or infer registry records before that decision. Until then, Project Registry metadata remains unknown/unregistered unless verified from another authorized source.
+
+### Workflow — task-level coordination responsibility
+
+Workflow is a coordination responsibility assigned to the designated owner of a particular task; it is not an additional System mechanism, a separate authority center, or a substitute for Communication, Continuity, or Governance. The workflow owner preserves task and subject identifiers, scope, source/version context, constraints, handoff sequence and status, consumer acknowledgements, unresolved deficiencies, STOP/return/reopen/close states, and final disposition. Each function validates its own output and retains professional judgment. Workflow cannot grant permissions, override a function owner, convert a proposal into an approved decision, or authorize an external/state-changing action; Governance §6 and Matrix INT-12 remain controlling.
 
 ### Retrieval & Quality Control — historical source grouping and target disposition
 
@@ -223,23 +229,23 @@ The functions remain distinct: Evidence assesses whether claims are substantiate
 
 **Target-architecture approval conditions (not blockers to editorial completion of this Draft set):** before the target model is submitted for final architecture approval, verify that all five responsibilities have explicit owners and that the Matrix handoffs preserve context, limitations and object identity. The Project Registry ↔ Knowledge/Governance contracts remain logical only until an authoritative registry source is designated; missing registry data remains unknown/unregistered.
 
-The `AR-*` identifiers used in the correction plan refer to the reworked audit register, not to the local discrepancy-register namespace below. In the audit register, **AR-02** is the R&QC architectural position (WP-05), **AR-03** is the Learning/Evaluation overlap (WP-06), **AR-06** is the Quality/Evidence boundary (WP-07), and **AR-07** is the residual handoff/Project Registry risk. In this Draft's local discrepancy register, those same IDs refer respectively to normative E0–E5 ownership, distributed Evidence responsibilities, Error Management not being explicit, and Continuity not being explicit. Never infer that two records are the same Finding from the shared identifier alone.
+The discrepancy identifiers below use the `REC-AR-*` namespace and are local to this Reconciliation. They must not be confused with the separate audit register's `AR-*` identifiers, including audit **AR-02** (R&QC architectural position), **AR-03** (Learning/Evaluation overlap), **AR-06** (Quality/Evidence boundary), and **AR-07** (residual handoff/Project Registry risk). The audit IDs retain their original meaning; this Draft's local identifiers are prefixed to prevent collisions.
 
 ## 6. Discrepancy register
 
 | ID | Finding | Required resolution | Priority |
 |---|---|---|---|
-| AR-01 | Architecture 2 function list does not fully match the documented operating functions | Review and, if approved, align architecture with the proposed function model | High |
-| AR-02 | Normative E0–E5 definitions are located in Knowledge Management | Proposed target: Learning may assume normative ownership only after a separate explicit architecture decision and synchronized source updates. Until then, Knowledge Management remains the current normative source; no transfer is made by this Draft. | High |
-| AR-03 | Evidence responsibilities are distributed | Represented in this target Draft: Evidence has a distinct claim-substantiation responsibility and interfaces INT-01, INT-02 and INT-15; it does not measure performance or decide competency levels. Canonical Architecture 2 remains unchanged. | High |
-| AR-04 | Evaluation is not a distinct System mechanism | Represented in this target Draft: Evaluation is a distinct logical System function that measures results against Learning criteria and Quality standards; no separate engine is assumed. Canonical Architecture 2 remains unchanged. | High |
-| AR-05 | Communication is documented but not explicit in the System list | Represented in this target Draft as a cross-cutting function for information exchange, reporting, status, handoffs, limitations and uncertainty disclosure. Canonical Architecture 2 remains unchanged. | Medium |
-| AR-06 | Error Management is documented but not explicit in the System list | Represented in this target Draft as a cross-cutting function; the owner of the affected mechanism remains responsible for its normative and technical correction. Canonical Architecture 2 remains unchanged. | Medium |
-| AR-07 | Continuity is documented but not explicit in the System list | Represented in this target Draft as a cross-cutting function for context recovery, decision continuity and next-step preservation; CURRENT-STATE remains a navigation index. Canonical Architecture 2 remains unchanged. | Medium |
-| AR-08 | Implementation appears at risk of being treated as a peer mechanism | Represented in this target Draft as a separate realization layer; functional owners retain authority over requirements and Implementation does not acquire independent policy authority. Canonical Architecture 2 remains unchanged. | High |
-| AR-09 | Quality and Evidence responsibilities overlap | Resolved in this target Draft: Evidence owns claim-substantiation judgments; Quality owns standards and audits process conformance (including evidence-handling methodology), without replacing the substantiation verdict; Evaluation measures results against criteria. This does not amend canonical Architecture 2. | High |
-| AR-10 | Dedicated external Project Registry source was not identified | Decide canonical location or designation | Medium |
-| AR-11 | Retrieval & Quality Control overlaps several functional responsibilities | Resolved in the target Draft model: allocate the five source responsibilities to Knowledge, Evidence, Quality and Evaluation; preserve end-to-end handoff integrity through Workflow and interface contracts, without a separate grouping | Medium |
+| REC-AR-01 | Architecture 2 function list does not fully match the documented operating functions | Review and, if approved, align architecture with the proposed function model | High |
+| REC-AR-02 | Normative E0–E5 definitions are located in Knowledge Management | Proposed target: Learning may assume normative ownership only after a separate explicit architecture decision and synchronized source updates. Until then, Knowledge Management remains the current normative source; no transfer is made by this Draft. | High |
+| REC-AR-03 | Evidence responsibilities are distributed | Represented in this target Draft: Evidence has a distinct claim-substantiation responsibility and interfaces INT-01, INT-02 and INT-15; it does not measure performance or decide competency levels. Canonical Architecture 2 remains unchanged. | High |
+| REC-AR-04 | Evaluation is not a distinct System mechanism | Represented in this target Draft: Evaluation is a distinct logical System function that measures results against Learning criteria and Quality standards; no separate engine is assumed. Canonical Architecture 2 remains unchanged. | High |
+| REC-AR-05 | Communication is documented but not explicit in the System list | Represented in this target Draft as a cross-cutting function for information exchange, reporting, status, handoffs, limitations and uncertainty disclosure. Canonical Architecture 2 remains unchanged. | Medium |
+| REC-AR-06 | Error Management is documented but not explicit in the System list | Represented in this target Draft as a cross-cutting function; the owner of the affected mechanism remains responsible for its normative and technical correction. Canonical Architecture 2 remains unchanged. | Medium |
+| REC-AR-07 | Continuity is documented but not explicit in the System list | Represented in this target Draft as a cross-cutting function for context recovery, decision continuity and next-step preservation; CURRENT-STATE remains a navigation index. Canonical Architecture 2 remains unchanged. | Medium |
+| REC-AR-08 | Implementation appears at risk of being treated as a peer mechanism | Represented in this target Draft as a separate realization layer; functional owners retain authority over requirements and Implementation does not acquire independent policy authority. Canonical Architecture 2 remains unchanged. | High |
+| REC-AR-09 | Quality and Evidence responsibilities overlap | Resolved in this target Draft: Evidence owns claim-substantiation judgments; Quality owns standards and audits process conformance (including evidence-handling methodology), without replacing the substantiation verdict; Evaluation measures results against criteria. This does not amend canonical Architecture 2. | High |
+| REC-AR-10 | Dedicated external Project Registry source was not identified | Decide canonical location or designation | Medium |
+| REC-AR-11 | Retrieval & Quality Control overlaps several functional responsibilities | Resolved in the target Draft model: allocate the five source responsibilities to Knowledge, Evidence, Quality and Evaluation; preserve end-to-end handoff integrity through Workflow and interface contracts, without a separate grouping | Medium |
 
 ## 7. Proposed target architecture (pending approval)
 
@@ -300,6 +306,7 @@ The detailed functional contracts are specified in [Functional Interface Matrix]
 - Error Management coordinates correction and prevention with the affected function.
 - Communication makes status and limitations clear.
 - Continuity preserves canonical references and verified work state.
+- Workflow, through the designated task owner, coordinates the sequence and preserves task/subject identity, context, limitations, handoff status, acknowledgement and final disposition. It is not a separate mechanism or permission authority.
 - Implementation reports actual realization and verification evidence without changing functional ownership.
 
 These are logical contracts; they do not assert the existence of automated APIs or a message bus.
@@ -309,8 +316,8 @@ These are logical contracts; they do not assert the existence of automated APIs 
 1. The repository snapshot does not expose the complete ChatGPT platform runtime.
 2. No independent executable Knowledge Router, Knowledge Index, Evidence Engine or Evaluation Engine was confirmed in the inspected repository tree.
 3. GitHub Actions demonstrate selected repository automation, not system-wide behavioral evaluation.
-4. Baseline A is historical and limited; Baseline B is completed and reviewer-accepted (BB-2026-12-16-v1.1); Baseline C remains unperformed.
-5. The canonical Project Registry location remains unresolved.
+4. Baseline A is historical and limited; Baseline B is completed and reviewer-accepted (BB-2026-12-16-v1.1); Baseline C remains unperformed. However, canonical Architecture 2 §7, §10.2 and its final status still say Baseline B was not conducted/not assigned. This is an unresolved canonical-document contradiction, not a disagreement about the archived Baseline B result. Correcting Architecture 2 requires a separate explicit decision; this Draft does not make that change.
+5. The canonical Project Registry source and owner remain unresolved; the former learning-module registry file is absent from current main and was not the required external Project Registry.
 6. The exact implementation technology and deployment model remain outside this reconciliation.
 
 ## 11. Conclusion and next phase
