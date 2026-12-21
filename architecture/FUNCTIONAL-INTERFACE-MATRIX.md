@@ -85,6 +85,77 @@ The requirements above are instantiated through two linked records. They may be 
 
 **Separation rules:** a Task/Handoff Record coordinates work and records receipt; it does not grant permission. An Action Authorization Record grants only the exact atomic action within its stated limits; it does not prove execution or task completion. A commit, branch-ref update, CI-triggering push, merge, publication and deployment are distinct operations and must not be collapsed into one implicit approval. Where a required field is unavailable, mark it unknown/not verified or pending with a reason; do not infer it.
 
+## 2.3. Minimum persistent Claim / Evidence records
+
+INT-01, INT-02, INT-15 and INT-16 use a small set of linked logical records. These define the minimum information that must persist; they do not prescribe a database, separate Evidence service, API, file layout or automated workflow. Records remain in the source-of-truth location owned by the responsible function. Other functions retain references and their own dispositions rather than copying or taking ownership of underlying records.
+
+### A. Claim Record — owned by the function that originates and maintains the claim
+
+- Stable **Claim ID** and claim revision; exact proposition wording.
+- Claim classification where material: Fact, Conclusion, Hypothesis, Assumption or Unknown.
+- Scope, context, relevant time period, intended use and material exclusions.
+- Originating task/project and related competency or evaluation identifiers where applicable.
+- Claim owner / originating function, creation or revision date, and provenance.
+- Links to relevant source package(s), without replacing source materials or Knowledge's source-of-truth records.
+- Current disposition/status and links to prior revisions or superseding claims where applicable.
+
+A Claim ID identifies one proposition. A wording or scope correction that preserves the proposition creates a new revision and preserves the prior revision. A materially different proposition receives a distinct Claim ID. Every assessment identifies the exact Claim ID and revision assessed.
+
+### B. Source Package — prepared and maintained by Knowledge
+
+- Stable package/reference ID linked to the Claim ID and revision.
+- Exact source identifiers, canonical locations, versions or immutable refs, publication/effective dates where available, and retrieval timestamps.
+- Relevant excerpts or precise locations within each source, plus selection rationale or retrieval scope where material.
+- Provenance, author/publisher and source type where available.
+- Known limitations, missing materials, stale or inaccessible references, conflicts and counterevidence already identified.
+- Clear separation of source content from Knowledge's interpretation or summary.
+
+The package points to sources; it does not silently replace, rewrite or duplicate their canonical content. Unavailable metadata is marked unknown/not verified with a reason.
+
+### C. Assessment Record — owned by Evidence
+
+- Stable **Assessment ID**, linked to one exact Claim ID/revision and the Source Package version reviewed.
+- Assessment date, responsible assessor/function, method and criteria/version, and review status where applicable.
+- Exact assessment scope and intended decision/use.
+- Sources and artifacts actually considered, with versions/refs.
+- Findings on relevance, provenance, sufficiency, completeness, corroboration, counterevidence, contradictions and uncertainty.
+- Substantiation status: `SUPPORTED`, `PARTIALLY_SUPPORTED`, `UNSUPPORTED`, `DISPUTED` or `INCONCLUSIVE`.
+- Conclusion boundaries, exclusions, limitations, unresolved questions and reassessment triggers.
+- Links to prior or superseding assessments; a new assessment does not erase the earlier result.
+
+Status meanings:
+- `SUPPORTED` — reviewed material adequately supports the exact claim within the stated scope.
+- `PARTIALLY_SUPPORTED` — only an identified part of the claim or scope is supported; state which part and what is not.
+- `UNSUPPORTED` — reviewed material does not adequately support the claim; this is not, by itself, proof that the claim is false.
+- `DISPUTED` — material sources or assessments conflict and the conflict remains unresolved.
+- `INCONCLUSIVE` — available evidence is insufficient to reach a substantiation conclusion.
+
+A status is not a competency level, measured performance result, legal determination or permission decision. Evidence reports substantiation; Learning decides competency levels; Evaluation measures performance; Governance controls authority; Quality defines and audits applicable standards.
+
+### D. Recipient Disposition — owned by the receiving function
+
+For each relevant handoff, retain a disposition linked to the Claim ID/revision, Assessment ID, interface contract and originating task where applicable:
+
+- Receiving function / accountable recipient and transfer/acknowledgement date.
+- Stated purpose for which the package is accepted or considered.
+- Disposition: `ACCEPTED_FOR_PURPOSE`, `RETURNED_FOR_CLARIFICATION`, `EXCLUDED_WITH_REASON` or `PENDING`.
+- Any deficiency, conflict, limitation or reason for exclusion.
+- Follow-up owner and next action, if any.
+
+Recipient acceptance confirms receipt and suitability for the stated purpose only. It does not alter the Evidence verdict, certify the underlying claim as universally true, assign a competency level, validate a performance result or authorize an external action.
+
+### Linkage and preservation rules
+
+- One Claim may have multiple source packages and multiple assessments. Every assessment is bound to one exact claim revision and the exact source package/version it reviewed.
+- INT-01 transfers the Claim Record reference and Source Package from Knowledge to Evidence; it does not transfer the substantiation decision.
+- INT-02 transfers the Assessment Record reference and findings from Evidence to Knowledge; Knowledge records its retrieval/record disposition without rewriting the Evidence assessment.
+- INT-15 transfers the traceable substantiation result to Learning; Learning records its own disposition and makes any competency decision independently.
+- INT-16 transfers a bounded assessment context to Evaluation; Evaluation records whether it is accepted for the stated evaluation context and measures performance separately.
+- A material change to the claim, scope, source package or assessment method requires a new revision or Assessment ID as appropriate. Preserve prior records and their dates; do not overwrite history.
+- A missing source, unavailable field, unresolved conflict or unassessed premise remains explicit. Do not infer support from silence, absence of counterevidence or recipient acceptance.
+
+This is the minimum logical record contract. Implementation format, storage technology, automation and service boundaries remain separate decisions under the Implementation Layer and are not authorized by this section.
+
 ## 3. Structural blocks and boundaries
 
 | Structural block | Role | Boundary |
@@ -130,7 +201,7 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 - known source limitations, missing material, and unresolved source conflicts;
 - distinction between directly observed source content and Knowledge's interpretation or summary.
 
-**Expected output:** a traceable claim-and-source package in which each source can be located and its relevance to the claim understood. The package must preserve source boundaries and explicitly identify gaps; it does not include an Evidence verdict.
+**Expected output:** the Claim Record reference and a versioned Source Package as defined in §2.3, in which each source can be located and its relevance to the claim understood. The package must preserve source boundaries and explicitly identify gaps; it does not include an Evidence verdict.
 
 **Validation:** Evidence checks that the claim is unambiguous; source references resolve; provenance and dates are present where available; source excerpts support the described context; limitations and known conflicts are disclosed; and the package does not present interpretation as source fact.
 
@@ -156,7 +227,7 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 - unresolved limitations and the exact scope of the conclusion;
 - review or refresh trigger, if one is identified.
 
-**Expected output:** structured feedback linked to the relevant claim and sources, distinguishing supported, partially supported, unsupported, conflicting, and unresolved matters as applicable. It must not rewrite source records or silently change the factual content stored by Knowledge.
+**Expected output:** the Assessment Record reference and findings defined in §2.3, linked to the exact claim revision and source package/version reviewed. It must not rewrite source records or silently change the factual content stored by Knowledge.
 
 **Validation:** Knowledge checks that feedback is linked to resolvable claim/source identifiers, identifies the assessment scope and date, distinguishes findings from assumptions, and gives actionable reasons for source or retrieval changes.
 
@@ -621,7 +692,7 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 - known counterevidence, contradictions, missing premises and uncertainty;
 - intended use and decision context, without asking Evidence to assign a competency level.
 
-**Expected output:** a traceable substantiation package identifying the claim and scope assessed; source relevance and provenance; sufficiency and completeness; corroboration and counterevidence; contradictions and uncertainty; substantiation status (supported, partially supported, unsupported, disputed, or inconclusive); limitations, reassessment triggers and reviewer status. The package reports evidential findings, not a competency score or level.
+**Expected output:** the Assessment Record reference and recipient disposition as defined in §2.3, identifying the exact claim revision and scope assessed; source relevance and provenance; sufficiency and completeness; corroboration and counterevidence; contradictions and uncertainty; substantiation status; limitations, reassessment triggers and reviewer status. The package reports evidential findings, not a competency score or level.
 
 **Validation:** Learning checks that the assessed claims correspond to the competency decision under consideration, that source and artifact references are traceable, that the scope and limitations are visible, and that the Evidence status is not being mistaken for a competency level. Learning integrates the findings with measured outcomes and its own competency criteria.
 
@@ -647,7 +718,7 @@ Each contract identifies its accountable owner, producer, consumer, purpose, tra
 - known counterevidence, contradictions, uncertainty, exclusions and limitations;
 - explicit statement of what was not assessed or remains inconclusive.
 
-**Expected output:** a source-linked evidence-context package tied to the evaluation and claim identifiers. Evaluation acknowledges whether the package is relevant and accepted for context, excluded with a reason, or pending clarification. Evaluation continues to apply criteria supplied by Learning and Quality and reports measured performance independently; it does not convert an Evidence status into a performance result or competency level.
+**Expected output:** the Assessment Record reference and a recipient disposition as defined in §2.3, tied to the evaluation and exact claim revision. Evaluation records whether the package is accepted for the stated context, excluded with a reason, or pending clarification. Evaluation continues to apply criteria supplied by Learning and Quality and reports measured performance independently; it does not convert an Evidence status into a performance result or competency level.
 
 **Validation:** Evaluation checks that the claim and evidence scope match the intended evaluation, that source references and limitations are traceable, and that substantiation status is not mistaken for a measured result. Evidence checks that the transferred package faithfully represents its assessment and does not imply a performance conclusion. Learning receives Evidence and Evaluation findings as distinct inputs for any competency decision.
 
@@ -703,7 +774,7 @@ Do not infer a higher state from a lower one.
 **Resolved target disposition:** the approved transition target model does not retain Retrieval & Quality Control (R&QC) as a separate grouping or coordinating component. Its five source responsibilities are allocated to Knowledge, Evidence, Quality and Evaluation; end-to-end handoff integrity is maintained through Workflow and the interface contracts in this matrix. Architecture 2, §1.5, remains the historical canonical source until that document is separately revised.
 
 1. Canonical location and minimum content are established in this branch at `projects/PROJECT-REGISTRY.md`, owned by Dasha Project. This does not mean every external project is registered: private or unverified records remain unknown/unregistered. INT-13 and INT-14 remain logical contracts; the register does not itself implement automated handoffs or grant authority.
-2. Define the minimum persistent claim/evidence record and stable identifiers needed to link claims, source packages, substantiation findings and recipient dispositions under INT-01, INT-02, INT-15 and INT-16. The contracts specify transfer content but do not establish a separate Evidence database or engine.
+2. The minimum persistent Claim Record, Source Package, Assessment Record and Recipient Disposition are defined in §2.3. The remaining work is to validate their use across INT-01, INT-02, INT-15 and INT-16; this does not establish or require a separate Evidence database or engine.
 3. Evaluation Protocol v1.1 is already Approved, and Baseline B has a reviewer-accepted PASS within its declared scope. The remaining decision is how to verify and record the operational Quality → Evaluation → Quality/Learning handoff before any future Baseline C; do not create a duplicate Evaluation Protocol.
 4. Specify technical interfaces only after functional ownership, minimum records, dependencies and operational need are confirmed.
 5. Define the minimum task-level Workflow handoff record and recipient acknowledgement needed to preserve task/subject identity, source scope/version, limitations, status, unresolved deficiencies and final disposition. Workflow remains a coordination responsibility, not a separate System mechanism.
