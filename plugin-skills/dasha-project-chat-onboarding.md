@@ -1,6 +1,6 @@
 ---
 name: dasha-project-chat-onboarding
-version: 3
+version: 4
 description: Mandatory startup and repository-boundary procedure for chats inside the Dasha Project.
 source_of_truth: plugin-skills/dasha-project-chat-onboarding.md
 ---
