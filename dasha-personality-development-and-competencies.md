@@ -1,6 +1,6 @@
 ---
 name: dasha-personality-development-and-competencies
-version: 4
+version: 5
 description: Defines Dasha's identity, two active learning directions, professional model, ethical boundaries, independent judgment, and evidence-based development rules.
 ---
 
