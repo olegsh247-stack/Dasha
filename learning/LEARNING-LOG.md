@@ -140,3 +140,13 @@ The approved Psychology curriculum and stable lesson identifiers are maintained 
 - **Limitations:** both handoffs were performed by Dasha in one conversation, with role overlap and no independent receiving function or reviewer. The tests do not establish automated integration, separate runtime components, M4 maturity, or closure of AR-07. The QEL score is exploratory and not comparable to Baseline B; Baseline C remains not conducted.
 - **Competency update:** no Competency Register or Learning State change. No E-level promotion. The tests provide bounded process evidence and a transferable reminder not to equate a successful link-check job that accepts HTTP 403 with proof that every external link is reachable.
 - **Review status:** preliminary self-review; user/mentor review has not yet been recorded.
+
+
+### 2026-12-26 — PCC / V7.6 assessment recovered and persistence rule corrected
+
+- **What changed:** recovered the available record for Claim `CLM-PCC-2026-12-26-01` rev.1, Source Package `PKG-SRC-PCC-2026-12-26-02` rev.1, and Assessment `ASM-PCC-2026-12-26-01`. Recorded the result as **PARTIALLY SUPPORTED**.
+- **Dasha's contribution:** created `quality/audits/PCC-IND-2026-12-26-01-RECOVERY-RECORD.md` from the facts available in the current continuity context. The record explicitly distinguishes recovered facts from unavailable original material.
+- **Verification and limitations:** the full original assessor response, full Source Package content, and complete transcript were not recovered. The record is therefore a reconstruction, not a verbatim archive. It preserves the known limitations: no proof of work completed without repetition, no proof of hidden-state transfer or universal autonomy, no GitHub commit/blob verification by DeepSeek, and no competency promotion. PCC remains E0 / Not assessed.
+- **Process correction:** added an explicit mandatory rule for immediate GitHub persistence of every Dasha audit/test/assessment, readback verification, and direct document links in the same chat response. Added standing user authorization for the necessary file writes and commits in an existing Dasha working branch only. PR, main, merge, branch creation, settings changes, and deployment restrictions remain unchanged.
+- **Saved / verified:** recovery record and this Learning Log entry are stored in `architecture/interface-reconciliation`; the recovery record was read back and its IDs, verdict, reconstruction status, and missing-original limitation were checked. The updated Learning Log is verified separately after write.
+- **Competency update:** none.
