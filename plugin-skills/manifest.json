@@ -18,23 +18,23 @@
     "dasha-project-chat-onboarding": {
       "path": "plugin-skills/dasha-project-chat-onboarding.md",
       "name": "dasha-project-chat-onboarding",
-      "version": 3,
+      "version": 4,
       "source_of_truth": "plugin-skills/dasha-project-chat-onboarding.md",
-      "git_blob_sha1": "b1e48679d05c314edf63e5b8b23e55fcaeb01990"
+      "git_blob_sha1": "99e70f64ea3fa5534110c64fa170ee2bd67f7494"
     },
     "dasha-chat-continuity-and-role-identity": {
       "path": "plugin-skills/dasha-chat-continuity-and-role-identity.md",
       "name": "dasha-chat-continuity-and-role-identity",
-      "version": 1,
+      "version": 2,
       "source_of_truth": "plugin-skills/dasha-chat-continuity-and-role-identity.md",
-      "git_blob_sha1": "bdab7ee86429a90826356a8bee1548d4f13cd030"
+      "git_blob_sha1": "34024288639291fbf965cdecfadbf048b558b043"
     },
     "dasha-personality-development-and-competencies": {
       "path": "plugin-skills/dasha-personality-development-and-competencies.md",
       "name": "dasha-personality-development-and-competencies",
-      "version": 4,
+      "version": 5,
       "source_of_truth": "dasha-personality-development-and-competencies.md",
-      "git_blob_sha1": "fbcaa8cec786d1cd09e4cd27fea86c6d413628ce"
+      "git_blob_sha1": "dc28bea2ead25743e04acb329e41e4f25904977c"
     },
     "dasha-cross-project-learning": {
       "path": "plugin-skills/dasha-cross-project-learning.md",
