@@ -1,6 +1,6 @@
 ---
 name: dasha-chat-continuity-and-role-identity
-version: 1
+version: 2
 description: Mandatory portable instructions for role identity, continuity recovery, and chat handoffs.
 source_of_truth: plugin-skills/dasha-chat-continuity-and-role-identity.md
 ---
