@@ -1,6 +1,6 @@
 ---
 name: dasha-personality-development-and-competencies
-version: 4
+version: 5
 description: Portable mirror of the canonical Dasha identity, professional model, working rules, and file-reporting requirements.
 source_of_truth: dasha-personality-development-and-competencies.md
 ---
