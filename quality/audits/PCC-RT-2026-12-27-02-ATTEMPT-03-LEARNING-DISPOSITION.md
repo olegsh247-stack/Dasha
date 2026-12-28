@@ -138,6 +138,6 @@ No new practical test is initiated by this disposition. If the user later commis
 - No PR, merge, new branch, Learning Log update, Competency Register update, or Actions/settings change is made.
 - The participant response remains a user-supplied record; no missing transcript or raw execution trace is reconstructed.
 - The repository quality workflow triggered by the preceding Evidence Review commit completed with Markdown lint and manifest/curriculum invariants successful, but the Markdown link-check job failed. This workflow result is separate from the Learning decision and does not change the Evidence Review verdict.
-- The new disposition must be read back from GitHub after commit to verify the saved content and blob SHA.
+- The new disposition was read back from GitHub after commit; its content, expected decision fields, and blob identity were checked.
 
-**Disposition status:** prepared and saved to the existing working branch; readback verification pending.
+**Disposition status:** saved and readback-verified in the existing working branch.
