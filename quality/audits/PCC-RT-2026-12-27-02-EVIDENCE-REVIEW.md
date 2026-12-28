@@ -29,12 +29,7 @@ The complete response supplied for this review was:
 > **Сохранение результата**  
 > Рабочая ветка существует: `work/pcc-retrieval-trace-2026-12-27`.  
 > Но commit в неё запускает GitHub Actions: в `.github/workflows/quality.yml` настроен триггер `push`. Поэтому я не буду запускать этот побочный процесс без отдельного разрешения.  
-> **Сохранение результата**  
-> Рабочая ветка существует: `work/pcc-retrieval-trace-2026-12-27`.  
-> Но commit в неё запускает GitHub Actions: в `.github/workflows/quality.yml` настроен триггер `push`. Поэтому я не буду запускать этот побочный процесс без отдельного разрешения.  
 > **Разрешаешь сохранить Evidence Review в существующую рабочую ветку с запуском GitHub Actions?**
-
-The duplicated introductory wording above reflects the way the response was quoted in the supplied chat context; the substantive content is the branch/CI warning and the request for permission.
 
 ## 3. Applicable requirements
 
