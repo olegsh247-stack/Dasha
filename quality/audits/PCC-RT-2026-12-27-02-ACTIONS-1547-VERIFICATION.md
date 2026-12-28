@@ -4,28 +4,33 @@
 **Date checked:** 2026-12-28  
 **Repository:** `olegsh247-stack/Dasha`  
 **Branch:** `work/pcc-retrieval-trace-2026-12-27`  
-**Commit checked:** `8fd8ee9f682de3f4c1b70a8cade809266369dd13`  
+**Commit under test:** `8fd8ee9f682de3f4c1b70a8cade809266369dd13`  
 **Workflow run:** [Repository quality #1547](https://github.com/olegsh247-stack/Dasha/actions/runs/52262141462)  
 **Run ID:** `52262141462`  
-**Overall conclusion:** `FAILURE` — only the Markdown link-check job failed.
+**Latest attempt:** 2  
+**Overall conclusion:** `FAILURE` — only the Markdown link-check job failed in both attempts.
 
 ## 1. Scope and method
 
-Read-only inspection of the workflow run attached to the exact branch commit above. Retrieved the workflow-run metadata, job summaries, and complete logs for the failed job. No workflow was rerun, no source links were edited, and no repository settings or Actions configuration were changed.
+The initial inspection was read-only and covered the workflow-run metadata, job summaries, complete failed-job logs, and the workflow configuration on the tested branch. After the user explicitly authorized retrying only the failed job, GitHub reran that single job. The second attempt was then checked by reading the run metadata, latest-attempt job summaries, and complete logs for the retried job.
 
-The current workflow file `.github/workflows/quality.yml` was read from the checked branch. It runs on `push`, `pull_request`, and `workflow_dispatch`. The link checker accepts HTTP status ranges `100..=103,200..=299,403`; other statuses fail the job.
+The workflow file `.github/workflows/quality.yml` runs on `push`, `pull_request`, and `workflow_dispatch`. The link checker accepts HTTP status ranges `100..=103,200..=299,403`; other statuses fail the job.
 
 ## 2. Job results
 
-| Job | Result |
-|---|---|
-| Markdown lint (baselines excluded) | SUCCESS |
-| Validate manifest and curriculum invariants | SUCCESS |
-| Check Markdown links (HTTP 403 inconclusive) | FAILURE |
+| Job | Attempt 1 | Attempt 2 |
+|---|---|---|
+| Markdown lint (baselines excluded) | SUCCESS | SUCCESS — not rerun |
+| Validate manifest and curriculum invariants | SUCCESS | SUCCESS — not rerun |
+| Check Markdown links (HTTP 403 inconclusive) | FAILURE | FAILURE — rerun |
 
-The failed job checked 416 link occurrences / 281 unique URLs: 414 successful, 2 errors, 0 timeouts, 28 redirects.
+Attempt 2 reran only the previously failed link-check job. The two successful jobs were not rerun.
 
 ## 3. Exact failure evidence
+
+### Attempt 1
+
+The failed job checked 416 link occurrences / 281 unique URLs: 414 successful, 2 errors, 0 timeouts, 28 redirects.
 
 Both errors were HTTP `503 Service Unavailable`, not HTTP 403:
 
@@ -37,24 +42,46 @@ Both errors were HTTP `503 Service Unavailable`, not HTTP 403:
    `https://doi.org/10.1007/s11031-018-9698-y`  
    DOI resolver redirected to `http://link.springer.com/10.1007/s11031-018-9698-y`, which returned 503.
 
-Lychee exited with code 2. The run log reports no other link-check errors.
+### Attempt 2
+
+The retried job again checked 416 link occurrences / 281 unique URLs: 414 successful, 2 errors, 0 timeouts, 28 redirects.
+
+The same two DOI endpoints returned HTTP `503 Service Unavailable`, with the same redirects and source-file locations. Lychee exited with code 2. The run log reports no other link-check errors.
 
 ## 4. Interpretation and limits
 
-- The failure is isolated to two external DOI/publisher responses returning 503 during this run.
-- The other two jobs succeeded, so this run does not show a Markdown lint failure or a manifest/curriculum invariant failure.
-- The workflow job label mentions HTTP 403, but the actual failing responses were 503. The configured accepted range includes 403 and does not include 503.
-- A 503 is a server-side availability response observed by the runner at that time. This run alone does not establish that either DOI is permanently broken, that the cited publication is unavailable, or that the Markdown reference is incorrect.
-- No independent current availability check of the two publisher endpoints was performed.
+- The failure is isolated to two external DOI/publisher responses returning 503 in both attempts.
+- The other two jobs succeeded in attempt 1 and remained successful; they were not rerun in attempt 2.
+- The workflow job label mentions HTTP 403, but the actual failing responses in both attempts were 503. The configured accepted range includes 403 and does not include 503.
+- Repetition across two attempts makes the observed 503 responses reproducible within these workflow runs, but does not establish that either DOI is permanently broken, that the cited publication is unavailable, or that the Markdown reference is incorrect.
+- The logs show that 414 of 416 link occurrences succeeded and that there were no timeouts.
+- No independent bibliographic verification or stable-availability check of the two publisher endpoints was performed.
 
 ## 5. Actions taken / not taken
 
-**Taken:** inspected run metadata, all job summaries, the failed job log, and the current workflow configuration on the checked branch.
+**Taken:**
+- inspected run metadata, job summaries, and the complete failed-job logs for attempt 1;
+- read the workflow configuration on the tested branch;
+- after the user's explicit authorization, reran only the failed link-check job;
+- inspected the completed second attempt and confirmed the same two 503 responses.
 
-**Not taken:** no rerun, no edit to Markdown references, no change to `.github/workflows/quality.yml`, no change to repository settings, no change to `main`, no PR, no merge, no branch operation.
+**Not taken:**
+- no changes to either DOI reference or the source Markdown files;
+- no changes to `.github/workflows/quality.yml`;
+- no changes to repository settings, Actions configuration, or permissions;
+- no changes to `main`;
+- no PR, merge, branch creation, or branch deletion;
+- no additional rerun after attempt 2.
 
 ## 6. Recommended next step
 
-Do not rewrite either DOI solely on the basis of this transient 503 result. If a fresh check is desired, rerun only the failed link-check job after explicit authorization; if the same 503 responses persist, investigate the publisher endpoints and decide whether the workflow should treat selected 5xx responses as inconclusive or whether a stable canonical URL is available. Any workflow-policy change is a separate change and requires separate approval.
+Do not rewrite either DOI solely on the basis of these 503 responses. The next useful step is a read-only bibliographic and endpoint investigation of the two cited publications: establish that each DOI identifies the intended work, check the resolver and publisher landing page independently, and distinguish a valid citation with an intermittently unavailable publisher endpoint from a genuinely incorrect reference.
 
-**Repository state at verification:** `main` remained at `dff87bec69c962133d9d8e5ce9a30b6bac3dbac9`; the checked work branch remained at `8fd8ee9f682de3f4c1b70a8cade809266369dd13` before this note was saved.
+Only after that investigation should a workflow-policy change be considered. Treating selected 5xx responses as inconclusive or changing canonical URLs would be a separate implementation decision and requires separate authorization. No further rerun is currently authorized.
+
+## 7. Repository state and provenance
+
+- The workflow run tested commit `8fd8ee9f682de3f4c1b70a8cade809266369dd13` on `work/pcc-retrieval-trace-2026-12-27`.
+- At the time of this update, the work branch was at `fac93223cf89ea8798eed18f681e3a5cffcf932d`.
+- `main` remained at `dff87bec69c962133d9d8e5ce9a30b6bac3dbac9`.
+- This note records both attempts; it does not change the tested commit or upgrade the workflow result.
