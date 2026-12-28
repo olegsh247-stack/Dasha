@@ -4,7 +4,7 @@
 **Protocol:** PCC Evidence Pilot — Draft 3  
 **Protocol path:** `quality/audits/PCC-EVIDENCE-PILOT-2026-12-28-PROTOCOL.md`  
 **Protocol Git blob SHA-1:** `d89fcf8413fa5d80c1e2a78adf6531be4da5ac83`  
-**Canonical text SHA-256:** `6e6825645a8ba8b1382e53918ae7f85b05f64a3a075d251b71e8cb2bb4754448`  
+**Canonical text SHA-256:** `5ca89321a286f1802d24a907b74a9e5a9e0e9b6ad0e412475e37f004c1c3694f`  
 **Approval date:** 2026-12-28 (UTC)  
 **Reviewer:** User / Reviewer (explicit approval in the project conversation)
 
