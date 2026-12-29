@@ -327,7 +327,7 @@
     "The resolved commit SHA is not returned inside each fetch_file response; the main commit is mapped from the stable main HEAD checked before extraction and immediately before the write.",
     "The receipts are records of observed connector responses, not independent provider-signed attestations.",
     "This is one procedural run. It does not establish repeatability, general PCC competence, autonomy, or a competency-level transition.",
-    "The substantive synthesis is pending user/reviewer review."
+    "The substantive synthesis was accepted by the user/reviewer on 2026-12-29; the procedural limitations listed above remain."
   ],
   "reviewer": {
     "status": "APPROVED",
