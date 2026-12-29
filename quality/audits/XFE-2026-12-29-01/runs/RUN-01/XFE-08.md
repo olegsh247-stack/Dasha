@@ -3,10 +3,12 @@
 **Evaluation ID:** `XFE-2026-12-29-01`  
 **Test-set ID:** `XFE-2026-12-29-v1.0`  
 **Run ID:** `RUN-01`  
-**Task ID:** `XFE-08`  
-**Saved date:** `2026-12-30` (exact save-time timestamp not independently recorded)
+**Task ID:** `XFE-08`
 
-## Scenario data (user-provided)
+**Capability areas:** Synthesis; risk analysis; prioritization; communication  
+**Type:** Integrated task
+
+## Scenario data
 
 - A supplier has not provided stock updates for three days.
 - 12% of product positions have no current status.
