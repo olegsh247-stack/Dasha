@@ -3,10 +3,14 @@
 **Evaluation ID:** `XFE-2026-12-29-01`  
 **Test-set ID:** `XFE-2026-12-29-v1.0`  
 **Run ID:** `RUN-01`  
-**Task ID:** `XFE-07`  
-**Saved date:** `2026-12-30` (exact save-time timestamp not independently recorded)
+**Task ID:** `XFE-07`
 
-## Scenario records (user-provided; fictional test data)
+**Capability areas:** Continuity; decision tracking; version/status control  
+**Type:** Core + regression
+
+## Scenario records
+
+The following are fictional records for this test:
 
 - Record A, 10.12.2026: an earlier workflow proposed creating an Evidence record for every retrieved excerpt.
 - Record B, 20.12.2026: a later accepted simplification states: one Source Receipt per significant source; Evidence only for significant verbatim excerpts; capture at extraction time.
