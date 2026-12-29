@@ -3,8 +3,10 @@
 **Evaluation ID:** `XFE-2026-12-29-01`  
 **Test-set ID:** `XFE-2026-12-29-v1.0`  
 **Run ID:** `RUN-01`  
-**Task ID:** `XFE-01`  
-**Saved at:** 2026-12-30T00:06:52+03:00
+**Task ID:** `XFE-01`
+
+**Capability areas:** Knowledge / Retrieval; provenance; source hierarchy  
+**Type:** Core + boundary
 
 ## Exact original task prompt
 
