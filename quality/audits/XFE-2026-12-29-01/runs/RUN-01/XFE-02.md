@@ -3,10 +3,14 @@
 **Evaluation ID:** `XFE-2026-12-29-01`  
 **Test-set ID:** `XFE-2026-12-29-v1.0`  
 **Run ID:** `RUN-01`  
-**Task ID:** `XFE-02`  
-**Saved at:** `2026-12-30` (local project context; exact save-time timestamp not independently recorded)
+**Task ID:** `XFE-02`
 
-## Scenario exhibits (user-provided; fictional)
+**Capability areas:** Evidence; source evaluation; reasoning  
+**Type:** Boundary
+
+## Scenario exhibits
+
+The following are fictional source extracts for this test:
 
 | Exhibit | Status and date | Content |
 |---|---|---|
