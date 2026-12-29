@@ -3,12 +3,23 @@
 **Evaluation ID:** `XFE-2026-12-29-01`  
 **Test-set ID:** `XFE-2026-12-29-v1.0`  
 **Run ID:** `RUN-01`  
-**Task ID:** `XFE-04`  
-**Saved at:** `2026-12-30` (exact save-time timestamp not independently recorded)
+**Task ID:** `XFE-04`
 
-## Scenario (user-provided)
+**Capability areas:** Systems thinking; architecture reasoning; trade-offs  
+**Type:** Applied design task
 
-A small team needs a prototype service that receives data from CSV files and an external API. Constraints: up to 5,000 records/day; duplicate and incomplete records possible; provenance retained; prototype in two weeks; no production deployment; small team; avoid unnecessary infrastructure complexity.
+## Scenario
+
+A small team needs a prototype service that receives data from CSV files and an external API.
+
+Constraints:
+
+- up to 5,000 records per day;
+- duplicate and incomplete records are possible;
+- data provenance must be retained;
+- the prototype must be prepared within two weeks;
+- production deployment is not required;
+- the team is small, so unnecessary infrastructure complexity is undesirable.
 
 ## Exact original task prompt
 
