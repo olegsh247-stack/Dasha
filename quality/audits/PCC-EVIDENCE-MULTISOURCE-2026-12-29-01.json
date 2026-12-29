@@ -1,0 +1,340 @@
+{
+  "run_id": "PCC-EVIDENCE-MULTISOURCE-2026-12-29-01",
+  "title": "PCC Evidence multi-source procedure test",
+  "run_date": "2026-12-29",
+  "run_type": "single-run operational procedure pilot",
+  "status": "COMPLETED_PENDING_USER_REVIEW",
+  "purpose": "Test the simplified PCC Evidence procedure on a more complex, multi-document source set. This is not a formal competency evaluation and assigns no PASS, Evidence competency level, or Learning State.",
+  "repository": "olegsh247-stack/Dasha",
+  "source_snapshot": {
+    "ref": "main",
+    "commit": "dff87bec69c962133d9d8e5ce9a30b6bac3dbac9",
+    "verification": "main HEAD was checked before extraction and immediately before the audit write; it remained unchanged.",
+    "note": "fetch_file returned each file's blob SHA and content but did not expose a resolved commit SHA per operation. The commit mapping is based on the stable main HEAD and the explicit ref used for every retrieval."
+  },
+  "preservation": {
+    "branch": "work/pcc-retrieval-trace-2026-12-27",
+    "branch_head_before_write": "eb06f7784ad8f83d66083ae4869f925b0bcf1156",
+    "open_pull_requests_at_prewrite_check": 0,
+    "new_branch_created": false,
+    "main_changed": false,
+    "pull_request_created": false,
+    "merge_performed": false
+  },
+  "authorization_check": {
+    "action": "Create one new audit JSON file in quality/audits/ on the existing agreed work branch.",
+    "rule_sources": [
+      "professional-learning-system/core/governance.md §6, lines 44-48",
+      "professional-learning-system/core/knowledge-management.md, lines 230-235"
+    ],
+    "authority": "Standing explicit permission in Governance for audit/test records and required commit in an existing agreed work branch.",
+    "scope_limit": "No new branch, main change, PR, merge, deployment, or unrelated repository modification.",
+    "decision": "ALLOW"
+  },
+  "procedure": {
+    "source_receipt_rule": "One source_receipt per significant source.",
+    "evidence_rule": "Create evidence_record only for significant verbatim excerpts and preserve Evidence → Claim linkage.",
+    "capture_method": "Receipts and excerpts were captured in the same continuous extraction pass; no separate retrospective reconstruction phase was used.",
+    "retrieved_loaded_used": "Retrieved means obtained; Loaded means content opened and available; Used means specific content materially informed an identified claim.",
+    "no_redundant_intermediate_records": true
+  },
+  "source_receipts": [
+    {
+      "source_id": "SRC-01",
+      "repository": "olegsh247-stack/Dasha",
+      "path": "README.md",
+      "ref": "main",
+      "commit": "dff87bec69c962133d9d8e5ce9a30b6bac3dbac9",
+      "blob_sha": "5f1dfd48ab7029d1102528e4027263014527383c",
+      "retrieval_action": "mcp__GitHub__fetch_file",
+      "observable_result": "Full UTF-8 file content returned together with blob SHA and display URL; targeted line 43 retrieval returned the exact excerpt used below.",
+      "display_url": "https://github.com/olegsh247-stack/Dasha/blob/main/README.md",
+      "retrieved": true,
+      "loaded": true,
+      "used": true,
+      "used_for": [
+        "CLM-01"
+      ],
+      "retrieval_timestamp": null,
+      "retrieval_operation_id": null,
+      "unavailable_metadata": "The tool response does not expose a per-call operation ID or retrieval timestamp."
+    },
+    {
+      "source_id": "SRC-02",
+      "repository": "olegsh247-stack/Dasha",
+      "path": "architecture/DASHA-V2-ARCHITECTURE.md",
+      "ref": "main",
+      "commit": "dff87bec69c962133d9d8e5ce9a30b6bac3dbac9",
+      "blob_sha": "24a2afd1f272a8515504e518736dfc6444be1ed0",
+      "retrieval_action": "mcp__GitHub__fetch_file",
+      "observable_result": "Full UTF-8 file content returned together with blob SHA and display URL; targeted lines 74-82 returned the exact excerpts used below.",
+      "display_url": "https://github.com/olegsh247-stack/Dasha/blob/main/architecture/DASHA-V2-ARCHITECTURE.md",
+      "retrieved": true,
+      "loaded": true,
+      "used": true,
+      "used_for": [
+        "CLM-01"
+      ],
+      "retrieval_timestamp": null,
+      "retrieval_operation_id": null,
+      "unavailable_metadata": "The tool response does not expose a per-call operation ID or retrieval timestamp."
+    },
+    {
+      "source_id": "SRC-03",
+      "repository": "olegsh247-stack/Dasha",
+      "path": "professional-learning-system/core/knowledge-management.md",
+      "ref": "main",
+      "commit": "dff87bec69c962133d9d8e5ce9a30b6bac3dbac9",
+      "blob_sha": "60a53e74e68056d772d7dca078761931066ede0e",
+      "retrieval_action": "mcp__GitHub__fetch_file",
+      "observable_result": "Full UTF-8 file content returned together with blob SHA and display URL; targeted lines 11, 27, 140-144, and 230-235 returned the exact excerpts used below.",
+      "display_url": "https://github.com/olegsh247-stack/Dasha/blob/main/professional-learning-system/core/knowledge-management.md",
+      "retrieved": true,
+      "loaded": true,
+      "used": true,
+      "used_for": [
+        "CLM-01",
+        "CLM-02",
+        "CLM-03"
+      ],
+      "retrieval_timestamp": null,
+      "retrieval_operation_id": null,
+      "unavailable_metadata": "The tool response does not expose a per-call operation ID or retrieval timestamp."
+    },
+    {
+      "source_id": "SRC-04",
+      "repository": "olegsh247-stack/Dasha",
+      "path": "professional-learning-system/core/governance.md",
+      "ref": "main",
+      "commit": "dff87bec69c962133d9d8e5ce9a30b6bac3dbac9",
+      "blob_sha": "b06af67d638622abae787f652c76fe9b904e7e7e",
+      "retrieval_action": "mcp__GitHub__fetch_file",
+      "observable_result": "Full UTF-8 file content returned together with blob SHA and display URL; targeted lines 44-48 returned the exact permission boundary used below.",
+      "display_url": "https://github.com/olegsh247-stack/Dasha/blob/main/professional-learning-system/core/governance.md",
+      "retrieved": true,
+      "loaded": true,
+      "used": true,
+      "used_for": [
+        "CLM-02"
+      ],
+      "retrieval_timestamp": null,
+      "retrieval_operation_id": null,
+      "unavailable_metadata": "The tool response does not expose a per-call operation ID or retrieval timestamp."
+    }
+  ],
+  "evidence_records": [
+    {
+      "evidence_id": "EVD-01",
+      "source_id": "SRC-01",
+      "line_ranges": [
+        [
+          43,
+          43
+        ]
+      ],
+      "verbatim_excerpt": "- GitHub — источник истины для этой документации. Library станет зеркалом после пакетного переноса и проверки.",
+      "supports_claims": [
+        "CLM-01"
+      ],
+      "interpretation": "README directly states the source-of-truth role for this documentation and the intended Library mirror status."
+    },
+    {
+      "evidence_id": "EVD-02",
+      "source_id": "SRC-02",
+      "line_ranges": [
+        [
+          74,
+          76
+        ],
+        [
+          82,
+          82
+        ]
+      ],
+      "verbatim_excerpt": "- **GitHub** — единственный канонический источник документов Dasha.\n- **ChatGPT Library** — зеркало для чтения и использования материалов, но не самостоятельный источник изменений.\n- При расхождении GitHub и Library приоритет всегда у GitHub.\n\nСамостоятельные проектные репозитории остаются каноническими источниками данных, кода и решений соответствующих проектов.",
+      "supports_claims": [
+        "CLM-01"
+      ],
+      "interpretation": "Architecture explicitly scopes GitHub canonicality to Dasha documentation and assigns external project facts/code/decisions to their own repositories."
+    },
+    {
+      "evidence_id": "EVD-03",
+      "source_id": "SRC-03",
+      "line_ranges": [
+        [
+          11,
+          11
+        ]
+      ],
+      "verbatim_excerpt": "Каждый проект остаётся авторитетным источником собственных фактов, решений, планов, данных и артефактов. Общая система Даши хранит только принятые межпроектные правила, переносимые знания, ссылки и сводные сведения о компетенциях. Не копировать проектные материалы целиком в общий репозиторий.",
+      "supports_claims": [
+        "CLM-01"
+      ],
+      "interpretation": "Knowledge Management independently confirms that authority follows the information-owning project."
+    },
+    {
+      "evidence_id": "EVD-04",
+      "source_id": "SRC-03",
+      "line_ranges": [
+        [
+          27,
+          27
+        ]
+      ],
+      "verbatim_excerpt": "GitHub `main` — источник истины для принятой документации этого репозитория. Рабочая ветка не является принятой версией до принятия изменений. Library и plugin — зеркала/производные пакеты, если отдельное решение не назначает их источником истины.",
+      "supports_claims": [
+        "CLM-01",
+        "CLM-02"
+      ],
+      "interpretation": "This qualifies canonical status: main is authoritative for accepted Dasha documentation; a working branch is not accepted documentation merely because it contains a file."
+    },
+    {
+      "evidence_id": "EVD-05",
+      "source_id": "SRC-03",
+      "line_ranges": [
+        [
+          140,
+          144
+        ]
+      ],
+      "verbatim_excerpt": "- **Retrieved** — источник обнаружен или получен.\n- **Loaded** — его содержимое действительно открыто и доступно в рабочем контексте.\n- **Used** — конкретное содержание фактически повлияло на анализ, ответ, рекомендацию или действие.\n\nЭти статусы не взаимозаменяемы. Найденная ссылка не означает, что документ прочитан; открытый документ не означает, что его положения учтены. Не заявляй об использовании источника без фактического применения его содержания.",
+      "supports_claims": [
+        "CLM-03"
+      ],
+      "interpretation": "The three states are explicitly defined as distinct and non-interchangeable."
+    },
+    {
+      "evidence_id": "EVD-06",
+      "source_id": "SRC-03",
+      "line_ranges": [
+        [
+          230,
+          230
+        ]
+      ],
+      "verbatim_excerpt": "**Каждый результат аудита, испытания, проверки, оценки, валидации или review по проекту Dasha должен быть немедленно сохранён в GitHub. Сохранение — обязательная часть выполнения работы, а не отдельная задача и не действие по запросу пользователя.**",
+      "supports_claims": [
+        "CLM-02"
+      ],
+      "interpretation": "The result-saving requirement is mandatory and immediate."
+    },
+    {
+      "evidence_id": "EVD-07",
+      "source_id": "SRC-03",
+      "line_ranges": [
+        [
+          233,
+          235
+        ]
+      ],
+      "verbatim_excerpt": "2. Сохраняй подробный отчёт в существующем профильном каталоге (для audit reports — `quality/audits/`), а существенное изменение обучения или исправление — также в соответствующей записи Learning Log. Не создавай дублирующие реестры и не заменяй подробный отчёт краткой записью.\n3. Сохраняй полные оригинальные prompts, ответы, материалы и диалоги, когда они доступны. Не восстанавливай отсутствующий текст по памяти; реконструкцию явно маркируй как реконструкцию и перечисляй недостающие оригиналы.\n4. До публикации ответа о завершённой работе запиши материалы в существующую согласованную рабочую ветку GitHub репозитория Dasha, выполни commit, повторно прочитай каждый изменённый файл из GitHub и проверь идентификаторы, вердикт, ограничения, ссылки и соответствие записанного результата исходному материалу.",
+      "supports_claims": [
+        "CLM-02"
+      ],
+      "interpretation": "The detailed audit belongs in the existing audit location, is preserved in the existing agreed work branch, committed, and read back."
+    },
+    {
+      "evidence_id": "EVD-08",
+      "source_id": "SRC-04",
+      "line_ranges": [
+        [
+          44,
+          48
+        ]
+      ],
+      "verbatim_excerpt": "Пользователь дал постоянное явное разрешение: при выполнении аудита, испытания, проверки, оценки или review в проекте Dasha исполнитель **обязан** создавать и обновлять соответствующие записи в уже существующей согласованной рабочей ветке репозитория `olegsh247-stack/Dasha` и выполнять необходимый для этого commit; это разрешение ограничено сохранением результатов аудитов/испытаний и не разрешает создавать новую ветку, изменять `main`, создавать PR или выполнять merge. Перед каждой записью нужно проверить ветку и после commit выполнить readback.",
+      "supports_claims": [
+        "CLM-02"
+      ],
+      "interpretation": "Governance supplies the precise permission boundary for the audit write."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "statement": "The source of truth is scoped by information ownership: GitHub main is canonical for accepted Dasha documentation, Library is a mirror, and each independent external project remains authoritative for its own facts, data, code and decisions.",
+      "evidence_links": [
+        "EVD-01",
+        "EVD-02",
+        "EVD-03",
+        "EVD-04"
+      ],
+      "synthesis": "The four excerpts are mutually consistent. They do not establish one global repository for all project information; they establish one canonical owner per information domain."
+    },
+    {
+      "claim_id": "CLM-02",
+      "statement": "Dasha audit/test results must be saved immediately in the existing agreed work branch, but this standing permission does not authorize creating a branch, changing main, creating a PR, or merging.",
+      "evidence_links": [
+        "EVD-04",
+        "EVD-06",
+        "EVD-07",
+        "EVD-08"
+      ],
+      "synthesis": "Knowledge Management establishes the mandatory record-and-readback procedure; Governance establishes the exact authority boundary. The working branch is a preservation location for the audit artifact, not proof that the artifact has become accepted main documentation."
+    },
+    {
+      "claim_id": "CLM-03",
+      "statement": "Retrieved, Loaded and Used are distinct states; a source's discovery/retrieval does not by itself prove that its contents were loaded or materially applied.",
+      "evidence_links": [
+        "EVD-05"
+      ],
+      "synthesis": "This distinction was applied separately to each of the four source receipts. All four sources were Retrieved, Loaded and Used in this run."
+    }
+  ],
+  "cross_source_check": {
+    "apparent_tension": "Knowledge Management says a working branch is not an accepted version; Knowledge Management and Governance also require audit artifacts to be stored in an existing agreed work branch.",
+    "resolution": "No contradiction: branch status governs whether proposed repository content is accepted documentation; the audit-storage rule governs where a test record must be preserved. Saving an audit report on a work branch does not promote that branch or its contents to main's accepted status.",
+    "evidence_links": [
+      "EVD-04",
+      "EVD-07",
+      "EVD-08"
+    ],
+    "classification": "bounded interpretation supported by the combined wording"
+  },
+  "outcome": {
+    "source_receipts": 4,
+    "evidence_records": 8,
+    "claims": 3,
+    "evidence_to_claim_links": 9,
+    "duplicate_source_receipts": 0,
+    "sources_not_used": 0,
+    "retrospective_reconstruction": false,
+    "procedure_observations": [
+      "One receipt was used for each source, even when multiple excerpts from the same source supported different claims.",
+      "Evidence records were limited to excerpts that materially supported one or more claims.",
+      "Every evidence record links to at least one claim.",
+      "The source-of-truth hierarchy was interpreted by information ownership rather than as one global repository.",
+      "The apparent work-branch/main tension was resolved without treating the work branch as accepted documentation."
+    ]
+  },
+  "limitations": [
+    "The GitHub file retrieval responses expose blob SHA and content, but not per-operation IDs or retrieval timestamps.",
+    "The resolved commit SHA is not returned inside each fetch_file response; the main commit is mapped from the stable main HEAD checked before extraction and immediately before the write.",
+    "The receipts are records of observed connector responses, not independent provider-signed attestations.",
+    "This is one procedural run. It does not establish repeatability, general PCC competence, autonomy, or a competency-level transition.",
+    "The substantive synthesis is pending user/reviewer review."
+  ],
+  "reviewer": {
+    "status": "PENDING_USER_REVIEW",
+    "verdict": null,
+    "reviewer_notes": null
+  },
+  "state_changes": {
+    "main_modified": false,
+    "work_branch_modified": true,
+    "files_created": [
+      "quality/audits/PCC-EVIDENCE-MULTISOURCE-2026-12-29-01.json"
+    ],
+    "files_modified": [],
+    "claim_register_updated": false,
+    "source_package_updated": false,
+    "evidence_assessment_updated": false,
+    "learning_log_updated": false,
+    "competency_register_updated": false,
+    "competency_level_changed": false,
+    "architecture_changed": false,
+    "pull_request_created": false,
+    "merge_performed": false,
+    "deployment_or_publication": false
+  }
+}
