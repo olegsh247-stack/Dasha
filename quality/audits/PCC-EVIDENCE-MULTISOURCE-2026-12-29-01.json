@@ -151,11 +151,26 @@
           82
         ]
       ],
-      "verbatim_excerpt": "- **GitHub** — единственный канонический источник документов Dasha.\n- **ChatGPT Library** — зеркало для чтения и использования материалов, но не самостоятельный источник изменений.\n- При расхождении GitHub и Library приоритет всегда у GitHub.\n\nСамостоятельные проектные репозитории остаются каноническими источниками данных, кода и решений соответствующих проектов.",
       "supports_claims": [
         "CLM-01"
       ],
-      "interpretation": "Architecture explicitly scopes GitHub canonicality to Dasha documentation and assigns external project facts/code/decisions to their own repositories."
+      "interpretation": "Architecture explicitly scopes GitHub canonicality to Dasha documentation and assigns external project facts/code/decisions to their own repositories.",
+      "verbatim_excerpts": [
+        {
+          "line_range": [
+            74,
+            76
+          ],
+          "text": "- **GitHub** — единственный канонический источник документов Dasha.\n- **ChatGPT Library** — зеркало для чтения и использования материалов, но не самостоятельный источник изменений.\n- При расхождении GitHub и Library приоритет всегда у GitHub."
+        },
+        {
+          "line_range": [
+            82,
+            82
+          ],
+          "text": "Самостоятельные проектные репозитории остаются каноническими источниками данных, кода и решений соответствующих проектов. Это не нарушает правило единого источника истины: у каждого типа информации есть свой назначенный канонический источник."
+        }
+      ]
     },
     {
       "evidence_id": "EVD-03",
