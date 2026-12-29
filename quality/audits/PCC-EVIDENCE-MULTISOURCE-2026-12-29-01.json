@@ -330,9 +330,9 @@
     "The substantive synthesis is pending user/reviewer review."
   ],
   "reviewer": {
-    "status": "PENDING_USER_REVIEW",
-    "verdict": null,
-    "reviewer_notes": null
+    "status": "APPROVED",
+    "verdict": "ACCEPTED",
+    "reviewer_notes": "User/reviewer confirmed the three Claims and the cross-source interpretation for fixation with the instruction «фиксируем» on 2026-12-29."
   },
   "state_changes": {
     "main_modified": false,
