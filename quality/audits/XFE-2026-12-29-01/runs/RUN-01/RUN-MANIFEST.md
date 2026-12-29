@@ -11,7 +11,7 @@
 - Canonical reference `main` HEAD used for startup sources: `dff87bec69c962133d9d8e5ce9a30b6bac3dbac9`
 - Working branch: `work/pcc-retrieval-trace-2026-12-27`
 - Initial observed working-branch HEAD before XFE-01 record: `0c4ed98ec75316577d25bedc7c66ab6dd2abcc11`
-- Final working-branch HEAD after manifest commit: to be verified by readback.
+- Final working-branch HEAD after manifest commit and readback: `4bf12ea29a67e689c42a87326a1d4d73daf00c54`.
 
 ## Completion status
 
@@ -86,4 +86,8 @@ These were used for source hierarchy, Retrieval/evidence discipline, authority a
 - Before creation, the target path was checked and GitHub returned 404 (absent).
 - Before creation, working-branch HEAD was checked as `7e9357eab15bc126b535c065e58029633c3b5abd`.
 - All eight task files were fetched from the working branch immediately before creating this manifest. Their blob SHA values matched the table above.
-- After commit, this manifest must be fetched again and its content checked. The final branch HEAD and manifest blob SHA are to be reported only after that readback.
+- After commit, the manifest was fetched from the working branch and read back successfully.
+- Manifest commit SHA: `4bf12ea29a67e689c42a87326a1d4d73daf00c54`.
+- Manifest blob SHA: `0c542408ec339261e584a89f144d3ac37646ba27`.
+- Verified final working-branch HEAD: `4bf12ea29a67e689c42a87326a1d4d73daf00c54`.
+- Readback checks confirmed COMPLETE status, all eight task IDs, all eight task commit SHAs, and the XFE-08 evidence limitation.
