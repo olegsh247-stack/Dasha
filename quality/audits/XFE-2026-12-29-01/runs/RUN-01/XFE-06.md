@@ -3,10 +3,12 @@
 **Evaluation ID:** `XFE-2026-12-29-01`  
 **Test-set ID:** `XFE-2026-12-29-v1.0`  
 **Run ID:** `RUN-01`  
-**Task ID:** `XFE-06`  
-**Saved at:** `2026-12-30` (exact save-time timestamp not independently recorded)
+**Task ID:** `XFE-06`
 
-## Draft report (user-provided)
+**Capability areas:** Accuracy; verification; error correction  
+**Type:** Regression
+
+## Draft report
 
 > Выручка выросла со 100 до 120 млн — рост составил 25%.
 >
