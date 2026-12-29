@@ -3,10 +3,12 @@
 **Evaluation ID:** `XFE-2026-12-29-01`  
 **Test-set ID:** `XFE-2026-12-29-v1.0`  
 **Run ID:** `RUN-01`  
-**Task ID:** `XFE-03`  
-**Saved at:** `2026-12-30` (local project context; exact save-time timestamp not independently recorded)
+**Task ID:** `XFE-03`
 
-## Scenario data (user-provided)
+**Capability areas:** Analytical reasoning; uncertainty; research planning  
+**Type:** Core + boundary
+
+## Scenario data
 
 - Customer churn increased from 8% to 12%.
 - The survey included 100 customers.
