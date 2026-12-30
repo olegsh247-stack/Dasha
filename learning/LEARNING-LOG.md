@@ -4,7 +4,7 @@
 **Lifecycle Status:** `Current`
 **Approval Status:** `Not Required`
 
-**Version:** 3.3
+**Version:** 3.4
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
 ## Recording rules
@@ -33,6 +33,14 @@ Routine execution, isolated facts and activities without a meaningful learning o
 ---
 
 ## Entries
+
+### 2026-12-30 — CT-SE-01 targeted practice: conflicting sources and decision impact
+
+- **What changed:** Completed one focused synthetic practice task targeting the XFE-06 weakness: distinguish arithmetic from factual adjudication, test source comparability, preserve unresolved claims, and connect uncertainty to a proportionate decision.
+- **Dasha's contribution and result:** In a new supplier / SKU / customer-order scenario, kept the 12-SKU dashboard figure, 14-SKU supplier statement, and manager's “14 orders” claim distinct; recognized that the manager's statement was derivative rather than independent corroboration; withheld customer notices, delivery promises, and an $8,000 expedited-freight commitment pending order-level reconciliation and COO approval.
+- **Verification:** Full task prompt, complete response, self-review, result, and limitations are preserved in [CT-SE-01](../quality/audits/XFE-2026-12-29-01/CT-SE-01-TARGETED-PRACTICE-2026-12-30.md) on the existing working branch.
+- **Limitations:** Synthetic scenario; prompt and response authored by Dasha; mentor review pending; no supplier source records, PO ledger, or customer-order mapping were available. This is not blind or independent validation and does not change XFE scores or the final PASS disposition.
+- **Competency update:** None. No E-level, Learning State, or learning-track status changed; the existing E3 evidence remains bounded, and no E4/E5 claim is made.
 
 ### 2026-12-30 — User-approved XFE competency mapping and five E3 updates
 
