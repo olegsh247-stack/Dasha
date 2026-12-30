@@ -208,4 +208,21 @@ This report is an audit/test record only. It does not modify:
 
 The only authorized repository writes for this task are this report and the corresponding Package 2 parent-review follow-up, using the existing agreed branch. No new branch, PR, merge, main update, settings/permissions change, deployment or external-project action is authorized or performed.
 
-Post-write readback of every changed file and a CI check against the exact final commit are required before this test record is considered saved and verified.
+Post-write GitHub readback confirmed this report and the parent review were saved. The CI status for the resulting documentation commit is recorded in §8 below; a readback-confirmed file is not represented as CI-passing when the workflow did not produce usable job execution evidence.
+
+
+## 8. Persistence and final CI status
+
+**GitHub readback:** PASS. The report and Package 2 parent review were re-fetched from the existing working branch after their commits. The report blob at the first persistence checkpoint was `edafe462bdab4423f3d5f1fc4b8ada48be73d990`; the parent-review blob was `8eef538d05d94b99ea0ac99d1ef9a8a83af180b9`.
+
+**Final documentation commit CI:** `INCONCLUSIVE — WORKFLOW JOBS FAILED BEFORE VISIBLE STEPS`.
+
+- Run: [52785259223](https://github.com/olegsh247-stack/Dasha/actions/runs/52785259223)
+- Exact head: `f328a93613cdf53a7bbe66a3c1ccf21d81e3c48a`
+- Attempt 1: all three jobs concluded `failure`; job step lists were empty.
+- Attempt 2: the failed jobs were retried once; all three again concluded `failure`, with no step records.
+- The GitHub job-log endpoint returned `404 BlobNotFound` for all three jobs. No actionable step output or source-specific failure message was available.
+- Cause: **unknown**. The available evidence does not establish whether this was runner/workflow infrastructure or a content-related failure. No cause is inferred.
+- The earlier successful run `52783015071` was on the preceding commit `cb55792a571dc0dc80f04b09b4300760c1500c41`; it does not validate the later documentation commit.
+
+Accordingly, the test artifacts are **saved and readback-verified**, but CI validation of commit `f328a936...` is **not verified**. No further Actions rerun was performed. This CI limitation does not change the 12/12 source-chain assertions or justify an M3/M4 upgrade.

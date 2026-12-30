@@ -441,3 +441,16 @@ Twelve cross-interface assertions passed after a first-pass literal-string match
 The Implementation & Verification Map still cites the earlier working-branch inventory snapshot `20ae456...`, while the live branch at test start was `cb55792...`. The Map was not edited; refreshing its inventory and maturity claims is a separate follow-up.
 
 No Learning Log, Competency Register, normative Architecture 2, Functional Interface Matrix, Implementation & Verification Map, Governance, `main`, repository settings, or external project was changed by this test. Package 2 remains `PARTIAL — BOUNDED REVIEW CLOSED WITH LIMITATIONS`; no system-wide M3/M4 claim is made.
+
+
+### 16.1. CI verification limitation for the follow-up commit
+
+GitHub readback of the test report and this parent review succeeded. However, the repository-quality workflow for exact documentation commit `f328a93613cdf53a7bbe66a3c1ccf21d81e3c48a` did not yield a conclusive result:
+
+- Run [52785259223](https://github.com/olegsh247-stack/Dasha/actions/runs/52785259223), attempt 1: all three jobs failed before any visible step records.
+- One retry of the failed jobs (attempt 2) produced the same result.
+- GitHub's job-log endpoint returned `404 BlobNotFound` for each job; no step-level failure reason was available.
+- The cause is unknown. No claim is made that this is a runner outage or a Markdown/content defect.
+- Earlier run `52783015071` passed on the preceding commit `cb55792...`, not on the final documentation commit.
+
+**Disposition:** files are saved and readback-verified; CI validation of `f328a936...` remains inconclusive. No further Actions rerun was performed. This does not alter the M3 partial / M4 not established conclusion or Package 2's PARTIAL status.
