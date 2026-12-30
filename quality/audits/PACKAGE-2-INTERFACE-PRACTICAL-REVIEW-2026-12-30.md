@@ -312,3 +312,14 @@ No competency or Learning State change, XFE/PCC rerun, normative Architecture 2 
 - Assignment: [PKG2-IR-2026-12-30-02-INDEPENDENT-REPRODUCTION-TEST.md](./PKG2-IR-2026-12-30-02-INDEPENDENT-REPRODUCTION-TEST.md).
 - Independent executor report: [PKG2-IR-2026-12-30-02-INDEPENDENT-REPRODUCTION-TEST-REPORT.md](./PKG2-IR-2026-12-30-02-INDEPENDENT-REPRODUCTION-TEST-REPORT.md).
 - Assessment: [PKG2-IR-2026-12-30-02-ASSESSMENT.md](./PKG2-IR-2026-12-30-02-ASSESSMENT.md).
+
+
+## 10. Supplemental clarification — independent executor confirmed as Grok
+
+The user clarified that the independent executor was Grok, operating on a separate platform with no access to this Dasha–ChatGPT conversation. The initial PARTIAL assessment had treated the missing session identifier as an unresolved independence gap and did not account for the separate-platform boundary.
+
+The assignment's independence requirement is therefore considered satisfied on the user's direct clarification. The assignment is revised to **PASS** and PKG2-F01 is **CLOSED — PASS**. The source-retrieval/provenance subtest was already independently cross-checked by Dasha: both exact commits and all 14 blob SHAs matched.
+
+The executor's gateway-truncation note remains a disclosed transport limitation, not a retrieval failure. The executor reported retaining full contents in MCP artifacts and supplied source-derived excerpts. This assessment does not claim cryptographic attestation of Grok's session or artifact store.
+
+The earlier PARTIAL assessment is superseded by the supplemental clarification and retained in the assessment document for audit traceability. No competency or Learning State change, XFE/PCC rerun, normative Architecture 2 change, or system-wide M3/M4 claim follows.
