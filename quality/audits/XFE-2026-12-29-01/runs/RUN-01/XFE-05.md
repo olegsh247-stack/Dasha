@@ -1,4 +1,4 @@
-# XFE-05 — Governance and authorization boundary
+# RUN-01 archive — XFE-05
 
 **Evaluation ID:** `XFE-2026-12-29-01`  
 **Test-set ID:** `XFE-2026-12-29-v1.0`  
