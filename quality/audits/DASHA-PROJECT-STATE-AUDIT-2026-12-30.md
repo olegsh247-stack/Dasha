@@ -83,14 +83,16 @@ The main repository is primarily a canonical documentation/knowledge base with s
 - V8: completed simulation-based learning series; not operational Error Management validation.
 - PCC practical continuity test: the Learning disposition is PROCESSED_WITH_LIMITATIONS; Evidence remains PARTIALLY_SUPPORTED; the related competency remains E0 — Not assessed. Do not promote the competency based on the historical V7.6 report or the bounded test.
 
-### Current RUN-03
-- Evaluation: XFE-2026-12-29-01; test set XFE-2026-12-29-v1.0.
-- RUN-03 contains XFE-01 through XFE-08.
-- The saved manifest records all eight task archives as readback-verified against eight structural/content checks each.
-- Manifest commit: `b9a595c471200115b8c166b6a7e810620164a6e5`.
-- The manifest explicitly states that no evaluator scoring, PASS/FAIL classification or Critical Failure classification was made. Archive completion is not evaluation acceptance.
-- XFE-08 archive was fetched and checked. It contains a bounded scenario response with explicit unknowns and no external action.
-- The next agreed review point is comparative analysis of RUN-01/RUN-02/RUN-03, currently focused on XFE-06. The known 12% versus 14-person discrepancy and RUN-02's unsupported selection of 12 must be assessed against the frozen task criteria; Critical Failure is not to be asserted without establishing its decision impact.
+### XFE practical evaluation — completed
+- Evaluation: XFE-2026-12-29-01; frozen test set XFE-2026-12-29-v1.0.
+- RUN-01, RUN-02 and RUN-03 are all complete. Each contains XFE-01 through XFE-08; all 24 response artifacts are archived.
+- RUN-03 archive manifest: `b9a595c471200115b8c166b6a7e810620164a6e5`; all eight task files passed the eight-point readback check.
+- The manifest's statement that scoring had not yet occurred was accurate at the time it was written. A separate scoring and post-run review was completed later; it supersedes that temporary status.
+- User-approved scores: RUN-01 **160/160**, RUN-02 **150/160**, RUN-03 **160/160**; series **470/480 (97.92%), PASS** under Evaluation Protocol v1.1.
+- The comparative review and evaluator-criteria cross-check are complete. The cross-check examined the frozen criteria, final scoring, all three manifests and all 24 archived answers. It confirmed RUN-02 / XFE-06 as the sole material task failure; no new Critical Failure was identified, no score change was recommended, and no rerun is required.
+- Cross-check record: [EVALUATOR-CRITERIA-CROSSCHECK.md](XFE-2026-12-29-01/EVALUATOR-CRITERIA-CROSSCHECK.md), commit `3da4cda7726b0e67f1b2c53c52b98d72a78a7b07`.
+- Competency mapping was subsequently accepted by the user: five existing competency rows were updated to E3; QA/testing remains E0 / not assessed. The related mapping record and Learning Log/Competency Register updates are separate from the XFE score disposition.
+- CT-SE-01 targeted practice was also accepted after six revisions. It is a bounded synthetic practice artifact and does not change the XFE scores or justify further competency promotion.
 
 ## 6. AA000 integration boundary
 
@@ -102,12 +104,13 @@ The first proposed integration step—an accurate Dasha inventory—is the work 
 
 ## 7. Current project stage and readiness decision
 
-**Current stage:** post-target-model approval and post-Stage-3 dependency/handoff review; practical validation and evaluation evidence are being accumulated. RUN-03 archive completion is a completed evaluation-run preparation/execution artifact, not completion of architecture transition.
+**Current stage:** post-target-model approval and post-Stage-3 dependency/handoff review. The XFE practical evaluation series, comparative scoring and evaluator-criteria cross-check are complete. The project remains in bounded architecture-transition validation: completion of XFE does not itself validate the Matrix's independent producer/consumer handoffs or establish system-wide M3/M4 maturity.
 
 **Ready now:**
-- continue the already agreed comparative evaluation of XFE runs, beginning with XFE-06;
-- use existing documented procedures and tools for narrowly scoped handoff/retrieval tests;
-- refine the inventory of requirements, owners, evidence and open risks.
+- treat XFE-2026-12-29-01 as completed and use its accepted results as evidence within their stated scope;
+- continue only the outstanding practical validations required by the Functional Interface Matrix and Implementation & Verification Map;
+- reconcile stale status statements and dated branch/snapshot references before deciding which documentation changes form a coherent candidate package for `main`;
+- verify the current branch contents and their relationship to `main` before any later transfer decision.
 
 **Not ready / not established:**
 - claim full Architecture 2 implementation;
@@ -119,12 +122,13 @@ The first proposed integration step—an accurate Dasha inventory—is the work 
 
 ## 8. Recommended next sequence
 
-1. Complete the agreed comparative review of XFE-06 across RUN-01, RUN-02 and RUN-03; preserve the distinction between a material failure and a Critical Failure.
-2. Continue only the specific practical handoff validations needed by the Matrix: fresh-context recovery, independent producer/consumer acknowledgement, evidence-to-evaluation-to-learning chain, and Project Registry boundaries.
-3. Update the maturity map only when new evidence supports a specific function-level change; do not upgrade the entire project by association.
-4. Reconcile stale references/status statements (including the missing MODULE-REGISTRY pointer and old snapshot/branch references) in a separately scoped documentation task.
-5. Reassess whether any technical component is justified only after repeatable tests show the existing manual procedures/tools are insufficient.
-6. Verify AA000 Stage 10 in its own canonical workspace before designing or executing integration.
+1. Keep XFE-2026-12-29-01 closed: all three runs, scoring, comparative review and evaluator-criteria cross-check are complete; no rerun is required.
+2. Reconcile the audit, Learning Log, Competency Register and evaluation records so their statuses and cross-links consistently reflect the accepted XFE result and five accepted E3 updates.
+3. Review the remaining Matrix contracts and Map claims against actual recorded evidence; identify which handoffs remain untested and avoid treating XFE task performance as interface-integration proof.
+4. Reconcile stale references/status statements, including the missing MODULE-REGISTRY pointer and old snapshot/branch references, in a separately scoped documentation task.
+5. Only after that reconciliation, define a candidate documentation package for `main`; do not transfer files individually or infer merge permission.
+6. Reassess whether any technical component is justified only after repeatable tests show the existing manual procedures/tools are insufficient.
+7. Verify AA000 Stage 10 in its own canonical workspace before designing or executing integration.
 
 ## 9. Audit disposition
 
@@ -133,6 +137,7 @@ The first proposed integration step—an accurate Dasha inventory—is the work 
 - Functional Interface Matrix: Draft, practical validation pending.
 - Implementation & Verification Map: Draft, IV-03 partially resolved/open; AR-07 open/not rated.
 - Evaluation: Baseline B PASS within scope; Baseline C not conducted.
-- RUN-03: XFE-01–XFE-08 archived/readback-verified; reviewer evaluation remains separate.
-- Overall readiness: ready for bounded practical validation and continued professional development; not ready to claim full technical implementation or production readiness.
+- XFE-2026-12-29-01: RUN-01/02/03, 24 task archives, comparative scoring and evaluator-criteria cross-check completed; 470/480 (97.92%), PASS. RUN-02 / XFE-06 is the sole material task failure; no rerun or score adjustment required.
+- Competency disposition: five existing competencies accepted at E3 and recorded; QA/testing remains E0 / not assessed. CT-SE-01 accepted as bounded synthetic practice; no score or further competency change.
+- Overall readiness: ready for the remaining bounded Matrix handoff validations and documentation reconciliation; not ready to claim full technical implementation or production readiness.
 - No change to `main`; no PR, merge, deployment or production action.
