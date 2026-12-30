@@ -152,7 +152,7 @@ The cases show that identifiers, role boundaries, dispositions and limitations c
 |---|---|
 | Type | RISK |
 | Evidence state | CONFIRMED |
-| Lifecycle | CLOSED — LIMITED OPERATIONAL CASE VERIFIED |
+| Lifecycle | CLOSED — PASS |
 | Severity | MEDIUM |
 | Scope | Independent Reproducibility / Continuity |
 | Evidence | PCC-RT-2026-12-28-01 Evidence Review; this review's current-session retrieval trace |
@@ -193,7 +193,7 @@ The cases show that identifiers, role boundaries, dispositions and limitations c
 |---|---|
 | Type | RISK |
 | Evidence state | CONFIRMED |
-| Lifecycle | OPEN |
+| Lifecycle | CLOSED — LIMITED OPERATIONAL CASE VERIFIED |
 | Severity | NOT_RATED |
 | Scope | Error Management |
 | Evidence | [PKG2-F04 operational Error Management test](./PKG2-F04-ERROR-MANAGEMENT-TEST-2026-12-30.md); CI failure run 50903961379; corrective commit 5994801fac6fa5d79e448288de27e5624a56c8e5; successful retest run 50904124958 |
