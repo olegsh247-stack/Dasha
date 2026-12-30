@@ -34,6 +34,14 @@ Routine execution, isolated facts and activities without a meaningful learning o
 
 ## Entries
 
+### 2026-12-30 — XFE-06: distinguish arithmetic correction from source-data adjudication
+
+- **What changed:** Added a durable correction: arithmetic can establish the consequence of supplied figures, but cannot by itself determine which of two conflicting source claims is factually correct. When primary evidence is unavailable, preserve the discrepancy as unresolved, do not silently select a value, and do not declare the report internally consistent.
+- **Dasha's contribution and result:** Identified the RUN-02 XFE-06 failure: calculated 12 respondents from 12% but discarded the conflicting 14-person statement without primary evidence, then declared the report consistent. Applied the corrected rule in a focused retest: corrected revenue growth to 20%, churn arithmetic to 43.2 customer-equivalents with an integer-count caveat, retained the 12% / 14-person discrepancy as unresolved, and rejected the original consistency claim.
+- **Verification:** The dated operating correction was appended to `continuity/CORRECTIONS-AND-STANDARDS.md`. Focused retest record: `quality/audits/XFE-2026-12-29-01/XFE-06-REGRESSION-RETEST-2026-12-30-01.md`. Both records were read back from the working branch after commit.
+- **Limitations:** The retest was not blind: RUN-02's archived answer and the identified defect were already available in the continuing conversation context. It is not a fourth independent run, does not change the frozen test set or original three-run denominator, and is not an independent reviewer assessment. No underlying survey or customer records were available.
+- **Competency update:** None. No competency level, Learning State, or Evidence Level changed. Original RUN-02 remains preserved unchanged.
+
 ### 2026-12-22 — Integrated Governance / Workflow / Error Management / Continuity handoff review
 
 - **What changed:** Reconstructed a real repository-invariant failure as a bounded cross-functional test. The review distinguished a successfully corrected CI incident from the missing durable Governance decision record and task-level Workflow acknowledgement.
