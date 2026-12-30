@@ -132,11 +132,11 @@ The first proposed integration step—an accurate Dasha inventory—is the work 
 
 ## 10. Working-branch and transfer assessment
 
-- Current working branch: `work/pcc-retrieval-trace-2026-12-27`; branch head at this review: `6f942952c33b26cea5cbe87f356b6d6d518a4067`.
-- Comparison with current `main` (`dff87bec69c962133d9d8e5ce9a30b6bac3dbac9`): branch is **108 commits ahead, 0 behind**, with **51 net changed files** (48 added, 3 modified).
+- Current working branch: `work/pcc-retrieval-trace-2026-12-27`; branch head at this review: `36c0513e1b892383d92d23b34fff05fe8514b046`.
+- Comparison with current `main` (`dff87bec69c962133d9d8e5ce9a30b6bac3dbac9`): branch is **109 commits ahead, 0 behind**, with **51 net changed files** (48 added, 3 modified).
 - The net changes group into: PCC evidence-pilot/test records; the complete XFE instruction, RUN-01/02/03 archives, final evaluation, evaluator cross-check, regression retest, competency mapping and targeted practice; plus updates to Continuity Corrections, Competency Register and Learning Log. This is a multi-workstream documentation package, not a single-file change.
 - The branch diff does **not** change Architecture 2, the Functional Interface Matrix or the Implementation & Verification Map. The XFE evaluation therefore must not be represented as completion of the Matrix's outstanding interface-validation work.
-- Latest repository quality workflow on the branch head: [run 52726712530](https://github.com/olegsh247-stack/Dasha/actions/runs/52726712530) — **FAIL**. Markdown link check passed; Markdown lint failed; manifest/curriculum invariant validation failed. The run's link-check result is not conclusive for URLs returning HTTP 403. This is a release-readiness blocker for transferring the full branch package; it must be diagnosed rather than bypassed.
+- Latest repository quality workflow on the branch head: [run 52726890874](https://github.com/olegsh247-stack/Dasha/actions/runs/52726890874) — **FAIL**. Markdown link check passed; Markdown lint failed; manifest/curriculum invariant validation failed. The run's link-check result is not conclusive for URLs returning HTTP 403. This is a release-readiness blocker for transferring the full branch package; it must be diagnosed rather than bypassed.
 - **Transfer recommendation:** do not merge the entire branch as one undifferentiated change. First resolve the two failing quality checks and review the 51-file net diff by workstream. Then define a bounded documentation package with explicit inclusion/exclusion and readback checks. No PR, merge, or `main` change is authorized by this audit.
 
 ## 9. Audit disposition
@@ -150,3 +150,39 @@ The first proposed integration step—an accurate Dasha inventory—is the work 
 - Competency disposition: five existing competencies accepted at E3 and recorded; QA/testing remains E0 / not assessed. CT-SE-01 accepted as bounded synthetic practice; no score or further competency change.
 - Overall readiness: ready for the remaining bounded Matrix handoff validations and documentation reconciliation; not ready to claim full technical implementation or production readiness.
 - No change to `main`; no PR, merge, deployment or production action.
+
+## 11. Root-cause analysis of Repository quality failures
+
+**Checked branch head:** `36c0513e1b892383d92d23b34fff05fe8514b046`  
+**Latest workflow run:** [52726890874](https://github.com/olegsh247-stack/Dasha/actions/runs/52726890874) — completed with conclusion `failure`.  
+**Workflow definition:** `.github/workflows/quality.yml`.
+
+### 11.1. Markdown lint — 15 MD024 violations
+
+The linter reports exactly 15 `MD024/no-duplicate-heading` errors:
+- RUN-01: XFE-01 through XFE-08 (8 files).
+- RUN-03: XFE-01 through XFE-07 (7 files).
+
+In each affected archive, the outer archive title and the embedded final-answer title are duplicate level-1 headings. The latter is part of the preserved answer. The repository config `.markdownlint-cli2.jsonc` enables `MD024` with `siblings_only: true`; these duplicate H1 headings occur at the same document level, so the rule reports them. This is an archive-wrapper/heading-structure issue, not evidence that the answer content is invalid.
+
+**Bounded correction option:** change only the outer archive H1 to a unique archive label (for example, `RUN-01 archive — XFE-01`), leaving the embedded task prompt and final answer untouched. A narrowly scoped MD024 suppression is an alternative; a global rule disable is not recommended.
+
+### 11.2. Manifest/curriculum invariants — two stale fingerprints
+
+The validator reports exactly two errors:
+- `shared_learning_log`: manifest expects `d89c800094edc7c4a06fa610dbbb05a54067e6f0`; current branch file is `872bbb4e2d2ee8afca3c0a914c9326f7e55df379`.
+- `shared_competency_register`: manifest expects `673aefeb7eb869670460e99429805c09ca3b0206`; current branch file is `cc0587ae91cea77a95e0648f682dd938bed3cccd`.
+
+The expected fingerprints equal the current `main` versions of those two files. The working branch contains later accepted Learning Log and Competency Register updates, but `professional-learning-system/manifest.json` still records the earlier fingerprints. This is a stale-manifest synchronization issue; the logs do not indicate file corruption.
+
+The validator emitted no other invariant errors. Its curriculum sequence checks, cleanup-workflow guard checks, Plugin Skill manifest/metadata checks and canonical/portable personality mirror comparison therefore passed on this run.
+
+**Bounded correction option:** update only the two affected fingerprint values in `professional-learning-system/manifest.json` to the actual Git blob SHA-1 values of the current branch files, then rerun the invariant validator. Do not alter the Learning Log or Competency Register contents merely to match stale hashes.
+
+### 11.3. Link check and current disposition
+
+The link-check job passed, but its title explicitly marks HTTP 403 results as inconclusive; it is not proof that every external link is reachable.
+
+The latest run on the branch head still fails for the same 15 MD024 violations and the same two fingerprint mismatches. The earlier run `52726712530` and latest run `52726890874` show unchanged causes.
+
+**No remediation was performed in this diagnostic step.** The above changes are proposed corrections only. This audit does not authorize changes to Actions configuration, repository settings, `main`, PR creation or merge.
