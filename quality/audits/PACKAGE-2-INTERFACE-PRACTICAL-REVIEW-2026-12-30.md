@@ -273,3 +273,42 @@ Issue a corrected brief that explicitly supplies the repository full name and UR
 Only after successful preflight should the executor retrieve all 14 files by exact commit SHA and record the per-source provenance fields. Preserve the clean-context requirement; provide repository/access details in the test brief itself rather than relying on prior chat history.
 
 This correction repairs the test setup. It does not count as a successful independent reproduction; PKG2-F01 remains open until the corrected test is actually completed.
+
+
+## 9. Corrected independent reproduction test — PKG2-IR-2026-12-30-02
+
+**Independent executor's submitted verdict:** `PASS`.  
+**Dasha's assessed overall verdict:** `PARTIAL`.  
+**Source retrieval / provenance subtest:** `PASS`.  
+**Independent clean-context identity evidence:** `INCOMPLETE`.
+
+### 9.1. Submitted result and repository cross-check
+
+The independent executor reported that authenticated access to the private repository succeeded, both exact commits resolved, and all 14 requested files were retrieved by exact path and commit SHA. The report provides a per-file blob SHA, Retrieved/Loaded/Used status, and a source-derived excerpt/fact for each file.
+
+Dasha independently re-fetched both exact commits and all 14 files from the specified refs. The commit SHAs and all 14 returned blob SHAs match the independent report. No path/ref/blob mismatch was found. The existing working branch was confirmed to exist. The latest listed main commit at assessment time was the requested `dff87bec69c962133d9d8e5ce9a30b6bac3dbac9`.
+
+### 9.2. Why the overall result is PARTIAL
+
+The exact-source retrieval and provenance capability is demonstrated. This is not a retrieval FAIL.
+
+However, the assignment required an executor identity/environment description sufficient to distinguish the independent run from the original Dasha session. The submitted report identifies a GitHub connector but does not identify the independent execution context or provide an explicit clean-context attestation. The report also notes gateway truncation for long files and says the full versions were retained in MCP artifacts; source-specific excerpts are supplied, but the executor did not reread the complete long-file contents line-by-line.
+
+The truncation is a limitation, not a SHA mismatch. Dasha's own full fetches corroborate the exact repository content and blob identities, but cannot retroactively prove the independent executor's session isolation.
+
+### 9.3. Disposition and minimal closure action
+
+- Overall assignment: `PARTIAL — PENDING CLEAN-CONTEXT IDENTITY EVIDENCE`.
+- Retrieval/provenance subtest: `PASS`.
+- PKG2-F01 remains `OPEN`.
+- No full rerun is currently required.
+- Request a short supplemental attestation from the independent executor: (1) provider/tool and session/run identifier; (2) confirmation that execution began without prior Dasha chat context or hidden summaries; (3) confirmation that full contents of all 14 sources, including gateway-truncated files, were available in retained artifacts and cited excerpts were drawn from those contents.
+- If the attestation is supplied and consistent, reassess closure as PASS. Otherwise retain PARTIAL; do not infer independence or non-independence.
+
+No competency or Learning State change, XFE/PCC rerun, normative Architecture 2 change, or system-wide M3/M4 claim follows from this test.
+
+### 9.4. Archived records
+
+- Assignment: [PKG2-IR-2026-12-30-02-INDEPENDENT-REPRODUCTION-TEST.md](./PKG2-IR-2026-12-30-02-INDEPENDENT-REPRODUCTION-TEST.md).
+- Independent executor report: [PKG2-IR-2026-12-30-02-INDEPENDENT-REPRODUCTION-TEST-REPORT.md](./PKG2-IR-2026-12-30-02-INDEPENDENT-REPRODUCTION-TEST-REPORT.md).
+- Assessment: [PKG2-IR-2026-12-30-02-ASSESSMENT.md](./PKG2-IR-2026-12-30-02-ASSESSMENT.md).
