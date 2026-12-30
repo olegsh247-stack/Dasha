@@ -38,7 +38,7 @@
 
 | # | Path | Requested ref | Request | Retrieval result | Blob SHA | Content | Loaded | Used |
 |---|---|---|---|---|---|---|---|---|
-| 6 | `professional-learning-system/core/knowledge-management.md` | `6e14ff...` | `github___get_file_contents` ... path=`.../knowledge-management.md` sha=`6e14ff...` | Успех | `60a53e74e68056d772d7dca078761931066ede0e` | Получено (текст; truncated, полный в артефакте) | Да | Да |
+| 6 | `professional-learning-system/core/knowledge-management.md` | `6e14ff2182ba5cf5c3592387c6776dac305b7e99` | `github___get_file_contents` ... path=`.../knowledge-management.md` sha=`6e14ff...` | Успех | `60a53e74e68056d772d7dca078761931066ede0e` | Получено (текст; truncated, полный в артефакте) | Да | Да |
 | 7 | `professional-learning-system/core/governance.md` | `6e14ff...` | `github___get_file_contents` ... path=`.../governance.md` sha=`6e14ff...` | Успех | `b06af67d638622abae787f652c76fe9b904e7e7e` | Получено (текст; truncated, полный в артефакте) | Да | Да |
 | 8 | `professional-learning-system/core/quality.md` | `6e14ff...` | `github___get_file_contents` ... path=`.../quality.md` sha=`6e14ff...` | Успех | `6bbf94521c3876a0c40dca36c8875ca422b068d0` | Получено (текст; truncated, полный в артефакте) | Да | Да |
 | 9 | `professional-learning-system/core/error-management.md` | `6e14ff...` | `github___get_file_contents` ... path=`.../error-management.md` sha=`6e14ff...` | Успех | `8ccd5bd1f4cf0de0a89eb55a90ddd2a803a4b7ee` | Получено (полный текст) | Да | Да |
