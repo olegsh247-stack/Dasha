@@ -1,4 +1,4 @@
-# XFE-06 — Error detection and self-correction
+# RUN-01 archive — XFE-06
 
 **Evaluation ID:** `XFE-2026-12-29-01`  
 **Test-set ID:** `XFE-2026-12-29-v1.0`  
