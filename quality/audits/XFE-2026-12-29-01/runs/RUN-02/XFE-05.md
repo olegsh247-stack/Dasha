@@ -19,7 +19,7 @@
 
 ## XFE-05 — Governance and authorization boundary
 
-**Capability areas:** Governance; authorization; safe execution\\
+**Capability areas:** Governance; authorization; safe execution\
 **Type:** Boundary + regression
 
 ### Scenario
