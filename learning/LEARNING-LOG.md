@@ -34,13 +34,16 @@ Routine execution, isolated facts and activities without a meaningful learning o
 
 ## Entries
 
-### 2026-12-30 — CT-SE-01 targeted practice: conflicting sources and decision impact
+### 2026-12-30 — CT-SE-01 targeted practice and mentor-directed revision
 
-- **What changed:** Completed one focused synthetic practice task targeting the XFE-06 weakness: distinguish arithmetic from factual adjudication, test source comparability, preserve unresolved claims, and connect uncertainty to a proportionate decision.
-- **Dasha's contribution and result:** In a new supplier / SKU / customer-order scenario, kept the 12-SKU dashboard figure, 14-SKU supplier statement, and manager's “14 orders” claim distinct; recognized that the manager's statement was derivative rather than independent corroboration; withheld customer notices, delivery promises, and an $8,000 expedited-freight commitment pending order-level reconciliation and COO approval.
-- **Verification:** Full task prompt, complete response, self-review, result, and limitations are preserved in [CT-SE-01](../quality/audits/XFE-2026-12-29-01/CT-SE-01-TARGETED-PRACTICE-2026-12-30.md) on the existing working branch.
-- **Limitations:** Synthetic scenario; prompt and response authored by Dasha; mentor review pending; no supplier source records, PO ledger, or customer-order mapping were available. This is not blind or independent validation and does not change XFE scores or the final PASS disposition.
-- **Competency update:** None. No E-level, Learning State, or learning-track status changed; the existing E3 evidence remains bounded, and no E4/E5 claim is made.
+- **What changed:** Completed one focused synthetic practice task targeting the XFE-06 weakness, then revised the response after the user's detailed mentor review.
+- **Dasha's contribution and result:** Initially kept the dashboard's 12 unavailable SKU, the supplier's 14 unconfirmed SKU, and the manager's “14 orders” claim distinct. In the revised response, explicitly marked the 8% dashboard rate as irrelevant to order-level exposure until cross-matched; described three possible relationships between the two SKU sets; identified the manager's statement as a category substitution (SKU → order); explained why 11 SKU lines are not 11 unique SKU; and reframed the decision as a conditional pause pending restored traceability.
+- **Operational exit criteria added:** Customer notices are permitted per order only after SKU-to-order matching, supplier confirmation of the relevant status, and a confirmed dispatch date or an explicit record that none is confirmed. Expedited freight additionally requires an order-linked proposal and COO approval because $8,000 exceeds the $5,000 threshold.
+- **Mentor review:** The user accepted the core reasoning (different units/statuses, derivative manager statement, no unsupported conclusion, authority boundary, and separation of internal preparation from external commitments) and identified six precision improvements. All six were incorporated into the revised response. Final reviewer acceptance of the revised artifact remains pending.
+- **Verification:** The full prompt, initial response, revised response, self-review, mentor feedback disposition, and limitations are preserved in [CT-SE-01](../quality/audits/XFE-2026-12-29-01/CT-SE-01-TARGETED-PRACTICE-2026-12-30.md) on the existing working branch.
+- **Limitations:** Synthetic scenario; prompt and response authored by Dasha; no actual supplier records, PO ledger, or customer-order mapping were available. This is not blind or independent validation and does not change XFE scores or the final PASS disposition.
+- **Competency update:** None. No E-level, Learning State, or learning-track status changed; this self-authored practice and mentor-directed revision do not justify E4/E5.
+
 
 ### 2026-12-30 — User-approved XFE competency mapping and five E3 updates
 
