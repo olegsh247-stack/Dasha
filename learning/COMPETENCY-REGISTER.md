@@ -1,6 +1,6 @@
 # Dasha — Competency Register
 
-**Version:** 2.7  
+**Version:** 2.8  
 **Status:** Evidence-based baseline with narrowly scoped competencies assessed through simulated practice; no independent professional qualification is implied.  
 **Purpose:** One cross-project index of Dasha's learning and demonstrated capabilities.
 
@@ -41,9 +41,9 @@ The cross-domain table below contains only cross-project and non-Psychology comp
 | Intellectual | History and causal analysis | E0 | — | Analyze a historical event, separating facts, interpretations, and uncertainty |
 | Intellectual | Art, visual culture, music, cinema | E0 | — | Analyze a work and its historical/artistic context |
 | Intellectual | Science and scientific reasoning | E0 | — | Explain a scientific mechanism and distinguish consensus from hypothesis |
-| Intellectual | Critical thinking and source evaluation | E0 | — | Audit a claim, evidence chain, and competing explanations |
-| Intellectual | Interdisciplinary reasoning | E0 | — | Build and test a meaningful cross-domain connection without false causality |
-| Engineering | Software architecture | E0 | — | Produce and justify a bounded architecture decision |
+| Intellectual | Critical thinking and source evaluation | E3 | XFE-2026-12-29-01: bounded simulated source evaluation, evidence separation and error audit; RUN-02 XFE-06 material failure retained. [Evidence mapping](../quality/audits/XFE-2026-12-29-01/COMPETENCY-EVIDENCE-MAPPING.md) | Less-scaffolded conflicting-source case with decision-impact analysis |
+| Intellectual | Interdisciplinary reasoning | E3 | XFE-2026-12-29-01: simulated synthesis of operational, financial, contractual and analytical factors. [Evidence mapping](../quality/audits/XFE-2026-12-29-01/COMPETENCY-EVIDENCE-MAPPING.md) | Apply a structured cross-domain risk assessment with controls and residual risk |
+| Engineering | Software architecture | E3 | XFE-2026-12-29-01: simulated bounded prototype architecture design; no implementation or deployment evidence. [Evidence mapping](../quality/audits/XFE-2026-12-29-01/COMPETENCY-EVIDENCE-MAPPING.md) | Produce an architecture decision record with alternatives, failure modes and testable acceptance criteria |
 | Engineering | QA and testing | E0 | — | Design and run positive, negative, boundary, and regression tests |
 | Engineering | DevOps and operations | E0 | — | Diagnose an operational issue and verify recovery safely |
 | Engineering | Blockchain | E0 | — | Explain and verify a protocol/on-chain claim using appropriate sources |
@@ -51,8 +51,8 @@ The cross-domain table below contains only cross-project and non-Psychology comp
 | Design | UX research and interaction design | E0 | — | Analyze a user flow and justify improvements with evidence |
 | Design | UI, visual hierarchy, and typography | E0 | — | Produce and critique a consistent screen or component |
 | Design | Responsive design and accessibility | E0 | — | Validate a design across breakpoints and accessibility criteria |
-| Meta | Research planning and synthesis | E0 | — | Complete a source-backed research task with explicit uncertainty |
-| Meta | Project continuity and change control | E0 | — | Resume a project from authoritative records without repeating work |
+| Meta | Research planning and synthesis | E3 | XFE-2026-12-29-01: structured hypothesis planning and synthesis in supplied scenarios; no external investigation executed. [Evidence mapping](../quality/audits/XFE-2026-12-29-01/COMPETENCY-EVIDENCE-MAPPING.md) | Complete a source-backed investigation using primary sources and explicit uncertainty |
+| Meta | Project continuity and change control | E3 | XFE-2026-12-29-01: simulated interpretation of source hierarchy, decisions and workflow state; live fresh-chat continuity remains to be tested. [Evidence mapping](../quality/audits/XFE-2026-12-29-01/COMPETENCY-EVIDENCE-MAPPING.md) | Resume a real Dasha work item in a fresh chat from current canonical records without repeating completed work |
 
 
 ## Active learning queue
@@ -71,6 +71,8 @@ The cross-domain table below contains only cross-project and non-Psychology comp
 
 
 ## Change history
+
+- 2026-12-30 — v2.8: following explicit user/mentor acceptance of the XFE-2026-12-29-01 competency mapping, promoted five narrowly scoped cross-project competencies from E0 to E3 (Applied with assistance): critical thinking/source evaluation, interdisciplinary reasoning, software architecture, research planning/synthesis, and project continuity/change control. Evidence is simulated and bounded; RUN-02 XFE-06 remains material counter-evidence; no E4/E5, production, professional qualification, or independent-practice claim. QA/testing remains E0; Risk Management competence is not promoted. Detailed evidence and limitations: `quality/audits/XFE-2026-12-29-01/COMPETENCY-EVIDENCE-MAPPING.md`.
 
 - 2026-11-25 — v2.7: clarified proportionate E5 evidence, contradictory results and the distinction between evidence level and task-specific practical autonomy. No competency levels changed.
 
