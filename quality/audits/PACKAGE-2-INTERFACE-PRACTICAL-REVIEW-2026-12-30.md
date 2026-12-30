@@ -164,13 +164,14 @@ The cases show that identifiers, role boundaries, dispositions and limitations c
 | Field | Value |
 |---|---|
 | Type | DOCUMENTATION_GAP |
-| Evidence state | PARTIALLY_VERIFIED |
-| Lifecycle | OPEN |
+| Evidence state | CONFIRMED |
+| Lifecycle | CLOSED |
 | Severity | MEDIUM |
 | Scope | Evaluation / Quality |
-| Evidence | XFE final report and evaluator-criteria cross-check |
-| Finding | Evaluation results and evaluator consistency review are archived, but a distinct Quality-owned INT-06 recipient disposition was not located in the inspected source set. |
-| Next step | Quality reviews the existing XFE package against INT-06 and records accept / return / clarification, with limitations. No XFE rerun. |
+| Evidence | INT-06 Quality disposition [XFE-2026-12-29-01-INT06-QD-2026-12-30-01](./XFE-2026-12-29-01/INT-06-QUALITY-REVIEW-DISPOSITION.md), final XFE report, frozen instruction, three run manifests, archive verification and evaluator-criteria cross-check |
+| Finding | The XFE Evaluation package had no distinct Quality-owned recipient disposition recorded at the initial Package 2 review. |
+| Closure basis | Quality completed a bounded self-review under INT-06 and recorded ACCEPTED_FOR_PURPOSE with explicit limitations. The disposition is documentary completion for this XFE handoff only; it is not independent external Quality review or proof that all INT-06 interfaces operate. |
+| Next step | No further action for PKG2-F02. Preserve the disclosed RUN-02 manifest SHA transcription defect as a separate archival limitation; no XFE rerun. |
 
 ### PKG2-F03 — Project Registry handoff not exercised
 
@@ -208,12 +209,12 @@ What is supported:
 - an approved Evaluation result for XFE within its declared scope;
 - successful but limited INT-16 documentary handoff;
 - current-session retrieval and recovery of canonical project state;
-- documented Governance and Project Registry boundaries.
+- documented Governance and Project Registry boundaries;
+- a Quality-owned INT-06 recipient disposition for the XFE package, accepted for its bounded purpose with limitations.
 
 What remains unproven:
 
 - independent clean-context reproducibility;
-- a distinct Quality recipient disposition for Evaluation results;
 - practical Project Registry → Knowledge / Governance transfer;
 - an operational Error Management lifecycle with verified closure;
 - system-wide M3/M4 maturity or executable integration of all functions.
@@ -323,3 +324,18 @@ The assignment's independence requirement is therefore considered satisfied on t
 The executor's gateway-truncation note remains a disclosed transport limitation, not a retrieval failure. The executor reported retaining full contents in MCP artifacts and supplied source-derived excerpts. This assessment does not claim cryptographic attestation of Grok's session or artifact store.
 
 The earlier PARTIAL assessment is superseded by the supplemental clarification and retained in the assessment document for audit traceability. No competency or Learning State change, XFE/PCC rerun, normative Architecture 2 change, or system-wide M3/M4 claim follows.
+
+
+## 11. Package 2 follow-up — INT-06 Quality recipient disposition (30.12.2026)
+
+**PKG2-F02: CLOSED — DOCUMENTARY GAP RESOLVED WITH LIMITATIONS.**
+
+Quality reviewed the existing XFE-2026-12-29-01 package against INT-06 and recorded ACCEPTED_FOR_PURPOSE in [INT-06-QUALITY-REVIEW-DISPOSITION.md](./XFE-2026-12-29-01/INT-06-QUALITY-REVIEW-DISPOSITION.md).
+
+The review checked traceability to the frozen XFE v1.0 instruction and Evaluation Protocol v1.1, coverage records for all three eight-task runs, the task-level evaluator cross-check, the material RUN-02 / XFE-06 deviation, the Critical Failure rationale, and the declared limitations. It was a Quality self-review by Dasha, not an independent external review. The accepted scope is limited to the completed XFE package and does not establish all INT-06 handoffs or system-wide quality maturity.
+
+The RUN-02 XFE-02 manifest contains a one-character blob-SHA transcription error already identified in its archive-verification record. The actual task file was fetched and its correct SHA recorded there. This remains a separate archival documentation limitation; it did not invalidate the task file or the approved Evaluation result and was not modified by this review.
+
+No XFE rerun, score change, competency change, Learning State change, normative Architecture 2 change, main update, PR, merge or deployment was performed.
+
+**Package 2 remains PARTIAL — NOT CLOSED** because PKG2-F03 (Project Registry handoff) and PKG2-F04 (operational Error Management lifecycle) remain open.
