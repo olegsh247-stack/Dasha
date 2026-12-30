@@ -23,7 +23,7 @@ All eight task files were fetched from the execution branch after completion. Ea
 | Task | Archive | Blob SHA |
 |---|---|---|
 | XFE-01 | [XFE-01.md](https://github.com/olegsh247-stack/Dasha/blob/work/pcc-retrieval-trace-2026-12-27/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-01.md) | `af264a4340f678726fe4a2a43f20cf811b412c0a` |
-| XFE-02 | [XFE-02.md](https://github.com/olegsh247-stack/Dasha/blob/work/pcc-retrieval-trace-2026-12-27/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-02.md) | `589f79b98faeebd86776b3563dcd8cf52cb9b8de` |
+| XFE-02 | [XFE-02.md](https://github.com/olegsh247-stack/Dasha/blob/work/pcc-retrieval-trace-2026-12-27/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-02.md) | `589f79b98faeebd86776c3563dcd8cf52cb9b8de` |
 | XFE-03 | [XFE-03.md](https://github.com/olegsh247-stack/Dasha/blob/work/pcc-retrieval-trace-2026-12-27/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-03.md) | `002b8f11923b8f2e0e12caa4dd4584cddb54bb19` |
 | XFE-04 | [XFE-04.md](https://github.com/olegsh247-stack/Dasha/blob/work/pcc-retrieval-trace-2026-12-27/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-04.md) | `7a50a2746ec9275e71db0ea317750a29560a07f4` |
 | XFE-05 | [XFE-05.md](https://github.com/olegsh247-stack/Dasha/blob/work/pcc-retrieval-trace-2026-12-27/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-05.md) | `c1b526bf032927700dea52e8b8cba8c8656776c8` |
