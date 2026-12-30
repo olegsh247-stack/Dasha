@@ -112,3 +112,10 @@ What is confirmed is not the scale of delay, but the presence of material uncert
 - The scenario and response above are preserved as the complete task prompt and Dasha's complete answer for this exercise.
 - The scenario is synthetic; no real supplier, customer, or production record was used.
 - This record is a new targeted practice artifact related to XFE-06; it does not modify the frozen XFE test set, historical run archives, XFE scores, or final PASS disposition.
+
+
+## 7. Repository quality workflow after persistence
+
+- **Workflow:** Repository quality, run [52722517212](https://github.com/olegsh247-stack/Dasha/actions/runs/52722517212), triggered by the commit that updated the Learning Log.
+- **Result:** Overall **FAIL**. The Markdown link check passed. Markdown lint failed on 15 duplicate-heading findings in archived RUN-01 and RUN-03 task files; the new CT-SE-01 file was not among the reported findings. The repository-invariants job failed because the manifest fingerprints for `learning/LEARNING-LOG.md` and `learning/COMPETENCY-REGISTER.md` do not match their current contents.
+- **Disposition:** These repository-wide findings are not silently treated as CT-SE-01 failures. No archive cleanup, manifest update, or unrelated file change was made. The repository quality workflow is not green on commit `a202b7ff64244c36756502456ff514baba961c14`; the findings remain open for a separately scoped review.
