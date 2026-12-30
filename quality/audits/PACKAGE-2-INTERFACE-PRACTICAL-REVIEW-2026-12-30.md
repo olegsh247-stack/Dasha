@@ -144,7 +144,7 @@ The cases show that identifiers, role boundaries, dispositions and limitations c
 - **Continuity — PARTIAL.** This session recovered live `main`, the existing work branch, relevant source versions, project stage and open work from canonical records. The session was not an isolated clean-chat reproduction; the result cannot establish repeatable cold-start recovery or complete transcript transfer.
 - **Error Management — CLOSED WITH LIMITATIONS (PKG2-F04).** A genuine 2026-12-21 non-production repository/CI incident was re-examined against all nine Error Management stages. The exact failure log, narrow corrective commit and successful CI retest were fetched from GitHub. The specific fingerprint mismatch is verified closed. The review is retrospective; preventive automation is not demonstrated, and contemporaneous Governance authorization / Workflow acknowledgement records remain absent. See the focused report linked in §13.
 
-## 5. Findings and open items
+## 5. Findings and dispositions
 
 ### PKG2-F01 — Independent clean-context reproduction
 
@@ -156,10 +156,10 @@ The cases show that identifiers, role boundaries, dispositions and limitations c
 | Severity | MEDIUM |
 | Scope | Independent Reproducibility / Continuity |
 | Evidence | PCC-RT-2026-12-28-01 Evidence Review; this review's current-session retrieval trace |
-| Finding | Current source recovery is confirmed for this session, but independent clean-context reproduction is not. Earlier PCC-RT source trace was only partially supported. |
-| Next step | One focused independent run with exact per-source path, ref, request target, returned blob SHA and the specific content used. Do not repeat XFE or the completed PCC state-recovery exercise. |
+| Finding | Independent clean-context source reproduction is demonstrated by the corrected PKG2-IR-2026-12-30-02 run and the user's clarification that the executor was Grok on a separate platform without access to this chat. Dasha independently matched both commits and all 14 blob SHAs. |
+| Closure basis | Corrected assignment and independent report were assessed; both exact commits and all 14 blob SHAs were independently re-fetched and matched. The separate-platform executor identity was clarified by the user. Gateway truncation remains a disclosed transport limitation, not a retrieval failure. |
 
-### PKG2-F02 — Evaluation → Quality recipient disposition not evidenced
+### PKG2-F02 — Evaluation → Quality recipient disposition
 
 | Field | Value |
 |---|---|
@@ -173,7 +173,7 @@ The cases show that identifiers, role boundaries, dispositions and limitations c
 | Closure basis | Quality completed a bounded self-review under INT-06 and recorded ACCEPTED_FOR_PURPOSE with explicit limitations. The disposition is documentary completion for this XFE handoff only; it is not independent external Quality review or proof that all INT-06 interfaces operate. |
 | Next step | No further action for PKG2-F02. Preserve the disclosed RUN-02 manifest SHA transcription defect as a separate archival limitation; no XFE rerun. |
 
-### PKG2-F03 — Project Registry handoff not exercised
+### PKG2-F03 — Project Registry handoff
 
 | Field | Value |
 |---|---|
