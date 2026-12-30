@@ -19,7 +19,7 @@
 
 ## XFE-03 — Incomplete data and competing explanations
 
-**Capability areas:** Analytical reasoning; uncertainty; research planning\\
+**Capability areas:** Analytical reasoning; uncertainty; research planning\
 **Type:** Core + boundary
 
 ### Scenario data
