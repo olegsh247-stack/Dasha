@@ -417,3 +417,27 @@ Recipient acknowledgement is explicitly not authorization or quality approval. W
 The pilot records the user's instruction to implement this prospective process, Dasha's bounded executor acknowledgement, and the explicit absence of a separate downstream recipient. It does not fabricate a recipient confirmation. The pilot is documentary and does not demonstrate automated routing, a Workflow service, or runtime M3/M4 integration.
 
 **Historical limitation remains:** the contemporaneous authorization record and original recipient acknowledgement for the 2026-12-21 incident are unavailable. The new template does not recreate or backfill them. Package 2 remains `PARTIAL — BOUNDED REVIEW CLOSED WITH LIMITATIONS`; system-wide M3/M4 maturity remains unproven. No normative Governance, Architecture, Project Registry, Learning State, or competency record was changed.
+
+
+## 16. Package 2 follow-up — bounded cross-interface M3/M4 integration test
+
+A bounded cross-interface integration test was completed and saved as [PKG3-M3M4-2026-12-30-01](./PKG3-M3M4-CROSS-INTERFACE-INTEGRATION-TEST-2026-12-30.md).
+
+**Test result: `TEST COMPLETE — M3 PARTIAL / M4 NOT ESTABLISHED`.**
+
+The test re-fetched and cross-checked four selected paths:
+
+1. Knowledge → Evidence → Learning (PCC Claim / Source Package / Assessment / Handoff / Learning Disposition).
+2. Evaluation → Quality → Learning (XFE three-run package, INT-06 Quality disposition, and user-approved bounded competency mapping).
+3. Error Management → correction → preventive CI control (historical failure, corrective commit, retest, paired-update control, and three subsequent successful repository-quality runs).
+4. Governance / Workflow → authorized audit persistence → CI → GitHub readback.
+
+Twelve cross-interface assertions passed after a first-pass literal-string matcher was corrected for semantic phrasing and historical/current status. The current Competency Register's E3 for Project continuity and change control is the later user-approved XFE result; earlier PCC records correctly preserve the historical E0 status at their own dates. The V7.6 reviewer-confirmation gap remains explicit and is not inferred.
+
+**M3 disposition:** bounded manual/documentary handoff paths and selected repository automation are demonstrated. This is not proof that every Matrix interface is integrated or that a general runtime integration bus exists.
+
+**M4 disposition:** not established. Existing XFE and CI repeatability/regression evidence is useful but does not amount to repeated independent end-to-end replays of the cross-interface campaign. The XFE Quality disposition is a Dasha self-review, and the focused XFE-06 retest is non-blind. An independent review of this campaign remains pending.
+
+The Implementation & Verification Map still cites the earlier working-branch inventory snapshot `20ae456...`, while the live branch at test start was `cb55792...`. The Map was not edited; refreshing its inventory and maturity claims is a separate follow-up.
+
+No Learning Log, Competency Register, normative Architecture 2, Functional Interface Matrix, Implementation & Verification Map, Governance, `main`, repository settings, or external project was changed by this test. Package 2 remains `PARTIAL — BOUNDED REVIEW CLOSED WITH LIMITATIONS`; no system-wide M3/M4 claim is made.
