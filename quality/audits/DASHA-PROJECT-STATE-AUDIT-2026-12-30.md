@@ -185,4 +185,29 @@ The link-check job passed, but its title explicitly marks HTTP 403 results as in
 
 The latest run on the branch head still fails for the same 15 MD024 violations and the same two fingerprint mismatches. The earlier run `52726712530` and latest run `52726890874` show unchanged causes.
 
-**No remediation was performed in this diagnostic step.** The above changes are proposed corrections only. This audit does not authorize changes to Actions configuration, repository settings, `main`, PR creation or merge.
+**Historical note:** no remediation had been performed at the time of this diagnostic entry. The corrections and subsequent verification are recorded in Section 12 below. No Actions configuration, repository settings, `main`, PR, merge or deployment was changed.
+
+
+## 12. Repository quality remediation
+
+**Scope:** existing working branch `work/pcc-retrieval-trace-2026-12-27` only.
+
+### 12.1. Markdown archive headings
+
+Renamed only the outer archive H1 in all 15 files reported by MD024:
+- RUN-01: XFE-01 through XFE-08.
+- RUN-03: XFE-01 through XFE-07.
+
+Each outer heading now uses the form `RUN-01 archive — XFE-01` or `RUN-03 archive — XFE-01`. Embedded task prompts and final-answer content were not intentionally edited. RUN-03 / XFE-08 was not changed because it was not among the 15 violations.
+
+### 12.2. Manifest fingerprints
+
+Updated only:
+- `shared_learning_log` → `872bbb4e2d2ee8afca3c0a914c9326f7e55df379`.
+- `shared_competency_register` → `cc0587ae91cea77a95e0648f682dd938bed3cccd`.
+
+These values match the Git blob SHA-1 values read from the current branch files. The Learning Log and Competency Register contents were not changed.
+
+### 12.3. Verification status
+
+All 15 archive heading changes and both manifest values were written to the existing working branch. Readback and a new Repository quality workflow run are required before the remediation can be marked verified. No changes were made to `main`; no PR or merge was created.
