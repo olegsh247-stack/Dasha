@@ -2,7 +2,7 @@
 
 **Test ID:** `PKG2-IF-2026-12-30-01`  
 **Date:** 2026-12-30  
-**Status:** `PARTIAL — OPEN VALIDATION ITEMS REMAIN`  
+**Status:** `PARTIAL — BOUNDED REVIEW CLOSED WITH LIMITATIONS`  
 **Executor / report author:** Dasha  
 **Independent reviewer:** Not available for this review  
 **Review type:** Bounded practical review of existing interface evidence and current repository state; not a new multi-task evaluation series.
@@ -142,7 +142,7 @@ The cases show that identifiers, role boundaries, dispositions and limitations c
 - **Governance — PARTIAL.** Current Governance was read from the working snapshot. The current-session pre-action check distinguished read operations from the separately authorized audit-record write. No main update, PR, merge, new branch, settings change or deployment was attempted. This does not prove universal technical enforcement or a centralized authorization log.
 - **Project Registry — LIMITED PASS; PKG2-F03 CLOSED.** A read-only INT-13 / INT-14 documentary handoff was exercised using the public TKS Registry entry only. Knowledge accepted it for source identification/scope only; Governance applied STOP to TKS access/actions under the explicit task boundary. Missing owner/approver, provenance, current-ref, and action-matrix metadata remain limitations. No TKS repository data or code was accessed or changed.
 - **Continuity — PARTIAL.** This session recovered live `main`, the existing work branch, relevant source versions, project stage and open work from canonical records. The session was not an isolated clean-chat reproduction; the result cannot establish repeatable cold-start recovery or complete transcript transfer.
-- **Error Management — NOT TESTED OPERATIONALLY.** The nine-step lifecycle is documented, and V8.1–V8.21 are recorded as synthetic learning simulations. No real operational error case was taken through detection, impact assessment, containment, root-cause analysis, authorized correction, retest and verified closure in this package.
+- **Error Management — CLOSED WITH LIMITATIONS (PKG2-F04).** A genuine 2026-12-21 non-production repository/CI incident was re-examined against all nine Error Management stages. The exact failure log, narrow corrective commit and successful CI retest were fetched from GitHub. The specific fingerprint mismatch is verified closed. The review is retrospective; preventive automation is not demonstrated, and contemporaneous Governance authorization / Workflow acknowledgement records remain absent. See the focused report linked in §13.
 
 ## 5. Findings and open items
 
@@ -152,7 +152,7 @@ The cases show that identifiers, role boundaries, dispositions and limitations c
 |---|---|
 | Type | RISK |
 | Evidence state | CONFIRMED |
-| Lifecycle | OPEN |
+| Lifecycle | CLOSED — LIMITED OPERATIONAL CASE VERIFIED |
 | Severity | MEDIUM |
 | Scope | Independent Reproducibility / Continuity |
 | Evidence | PCC-RT-2026-12-28-01 Evidence Review; this review's current-session retrieval trace |
@@ -196,13 +196,13 @@ The cases show that identifiers, role boundaries, dispositions and limitations c
 | Lifecycle | OPEN |
 | Severity | NOT_RATED |
 | Scope | Error Management |
-| Evidence | Error Management procedure and Learning Log V8 record |
-| Finding | Existing evidence is procedural and simulation-based; no real operational lifecycle with verified closure was established. |
-| Next step | Use a genuine, bounded, non-production error case if one becomes available; do not invent an incident merely to satisfy the test. |
+| Evidence | [PKG2-F04 operational Error Management test](./PKG2-F04-ERROR-MANAGEMENT-TEST-2026-12-30.md); CI failure run 50903961379; corrective commit 5994801fac6fa5d79e448288de27e5624a56c8e5; successful retest run 50904124958 |
+| Finding | A genuine repository/CI error was detected, corrected and retested successfully. Retrospective evidence verifies closure of the specific fingerprint mismatch, with limitations around contemporaneous impact/containment records and preventive enforcement. |
+| Closure basis | The failed invariant check, exact mismatch, one-file corrective commit and all-success retest on the exact corrective commit were independently fetched from GitHub. The finding is closed only for this incident; no broad operational maturity claim follows. |
 
 ## 6. Overall conclusion
 
-**Package 2 status: `PARTIAL — NOT CLOSED`.**
+**Package 2 status: `PARTIAL — BOUNDED REVIEW CLOSED WITH LIMITATIONS`.**
 
 What is supported:
 
@@ -216,7 +216,7 @@ What is supported:
 What remains unproven:
 
 - complete Registry metadata for external owner/approver roles and action-level authority;
-- an operational Error Management lifecycle with verified closure;
+- preventive Error Management automation, contemporaneous Governance authorization records and complete Workflow recipient acknowledgement;
 - system-wide M3/M4 maturity or executable integration of all functions.
 
 No competency level or Learning State is changed by this review. No normative Architecture 2 change is proposed. No completed XFE or PCC test is reopened.
@@ -352,3 +352,21 @@ The read-only test [PKG2-F03-PROJECT-REGISTRY-HANDOFF-TEST-2026-12-30.md](./PKG2
 Only the Dasha Registry entry was inspected. The TKS repository and all external project data remained untouched, as explicitly required by the user. The test found missing external owner/maintainer/approver metadata, incomplete action-level authority information, and a Registry source ref last verified on 2026-12-21. No external-source currency or factual accuracy was inferred.
 
 This closes the practical documentary handoff gap only. It does not establish complete Registry metadata, executable integration, or permission for future external operations. No Registry, Governance, Knowledge, Architecture, competency, or Learning State source was modified. PKG2-F04 remains open; Package 2 remains PARTIAL — NOT CLOSED.
+
+
+## 13. Package 2 follow-up — PKG2-F04 operational Error Management (30.12.2026)
+
+**PKG2-F04: CLOSED — LIMITED OPERATIONAL CASE VERIFIED.**
+
+The focused retrospective test [PKG2-F04-ERROR-MANAGEMENT-TEST-2026-12-30.md](./PKG2-F04-ERROR-MANAGEMENT-TEST-2026-12-30.md) examined the genuine 2026-12-21 manifest fingerprint incident against the nine-stage Error Management procedure.
+
+Live GitHub evidence confirmed:
+- failed repository-invariants job in run [50903961379](https://github.com/olegsh247-stack/Dasha/actions/runs/50903961379), with the exact expected/actual blob SHA mismatch;
+- corrective commit `5994801fac6fa5d79e448288de27e5624a56c8e5`, whose fetched diff changes only `professional-learning-system/manifest.json`;
+- successful retest run [50904124958](https://github.com/olegsh247-stack/Dasha/actions/runs/50904124958) on that exact corrective commit, with all three configured jobs successful.
+
+This verifies closure of the specific repository-integrity incident. The assessment is retrospective; impact/containment detail is reconstructed from the recorded scope and sequence. The lesson is documented, but no newly added preventive automation is demonstrated. A contemporaneous action-specific Governance authorization record and original Workflow recipient acknowledgement remain unavailable and are not inferred.
+
+No new incident was fabricated, no CI workflow was rerun, no Learning Log or manifest change was made, and no independent project was accessed. No competency or Learning State changed.
+
+**Package 2 overall remains PARTIAL**, because the bounded findings are closed with limitations but complete Governance/Workflow handoff, preventive controls and system-wide M3/M4 maturity are not established.
