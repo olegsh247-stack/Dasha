@@ -151,10 +151,10 @@ The first proposed integration step—an accurate Dasha inventory—is the work 
 - Overall readiness: ready for the remaining bounded Matrix handoff validations and documentation reconciliation; not ready to claim full technical implementation or production readiness.
 - No change to `main`; no PR, merge, deployment or production action.
 
-## 11. Root-cause analysis of Repository quality failures
+## 11. Root-cause analysis of Repository quality failures (historical diagnostic snapshot; superseded by §12 and §13)
 
-**Checked branch head:** `36c0513e1b892383d92d23b34fff05fe8514b046`  
-**Latest workflow run:** [52726890874](https://github.com/olegsh247-stack/Dasha/actions/runs/52726890874) — completed with conclusion `failure`.  
+**Checked branch head at the original diagnostic:** `36c0513e1b892383d92d23b34fff05fe8514b046`  
+**Diagnostic workflow run at that historical snapshot:** [52726890874](https://github.com/olegsh247-stack/Dasha/actions/runs/52726890874) — completed with conclusion `failure`.  
 **Workflow definition:** `.github/workflows/quality.yml`.
 
 ### 11.1. Markdown lint — 15 MD024 violations
@@ -183,7 +183,7 @@ The validator emitted no other invariant errors. Its curriculum sequence checks,
 
 The link-check job passed, but its title explicitly marks HTTP 403 results as inconclusive; it is not proof that every external link is reachable.
 
-The latest run on the branch head still fails for the same 15 MD024 violations and the same two fingerprint mismatches. The earlier run `52726712530` and latest run `52726890874` show unchanged causes.
+At that diagnostic snapshot, the branch-head run failed for the same 15 MD024 violations and the same two fingerprint mismatches. The earlier run `52726712530` and diagnostic run `52726890874` show the original causes; §12 records their remediation and subsequent successful verification.
 
 **Historical note:** no remediation had been performed at the time of this diagnostic entry. The corrections and subsequent verification are recorded in Section 12 below. No Actions configuration, repository settings, `main`, PR, merge or deployment was changed.
 
