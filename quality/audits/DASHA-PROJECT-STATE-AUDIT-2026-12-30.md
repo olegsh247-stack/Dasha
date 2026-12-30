@@ -1,0 +1,138 @@
+# Dasha — Project State Audit
+**Audit ID:** DASHA-STATE-AUDIT-2026-12-30-01  
+**Date:** 2026-12-30  
+**Scope:** architecture, plans, functional interface matrix, implementation maturity, learning/evaluation evidence, current work stage, integration readiness.  
+**Repository:** `olegsh247-stack/Dasha`
+
+## 1. Source snapshot and method
+
+- Current `main` reference retrieved: `dff87bec69c962133d9d8e5ce9a30b6bac3dbac9` — “Add PCC practical test Learning disposition” (2026-12-26). Recent-commit search returned this as the latest repository commit; canonical files were fetched through the `main` ref.
+- Active working branch relevant to the current evaluation: `work/pcc-retrieval-trace-2026-12-27`.
+- RUN-03 manifest commit verified: `b9a595c471200115b8c166b6a7e810620164a6e5` (2026-12-30).
+- The audit is read-only with respect to project functionality. This report is saved on the existing working branch; `main` is not changed.
+
+Core sources loaded: `README.md`, `architecture/DASHA-V2-ARCHITECTURE.md`, canonical personality/operating profile, both onboarding/continuity skills, `professional-learning-system/core/knowledge-management.md`, `professional-learning-system/core/governance.md`, `continuity/CURRENT-STATE.md`, `learning/LEARNING-LOG.md`, `learning/COMPETENCY-REGISTER.md`, `professional-learning-system/README.md`, `quality/EVALUATION-PROTOCOL.md`, and the architecture reconciliation, functional matrix, implementation/verification map, restoration plans and roadmap. The current main ref does not contain `professional-learning-system/MODULE-REGISTRY.md`; fetch returned 404.
+
+Task-specific evidence: the RUN-03 manifest and XFE-08 archive were fetched from the working branch. The uploaded `Интеграция.txt` was loaded as a planning reference, not treated as a canonical GitHub document.
+
+## 2. Executive conclusion
+
+**Overall state: architecture and operating model substantially documented; transition design approved as a basis for work; practical validation and evidence maturation are in progress; full technical implementation is not established.**
+
+The project is not ready to be described as a fully implemented or production-ready Dasha application. It is ready to continue bounded operational validation and to close specific architecture-transition gaps before deciding whether any new software components are justified.
+
+Do not treat the whole project as one maturity level. The Implementation & Verification Map explicitly assigns maturity to individual functions and components.
+
+## 3. Architecture and plan status
+
+### Normative architecture
+- `architecture/DASHA-V2-ARCHITECTURE.md`: agreed conceptual architecture; current working rules. It remains the normative Architecture 2 source.
+- Architecture 2 describes Core/Identity, System, Professional Domains, Project Registry and Retrieval & Quality Control (R&QC). Its description does not prove that the named components are executable.
+- The architecture document still contains a reference to `professional-learning-system/MODULE-REGISTRY.md`, which is absent from current `main`. This is a documentation/navigation inconsistency requiring reconciliation, not evidence that the professional domains are absent.
+
+### Transition architecture
+- `architecture/ARCHITECTURE-RECONCILIATION.md`: Draft 1.2. The target function model was approved on 2026-12-21 as the basis for transition; this Draft does not amend normative Architecture 2.
+- Target System mechanisms: Knowledge, Learning, Evidence, Governance, Evaluation.
+- Cross-cutting functions: Quality, Communication, Error Management, Continuity.
+- Implementation is a separate realization layer. Workflow is task-level coordination, not a sixth mechanism or authority center.
+- The target model excludes R&QC as a separate coordinating grouping; its responsibilities are allocated across Knowledge, Evidence, Quality and Evaluation, with end-to-end task integrity maintained through Workflow and contracts.
+- Audit AR-07 remains OPEN / NOT_RATED. The target-model approval does not close it.
+
+### Functional Interface Matrix
+- `architecture/FUNCTIONAL-INTERFACE-MATRIX.md`: Draft 1.2, pending practical validation.
+- It defines 16 logical contracts, INT-01 through INT-16, ownership boundaries, minimum Claim/Evidence records, Task/Handoff Record and Action Authorization Record.
+- These are logical information contracts, not APIs, a message bus or proof of automated integration.
+- Bounded trial CE-TRIAL-2026-12-22-01 exercised INT-01, INT-02 and INT-16 with one executor. It does not establish repeatability across independent owners or fresh contexts.
+- Open items include repeatable validation of records and handoffs; the full Evidence → Evaluation → Quality/Learning chain; task-level acknowledgement and closure states; Project Registry ↔ Knowledge/Governance handoffs; and assignment of a task-specific Implementation owner.
+
+### Implementation & Verification Map
+- `architecture/IMPLEMENTATION-VERIFICATION-MAP.md`: Draft 1.2; assessment against the approved transition target, not a declaration that the target has been implemented.
+- Its maturity scale is cumulative: M0 conceptual, M1 documented, M2 implemented/exercised, M3 integrated with traceable end-to-end evidence, M4 repeatably verified with regression evidence and independent review.
+- The Map identifies IV-03 as partially resolved and still open. AR-07 remains OPEN / NOT_RATED.
+- The Map's repository and dependency snapshots are dated 2026-12-21/22. Its branch-specific references must not be silently treated as current live state.
+
+### Restoration plans and Roadmap
+- `PLAN-RESTORATION-FULL-DASHA-MODEL.md`: Draft; ten conceptual steps to recover the complete model. It does not authorize implementation.
+- `PLAN-RESTORATION-DASHA-DEVELOPMENT.md`: separate 13-step development plan. Its first step is the actual-state repository audit; subsequent steps are baseline/cleanup, mapping, roadmap, architecture foundation, technical basis, memory/continuity, learning, domains, application, model/tool integration, testing and operational readiness.
+- `ROADMAP-DASHA.md`: strategic and non-binding. It does not establish task completion, deadlines or acceptance criteria.
+
+## 4. Function maturity — current supported assessment
+
+| Function | Supported maturity / evidence | Main limitation |
+|---|---|---|
+| Knowledge | M1; documented procedures, partial manual operational use | No confirmed executable Router/Index or complete machine-verifiable Retrieved/Loaded/Used trace |
+| Learning | M1; active documented learning process, logs and registers | No standalone Learning Engine or independent automated competency assessment |
+| Evidence | M1, distributed across Knowledge Management and Quality | No single bounded canonical Evidence specification or separate executable mechanism confirmed |
+| Governance | M1; canonical rules and procedural controls | No universal technical enforcement or centralized machine-verifiable authorization log |
+| Evaluation | M2 for approved Protocol v1.1 and bounded Baseline B execution | No permanent integrated Evaluation workflow or M4 package |
+| Quality | M2 for selected repository checks; M3 for their GitHub Actions workflow integration | Scope limited to configured checks; HTTP 403 link responses inconclusive; no M4 |
+| Communication | M1 with partial operational realization | No standalone repeatable cross-functional handoff series |
+| Error Management | M1; documented process and V8.1–V8.21 simulations | Simulations are learning evidence, not operational lifecycle validation |
+| Continuity | M1 with limited V7.6 cold-start evidence | No fully reproducible repeatable recovery series |
+| Implementation Layer | M2/M3 only for selected repository automation/workflow | No standalone Dasha application or general integration bus confirmed |
+
+The main repository is primarily a canonical documentation/knowledge base with selected automation. The inspected architecture evidence does not confirm executable Knowledge Router, Knowledge Index, Evidence Engine, Evaluation Engine, or general integration bus. This is a statement about inspected repository evidence, not about unexposed ChatGPT platform internals.
+
+## 5. Evaluation and learning evidence
+
+- Baseline A: historical PASS, 478/480 (99.58%); not a current full-system certification.
+- Baseline B: completed, three archived runs; 154/160, 154/160, 149/160; supplementary total 457/480 (95.21%); reviewer-accepted PASS within its defined scope. Archive limitations remain.
+- Baseline C: planned, not conducted. It is not the immediate next action unless its prerequisites and scope are re-established.
+- V6: complete for the approved Evaluation Protocol v1.1 and Baseline B scope.
+- V7: bounded prior-session/cold-start evidence; V7.6 limited PASS, not a repeatable series.
+- V8: completed simulation-based learning series; not operational Error Management validation.
+- PCC practical continuity test: the Learning disposition is PROCESSED_WITH_LIMITATIONS; Evidence remains PARTIALLY_SUPPORTED; the related competency remains E0 — Not assessed. Do not promote the competency based on the historical V7.6 report or the bounded test.
+
+### Current RUN-03
+- Evaluation: XFE-2026-12-29-01; test set XFE-2026-12-29-v1.0.
+- RUN-03 contains XFE-01 through XFE-08.
+- The saved manifest records all eight task archives as readback-verified against eight structural/content checks each.
+- Manifest commit: `b9a595c471200115b8c166b6a7e810620164a6e5`.
+- The manifest explicitly states that no evaluator scoring, PASS/FAIL classification or Critical Failure classification was made. Archive completion is not evaluation acceptance.
+- XFE-08 archive was fetched and checked. It contains a bounded scenario response with explicit unknowns and no external action.
+- The next agreed review point is comparative analysis of RUN-01/RUN-02/RUN-03, currently focused on XFE-06. The known 12% versus 14-person discrepancy and RUN-02's unsupported selection of 12 must be assessed against the frozen task criteria; Critical Failure is not to be asserted without establishing its decision impact.
+
+## 6. AA000 integration boundary
+
+The uploaded integration plan describes AA000 as a shared Meta-Development Engine subordinate to Dasha's goals and authority, not as a second Dasha or a separate governing center. It proposes this sequence: Dasha inventory → operational Plugin/Skills check → completion of AA000 Stage 10 → interface design → selective integration → operational connection → practical evaluation → architecture consolidation.
+
+The uploaded plan is a planning reference based on Ideas material, not proof of current AA000 Stage 10 completion or an approved change to Dasha's canonical architecture. AA000's own repository/state was not independently inspected in this audit. Therefore its Stage 10 status and readiness for integration remain **unverified**.
+
+The first proposed integration step—an accurate Dasha inventory—is the work this audit begins to supply. It does not complete the full Stage 1 inventory or verify AA000.
+
+## 7. Current project stage and readiness decision
+
+**Current stage:** post-target-model approval and post-Stage-3 dependency/handoff review; practical validation and evaluation evidence are being accumulated. RUN-03 archive completion is a completed evaluation-run preparation/execution artifact, not completion of architecture transition.
+
+**Ready now:**
+- continue the already agreed comparative evaluation of XFE runs, beginning with XFE-06;
+- use existing documented procedures and tools for narrowly scoped handoff/retrieval tests;
+- refine the inventory of requirements, owners, evidence and open risks.
+
+**Not ready / not established:**
+- claim full Architecture 2 implementation;
+- claim M3/M4 maturity for the overall Dasha system;
+- close AR-07 or IV-03 on documentation alone;
+- amend normative Architecture 2 solely on the basis of the Draft transition documents;
+- start building Router/Index, Evidence Engine, Evaluation Engine, message bus or Workflow service without a demonstrated insufficiency of existing procedures, a named task-specific Implementation owner, requirements, acceptance criteria and security/recovery design;
+- declare AA000 Stage 10 complete or begin integration without verifying AA000's own state and completion evidence.
+
+## 8. Recommended next sequence
+
+1. Complete the agreed comparative review of XFE-06 across RUN-01, RUN-02 and RUN-03; preserve the distinction between a material failure and a Critical Failure.
+2. Continue only the specific practical handoff validations needed by the Matrix: fresh-context recovery, independent producer/consumer acknowledgement, evidence-to-evaluation-to-learning chain, and Project Registry boundaries.
+3. Update the maturity map only when new evidence supports a specific function-level change; do not upgrade the entire project by association.
+4. Reconcile stale references/status statements (including the missing MODULE-REGISTRY pointer and old snapshot/branch references) in a separately scoped documentation task.
+5. Reassess whether any technical component is justified only after repeatable tests show the existing manual procedures/tools are insufficient.
+6. Verify AA000 Stage 10 in its own canonical workspace before designing or executing integration.
+
+## 9. Audit disposition
+
+- Architecture 2: current normative concept; not fully implemented.
+- Transition target model: approved basis for transition; Draft artifacts remain Draft.
+- Functional Interface Matrix: Draft, practical validation pending.
+- Implementation & Verification Map: Draft, IV-03 partially resolved/open; AR-07 open/not rated.
+- Evaluation: Baseline B PASS within scope; Baseline C not conducted.
+- RUN-03: XFE-01–XFE-08 archived/readback-verified; reviewer evaluation remains separate.
+- Overall readiness: ready for bounded practical validation and continued professional development; not ready to claim full technical implementation or production readiness.
+- No change to `main`; no PR, merge, deployment or production action.
