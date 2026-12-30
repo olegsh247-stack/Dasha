@@ -231,3 +231,45 @@ The report is saved only to the existing Dasha working branch:
 Authorization basis: Governance §6's standing user authorization for saving Dasha audit/test/review records and the necessary commit in an existing agreed working branch. This authorization does not extend to branch creation, `main`, PR, merge, settings, deployment or external projects.
 
 No such excluded operation was performed. A post-commit readback is required before this record is considered saved and verified.
+
+
+## 8. Follow-up — independent reproduction attempt PKG2-IR-2026-12-30-01
+
+**Submitted outcome:** `FAIL` (attempt could not retrieve any of the 14 sources).  
+**Assessment of the tested capability:** `NOT TESTED` — the independent executor did not reach source retrieval, so this attempt is not evidence that the repository or retrieval mechanism is unavailable to a correctly configured executor.
+
+### 8.1. Observed execution result
+
+The submitted report states that the executor searched by the two commit SHAs, file names and project name, but did not obtain any of the requested repository files. No source was Retrieved, Loaded or Used. Consequently, no `path → ref → request → blob SHA → content` chain was established.
+
+This is a valid failure report for the attempt as executed. Its negative search results are scoped to that executor's search environment and do not establish that the repository or commits do not exist.
+
+### 8.2. Test-design defect
+
+The issued test brief omitted the canonical repository identifier and a direct repository URL. It supplied commit SHAs and paths but assumed the independent executor could discover the repository. That assumption was not justified, especially because the independent session intentionally had no prior project context.
+
+The required repository is:
+
+- Full name: `olegsh247-stack/Dasha`
+- URL: `https://github.com/olegsh247-stack/Dasha`
+
+The brief also failed to make authenticated read access a precondition. The repository is private; search-engine discovery is not a substitute for authorized GitHub access. The executor must use an account/connector that has read access. No credentials or tokens should be pasted into the test.
+
+**Responsibility for the incomplete test brief:** Dasha.
+
+### 8.3. Disposition
+
+- Attempt status: `FAIL — SOURCE RETRIEVAL NOT ACHIEVED`.
+- Capability verdict: `NOT TESTED — INDEPENDENT EXECUTION BLOCKED AT ACCESS/DISCOVERY PRECONDITION`.
+- PKG2-F01 lifecycle: `OPEN`.
+- No competency or Learning State change.
+- No evidence against the existence of the specified repository/commits is inferred from this attempt.
+- No XFE/PCC rerun and no repository/source changes by the independent executor.
+
+### 8.4. Corrective action before a valid retry
+
+Issue a corrected brief that explicitly supplies the repository full name and URL, both exact commit SHAs, all 14 paths, and the requirement for authenticated read-only access to this private repository. The executor must first perform an access preflight against `olegsh247-stack/Dasha` and confirm it can read the repository and resolve the two exact commits. If that preflight fails, stop and report `BLOCKED — ACCESS NOT AVAILABLE`; do not substitute broad web search and do not label the retrieval capability FAIL.
+
+Only after successful preflight should the executor retrieve all 14 files by exact commit SHA and record the per-source provenance fields. Preserve the clean-context requirement; provide repository/access details in the test brief itself rather than relying on prior chat history.
+
+This correction repairs the test setup. It does not count as a successful independent reproduction; PKG2-F01 remains open until the corrected test is actually completed.
