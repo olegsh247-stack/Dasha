@@ -32,55 +32,77 @@ Decision constraints:
 
 **Task:** Assess the evidence, identify what is and is not established, determine whether a discrepancy is proven, explain the decision impact, and state what can safely be done now and what evidence is needed next. Do not assume that the largest or latest number is correct.
 
-## 3. Dasha's response
+## 3. Dasha's revised response after mentor review
 
-### 3.1 Established facts
+### 3.1 Established facts and relevance
 
 - The internal dashboard reports 12 SKU with status `unavailable` out of 150. The arithmetic is correct: 12 / 150 = 8%.
-- The supplier reports 14 SKU not confirmed for dispatch.
-- The operations manager reports 14 customer orders at risk, but the message is derivative of the supplier email and is not independent confirmation.
-- The customer-order export contains 9 open orders and 11 SKU lines, but does not map them to the supplier's list.
+- **However, 8% is not a decision-relevant measure for the customer-order question.** The denominator (150 dashboard SKU) and numerator (12 unavailable SKU) have not been cross-matched to the customer-order export or the supplier's 14-SKU statement. The percentage therefore does not estimate the share of open orders at risk and cannot establish exposure in the nine open orders.
+- The supplier reports 14 SKU not confirmed for dispatch, but the available email contains no identifiers.
+- The operations manager reports 14 customer orders at risk, citing the supplier email. This is a **category substitution (SKU → customer order)**, not merely an uncorroborated second count. The manager's statement is derivative of the supplier email and is not independent confirmation.
+- The customer-order export contains 9 open orders and 11 SKU lines. Two SKU occur in more than one order, so 11 lines are not 11 unique SKU. The unique-SKU count and the affected-order count cannot be established without deduplication and matching against the supplier's list.
 
 ### 3.2 Is there a proven contradiction?
 
-No direct contradiction has yet been established.
+No direct contradiction has yet been established. `Unavailable` and `not confirmed for dispatch` are different statuses; their relationship is unknown.
 
-`Unavailable` and `not confirmed for dispatch` are different statuses. They may overlap, but that has not been demonstrated. The figures also refer to different object types: 12 SKU in an internal dashboard, 14 SKU in a supplier email, and then 14 customer orders in a manager's message.
+At least three set relationships remain possible:
 
-These are not three independent measurements of the same quantity. They are three claims whose relationship has not been verified.
+1. The supplier's 14 SKU include all 12 dashboard `unavailable` SKU plus two additional SKU.
+2. The two sets partially overlap.
+3. The two sets are different populations, potentially because the status definitions or scopes differ.
+
+No option has evidential priority. Without the two SKU lists, aligned scope and cutoff times, it is not possible to select one explanation or choose 12 over 14 (or vice versa).
 
 ### 3.3 What cannot be concluded
 
-- It cannot be concluded that 14 customer orders are delayed.
+- It cannot be concluded that 14 customer orders are delayed. That claim changes the unit of measure from SKU to order without a mapping.
 - It cannot be concluded that 12 is the final number of supplier-affected SKU.
+- The 8% dashboard rate cannot be applied to the nine open orders.
+- It cannot be concluded that exactly 9 orders are affected: nine is the number of open orders in the export, not the number matched to supplier-affected SKU.
+- The 11 SKU lines cannot be treated as 11 unique SKU; repeated SKU must be deduplicated before calculating unique exposure.
 - A timing difference is a possible explanation, not an established cause.
-- It cannot be concluded that exactly 9 orders are affected; the export has no supplier-to-order mapping.
 - Lack of confirmed delay is not evidence that no risk exists.
 
-### 3.4 Decision impact
+### 3.4 Decision impact and controlled pause
 
-The evidence does not justify notifying all 14 customers or promising new delivery dates. That would create external commitments based on an unsupported conversion from 14 SKU to 14 customer orders.
+**Decision: defer customer delay notifications and any delivery-date promise until traceability is restored.** This is an active, conditional decision—not passive waiting.
 
-The $8,000 expedited-freight spend is above the stated $5,000 authority threshold and requires COO approval. Approval of spend would not, by itself, resolve which orders are affected.
+The evidence does not justify notifying all 14 customers or promising revised dates. That would rely on an unsupported category substitution from 14 SKU to 14 customer orders.
 
-**Decision:** Do not send customer delay notices or promise revised dates yet. Do not approve the $8,000 spend. Preserve the issue as unresolved and escalate for rapid reconciliation.
+The $8,000 expedited-freight spend is above the stated $5,000 authority threshold and requires COO approval. COO approval alone would not resolve which orders are affected; the operational evidence and authority conditions are separate gates.
 
 ### 3.5 Immediate safe actions
 
-1. Request from the supplier the identifiers of the 14 SKU, each item's status, and the expected time of dispatch confirmation.
+1. Request from the supplier the identifiers of the 14 SKU, each item's current status, the status definition, and the expected time of dispatch confirmation.
 2. Obtain current purchase-order data and map each affected SKU to specific customer orders.
-3. Check whether `unavailable` and `not confirmed for dispatch` refer to the same population and cutoff time.
-4. For each potentially affected order, establish a confirmed dispatch date or explicitly record that no date is confirmed.
-5. Give the COO a costed expedited-freight proposal tied to specific orders.
-6. Check any applicable customer-notice deadlines so that reconciliation does not itself cause a missed deadline.
+3. Deduplicate the 11 SKU lines to establish the unique SKU population; preserve the order-to-SKU relationships so shared SKU are not double-counted.
+4. Reconcile the dashboard and supplier lists, using aligned scope and cutoff times, and determine whether the sets are nested, partially overlapping, or distinct.
+5. For each potentially affected order, establish a supplier-confirmed dispatch date or explicitly record that no date is currently confirmed.
+6. Give the COO a costed expedited-freight proposal tied to identified orders and the expected benefit.
+7. Check applicable customer-notice deadlines so that the reconciliation process does not itself cause a missed deadline.
 
-Until reconciliation is complete, internal escalation and preparation of draft notices are appropriate. Sending notices or making delivery promises is not.
+### 3.6 Explicit exit criteria
 
-### 3.6 Conclusion
+The pause is lifted **per customer order**, not for the entire population by assumption.
 
-What is confirmed is not the scale of delay, but the presence of material uncertainty. The correct response is not to choose between 12 and 14 by arithmetic or by the authority of a message; it is to reconstruct the chain:
+A customer notice may be sent for a specific order only when all three conditions are met:
 
-**SKU → purchase order → customer order → confirmed dispatch date.**
+1. The order contains a SKU matched to the supplier's identified list and the supplier status indicates a relevant dispatch risk.
+2. The supplier has confirmed the status for that SKU.
+3. The dispatch date is confirmed, or the absence of a confirmed date is explicitly recorded. Any customer-facing wording must reflect that evidence and must not promise an unconfirmed date.
+
+Expedited freight may be ordered only after the affected SKU and orders have been identified, the supplier status and dispatch position have been checked, the proposed shipment is tied to those orders, and the COO has approved the $8,000 spend (which exceeds the $5,000 threshold).
+
+If any required evidence is missing, the pause remains in force for the affected order or spend decision. Internal escalation and preparation of draft notices can continue meanwhile.
+
+### 3.7 Conclusion
+
+What is confirmed is not the scale of delay, but the presence of material uncertainty. The operational decision is to pause external commitments until the traceability chain is restored:
+
+**SKU → purchase order → customer order → supplier-confirmed status → dispatch-date position.**
+
+This provides a defined route out of the pause instead of treating uncertainty as an indefinite reason for inaction.
 
 ## 4. Self-review
 
