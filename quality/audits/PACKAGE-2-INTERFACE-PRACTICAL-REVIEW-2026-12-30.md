@@ -140,7 +140,7 @@ The cases show that identifiers, role boundaries, dispositions and limitations c
 **Combined result: `PARTIAL`; sub-results differ.**
 
 - **Governance — PARTIAL.** Current Governance was read from the working snapshot. The current-session pre-action check distinguished read operations from the separately authorized audit-record write. No main update, PR, merge, new branch, settings change or deployment was attempted. This does not prove universal technical enforcement or a centralized authorization log.
-- **Project Registry — NOT TESTED AS AN INTERFACE.** The current registry contains a public TKS entry marked `Independent`, with project facts and code remaining in TKS. The registry rules preserve the external project's ownership and prohibit treating a registry entry as permission. No practical Registry → Knowledge / Governance handoff was executed. No TKS repository data or code was accessed or changed for this review.
+- **Project Registry — LIMITED PASS; PKG2-F03 CLOSED.** A read-only INT-13 / INT-14 documentary handoff was exercised using the public TKS Registry entry only. Knowledge accepted it for source identification/scope only; Governance applied STOP to TKS access/actions under the explicit task boundary. Missing owner/approver, provenance, current-ref, and action-matrix metadata remain limitations. No TKS repository data or code was accessed or changed.
 - **Continuity — PARTIAL.** This session recovered live `main`, the existing work branch, relevant source versions, project stage and open work from canonical records. The session was not an isolated clean-chat reproduction; the result cannot establish repeatable cold-start recovery or complete transcript transfer.
 - **Error Management — NOT TESTED OPERATIONALLY.** The nine-step lifecycle is documented, and V8.1–V8.21 are recorded as synthetic learning simulations. No real operational error case was taken through detection, impact assessment, containment, root-cause analysis, authorized correction, retest and verified closure in this package.
 
@@ -179,12 +179,13 @@ The cases show that identifiers, role boundaries, dispositions and limitations c
 |---|---|
 | Type | RISK |
 | Evidence state | CONFIRMED |
-| Lifecycle | OPEN |
+| Lifecycle | CLOSED — LIMITED DOCUMENTARY HANDOFF DEMONSTRATED |
 | Severity | NOT_RATED |
 | Scope | Project Registry / Knowledge / Governance |
-| Evidence | Project Registry and Functional Interface Matrix |
-| Finding | Registry ownership and boundaries are documented; a practical registry-to-function handoff was not identified in the inspected source set. |
-| Next step | If this interface is still required, conduct one read-only metadata/boundary handoff without importing external project material. |
+| Evidence | [PKG2-F03 read-only handoff test](./PKG2-F03-PROJECT-REGISTRY-HANDOFF-TEST-2026-12-30.md); Registry blob `dcfe7bba43702863ee4e73ad1aea2fc425ce4789`; Matrix Draft 1.2 INT-13 / INT-14 |
+| Finding | The practical documentary metadata handoff has now been exercised. Knowledge accepted the Registry entry for source identification and scope only; Governance applied the independent-project boundary and STOP decision. |
+| Closure basis | The bounded handoff was demonstrated without accessing external project material. Missing owner/maintainer/approver fields, stale/unverified source revision, incomplete action-level authority metadata, and lack of runtime integration are recorded as limitations. |
+| Next step | No further action to close this bounded finding. Any future external retrieval/action requires fresh source verification and separate authorization. |
 
 ### PKG2-F04 — Operational Error Management lifecycle not validated
 
@@ -215,7 +216,7 @@ What is supported:
 What remains unproven:
 
 - independent clean-context reproducibility;
-- practical Project Registry → Knowledge / Governance transfer;
+- complete Registry metadata for external owner/approver roles and action-level authority;
 - an operational Error Management lifecycle with verified closure;
 - system-wide M3/M4 maturity or executable integration of all functions.
 
@@ -338,4 +339,17 @@ The RUN-02 XFE-02 manifest contains a one-character blob-SHA transcription error
 
 No XFE rerun, score change, competency change, Learning State change, normative Architecture 2 change, main update, PR, merge or deployment was performed.
 
-**Package 2 remains PARTIAL — NOT CLOSED** because PKG2-F03 (Project Registry handoff) and PKG2-F04 (operational Error Management lifecycle) remain open.
+**Package 2 remains PARTIAL — NOT CLOSED** because PKG2-F04 (operational Error Management lifecycle) remains open. PKG2-F03 is closed with documented limitations.
+
+
+## 12. Package 2 follow-up — PKG2-F03 Project Registry handoff (30.12.2026)
+
+**PKG2-F03: CLOSED — LIMITED DOCUMENTARY HANDOFF DEMONSTRATED.**
+
+The read-only test [PKG2-F03-PROJECT-REGISTRY-HANDOFF-TEST-2026-12-30.md](./PKG2-F03-PROJECT-REGISTRY-HANDOFF-TEST-2026-12-30.md) exercised both Matrix contracts:
+- INT-13 Project Registry → Knowledge: LIMITED — ACCEPTED FOR SCOPE / SOURCE IDENTIFICATION ONLY.
+- INT-14 Project Registry → Governance: STOP — NO TKS ACCESS OR ACTION WITHIN THIS TASK.
+
+Only the Dasha Registry entry was inspected. The TKS repository and all external project data remained untouched, as explicitly required by the user. The test found missing external owner/maintainer/approver metadata, incomplete action-level authority information, and a Registry source ref last verified on 2026-12-21. No external-source currency or factual accuracy was inferred.
+
+This closes the practical documentary handoff gap only. It does not establish complete Registry metadata, executable integration, or permission for future external operations. No Registry, Governance, Knowledge, Architecture, competency, or Learning State source was modified. PKG2-F04 remains open; Package 2 remains PARTIAL — NOT CLOSED.
