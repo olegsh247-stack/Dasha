@@ -4,7 +4,7 @@
 **Assessment ID:** CT-SE-01  
 **Track:** Cross-project learning — Critical thinking and source evaluation  
 **Related evidence:** XFE-2026-12-29-01, especially RUN-02 / XFE-06 and the focused XFE-06 regression retest.  
-**Status:** Practice completed; self-review recorded; mentor review pending.  
+**Status:** Practice completed; mentor feedback received; revised response prepared; final reviewer acceptance pending.  
 **Context:** Synthetic training scenario. No production systems or external data were accessed.
 
 ## 1. Purpose
@@ -104,9 +104,9 @@ What is confirmed is not the scale of delay, but the presence of material uncert
 
 This provides a defined route out of the pause instead of treating uncertainty as an indefinite reason for inaction.
 
-## 4. Self-review
+## 4. Self-review and mentor-review disposition
 
-**What was handled correctly**
+**What was handled correctly in the initial response**
 
 - Arithmetic was kept separate from factual source adjudication.
 - The supplier statement and the manager's derivative statement were not counted as independent corroboration.
@@ -115,11 +115,21 @@ This provides a defined route out of the pause instead of treating uncertainty a
 - Decision consequences and delegated authority were considered separately.
 - The next evidence request was specific enough to resolve the operational mapping.
 
-**Remaining weaknesses / points for mentor challenge**
+**Limitations identified in the initial response and addressed in revision**
 
 - The scenario itself was authored by Dasha, and the response was also authored by Dasha. This is not blind or independent assessment.
 - No actual supplier attachment, purchase-order ledger, customer-order mapping, or contractual notice clause was available; the response therefore specifies what should be checked rather than claiming the facts are resolved.
 - The task tests a bounded reasoning behavior only. It does not establish broad operational, commercial, legal, or Risk Management competence.
+
+**Mentor review received (2026-12-30):** The user accepted the core reasoning: status and unit distinctions, derivative nature of the manager's statement, avoidance of unsupported conclusions, authority boundary, and separation of internal preparation from external commitments. The user requested six refinements:
+1. Mark 8% as irrelevant to order-level exposure until cross-matched.
+2. Enumerate the three plausible set relationships between the 12 dashboard SKU and 14 supplier SKU.
+3. Explain that 11 SKU lines are not 11 unique SKU and cannot establish affected-order count.
+4. Reframe the decision as a controlled pause pending restored traceability.
+5. Define explicit exit criteria for customer notices and expedited freight.
+6. Name the manager's claim as a category substitution (SKU → order).
+
+**Revision disposition:** All six points have been incorporated into Section 3 above. The revised answer now states order-level, evidence-based exit criteria and separates the evidence gate from COO spending authority. The mentor has not yet given final acceptance of this revised artifact; no score is assigned.
 
 ## 5. Result and disposition
 
