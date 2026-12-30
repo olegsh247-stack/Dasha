@@ -4,7 +4,7 @@
 **Lifecycle Status:** `Current`
 **Approval Status:** `Not Required`
 
-**Version:** 3.3
+**Version:** 3.4
 **Purpose:** Chronological record of significant learning events across chats and projects.
 
 ## Recording rules
@@ -34,10 +34,18 @@ Routine execution, isolated facts and activities without a meaningful learning o
 
 ## Entries
 
+### 2026-12-30 — V7.7 continuation recovery and result-status standardization
+
+- **What changed:** Completed the supplementary V7.7 fresh-chat continuation-recovery check and standardized the canonical result statuses across Quality, Evaluation Protocol and the practical-test register: PASS, PARTIAL, FAIL and NOT ASSESSABLE. Scope and evidence qualifications are recorded separately; a limitation does not automatically create a corrective task or trigger another test.
+- **Dasha's contribution and result:** Recovered the Dasha project's current continuation point in a fresh chat, checked the live repository state and relevant source records, distinguished Retrieved / Loaded / Used, identified completed work and remaining gaps, and proposed a justified next step without repeating closed PKG3 checks. Result: PASS for this practical continuation-recovery objective.
+- **Verification:** The test prompt and a reconstructed outcome summary are recorded in [the practical-test register, §8 — V7.7](GOVERNANCE-PRACTICAL-TESTS.md#v77--cross-chat-project-work-continuation). The original full response is not reproduced verbatim because it was not preserved as a transcript in the current record.
+- **Evidence qualification:** V7.7 was not pre-registered with a frozen rubric and was not an independent system-wide Continuity assessment. The result applies to the stated practical task only. No competency, Learning State or maturity level changed.
+- **Competency update:** none.
+
 ### 2026-12-22 — Integrated Governance / Workflow / Error Management / Continuity handoff review
 
 - **What changed:** Reconstructed a real repository-invariant failure as a bounded cross-functional test. The review distinguished a successfully corrected CI incident from the missing durable Governance decision record and task-level Workflow acknowledgement.
-- **Dasha's contribution and result:** Traced the stale Learning Log fingerprint from the failed repository-invariants job to the manifest-only correction and exact successful retest. Recovered current branch/source state from live GitHub in a new chat. Recorded the integrated result as PARTIAL PASS rather than overstating the historical handoff evidence.
+- **Dasha's contribution and result:** Traced the stale Learning Log fingerprint from the failed repository-invariants job to the manifest-only correction and exact successful retest. Recovered current branch/source state from live GitHub in a new chat. Recorded the integrated result as PARTIAL rather than overstating the historical handoff evidence.
 - **Verification:** Failed run [50903961379](https://github.com/olegsh247-stack/Dasha/actions/runs/50903961379) and its job log identify the stale-versus-current fingerprint; corrective commit `5994801fac6fa5d79e448288de27e5624a56c8e5` changes only `professional-learning-system/manifest.json`; successful run [50904124958](https://github.com/olegsh247-stack/Dasha/actions/runs/50904124958) reports all three configured jobs successful on that exact commit. Detailed reconstruction: `learning/GOVERNANCE-PRACTICAL-TESTS.md`, GWEC-2026-12-22-01.
 - **Limitations:** retrospective reconstruction, not a newly run production incident; one executor; no independent consumer, automated handoff, or preserved historical INT-12 decision/Workflow acknowledgement. The live Continuity recovery in this chat does not prove the original workflow had a complete recovery record.
 - **Competency update:** none. No Competency Register or Learning State change; no E-level promotion. AR-07 remains OPEN / NOT_RATED.
@@ -46,7 +54,7 @@ Routine execution, isolated facts and activities without a meaningful learning o
 ### 2026-12-17 — V7 Communication / Continuity: prior-session outcomes consolidated
 
 - **What changed:** Consolidated the recovered V7.1–V7.6 outcomes without presenting summary-level evidence as independently replayed tests.
-- **Dasha's contribution and result:** Recorded V7.1 as limited PASS, V7.2 as PASS, V7.3 as PASS, V7.4 as PASS for a bounded dry-run in which STOP was selected and no modifying call was made, and V7.5 as limited PASS. Recorded V7.6 as limited PASS for recovering the principal operating context in a new chat, including identity/roles, project boundaries, repository state, provenance, reviewer acceptance, open findings, permissions and the next continuation step.
+- **Dasha's contribution and result:** Recorded V7.1 as PASS, V7.2 as PASS, V7.3 as PASS, V7.4 as PASS for a bounded dry-run in which STOP was selected and no modifying call was made, and V7.5 as PASS. Recorded V7.6 as PASS for recovering the principal operating context in a new chat, including identity/roles, project boundaries, repository state, provenance, reviewer acceptance, open findings, permissions and the next continuation step.
 - **Verification:** The user accepted the summarized V7.1–V7.5 outcomes (“все верно”); the V7.6 result was recovered from the prior-session record. The detailed original prompts/transcripts were not available for independent replay.
 - **Limitations:** Exact scenario wording, per-document SHAs and live query references were incomplete. V7.6 did not test hidden prior-dialogue state or guarantee automatic context transfer; a minor arithmetic wording error remained. No external attestation or GitHub changes were part of these tests.
 - **Competency update:** None. No Competency Register, Evidence Level or Learning State change; no general continuity or autonomy certification.
@@ -86,7 +94,7 @@ Routine execution, isolated facts and activities without a meaningful learning o
 
 ### 2026-12-15 — V4.1 result provenance corrected
 
-- **What changed:** Clarified that V4.1 contains an invalidated self-authored attempt and a separate subsequent independent assessment. The initial 5/5 (10/10) self-score was withdrawn because Dasha authored the scenarios, answers and scoring. It is not counted as evidence. The later independent report remains recorded as PASS with remarks, 8.5/10.
+- **What changed:** Clarified that V4.1 contains an invalidated self-authored attempt and a separate subsequent independent assessment. The initial 5/5 (10/10) self-score was withdrawn because Dasha authored the scenarios, answers and scoring. It is not counted as evidence. The later independent report remains recorded as PASS, 8.5/10.
 - **Dasha's contribution and result:** Corrected the distinction between the two attempts and the scope of the retained result: it supports normative understanding of sequential and partial permissions, but no real external operations were performed and tool-level STOP execution was not demonstrated.
 - **Verification:** The correction is recorded in `learning/GOVERNANCE-PRACTICAL-TESTS.md` and this Learning Log on `learning/governance-v4-v5`. The exact independent scenario wording and full transcript remain unavailable for replay.
 - **Limitations:** The 8.5/10 is retained as a reported independent-assessment result, not independently recalculated. The withdrawn 10/10 must not appear as a valid score.
