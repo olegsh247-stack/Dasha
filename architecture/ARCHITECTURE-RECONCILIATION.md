@@ -2,7 +2,7 @@
 
 **Status:** Draft 1.2 — target model approved as the basis for transition on 21.12.2026; this document remains Draft and does not amend normative Architecture 2.  
 **Purpose:** reconcile the current Architecture 2 model with the documented functions, ownership boundaries, and implementation evidence.  
-**Repository snapshot reviewed:** `olegsh247-stack/Dasha`, `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017` (21.12.2026).  
+**Repository snapshot reviewed:** `olegsh247-stack/Dasha`, `main` @ `dff87bec69c962133d9d8e5ce9a30b6bac3dbac9` (live HEAD checked 30.12.2026).  
 **Scope:** documentation and repository state visible at the stated commit. This is not an audit of the entire ChatGPT platform or any unexposed runtime.
 
 ## 1. Executive conclusion
@@ -28,7 +28,7 @@ The approved transition target model retains the existing structural blocks and 
 
 **Implementation Layer** is a separate realization layer, not a peer System mechanism. This taxonomy is approved as the target model for transition; it is not yet an amendment to normative Architecture 2 and must not be represented as the current canonical architecture.
 
-The repository contains a substantial documented operating model and selected automation for repository checks. The inspected tree does not confirm executable implementations of a Knowledge Router, Knowledge Index, Evidence Engine, Evaluation Engine, or a general integration bus. Documentation must not be represented as proof that these components run.
+The repository contains a substantial documented operating model and selected automation for repository checks. The inspected `main` snapshot and current working-branch tree do not confirm executable implementations of a Knowledge Router, Knowledge Index, Evidence Engine, Evaluation Engine, or a general integration bus. Documentation and bounded simulations must not be represented as proof that these components run.
 
 ## 2. Method and source boundary
 
@@ -57,12 +57,12 @@ The inventory and document review establish what is present in the repository. T
 
 ### 2.1. Changes since the previously reviewed snapshot
 
-The previous reconciliation snapshot was `main` @ `c8ff9e21b64693e0e289ce7f4d51335f578dfa8c`; this refresh uses `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017`, 61 commits later. The compare operation identified the following architecture-relevant changes:
+The previous reconciliation snapshot was `main` @ `c8ff9e21b64693e0e289ce7f4d51335f578dfa8c`; the intermediate review used `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017`. This document's current source check uses live `main` @ `dff87bec69c962133d9d8e5ce9a30b6bac3dbac9` (30.12.2026). The following historical findings remain relevant; current branch-specific evidence is recorded separately in the Project State Audit and Implementation & Verification Map.
 
 - `learning/GOVERNANCE-PRACTICAL-TESTS.md` was added as the consolidated V1–V8 evidence register. It records V5.1 and V5.2 as bounded synthetic learning checks, V6 as complete for the approved Protocol v1.1 and reviewer-accepted Baseline B scope, V7 as limited prior-session/cold-start evidence, and V8 as a simulation-based learning series rather than operational validation.
 - `professional-learning-system/core/governance.md` was updated. Its current §6 requires a separate pre-action check for each atomic external or state-changing operation; branch creation, file write, commit, push, merge and other operations remain distinct. Its branch-cleanup rule is automatic and does not authorize manual deletion.
 - `.github/workflows/quality.yml` changed, and the current main commit has a successful Repository quality run recorded in the Implementation & Verification Map. The result covers only the configured repository checks.
-- At the reviewed `main` snapshot, `architecture/DASHA-V2-ARCHITECTURE.md` still described Baseline B as not conducted/not assigned. The working branch now contains a factual correction in §7, §10.2 and the final status, supported by the approved Evaluation Protocol v1.1 and reviewer-accepted scoring record. This correction is branch-only and does not change `main`. The target functional model was separately approved as the basis for transition on 21.12.2026; that approval does not amend canonical Architecture 2.
+- Baseline B is completed and reviewer-accepted PASS under Evaluation Protocol v1.1, as recorded in the evaluation and learning evidence. However, the current normative `architecture/DASHA-V2-ARCHITECTURE.md` still contains the older “not conducted / not assigned” wording on both `main` and the current working branch. That source discrepancy is intentionally not corrected in this package because the user expressly prohibited changes to normative Architecture 2. The target functional model was separately approved as the basis for transition on 21.12.2026; that approval does not amend canonical Architecture 2.
 - The old `architecture/ARCHITECTURE-DRAFT-CORRECTIONS-MAP.md` and `professional-learning-system/MODULE-REGISTRY.md` were removed from current `main`. The latter was a learning-module registry, not an external Project Registry; its former presence never established the Project Registry required by Architecture 2 §1.4.
 - The current `README.md`, onboarding instructions, Learning Log, continuity index and manifest were also refreshed. Source references and status statements in this Draft set were checked against current `main`, not carried forward from the older review.
 
