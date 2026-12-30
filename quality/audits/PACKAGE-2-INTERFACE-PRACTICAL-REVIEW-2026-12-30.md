@@ -216,7 +216,7 @@ What is supported:
 What remains unproven:
 
 - complete Registry metadata for external owner/approver roles and action-level authority;
-- preventive Error Management automation, contemporaneous Governance authorization records and complete Workflow recipient acknowledgement;
+- contemporaneous Governance authorization records and complete Workflow recipient acknowledgement for the historical incident;
 - system-wide M3/M4 maturity or executable integration of all functions.
 
 No competency level or Learning State is changed by this review. No normative Architecture 2 change is proposed. No completed XFE or PCC test is reopened.
@@ -367,8 +367,27 @@ Live GitHub evidence confirmed:
 - corrective commit `5994801fac6fa5d79e448288de27e5624a56c8e5`, whose fetched diff changes only `professional-learning-system/manifest.json`;
 - successful retest run [50904124958](https://github.com/olegsh247-stack/Dasha/actions/runs/50904124958) on that exact corrective commit, with all three configured jobs successful.
 
-This verifies closure of the specific repository-integrity incident. The assessment is retrospective; impact/containment detail is reconstructed from the recorded scope and sequence. The lesson is documented, but no newly added preventive automation is demonstrated. A contemporaneous action-specific Governance authorization record and original Workflow recipient acknowledgement remain unavailable and are not inferred.
+This verifies closure of the specific repository-integrity incident. The assessment is retrospective; impact/containment detail is reconstructed from the recorded scope and sequence. At the time of this §13 assessment, no newly added preventive automation had yet been demonstrated. The subsequent implementation and verification are recorded in §14. A contemporaneous action-specific Governance authorization record and original Workflow recipient acknowledgement remain unavailable and are not inferred.
 
 No new incident was fabricated, no CI workflow was rerun, no Learning Log or manifest change was made, and no independent project was accessed. No competency or Learning State changed.
 
 **Package 2 overall remains PARTIAL**, because the bounded findings are closed with limitations but complete Governance/Workflow handoff, preventive controls and system-wide M3/M4 maturity are not established.
+
+
+## 14. Post-review follow-up — preventive manifest pairing control
+
+The preventive-control gap identified in PKG2-F04 was subsequently addressed in the existing working branch. This is a later improvement and does not alter the historical evidence or limitations of the 2026-12-21 incident assessment in §13.
+
+**Disposition: `CLOSED — CI PAIRED-UPDATE CONTROL IMPLEMENTED AND VERIFIED`.**
+
+Implementation commit: `5d281d7f856c20c39e6b120bef2c2f345b621a98`.
+
+The repository-quality workflow now runs a paired-update preflight before the existing fingerprint validator. It compares the revision range with a centralized 27-component path map and fails when a manifest-managed component changes without `professional-learning-system/manifest.json` in the same change set. The existing validator then checks the actual fingerprints, so merely touching the manifest with an incorrect value does not pass.
+
+The implementation and behavior are documented in [PKG2-F04 preventive-control implementation record](./PKG2-F04-PREVENTIVE-CONTROL-IMPLEMENTATION-2026-12-30.md).
+
+Live verification: [Repository quality run 52782082758](https://github.com/olegsh247-stack/Dasha/actions/runs/52782082758) completed `SUCCESS` on the exact implementation commit. Markdown lint, link check, the paired-update preflight, and the full manifest/curriculum invariant check all passed. An isolated temporary Git repository also confirmed that an unpaired managed-file change exits non-zero, while a paired change passes.
+
+**Boundary:** this is a CI-time gate, not a local pre-commit hook. It does not prevent a local commit from being created, does not enforce execution through repository settings, and does not establish general dependency tracking outside the registered component map. No Actions settings, branch protection, permissions, or bypass controls were changed.
+
+The missing contemporaneous Governance authorization record and original Workflow recipient acknowledgement for the historical incident remain unavailable. No retrospective authorization or acknowledgement is inferred. Package 2 remains `PARTIAL — BOUNDED REVIEW CLOSED WITH LIMITATIONS`; no system-wide M3/M4 claim follows.
