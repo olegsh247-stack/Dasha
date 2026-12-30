@@ -2,9 +2,9 @@
 
 **Status:** Draft 1.2 — assessment of the target model approved as the basis for transition on 21.12.2026; this document remains Draft.  
 **Type:** implementation maturity and verification map  
-**Repository inventory snapshot:** `olegsh247-stack/Dasha`, `architecture/interface-reconciliation` @ `8cd87bd1531f9d7c87045fd4fe873ad11a7175fb` (21.12.2026). At this snapshot the branch was 11 commits ahead of `main` and 0 behind.  
-**Evidence refresh:** branch-specific architecture documents and repository inventory were checked at the stated working-branch snapshot; unchanged canonical operational sources and historical evidence retain their exact recorded refs. Historical tests and baselines retain their original dates, refs and limitations.
-**Dependency review snapshot:** Dasha `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017` and `architecture/interface-reconciliation` @ `d7e9ffb2bc3264d05c448684177eadb98cfb1a84` (22.12.2026).
+**Repository inventory snapshot:** `olegsh247-stack/Dasha`, current working branch `work/pcc-retrieval-trace-2026-12-27` @ `2ae1fcc0e0e29af9e84324fc0dbac687410665f7` (live HEAD checked 30.12.2026); 133 commits ahead of `main`, 0 behind, 52 net changed files.  
+**Evidence refresh:** repository state, current branch head, XFE evaluation evidence, Learning Log and Competency Register were checked against live GitHub on 30.12.2026. Historical tests and baselines retain their original dates, refs and limitations; XFE is bounded behavioral evidence and does not establish Matrix handoff integration.
+**Dependency review snapshot:** Dasha `main` @ `dff87bec69c962133d9d8e5ce9a30b6bac3dbac9` and current working branch `work/pcc-retrieval-trace-2026-12-27` @ `2ae1fcc0e0e29af9e84324fc0dbac687410665f7` (30.12.2026).
 **Target-model decision:** the user approved the target model as the basis for the next transition stage on 21.12.2026. This approval does not amend normative Architecture 2, close AR-07, or authorize implementation.  
 **Purpose:** distinguish what is conceptually defined, documented, implemented, integrated and verified.
 
@@ -211,13 +211,13 @@ For this assessment, the approved transition target classification is: Knowledge
 
 **Documented capabilities:** separate Artifact Evaluation and Execution Evaluation modes, frozen test-set controls, scoring criteria, per-run thresholds, series outcomes, Critical Failure handling, evaluator roles, repeatability and regression rules.
 
-**Current evidence refreshed against main @ ac7b9daea58ae42abeac5f6a232a4a22b5f6a017:**
+**Current evidence refreshed against `main` @ `dff87bec69c962133d9d8e5ce9a30b6bac3dbac9` and working branch @ `2ae1fcc0e0e29af9e84324fc0dbac687410665f7` (30.12.2026):**
 - Evaluation Protocol v1.1 is Approved (user approval recorded 2026-12-16).
 - Baseline A remains a historical Artifact Evaluation: three report evaluations, 478/480 (99.58%), PASS. It is not merged with Baseline B.
 - Baseline B BB-2026-12-16-v1.1 was frozen and executed in three archived runs: 154/160 (96.25%), 154/160 (96.25%) and 149/160 (93.13%). The supplementary combined total is 457/480 (95.21%). All three runs meet the protocol's PASS threshold; the user/mentor reviewer accepted the scoring and PASS result. No Critical Failure was confirmed.
 - Baseline C remains planned / not conducted.
 
-**Canonical-source status:** the reviewed `main` snapshot still contained the outdated Baseline B status. The working branch now corrects Architecture 2 §7, §10.2 and the final status using the approved Evaluation Protocol v1.1 and reviewer-accepted scoring record. The correction remains branch-only; `main` is unchanged.
+**Canonical-source status:** Baseline B is completed and reviewer-accepted PASS under Evaluation Protocol v1.1. However, normative Architecture 2 still contains the older “not conducted / not assigned” wording on both `main` and this working branch. This source discrepancy is intentionally retained because this package does not authorize a change to normative Architecture 2.
 
 **Current assessment:**
 - Conceptually defined: yes.
@@ -247,7 +247,9 @@ For this assessment, the approved transition target classification is: Knowledge
 - Integrated: yes, through configured GitHub Actions workflows.
 - Verified: current `main` run `50819003112` at `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017` passed all three configured jobs; verification remains limited to those repository checks. The link-check job treats HTTP 403 responses as inconclusive.
 
-**Current main-branch verification:** GitHub Actions run `50819003112` (`Repository quality`, run 1465) for `main` commit `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017`. The three jobs — Markdown lint (baselines excluded), Markdown link check, and manifest/curriculum invariant validation — all completed with **SUCCESS**. The link-check job name itself notes that HTTP 403 responses are inconclusive; job success is not proof that every external URL was reachable.
+**Current `main` verification:** repository quality run [52018618225](https://github.com/olegsh247-stack/Dasha/actions/runs/52018618225) for `main` @ `dff87bec69c962133d9d8e5ce9a30b6bac3dbac9` completed with **FAIL**: Markdown lint and manifest/curriculum invariant validation succeeded, but the Markdown link check failed. The link-check workflow treats HTTP 403 responses as inconclusive; inspect its job log before attributing the failure to broken links. The separate branch-cleanup workflow run [52018618232](https://github.com/olegsh247-stack/Dasha/actions/runs/52018618232) succeeded; it is not the Repository quality workflow.
+
+**Current working-branch verification:** Repository quality run [52738314742](https://github.com/olegsh247-stack/Dasha/actions/runs/52738314742) for exact branch HEAD `2ae1fcc0e0e29af9e84324fc0dbac687410665f7` completed **SUCCESS** across all three configured jobs: Markdown lint, manifest/curriculum invariant validation, and link check. The link-check job's HTTP 403 limitation remains applicable.
 
 **Historical branch-specific result:** run `48378935410` (run 1214) targeted `architecture/interface-reconciliation` at `1f35c2f904383dd6d2d08d5571c31b59341f60d9`, not `main`; its jobs were mixed (link check SUCCESS, lint CANCELLED, manifest/invariants FAILURE). The failure cause was not established in this review and is not inferred here.
 
@@ -351,8 +353,8 @@ The absence of a dedicated path or artifact in the inspected repository is repor
 | Learning | Yes | Partial, operational | Partial | Limited |
 | Evidence | Yes, distributed | Separate mechanism not confirmed | Partial | Limited |
 | Governance | Yes | Partial, procedural | Partial | Limited |
-| Evaluation | Yes, Protocol v1.1 Approved | Yes, bounded protocol and Baseline B execution | Permanent integration not confirmed | Baseline A historical + Baseline B reviewer-accepted PASS; bounded scope, no M4 |
-| Quality | Yes | Yes, selected repository checks | Yes, configured workflows | Current main run 50819003112 at ac7b9da passed all three configured jobs (HTTP 403 link responses remain inconclusive); earlier run 48378935410 was mixed on `architecture/interface-reconciliation`; no M4 |
+| Evaluation | Yes, Protocol v1.1 Approved | Yes, bounded protocol and Baseline B execution; XFE-2026-12-29-01 also completed three runs | Permanent integration not confirmed | Baseline A historical; Baseline B reviewer-accepted PASS; XFE 470/480 (97.92%) PASS within frozen scope, with RUN-02 / XFE-06 material failure retained; no M4 or Matrix-wide integration claim |
+| Quality | Yes | Yes, selected repository checks | Yes, configured workflows | `main` @ dff87be: Repository quality run 52018618225 failed only the Markdown link-check job; branch @ 2ae1fcc: run 52738314742 passed all three configured jobs. HTTP 403 responses remain inconclusive; no M4 |
 | Communication | Yes | Partial, dialog operation | Through dialog platform | Partial prior-session V7 evidence; no standalone repeatable series |
 | Error Management | Yes | Partial, procedural | Partial | V8.1–V8.21 simulation series completed with mentor feedback; no reproducible operational lifecycle case ID; no Maturity upgrade |
 | Continuity | Yes | Partial, procedural | Partial | Limited V7.6 cold-start recovery PASS; no fully reproducible recovery-test series ID identified |
