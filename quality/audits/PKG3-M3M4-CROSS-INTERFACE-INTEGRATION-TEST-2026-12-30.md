@@ -8,7 +8,7 @@
 **Working-branch HEAD at test start:** `cb55792a571dc0dc80f04b09b4300760c1500c41`  
 **Canonical main HEAD:** `dff87bec69c962133d9d8e5ce9a30b6bac3dbac9`  
 **Executor / report author:** Dasha  
-**Independent review:** pending; this report is not independently reviewed.
+**Independent review:** completed — `ACCEPT WITH CORRECTIONS`; see [independent review report](PKG3-M3M4-INDEPENDENT-REVIEW-REPORT-2026-12-30.md).
 
 ## 1. Purpose and decision boundary
 
@@ -110,11 +110,11 @@ Records re-fetched from the working-branch snapshot:
 - Preventive paired-update control record blob `ce2198fb215922b070891bcf5c5fa093f82760aa`; implementation commit `5d281d7f856c20c39e6b120bef2c2f345b621a98`.
 - Subsequent push runs: `52782082758` on `5d281d7f856c20c39e6b120bef2c2f345b621a98`, `52782319314` on `a46b8f9453bf6ee50f65a56c4a73965b49a42210`, and `52783015071` on `cb55792a571dc0dc80f04b09b4300760c1500c41`.
 
-**Checks: PASS WITH LIMITATIONS.**
+**Checks: PARTIAL — DOCUMENTED LINKAGE; LIVE CI NOT INDEPENDENTLY RE-VERIFIED.**
 
-- The failure, narrow correction and successful retest are tied to exact commits and workflow runs.
-- The preventive control was tested in isolated failure/pass cases and exercised by the live repository-quality workflow.
-- All three later runs completed SUCCESS with all three configured jobs: Markdown lint, Markdown link check (HTTP 403 responses are accepted and therefore inconclusive for those URLs), and manifest/curriculum invariants.
+- The failure, narrow correction and successful retest are tied to exact commits and workflow run IDs in the audit records.
+- The preventive control was tested in isolated failure/pass cases and is recorded as exercised by the live repository-quality workflow.
+- Grok independently examined the documentary chain but could not retrieve the cited GitHub Actions job logs or step records in this private repository. The live CI evidence is therefore accepted as recorded in the audit trail, not independently re-proven by the reviewer.
 - The control covers the Professional Learning System manifest's mapped components; it is not a universal dependency-graph validator or platform-level enforcement mechanism.
 
 ### TC-04 — Governance / Workflow → authorized persistence → CI → readback
@@ -148,12 +148,14 @@ The following 12 semantic assertions were re-run against the retrieved artifacts
 | 8 | Quality recipient disposition and self-review limitation are explicit | PASS |
 | 9 | Competency mapping is user-approved but does not claim E4/E5 | PASS |
 | 10 | Workflow pilot does not fabricate recipient acknowledgement | PASS |
-| 11 | Error Management links failure, correction and successful retest | PASS |
+| 11 | Error Management links failure, correction and successful retest | PARTIAL |
 | 12 | Preventive control's implementation scope and limits are accurately stated | PASS |
 
-**Final assertion result: 12/12 PASS.**
+**Final assertion result: 11 PASS, 1 PARTIAL, 0 FAIL, 0 NOT ASSESSABLE.**
 
 A preliminary literal-string pass produced false negatives because semantically equivalent phrases were worded differently and because it initially treated the historical E0 as the current level. Manual source review corrected the test criteria: the records are consistent when temporal status and meaning are checked, rather than requiring identical phrases. No repository source was changed during this assertion pass.
+
+The independent review by Grok 4.5 (xAI) accepted the report with corrections. Assertions 1–10 and 12 were independently rated PASS; assertion 11 was rated PARTIAL because live Actions logs could not be independently retrieved. This qualification does not dispute the documentary linkage, but it limits independent verification of the CI events.
 
 ## 5. Maturity assessment
 
@@ -224,5 +226,6 @@ Post-write GitHub readback confirmed this report and the parent review were save
 - The GitHub job-log endpoint returned `404 BlobNotFound` for all three jobs. No actionable step output or source-specific failure message was available.
 - Cause: **unknown**. The available evidence does not establish whether this was runner/workflow infrastructure or a content-related failure. No cause is inferred.
 - The earlier successful run `52783015071` was on the preceding commit `cb55792a571dc0dc80f04b09b4300760c1500c41`; it does not validate the later documentation commit.
+- A later run `52785774302` on final branch commit `2097f7708f2650c1fcd2ec01a6751c33bd443db0` also had all three jobs fail with no step records; job-log retrieval returned 404. Cause remains unknown.
 
-Accordingly, the test artifacts are **saved and readback-verified**, but CI validation of commit `f328a936...` is **not verified**. No further Actions rerun was performed. This CI limitation does not change the 12/12 source-chain assertions or justify an M3/M4 upgrade.
+Accordingly, the test artifacts are **saved and readback-verified**, but CI validation of commit `f328a936...` is **not verified**. No further Actions rerun was performed. This CI limitation and the independent review qualification are reflected in the assertion summary above; they do not justify an M3/M4 upgrade.
