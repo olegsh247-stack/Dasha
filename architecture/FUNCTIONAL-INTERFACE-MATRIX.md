@@ -2,8 +2,8 @@
 
 **Status:** Draft 1.2 — target model approved as the basis for transition on 21.12.2026; interface document remains Draft pending practical validation.  
 **Purpose:** define functional ownership boundaries and minimum information contracts between Dasha's system mechanisms.  
-**Canonical repository snapshot reviewed:** `olegsh247-stack/Dasha`, `main` @ `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017` (21.12.2026).  
-**Authority:** this matrix is a design artifact for review; it does not supersede the canonical source documents or itself authorize implementation.
+**Canonical repository snapshot reviewed:** `olegsh247-stack/Dasha`, `main` @ `dff87bec69c962133d9d8e5ce9a30b6bac3dbac9` (live HEAD checked 30.12.2026).  
+**Authority:** this matrix is a design artifact for review; it does not supersede the canonical source documents or itself authorize implementation. The latest repository and evidence refresh is recorded in the Project State Audit dated 30.12.2026; the matrix's practical-validation status is unchanged by XFE task-performance results.
 
 ## 1. Architectural model
 
