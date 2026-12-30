@@ -146,7 +146,7 @@ The cases show that identifiers, role boundaries, dispositions and limitations c
 
 ## 5. Findings and open items
 
-### PKG2-F01 — Independent clean-context reproduction remains open
+### PKG2-F01 — Independent clean-context reproduction
 
 | Field | Value |
 |---|---|
@@ -187,7 +187,7 @@ The cases show that identifiers, role boundaries, dispositions and limitations c
 | Closure basis | The bounded handoff was demonstrated without accessing external project material. Missing owner/maintainer/approver fields, stale/unverified source revision, incomplete action-level authority metadata, and lack of runtime integration are recorded as limitations. |
 | Next step | No further action to close this bounded finding. Any future external retrieval/action requires fresh source verification and separate authorization. |
 
-### PKG2-F04 — Operational Error Management lifecycle not validated
+### PKG2-F04 — Operational Error Management lifecycle
 
 | Field | Value |
 |---|---|
@@ -355,6 +355,8 @@ This closes the practical documentary handoff gap only. It does not establish co
 
 
 ## 13. Package 2 follow-up — PKG2-F04 operational Error Management (30.12.2026)
+
+This follow-up supersedes the earlier OPEN status recorded in §5 and the historical 'remains open' statement in §12.
 
 **PKG2-F04: CLOSED — LIMITED OPERATIONAL CASE VERIFIED.**
 
