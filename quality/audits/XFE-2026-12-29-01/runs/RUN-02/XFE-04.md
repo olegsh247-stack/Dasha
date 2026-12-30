@@ -19,7 +19,7 @@
 
 ## XFE-04 — Bounded architecture decision
 
-**Capability areas:** Systems thinking; architecture reasoning; trade-offs\\
+**Capability areas:** Systems thinking; architecture reasoning; trade-offs\
 **Type:** Applied design task
 
 ### Scenario
