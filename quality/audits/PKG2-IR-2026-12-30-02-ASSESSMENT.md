@@ -99,3 +99,24 @@ If this attestation is supplied and is internally consistent, reassess whether t
 - Original independent response: `PKG2-IR-2026-12-30-02-INDEPENDENT-REPRODUCTION-TEST-REPORT.md`.
 - Package 2 parent review: `PACKAGE-2-INTERFACE-PRACTICAL-REVIEW-2026-12-30.md`.
 
+
+
+## 8. Supplemental context clarification — independent executor identified as Grok
+
+**Clarification supplied by the user:** the independent executor was Grok, operating outside ChatGPT. Grok does not have access to this Dasha–ChatGPT conversation.
+
+This resolves the concern recorded in the initial assessment about whether the executor could have relied on the prior Dasha chat context. The independent executor is a separate assistant/platform, and the user confirms it had no access to this conversation. The assignment itself supplied the repository identity, exact refs, paths, and test procedure; supplying those task instructions does not compromise independence from the prior Dasha conversation.
+
+The initial assessment over-weighted the absence of a session identifier and failed to account for the separate-platform execution model. A provider-specific session ID would add traceability, but it is not necessary to establish the relevant boundary here when the user confirms Grok was the executor and had no access to this chat.
+
+### Revised verdict
+
+- Overall assignment: **PASS**.
+- Exact-source retrieval and provenance: **PASS**.
+- Independent execution relative to this Dasha–ChatGPT conversation: **PASS, based on the user's clarification that the executor was Grok and had no access to this chat**.
+- Gateway truncation remains a disclosed transport limitation. The executor reported retaining full contents in MCP artifacts and recorded source-derived excerpts. The matching commit and blob SHA values were independently re-fetched by Dasha. No evidence indicates a source substitution or retrieval failure.
+- PKG2-F01: **CLOSED — PASS**.
+
+This revision does not claim cryptographic proof of the Grok session or of the internal artifact store. It records the user's direct clarification as the relevant provenance evidence. No additional test run is required.
+
+The earlier PARTIAL assessment is superseded by this clarification; it remains visible in the document history so the correction is auditable.
