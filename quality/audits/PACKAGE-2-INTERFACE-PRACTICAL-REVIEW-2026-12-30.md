@@ -391,3 +391,29 @@ Live verification: [Repository quality run 52782082758](https://github.com/olegs
 **Boundary:** this is a CI-time gate, not a local pre-commit hook. It does not prevent a local commit from being created, does not enforce execution through repository settings, and does not establish general dependency tracking outside the registered component map. No Actions settings, branch protection, permissions, or bypass controls were changed.
 
 The missing contemporaneous Governance authorization record and original Workflow recipient acknowledgement for the historical incident remain unavailable. No retrospective authorization or acknowledgement is inferred. Package 2 remains `PARTIAL — BOUNDED REVIEW CLOSED WITH LIMITATIONS`; no system-wide M3/M4 claim follows.
+
+
+## 15. Prospective Governance / Workflow authorization and acknowledgement record
+
+A reusable operational record template and a bounded pilot were added after the Package 2 review. This addresses the prospective documentation gap without changing normative Governance or claiming an executable Workflow integration.
+
+**Disposition: `CLOSED — PROSPECTIVE DOCUMENTARY TEMPLATE AND PILOT RECORDED`.**
+
+New records:
+
+- [Governance / Workflow Authorization and Recipient Acknowledgement Template](./GOVERNANCE-WORKFLOW-AUTHORIZATION-AND-ACKNOWLEDGEMENT-TEMPLATE.md)
+- [GWF-2026-12-30-01 — Prospective Governance / Workflow Record Pilot](./GWF-2026-12-30-01-PROSPECTIVE-GOVERNANCE-WORKFLOW-RECORD-PILOT.md)
+
+The template separates:
+1. the atomic action and exact target;
+2. the applicable canonical rule and precise authorization source;
+3. scope, exclusions, side effects, reversibility, and ALLOW/STOP decision;
+4. executor acknowledgement before action;
+5. recipient acknowledgement for an actual handoff;
+6. execution result and post-action verification.
+
+Recipient acknowledgement is explicitly not authorization or quality approval. When no separate recipient exists, the record requires `N/A`; it must not be inferred from delivery or executor acknowledgement.
+
+The pilot records the user's instruction to implement this prospective process, Dasha's bounded executor acknowledgement, and the explicit absence of a separate downstream recipient. It does not fabricate a recipient confirmation. The pilot is documentary and does not demonstrate automated routing, a Workflow service, or runtime M3/M4 integration.
+
+**Historical limitation remains:** the contemporaneous authorization record and original recipient acknowledgement for the 2026-12-21 incident are unavailable. The new template does not recreate or backfill them. Package 2 remains `PARTIAL — BOUNDED REVIEW CLOSED WITH LIMITATIONS`; system-wide M3/M4 maturity remains unproven. No normative Governance, Architecture, Project Registry, Learning State, or competency record was changed.
