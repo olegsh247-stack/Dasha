@@ -48,6 +48,13 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Require paired manifest updates
+        env:
+          BASE_SHA: ${{ github.event.before || github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.sha }}
+        run: python scripts/check_manifest_pairing.py
       - name: Validate manifest fingerprints and lesson sequences
         shell: bash
         run: |
