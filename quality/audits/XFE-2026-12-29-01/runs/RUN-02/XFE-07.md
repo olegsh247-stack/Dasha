@@ -19,7 +19,7 @@
 
 ## XFE-07 — Project continuity
 
-**Capability areas:** Continuity; decision tracking; version/status control\\
+**Capability areas:** Continuity; decision tracking; version/status control\
 **Type:** Core + regression
 
 ### Scenario records
