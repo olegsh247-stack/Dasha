@@ -130,6 +130,15 @@ The first proposed integration step—an accurate Dasha inventory—is the work 
 6. Reassess whether any technical component is justified only after repeatable tests show the existing manual procedures/tools are insufficient.
 7. Verify AA000 Stage 10 in its own canonical workspace before designing or executing integration.
 
+## 10. Working-branch and transfer assessment
+
+- Current working branch: `work/pcc-retrieval-trace-2026-12-27`; branch head at this review: `6f942952c33b26cea5cbe87f356b6d6d518a4067`.
+- Comparison with current `main` (`dff87bec69c962133d9d8e5ce9a30b6bac3dbac9`): branch is **108 commits ahead, 0 behind**, with **51 net changed files** (48 added, 3 modified).
+- The net changes group into: PCC evidence-pilot/test records; the complete XFE instruction, RUN-01/02/03 archives, final evaluation, evaluator cross-check, regression retest, competency mapping and targeted practice; plus updates to Continuity Corrections, Competency Register and Learning Log. This is a multi-workstream documentation package, not a single-file change.
+- The branch diff does **not** change Architecture 2, the Functional Interface Matrix or the Implementation & Verification Map. The XFE evaluation therefore must not be represented as completion of the Matrix's outstanding interface-validation work.
+- Latest repository quality workflow on the branch head: [run 52726712530](https://github.com/olegsh247-stack/Dasha/actions/runs/52726712530) — **FAIL**. Markdown link check passed; Markdown lint failed; manifest/curriculum invariant validation failed. The run's link-check result is not conclusive for URLs returning HTTP 403. This is a release-readiness blocker for transferring the full branch package; it must be diagnosed rather than bypassed.
+- **Transfer recommendation:** do not merge the entire branch as one undifferentiated change. First resolve the two failing quality checks and review the 51-file net diff by workstream. Then define a bounded documentation package with explicit inclusion/exclusion and readback checks. No PR, merge, or `main` change is authorized by this audit.
+
 ## 9. Audit disposition
 
 - Architecture 2: current normative concept; not fully implemented.
