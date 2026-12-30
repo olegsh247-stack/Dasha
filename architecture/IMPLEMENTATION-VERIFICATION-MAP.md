@@ -246,7 +246,7 @@ For this assessment, the approved transition target classification is: Knowledge
 - Documented: yes.
 - Implemented: yes, for selected repository checks.
 - Integrated: yes, through configured GitHub Actions workflows.
-- Verified: current `main` run `50819003112` at `ac7b9daea58ae42abeac5f6a232a4a22b5f6a017` passed all three configured jobs; verification remains limited to those repository checks. The link-check job treats HTTP 403 responses as inconclusive.
+- Verified: current `main` run `52018618225` at `dff87bec69c962133d9d8e5ce9a30b6bac3dbac9` failed the Markdown link-check job while Markdown lint and manifest/curriculum invariants passed; HTTP 403 responses remain inconclusive. The last completed all-green working-branch run is `52738314742` on `2ae1fcc0e0e29af9e84324fc0dbac687410665f7`; the package-1 refresh is subject to the new run for its exact head.
 
 **Current `main` verification:** repository quality run [52018618225](https://github.com/olegsh247-stack/Dasha/actions/runs/52018618225) for `main` @ `dff87bec69c962133d9d8e5ce9a30b6bac3dbac9` completed with **FAIL**: Markdown lint and manifest/curriculum invariant validation succeeded, but the Markdown link check failed. The link-check workflow treats HTTP 403 responses as inconclusive; inspect its job log before attributing the failure to broken links. The separate branch-cleanup workflow run [52018618232](https://github.com/olegsh247-stack/Dasha/actions/runs/52018618232) succeeded; it is not the Repository quality workflow.
 
