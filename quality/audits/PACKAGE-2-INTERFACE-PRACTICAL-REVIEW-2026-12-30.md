@@ -215,7 +215,6 @@ What is supported:
 
 What remains unproven:
 
-- independent clean-context reproducibility;
 - complete Registry metadata for external owner/approver roles and action-level authority;
 - an operational Error Management lifecycle with verified closure;
 - system-wide M3/M4 maturity or executable integration of all functions.
