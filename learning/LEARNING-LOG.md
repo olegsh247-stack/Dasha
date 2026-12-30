@@ -34,6 +34,14 @@ Routine execution, isolated facts and activities without a meaningful learning o
 
 ## Entries
 
+### 2026-12-30 — User-approved XFE competency mapping and five E3 updates
+
+- **What changed:** Following the user's explicit acceptance of the competency evidence mapping, five existing cross-project competencies were updated from E0 to E3 (Applied with assistance): Critical thinking and source evaluation; Interdisciplinary reasoning; Software architecture; Research planning and synthesis; Project continuity and change control.
+- **Dasha's contribution and result:** Mapped the XFE-2026-12-29-01 evidence to the existing register rows, preserved the RUN-02 / XFE-06 material failure as counter-evidence, and kept the claims limited to bounded simulated application. No new competency rows were added.
+- **Verification:** User/mentor acceptance was given in this chat. The detailed mapping is recorded at `quality/audits/XFE-2026-12-29-01/COMPETENCY-EVIDENCE-MAPPING.md`; the updated Competency Register records the five E3 levels and evidence pointers.
+- **Limitations:** XFE does not establish E4/E5, independent practice, production implementation, professional qualification, QA/testing competence or comprehensive Risk Management competence. QA/testing remains E0. The Engineering learning track remains deferred; recording simulated software-architecture evidence does not reactivate it. The focused XFE-06 retest remains non-blind and does not erase RUN-02's original result.
+- **Competency update:** Five accepted E3 updates as listed above. No other level or learning-track status changed.
+
 ### 2026-12-30 — XFE-06: distinguish arithmetic correction from source-data adjudication
 
 - **What changed:** Added a durable correction: arithmetic can establish the consequence of supplied figures, but cannot by itself determine which of two conflicting source claims is factually correct. When primary evidence is unavailable, preserve the discrepancy as unresolved, do not silently select a value, and do not declare the report internally consistent.
