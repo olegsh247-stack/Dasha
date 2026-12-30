@@ -65,3 +65,16 @@ The pilot demonstrates that:
 5. execution and readback evidence are recorded separately from the authorization decision.
 
 **Package 2 impact:** the prospective process gap is addressed at the documentary-template level. Historical incident evidence remains unavailable; full runtime Workflow integration and system-wide M3/M4 maturity remain unproven.
+
+
+## G. Persistence and readback
+
+All three records were committed to the existing working branch. GitHub readback confirmed the saved content and returned these blob SHAs:
+
+| File | Commit that created/updated it | Readback blob SHA |
+|---|---|---|
+| `quality/audits/GOVERNANCE-WORKFLOW-AUTHORIZATION-AND-ACKNOWLEDGEMENT-TEMPLATE.md` | `a9dfb663c201e38416a8d895a729facd37917bdb` | `a2e56bd547e2f6926cc8317a9ea5abe68b9d584d` |
+| `quality/audits/GWF-2026-12-30-01-PROSPECTIVE-GOVERNANCE-WORKFLOW-RECORD-PILOT.md` | `3347fa3c51a77158b9920ae40648ae2307566725` | `a426c5f0002ae64be5f35a210137d491edb941ff` |
+| `quality/audits/PACKAGE-2-INTERFACE-PRACTICAL-REVIEW-2026-12-30.md` | `8174f055d842ce0111ec3b76113db81059165bad` | `f63c8eb66882ae729bff6c8b6995a71a42c1b061` |
+
+The branch was the pre-existing `work/pcc-retrieval-trace-2026-12-27`. No PR, merge, main update, new branch, settings change, deployment, or external-project action was performed.
