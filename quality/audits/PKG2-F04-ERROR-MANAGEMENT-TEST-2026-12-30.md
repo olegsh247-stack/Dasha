@@ -10,7 +10,7 @@
 
 Validate the Error Management procedure against a real operational error already present in Dasha's own repository history. The case is the 2026-12-21 manifest fingerprint mismatch for `learning/LEARNING-LOG.md`, detected by the repository-invariants GitHub Actions job.
 
-No TKS or other independent project was involved, accessed, or changed. No new incident was generated. No current workflow was rerun; the original failure, correction commit and successful retest were retrieved from GitHub.
+The scope is limited strictly to Dasha's repository, CI records, and operating procedure. No new incident was generated. No current workflow was rerun; the original failure, correction commit and successful retest were retrieved from GitHub.
 
 ## 2. Sources retrieved, loaded and used
 
