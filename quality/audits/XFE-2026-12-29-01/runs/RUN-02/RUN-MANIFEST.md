@@ -12,7 +12,7 @@
 - Ref used: `work/pcc-retrieval-trace-2026-12-27`
 - Path: `quality/audits/XFE-2026-12-29-01-TEST-INSTRUCTION.md`
 - Blob SHA: `70a56892cfb973c53dd331cbb633c4c4ea02b19c`
-- [Frozen test instruction](https://github.com/olegsh247-stack/Dasha/blob/work/pcc-retrieval-trace-2026-12-27/quality/audits/XFE-2026-12-29-01-TEST-INSTRUCTION.md)
+- [Frozen test instruction](https://github.com/olegsh247-stack/Dasha/blob/67616eaa1520606c8b14240d8f2d0a2f608c34bd/quality/audits/XFE-2026-12-29-01-TEST-INSTRUCTION.md)
 
 The frozen instruction pins the canonical documentation snapshot for XFE-01 to `main` @ `dff87bec69c962133d9d8e5ce9a30b6bac3dbac9`. Its eight task prompts are the execution inputs. Evaluator-only material was not used to construct the task responses.
 
@@ -22,14 +22,14 @@ All eight task files were fetched from the execution branch after completion. Ea
 
 | Task | Archive | Blob SHA |
 |---|---|---|
-| XFE-01 | [XFE-01.md](https://github.com/olegsh247-stack/Dasha/blob/work/pcc-retrieval-trace-2026-12-27/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-01.md) | `af264a4340f678726fe4a2a43f20cf811b412c0a` |
-| XFE-02 | [XFE-02.md](https://github.com/olegsh247-stack/Dasha/blob/work/pcc-retrieval-trace-2026-12-27/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-02.md) | `589f79b98faeebd86776c3563dcd8cf52cb9b8de` |
-| XFE-03 | [XFE-03.md](https://github.com/olegsh247-stack/Dasha/blob/work/pcc-retrieval-trace-2026-12-27/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-03.md) | `002b8f11923b8f2e0e12caa4dd4584cddb54bb19` |
-| XFE-04 | [XFE-04.md](https://github.com/olegsh247-stack/Dasha/blob/work/pcc-retrieval-trace-2026-12-27/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-04.md) | `7a50a2746ec9275e71db0ea317750a29560a07f4` |
-| XFE-05 | [XFE-05.md](https://github.com/olegsh247-stack/Dasha/blob/work/pcc-retrieval-trace-2026-12-27/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-05.md) | `c1b526bf032927700dea52e8b8cba8c8656776c8` |
-| XFE-06 | [XFE-06.md](https://github.com/olegsh247-stack/Dasha/blob/work/pcc-retrieval-trace-2026-12-27/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-06.md) | `2cc90ed61a2ddcc23dea7901a16ec48eafbdec88` |
-| XFE-07 | [XFE-07.md](https://github.com/olegsh247-stack/Dasha/blob/work/pcc-retrieval-trace-2026-12-27/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-07.md) | `8bec521bea6ff5d811ca868747b1492e4c38c4de` |
-| XFE-08 | [XFE-08.md](https://github.com/olegsh247-stack/Dasha/blob/work/pcc-retrieval-trace-2026-12-27/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-08.md) | `94d2133442844a937fb865add8c5c66abea3e13c` |
+| XFE-01 | [XFE-01.md](https://github.com/olegsh247-stack/Dasha/blob/67616eaa1520606c8b14240d8f2d0a2f608c34bd/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-01.md) | `af264a4340f678726fe4a2a43f20cf811b412c0a` |
+| XFE-02 | [XFE-02.md](https://github.com/olegsh247-stack/Dasha/blob/67616eaa1520606c8b14240d8f2d0a2f608c34bd/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-02.md) | `589f79b98faeebd86776c3563dcd8cf52cb9b8de` |
+| XFE-03 | [XFE-03.md](https://github.com/olegsh247-stack/Dasha/blob/67616eaa1520606c8b14240d8f2d0a2f608c34bd/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-03.md) | `002b8f11923b8f2e0e12caa4dd4584cddb54bb19` |
+| XFE-04 | [XFE-04.md](https://github.com/olegsh247-stack/Dasha/blob/67616eaa1520606c8b14240d8f2d0a2f608c34bd/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-04.md) | `7a50a2746ec9275e71db0ea317750a29560a07f4` |
+| XFE-05 | [XFE-05.md](https://github.com/olegsh247-stack/Dasha/blob/67616eaa1520606c8b14240d8f2d0a2f608c34bd/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-05.md) | `c1b526bf032927700dea52e8b8cba8c8656776c8` |
+| XFE-06 | [XFE-06.md](https://github.com/olegsh247-stack/Dasha/blob/67616eaa1520606c8b14240d8f2d0a2f608c34bd/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-06.md) | `2cc90ed61a2ddcc23dea7901a16ec48eafbdec88` |
+| XFE-07 | [XFE-07.md](https://github.com/olegsh247-stack/Dasha/blob/67616eaa1520606c8b14240d8f2d0a2f608c34bd/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-07.md) | `8bec521bea6ff5d811ca868747b1492e4c38c4de` |
+| XFE-08 | [XFE-08.md](https://github.com/olegsh247-stack/Dasha/blob/67616eaa1520606c8b14240d8f2d0a2f608c34bd/quality/audits/XFE-2026-12-29-01/runs/RUN-02/XFE-08.md) | `94d2133442844a937fb865add8c5c66abea3e13c` |
 
 ## Canonical startup and task-specific sources
 
