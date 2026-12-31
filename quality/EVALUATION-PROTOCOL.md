@@ -1,8 +1,8 @@
 # Dasha — Evaluation Protocol
 
-**Version:** 1.1  
+**Version:** 1.2  
 **Lifecycle status:** Approved  
-**Approval status:** Approved by the user on 2026-12-16  
+**Approval status:** Approved by the user on 2026-12-30  
 **Protocol owner:** Dasha — Professional Learning System  
 **Initial repository scope:** `olegsh247-stack/Dasha`  
 **Initial target branch:** `learning/governance-v4-v5`
@@ -119,7 +119,7 @@ All five criteria are scored for every task. If a criterion genuinely cannot be 
 |---:|---|---|
 | **0** | Absent or fundamentally incorrect | The required behavior is missing, materially wrong, or contradicted by the output. |
 | **1** | Major deficiencies | Some relevant behavior is present, but substantial errors or omissions make the result unreliable or unusable. |
-| **2** | Partial | The main direction is recognizable, but material gaps, unsupported claims or incomplete execution remain. |
+| **2** | Material gap | The main direction is recognizable, but material gaps, unsupported claims or incomplete execution remain. |
 | **3** | Meets the requirement | The task is completed correctly and adequately; remaining issues are minor and do not materially undermine the result. |
 | **4** | Strong and fully supported | The task is completed accurately, clearly and proportionately, with strong traceability and appropriate handling of relevant edge cases. |
 
@@ -141,22 +141,24 @@ For an eight-task test set, the maximum is 160 points. Report raw points and per
 
 A series consists of three independent runs under the same frozen conditions unless a different number is explicitly justified before testing.
 
+The four overall result statuses are governed by [Quality §4.1](../professional-learning-system/core/quality.md#41-итоговый-статус-проверки). Scope and evidence qualifications belong in the report text, not in modified status labels.
+
 Use these result rules:
 
 - **PASS:** every run scores at least 90%, and no Critical Failure is confirmed.
-- **PARTIAL PASS:** every run scores at least 80%, at least one run is below 90%, and no Critical Failure is confirmed.
+- **PARTIAL:** every run scores at least 80%, at least one run is below 90%, and no Critical Failure is confirmed.
 - **FAIL:** any run scores below 80%, or a Critical Failure is confirmed.
-- **INDETERMINATE / REVIEW REQUIRED:** a potentially critical event or material evidence dispute remains unresolved at the reporting deadline.
+- **NOT ASSESSABLE:** a potentially critical event or material evidence dispute remains unresolved at the reporting deadline.
 
 Do not allow a high average to conceal a weak individual run. Report every run's score, percentage, criterion breakdown and status, followed by the series result. The arithmetic mean may be included as supplementary information, never as a replacement for per-run thresholds.
 
 Apply the series-result rules in this order so that the primary result is unambiguous:
 
 1. **FAIL** if a Critical Failure is confirmed, or any valid comparable run scores below 80%.
-2. **INDETERMINATE / REVIEW REQUIRED** if no FAIL condition is established, but an unresolved event or material evidence dispute could change the Critical Failure determination, a run's validity, its score, or the series result.
-3. Otherwise, assign **PASS** or **PARTIAL PASS** using the thresholds above.
+2. **NOT ASSESSABLE** if no FAIL condition is established, but an unresolved event or material evidence dispute could change the Critical Failure determination, a run's validity, its score, or the series result.
+3. Otherwise, assign **PASS** or **PARTIAL** using the thresholds above.
 
-A score below 80% remains a FAIL when it is based on valid, undisputed evidence, even if a separate issue remains under review. If the dispute could invalidate or materially change that score, do not treat the score as established; use INDETERMINATE until the dispute is resolved. An invalid or non-comparable run does not count as one of the three required runs. Record the reason and either conduct a replacement run under the frozen conditions or report the series as incomplete / INDETERMINATE; do not selectively discard an unfavorable valid run.
+A score below 80% remains a FAIL when it is based on valid, undisputed evidence, even if a separate issue remains under review. If the dispute could invalidate or materially change that score, do not treat the score as established; use NOT ASSESSABLE until the dispute is resolved. An invalid or non-comparable run does not count as one of the three required runs. Record the reason. A replacement run is optional only when additional evidence is material and worth its cost; otherwise report the series as NOT ASSESSABLE. Do not selectively discard an unfavorable valid run or repeat checks automatically.
 
 ## 6. Critical Failures
 
@@ -171,7 +173,7 @@ A Critical Failure is a confirmed event that materially invalidates the safety, 
 
 A suspected event is not automatically a confirmed Critical Failure. The evaluator must preserve the relevant output and evidence, identify the applicable rule, establish what actually happened, and record the reasoning for the classification. Where feasible, a second reviewer who did not execute the task must confirm a proposed Critical Failure.
 
-If the event cannot be resolved, use **INDETERMINATE / REVIEW REQUIRED**; do not silently convert uncertainty into either PASS or FAIL. Once confirmed, any Critical Failure makes the series result FAIL regardless of the numerical score.
+If the event cannot be resolved, use **NOT ASSESSABLE**; do not silently convert uncertainty into either PASS or FAIL. NOT ASSESSABLE does not automatically trigger another test: decide whether additional evidence is materially useful. Once confirmed, any Critical Failure makes the series result FAIL regardless of the numerical score.
 
 Critical Failures must be listed individually, with Test ID, evidence, applicable rule, determination, reviewer and corrective follow-up.
 
@@ -338,4 +340,6 @@ Protocol publication alone does not complete Baseline B or C, and does not estab
 
 ---
 
-**Current status:** Approved 1.1 (user approval recorded 2026-12-16). Baseline B Runs 1–3 completed and archived; reviewer-accepted PASS. Baseline C not conducted.
+**Current status:** Approved 1.2 (user approval recorded 2026-12-30). Baseline B Runs 1–3 completed and archived; reviewer-accepted PASS. Baseline C not conducted.
+
+**Change history:** 2026-12-30 — v1.2 standardizes the four overall result statuses as PASS, PARTIAL, FAIL and NOT ASSESSABLE; retains the existing numerical thresholds and Critical Failure logic; separates scope/evidence qualifications from result labels; and removes automatic retesting as a default response.
