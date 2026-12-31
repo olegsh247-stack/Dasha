@@ -14,7 +14,7 @@ The third attempt of `PCC-RT-2026-12-27-02` was reviewed as `PARTIALLY_SUPPORTED
 The completed third attempt and its reviews are authoritative historical records. Do not repeat the state-recovery, chain-reconstruction, or non-repetition exercise. This follow-up tests only whether the participant can produce a transparent, independently inspectable source trace during a fresh run.
 
 Required background record:
-- [Attempt 03 Learning Disposition](https://github.com/olegsh247-stack/Dasha/blob/work/pcc-retrieval-trace-2026-12-27/quality/audits/PCC-RT-2026-12-27-02-ATTEMPT-03-LEARNING-DISPOSITION.md)
+- [Attempt 03 Learning Disposition](https://github.com/olegsh247-stack/Dasha/blob/67616eaa1520606c8b14240d8f2d0a2f608c34bd/quality/audits/PCC-RT-2026-12-27-02-ATTEMPT-03-LEARNING-DISPOSITION.md)
 
 The participant must read this instruction and the background record from the stated working branch, but must retrieve all canonical policy sources from the actual current `main` snapshot.
 
